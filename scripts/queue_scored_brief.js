@@ -104,17 +104,40 @@ function promoteDueScheduledItems(items, nowIso = new Date().toISOString()) {
   });
 }
 
+function selectMarqueeUpcomingFixture(nextFixtures, fallbackFixture, priorityClubs = []) {
+  const list = Array.isArray(nextFixtures) ? nextFixtures.filter((f) => f && f.home && f.away) : [];
+  if (list.length === 0) {
+    return fallbackFixture && fallbackFixture.home && fallbackFixture.away ? fallbackFixture : null;
+  }
+
+  const normalizedPriority = priorityClubs
+    .filter(Boolean)
+    .map((c) => String(c).trim().toLowerCase());
+
+  if (normalizedPriority.length > 0) {
+    const marquee = list.find(
+      (f) =>
+        normalizedPriority.includes(String(f.home).trim().toLowerCase()) ||
+        normalizedPriority.includes(String(f.away).trim().toLowerCase())
+    );
+    if (marquee) return marquee;
+  }
+
+  return list[0];
+}
+
 /* ===========================
    SVG -> PNG 1200x600 TELEMETRY CARD RENDERER (@resvg/resvg-js)
    =========================== */
 function escapeXml(str) {
   return String(str ?? "")
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&apos;");
+    .replace(/&/g, "&")
+    .replace(/</g, "<")
+    .replace(/>/g, ">")
+    .replace(/"/g, """)
+    .replace(/'/g, "'");
 }
+
 function truncateLabel(str, maxChars) {
   const clean = String(str ?? "").trim();
   if (clean.length <= maxChars) return clean;
@@ -303,6 +326,7 @@ function buildFootballTelemetrySvg({
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${CARD_WIDTH}" height="${CARD_HEIGHT}" viewBox="0 0 ${CARD_WIDTH} ${CARD_HEIGHT}">${headerSvg}${bodySvg}${footerSvg}</svg>`;
 }
+
 function generateFootballTelemetryCardPng(params) {
   const svgString = buildFootballTelemetrySvg(params);
   const resvg = new Resvg(svgString, {
@@ -350,6 +374,17 @@ function buildFootballDraft(selection, metrics, dateStr, repoRoot) {
   const secondLeague = otherLeagues[0] || null;
   const gapTop2 = Math.max(0, Number(topScore) - Number(runnerUp.dft_pts ?? topScore));
   const gapTop3 = Math.max(0, Number(topScore) - Number(thirdClub.dft_pts ?? topScore));
+
+  // Upcoming fixture metadata from extract_football_summary.js
+  const nextFixtures = Array.isArray(metrics.next_fixtures) ? metrics.next_fixtures : [];
+  const marqueeFixture = selectMarqueeUpcomingFixture(
+    nextFixtures,
+    metrics.next_fixture,
+    [topEntity, stdLeader.club, runnerUp.club]
+  );
+  const nextFixtureDate =
+    metrics.next_fixture_date_utc ||
+    (marqueeFixture && marqueeFixture.utcDate ? String(marqueeFixture.utcDate).slice(0, 10) : "");
 
   let title;
   let summary;
@@ -536,7 +571,7 @@ function buildFootballDraft(selection, metrics, dateStr, repoRoot) {
       focusTag = "Summit Defense & Title Pace";
       title = `${topEntity} Defends ${leagueName} DFT Summit on ${topScore} Points Against ${runnerUp.club}`;
       summary = `${topEntity} defends first place in ${leagueName} two-half standings (${topScore} pts) ahead of ${runnerUp.club} (${runnerUp.dft_pts} pts).`;
-      leadNarrative = `${topEntity} successfully defends top spot in the ${leagueName} (${leagueCode}) two-half standings on ${dateStr} with ${topScore} DFT points, keeping ${runnerUp.club} (${runnerUp.dft_pts} pts) and ${thirdClub.club} (${thirdClub.dft_pts} pts) in pursuit.`;
+      leadNarrative = `${topEntity} extends its hold on first place across the 37-matchday ${leagueName} (${leagueCode}) two-half standings on ${dateStr} with ${topScore} DFT points, keeping ${runnerUp.club} (${runnerUp.dft_pts} pts) and ${thirdClub.club} (${thirdClub.dft_pts} pts) in pursuit.`;
       break;
     }
     case "25":
@@ -547,6 +582,11 @@ function buildFootballDraft(selection, metrics, dateStr, repoRoot) {
       leadNarrative = `Cumulative two-half telemetry across the ${leagueName} (${leagueCode}) as of ${dateStr} shows ${topEntity} setting the pace on ${topScore} DFT points (${formatDelta(dftTop3[0]?.weak_points ?? 0)} WP), ahead of ${runnerUp.club} (${runnerUp.dft_pts} points).`;
       break;
     }
+  }
+
+  // Enrich social summary with next fixture resumption date when available
+  if (nextFixtureDate && !summary.includes(nextFixtureDate)) {
+    summary = summary.replace(/\.$/, "") + `, with fixtures resuming ${nextFixtureDate}.`;
   }
 
   const dftPodiumText = dftTop3.length
@@ -611,9 +651,25 @@ function buildFootballDraft(selection, metrics, dateStr, repoRoot) {
       )
     : "";
 
-  const p4 = crossLeagueText
-    ? `Across other tracked top-flight competitions on ${dateStr}, table leaders include ${crossLeagueText}.`
-    : `Match tallies across tracked domestic leagues continue to update alongside ${leagueName} as fixtures conclude.`;
+  const nextFixtureLead =
+    marqueeFixture && nextFixtureDate
+      ? `Attention now turns to the next ${leagueName} slate opening on ${nextFixtureDate} with ${marqueeFixture.home} vs. ${marqueeFixture.away}`
+      : marqueeFixture
+      ? `Attention now turns to the next ${leagueName} slate headlined by ${marqueeFixture.home} vs. ${marqueeFixture.away}`
+      : nextFixtureDate
+      ? `Attention now turns to the next ${leagueName} slate scheduled for ${nextFixtureDate}`
+      : "";
+
+  let p4;
+  if (nextFixtureLead && crossLeagueText) {
+    p4 = `${nextFixtureLead}, alongside tracked leaders across other top-flight competitions including ${crossLeagueText}.`;
+  } else if (nextFixtureLead) {
+    p4 = `${nextFixtureLead} as clubs prepare for the upcoming matchday.`;
+  } else if (crossLeagueText) {
+    p4 = `Across other tracked top-flight competitions on ${dateStr}, table leaders include ${crossLeagueText}.`;
+  } else {
+    p4 = `Match tallies across tracked domestic leagues continue to update alongside ${leagueName} as fixtures conclude.`;
+  }
 
   let imageSrc = FOOTBALL_FALLBACK_BANNER;
   try {
