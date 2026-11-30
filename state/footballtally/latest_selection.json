@@ -4,18 +4,18 @@
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
   "is_thursday_rollover": false,
-  "selected_angle_id": "04",
+  "selected_angle_id": "05",
   "angle_name": "",
   "family": "tier_shifts",
-  "opening_class": "contrast_first",
-  "headline_skeleton": "[PrimaryLeader] Tops Primary Tally While [SecondaryLeader] Leads Secondary",
-  "lede_rule": "Sentence 1 contrasts the two metric leaders; Sentence 2 explains what separates the rankings.",
+  "opening_class": "spread_first",
+  "headline_skeleton": "Gap Widens Across Top Tier as [Entity] Sets Pace",
+  "lede_rule": "Sentence 1 captures the top-tier spread; Sentence 2 identifies the key movers.",
   "weak_points_context": {
     "has_divergence": true,
-    "top_club": "Arsenal",
+    "top_club": "Cruzeiro",
     "max_weak_points": 41,
-    "lowest_club": "Crystal Palace",
-    "min_weak_points": 29
+    "lowest_club": "Internacional",
+    "min_weak_points": 14
   },
   "excluded_recent_ids": [
     "08",
