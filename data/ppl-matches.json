@@ -10,8 +10,7 @@
     "h1_away": 1,
     "h2_home": 1,
     "h2_away": 0,
-    "utcDate": "2026-08-07T19:15:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-07T19:15:00Z"
   },
   {
     "id": 567263,
@@ -24,8 +23,7 @@
     "h1_away": 0,
     "h2_home": 1,
     "h2_away": 0,
-    "utcDate": "2026-08-08T14:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-08T14:30:00Z"
   },
   {
     "id": 567258,
@@ -38,8 +36,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 1,
-    "utcDate": "2026-08-08T17:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-08T17:00:00Z"
   },
   {
     "id": 567260,
@@ -52,8 +49,7 @@
     "h1_away": 0,
     "h2_home": 2,
     "h2_away": 2,
-    "utcDate": "2026-08-08T19:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-08T19:30:00Z"
   },
   {
     "id": 567265,
@@ -66,8 +62,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-08-09T17:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-09T17:00:00Z"
   },
   {
     "id": 567259,
@@ -80,8 +75,7 @@
     "h1_away": 1,
     "h2_home": 1,
     "h2_away": 1,
-    "utcDate": "2026-08-09T19:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-09T19:30:00Z"
   },
   {
     "id": 567261,
@@ -94,8 +88,7 @@
     "h1_away": 0,
     "h2_home": 1,
     "h2_away": 0,
-    "utcDate": "2026-08-09T19:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-09T19:30:00Z"
   },
   {
     "id": 567262,
@@ -108,8 +101,7 @@
     "h1_away": 0,
     "h2_home": 1,
     "h2_away": 2,
-    "utcDate": "2026-08-09T19:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-09T19:30:00Z"
   },
   {
     "id": 567257,
@@ -122,8 +114,7 @@
     "h1_away": 2,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-08-10T19:15:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-10T19:15:00Z"
   },
   {
     "id": 567268,
@@ -136,8 +127,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 2,
-    "utcDate": "2026-08-14T19:15:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-14T19:15:00Z"
   },
   {
     "id": 567266,
@@ -150,8 +140,7 @@
     "h1_away": 0,
     "h2_home": 2,
     "h2_away": 2,
-    "utcDate": "2026-08-15T14:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-15T14:30:00Z"
   },
   {
     "id": 567273,
@@ -164,8 +153,7 @@
     "h1_away": 1,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-08-15T17:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-15T17:00:00Z"
   },
   {
     "id": 567274,
@@ -178,8 +166,7 @@
     "h1_away": 1,
     "h2_home": 0,
     "h2_away": 1,
-    "utcDate": "2026-08-15T19:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-15T19:30:00Z"
   },
   {
     "id": 567270,
@@ -192,8 +179,7 @@
     "h1_away": 0,
     "h2_home": 2,
     "h2_away": 0,
-    "utcDate": "2026-08-16T14:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-16T14:30:00Z"
   },
   {
     "id": 567272,
@@ -206,8 +192,7 @@
     "h1_away": 0,
     "h2_home": 1,
     "h2_away": 0,
-    "utcDate": "2026-08-16T17:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-16T17:00:00Z"
   },
   {
     "id": 567269,
@@ -220,8 +205,7 @@
     "h1_away": 1,
     "h2_home": 0,
     "h2_away": 1,
-    "utcDate": "2026-08-16T19:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-16T19:30:00Z"
   },
   {
     "id": 567267,
@@ -234,22 +218,7 @@
     "h1_away": 2,
     "h2_home": 0,
     "h2_away": 5,
-    "utcDate": "2026-08-17T19:15:00Z",
-    "venue": "FINISHED"
-  },
-  {
-    "id": 567271,
-    "week": 2,
-    "home": "Braga",
-    "away": "Gil Vicente",
-    "home_score": 1,
-    "away_score": 2,
-    "h1_home": 1,
-    "h1_away": 0,
-    "h2_home": 0,
-    "h2_away": 2,
-    "utcDate": "2026-10-19T19:15:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-17T19:15:00Z"
   },
   {
     "id": 567283,
@@ -262,8 +231,7 @@
     "h1_away": 2,
     "h2_home": 2,
     "h2_away": 0,
-    "utcDate": "2026-08-22T14:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-22T14:30:00Z"
   },
   {
     "id": 567279,
@@ -276,8 +244,7 @@
     "h1_away": 1,
     "h2_home": 0,
     "h2_away": 1,
-    "utcDate": "2026-08-22T17:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-22T17:00:00Z"
   },
   {
     "id": 567275,
@@ -290,8 +257,7 @@
     "h1_away": 0,
     "h2_home": 2,
     "h2_away": 1,
-    "utcDate": "2026-08-22T19:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-22T19:30:00Z"
   },
   {
     "id": 567278,
@@ -304,8 +270,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-08-23T14:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-23T14:30:00Z"
   },
   {
     "id": 567281,
@@ -318,8 +283,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-08-23T17:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-23T17:00:00Z"
   },
   {
     "id": 567280,
@@ -332,8 +296,7 @@
     "h1_away": 0,
     "h2_home": 2,
     "h2_away": 0,
-    "utcDate": "2026-08-23T19:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-23T19:30:00Z"
   },
   {
     "id": 567277,
@@ -346,36 +309,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-08-24T19:15:00Z",
-    "venue": "FINISHED"
-  },
-  {
-    "id": 567282,
-    "week": 3,
-    "home": "Moreirense",
-    "away": "SL Benfica",
-    "home_score": 0,
-    "away_score": 4,
-    "h1_home": 0,
-    "h1_away": 1,
-    "h2_home": 0,
-    "h2_away": 3,
-    "utcDate": "2026-09-09T19:45:00Z",
-    "venue": "FINISHED"
-  },
-  {
-    "id": 567276,
-    "week": 3,
-    "home": "Amadora",
-    "away": "Braga",
-    "home_score": 2,
-    "away_score": 1,
-    "h1_home": 1,
-    "h1_away": 1,
-    "h2_home": 1,
-    "h2_away": 0,
-    "utcDate": "2026-09-10T19:15:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-24T19:15:00Z"
   },
   {
     "id": 567291,
@@ -388,8 +322,7 @@
     "h1_away": 4,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-08-28T19:15:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-28T19:15:00Z"
   },
   {
     "id": 567285,
@@ -402,8 +335,7 @@
     "h1_away": 0,
     "h2_home": 1,
     "h2_away": 1,
-    "utcDate": "2026-08-29T14:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-29T14:30:00Z"
   },
   {
     "id": 567287,
@@ -416,8 +348,7 @@
     "h1_away": 1,
     "h2_home": 1,
     "h2_away": 0,
-    "utcDate": "2026-08-29T14:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-29T14:30:00Z"
   },
   {
     "id": 567289,
@@ -430,8 +361,7 @@
     "h1_away": 3,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-08-29T17:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-29T17:00:00Z"
   },
   {
     "id": 567286,
@@ -444,8 +374,7 @@
     "h1_away": 1,
     "h2_home": 1,
     "h2_away": 2,
-    "utcDate": "2026-08-30T14:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-30T14:30:00Z"
   },
   {
     "id": 567290,
@@ -458,8 +387,7 @@
     "h1_away": 1,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-08-30T17:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-30T17:00:00Z"
   },
   {
     "id": 567284,
@@ -472,8 +400,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-08-30T19:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-30T19:30:00Z"
   },
   {
     "id": 567288,
@@ -486,8 +413,7 @@
     "h1_away": 0,
     "h2_home": 1,
     "h2_away": 1,
-    "utcDate": "2026-08-31T19:15:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-31T19:15:00Z"
   },
   {
     "id": 567292,
@@ -500,8 +426,7 @@
     "h1_away": 0,
     "h2_home": 1,
     "h2_away": 0,
-    "utcDate": "2026-08-31T19:15:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-08-31T19:15:00Z"
   },
   {
     "id": 567299,
@@ -514,8 +439,7 @@
     "h1_away": 1,
     "h2_home": 1,
     "h2_away": 0,
-    "utcDate": "2026-09-04T19:15:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-04T19:15:00Z"
   },
   {
     "id": 567297,
@@ -528,8 +452,7 @@
     "h1_away": 1,
     "h2_home": 2,
     "h2_away": 1,
-    "utcDate": "2026-09-05T14:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-05T14:30:00Z"
   },
   {
     "id": 567296,
@@ -542,8 +465,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 2,
-    "utcDate": "2026-09-05T17:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-05T17:00:00Z"
   },
   {
     "id": 567293,
@@ -556,8 +478,7 @@
     "h1_away": 1,
     "h2_home": 0,
     "h2_away": 2,
-    "utcDate": "2026-09-05T17:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-05T17:00:00Z"
   },
   {
     "id": 567298,
@@ -570,8 +491,7 @@
     "h1_away": 0,
     "h2_home": 1,
     "h2_away": 0,
-    "utcDate": "2026-09-05T19:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-05T19:30:00Z"
   },
   {
     "id": 567300,
@@ -584,8 +504,7 @@
     "h1_away": 0,
     "h2_home": 3,
     "h2_away": 0,
-    "utcDate": "2026-09-06T14:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-06T14:30:00Z"
   },
   {
     "id": 567294,
@@ -598,8 +517,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-09-06T17:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-06T17:00:00Z"
   },
   {
     "id": 567301,
@@ -612,8 +530,7 @@
     "h1_away": 1,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-09-06T19:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-06T19:30:00Z"
   },
   {
     "id": 567295,
@@ -626,8 +543,33 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-09-07T19:15:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-07T19:15:00Z"
+  },
+  {
+    "id": 567282,
+    "week": 3,
+    "home": "Moreirense",
+    "away": "SL Benfica",
+    "home_score": 0,
+    "away_score": 4,
+    "h1_home": 0,
+    "h1_away": 1,
+    "h2_home": 0,
+    "h2_away": 3,
+    "utcDate": "2026-09-09T19:45:00Z"
+  },
+  {
+    "id": 567276,
+    "week": 3,
+    "home": "Amadora",
+    "away": "Braga",
+    "home_score": 2,
+    "away_score": 1,
+    "h1_home": 1,
+    "h1_away": 1,
+    "h2_home": 1,
+    "h2_away": 0,
+    "utcDate": "2026-09-10T19:15:00Z"
   },
   {
     "id": 567306,
@@ -640,8 +582,7 @@
     "h1_away": 3,
     "h2_home": 1,
     "h2_away": 0,
-    "utcDate": "2026-09-12T14:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-12T14:30:00Z"
   },
   {
     "id": 567307,
@@ -654,8 +595,7 @@
     "h1_away": 1,
     "h2_home": 0,
     "h2_away": 3,
-    "utcDate": "2026-09-12T17:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-12T17:00:00Z"
   },
   {
     "id": 567309,
@@ -668,8 +608,7 @@
     "h1_away": 0,
     "h2_home": 2,
     "h2_away": 1,
-    "utcDate": "2026-09-12T19:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-12T19:30:00Z"
   },
   {
     "id": 567304,
@@ -682,8 +621,7 @@
     "h1_away": 1,
     "h2_home": 2,
     "h2_away": 0,
-    "utcDate": "2026-09-13T17:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-13T17:00:00Z"
   },
   {
     "id": 567310,
@@ -696,8 +634,7 @@
     "h1_away": 2,
     "h2_home": 1,
     "h2_away": 0,
-    "utcDate": "2026-09-13T17:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-13T17:00:00Z"
   },
   {
     "id": 567305,
@@ -710,8 +647,7 @@
     "h1_away": 0,
     "h2_home": 1,
     "h2_away": 1,
-    "utcDate": "2026-09-13T19:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-13T19:30:00Z"
   },
   {
     "id": 567303,
@@ -724,8 +660,7 @@
     "h1_away": 1,
     "h2_home": 2,
     "h2_away": 2,
-    "utcDate": "2026-09-14T17:45:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-14T17:45:00Z"
   },
   {
     "id": 567302,
@@ -738,8 +673,7 @@
     "h1_away": 0,
     "h2_home": 1,
     "h2_away": 1,
-    "utcDate": "2026-09-14T19:15:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-14T19:15:00Z"
   },
   {
     "id": 567308,
@@ -752,8 +686,7 @@
     "h1_away": 0,
     "h2_home": 1,
     "h2_away": 0,
-    "utcDate": "2026-09-14T19:45:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-14T19:45:00Z"
   },
   {
     "id": 567311,
@@ -766,8 +699,7 @@
     "h1_away": 3,
     "h2_home": 0,
     "h2_away": 1,
-    "utcDate": "2026-09-19T14:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-19T14:30:00Z"
   },
   {
     "id": 567312,
@@ -780,8 +712,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 1,
-    "utcDate": "2026-09-19T14:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-19T14:30:00Z"
   },
   {
     "id": 567318,
@@ -794,8 +725,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-09-19T17:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-19T17:00:00Z"
   },
   {
     "id": 567313,
@@ -808,8 +738,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 2,
-    "utcDate": "2026-09-19T19:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-19T19:30:00Z"
   },
   {
     "id": 567315,
@@ -822,8 +751,7 @@
     "h1_away": 0,
     "h2_home": 1,
     "h2_away": 1,
-    "utcDate": "2026-09-20T14:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-20T14:30:00Z"
   },
   {
     "id": 567317,
@@ -836,8 +764,7 @@
     "h1_away": 2,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-09-20T14:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-20T14:30:00Z"
   },
   {
     "id": 567314,
@@ -850,8 +777,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-09-20T17:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-20T17:00:00Z"
   },
   {
     "id": 567319,
@@ -864,8 +790,7 @@
     "h1_away": 0,
     "h2_home": 1,
     "h2_away": 2,
-    "utcDate": "2026-09-20T17:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-20T17:00:00Z"
   },
   {
     "id": 567316,
@@ -878,8 +803,7 @@
     "h1_away": 0,
     "h2_home": 2,
     "h2_away": 1,
-    "utcDate": "2026-09-20T19:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-09-20T19:30:00Z"
   },
   {
     "id": 567327,
@@ -892,8 +816,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 1,
-    "utcDate": "2026-10-09T17:45:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-09T17:45:00Z"
   },
   {
     "id": 567326,
@@ -906,8 +829,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 3,
-    "utcDate": "2026-10-09T19:15:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-09T19:15:00Z"
   },
   {
     "id": 567323,
@@ -920,8 +842,7 @@
     "h1_away": 1,
     "h2_home": 0,
     "h2_away": 1,
-    "utcDate": "2026-10-10T17:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-10T17:00:00Z"
   },
   {
     "id": 567321,
@@ -934,8 +855,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 1,
-    "utcDate": "2026-10-10T19:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-10T19:30:00Z"
   },
   {
     "id": 567322,
@@ -948,8 +868,7 @@
     "h1_away": 0,
     "h2_home": 1,
     "h2_away": 1,
-    "utcDate": "2026-10-10T19:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-10T19:30:00Z"
   },
   {
     "id": 567328,
@@ -962,8 +881,7 @@
     "h1_away": 1,
     "h2_home": 2,
     "h2_away": 1,
-    "utcDate": "2026-10-11T14:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-11T14:30:00Z"
   },
   {
     "id": 567320,
@@ -976,8 +894,7 @@
     "h1_away": 0,
     "h2_home": 1,
     "h2_away": 0,
-    "utcDate": "2026-10-11T17:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-11T17:00:00Z"
   },
   {
     "id": 567324,
@@ -990,8 +907,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-10-11T19:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-11T19:30:00Z"
   },
   {
     "id": 567325,
@@ -1004,8 +920,20 @@
     "h1_away": 1,
     "h2_home": 0,
     "h2_away": 3,
-    "utcDate": "2026-10-12T19:15:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-12T19:15:00Z"
+  },
+  {
+    "id": 567271,
+    "week": 2,
+    "home": "Braga",
+    "away": "Gil Vicente",
+    "home_score": 1,
+    "away_score": 2,
+    "h1_home": 1,
+    "h1_away": 0,
+    "h2_home": 0,
+    "h2_away": 2,
+    "utcDate": "2026-10-19T19:15:00Z"
   },
   {
     "id": 567329,
@@ -1018,8 +946,7 @@
     "h1_away": 0,
     "h2_home": 4,
     "h2_away": 0,
-    "utcDate": "2026-10-23T19:45:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-23T19:45:00Z"
   },
   {
     "id": 567337,
@@ -1032,8 +959,7 @@
     "h1_away": 1,
     "h2_home": 0,
     "h2_away": 1,
-    "utcDate": "2026-10-24T14:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-24T14:30:00Z"
   },
   {
     "id": 567333,
@@ -1046,8 +972,7 @@
     "h1_away": 1,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-10-24T17:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-24T17:00:00Z"
   },
   {
     "id": 567335,
@@ -1060,8 +985,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 1,
-    "utcDate": "2026-10-24T19:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-24T19:30:00Z"
   },
   {
     "id": 567336,
@@ -1074,8 +998,7 @@
     "h1_away": 3,
     "h2_home": 1,
     "h2_away": 0,
-    "utcDate": "2026-10-25T15:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-25T15:30:00Z"
   },
   {
     "id": 567330,
@@ -1088,8 +1011,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 4,
-    "utcDate": "2026-10-25T18:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-25T18:00:00Z"
   },
   {
     "id": 567334,
@@ -1102,8 +1024,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-10-25T18:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-25T18:00:00Z"
   },
   {
     "id": 567332,
@@ -1116,8 +1037,7 @@
     "h1_away": 1,
     "h2_home": 1,
     "h2_away": 1,
-    "utcDate": "2026-10-25T20:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-25T20:30:00Z"
   },
   {
     "id": 567331,
@@ -1130,8 +1050,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 2,
-    "utcDate": "2026-10-26T18:45:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-26T18:45:00Z"
   },
   {
     "id": 567344,
@@ -1144,8 +1063,7 @@
     "h1_away": 1,
     "h2_home": 0,
     "h2_away": 1,
-    "utcDate": "2026-10-30T20:15:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-30T20:15:00Z"
   },
   {
     "id": 567343,
@@ -1158,8 +1076,7 @@
     "h1_away": 0,
     "h2_home": 2,
     "h2_away": 1,
-    "utcDate": "2026-10-31T15:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-31T15:30:00Z"
   },
   {
     "id": 567338,
@@ -1172,8 +1089,7 @@
     "h1_away": 0,
     "h2_home": 3,
     "h2_away": 0,
-    "utcDate": "2026-10-31T20:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-10-31T20:30:00Z"
   },
   {
     "id": 567341,
@@ -1186,8 +1102,7 @@
     "h1_away": 0,
     "h2_home": 1,
     "h2_away": 0,
-    "utcDate": "2026-11-01T15:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-11-01T15:30:00Z"
   },
   {
     "id": 567340,
@@ -1200,8 +1115,7 @@
     "h1_away": 1,
     "h2_home": 0,
     "h2_away": 1,
-    "utcDate": "2026-11-01T18:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-11-01T18:00:00Z"
   },
   {
     "id": 567345,
@@ -1214,8 +1128,7 @@
     "h1_away": 1,
     "h2_home": 2,
     "h2_away": 0,
-    "utcDate": "2026-11-01T18:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-11-01T18:00:00Z"
   },
   {
     "id": 567339,
@@ -1228,8 +1141,7 @@
     "h1_away": 0,
     "h2_home": 3,
     "h2_away": 0,
-    "utcDate": "2026-11-01T20:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-11-01T20:30:00Z"
   },
   {
     "id": 567342,
@@ -1242,8 +1154,7 @@
     "h1_away": 0,
     "h2_home": 1,
     "h2_away": 0,
-    "utcDate": "2026-11-02T20:15:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-11-02T20:15:00Z"
   },
   {
     "id": 567346,
@@ -1256,8 +1167,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-11-02T20:15:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-11-02T20:15:00Z"
   },
   {
     "id": 567353,
@@ -1270,8 +1180,7 @@
     "h1_away": 0,
     "h2_home": 1,
     "h2_away": 0,
-    "utcDate": "2026-11-06T20:45:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-11-06T20:45:00Z"
   },
   {
     "id": 567347,
@@ -1284,8 +1193,7 @@
     "h1_away": 1,
     "h2_home": 1,
     "h2_away": 0,
-    "utcDate": "2026-11-07T18:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-11-07T18:00:00Z"
   },
   {
     "id": 567350,
@@ -1298,8 +1206,7 @@
     "h1_away": 0,
     "h2_home": 1,
     "h2_away": 0,
-    "utcDate": "2026-11-07T20:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-11-07T20:30:00Z"
   },
   {
     "id": 567351,
@@ -1312,8 +1219,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 2,
-    "utcDate": "2026-11-08T15:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-11-08T15:30:00Z"
   },
   {
     "id": 567352,
@@ -1326,8 +1232,7 @@
     "h1_away": 0,
     "h2_home": 1,
     "h2_away": 0,
-    "utcDate": "2026-11-08T15:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-11-08T15:30:00Z"
   },
   {
     "id": 567349,
@@ -1340,8 +1245,7 @@
     "h1_away": 1,
     "h2_home": 1,
     "h2_away": 1,
-    "utcDate": "2026-11-08T18:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-11-08T18:00:00Z"
   },
   {
     "id": 567354,
@@ -1354,8 +1258,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 1,
-    "utcDate": "2026-11-08T20:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-11-08T20:30:00Z"
   },
   {
     "id": 567355,
@@ -1368,23 +1271,7 @@
     "h1_away": 1,
     "h2_home": 2,
     "h2_away": 2,
-    "utcDate": "2026-11-08T20:30:00Z",
-    "venue": "FINISHED"
-  },
-  {
-    "id": 567348,
-    "week": 11,
-    "home": "Estoril Praia",
-    "away": "Marítimo",
-    "utcDate": "2027-01-04T20:15:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
+    "utcDate": "2026-11-08T20:30:00Z"
   },
   {
     "id": 567361,
@@ -1397,8 +1284,7 @@
     "h1_away": 1,
     "h2_home": 1,
     "h2_away": 1,
-    "utcDate": "2026-11-27T20:15:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-11-27T20:15:00Z"
   },
   {
     "id": 567357,
@@ -1411,8 +1297,7 @@
     "h1_away": 1,
     "h2_home": 0,
     "h2_away": 1,
-    "utcDate": "2026-11-28T15:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-11-28T15:30:00Z"
   },
   {
     "id": 567362,
@@ -1425,8 +1310,7 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-11-28T15:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-11-28T15:30:00Z"
   },
   {
     "id": 567364,
@@ -1439,8 +1323,7 @@
     "h1_away": 1,
     "h2_home": 1,
     "h2_away": 1,
-    "utcDate": "2026-11-28T18:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-11-28T18:00:00Z"
   },
   {
     "id": 567356,
@@ -1453,8 +1336,7 @@
     "h1_away": 1,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-11-28T20:30:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-11-28T20:30:00Z"
   },
   {
     "id": 567363,
@@ -1467,8 +1349,7 @@
     "h1_away": 0,
     "h2_home": 3,
     "h2_away": 1,
-    "utcDate": "2026-11-29T18:00:00Z",
-    "venue": "FINISHED"
+    "utcDate": "2026-11-29T18:00:00Z"
   },
   {
     "id": 567358,
@@ -1481,3007 +1362,6 @@
     "h1_away": 0,
     "h2_home": 0,
     "h2_away": 0,
-    "utcDate": "2026-11-29T20:30:00Z",
-    "venue": "FINISHED"
-  },
-  {
-    "id": 567359,
-    "week": 12,
-    "home": "Casa Pia",
-    "away": "Braga",
-    "utcDate": "2026-11-30T20:15:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567360,
-    "week": 12,
-    "home": "SL Benfica",
-    "away": "Famalicão",
-    "utcDate": "2026-11-30T20:15:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567365,
-    "week": 13,
-    "home": "Sporting CP",
-    "away": "Marítimo",
-    "utcDate": "2026-12-04T20:15:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567369,
-    "week": 13,
-    "home": "CD Nacional",
-    "away": "SL Benfica",
-    "utcDate": "2026-12-05T15:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567368,
-    "week": 13,
-    "home": "Santa Clara",
-    "away": "Porto",
-    "utcDate": "2026-12-05T18:00:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567372,
-    "week": 13,
-    "home": "Braga",
-    "away": "Arouca",
-    "utcDate": "2026-12-05T20:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567366,
-    "week": 13,
-    "home": "Amadora",
-    "away": "Gil Vicente",
-    "utcDate": "2026-12-06T15:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567371,
-    "week": 13,
-    "home": "Rio Ave",
-    "away": "Casa Pia",
-    "utcDate": "2026-12-06T15:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567370,
-    "week": 13,
-    "home": "Estoril Praia",
-    "away": "Vitória SC",
-    "utcDate": "2026-12-06T18:00:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567373,
-    "week": 13,
-    "home": "Famalicão",
-    "away": "Acad. Viseu",
-    "utcDate": "2026-12-06T20:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567367,
-    "week": 13,
-    "home": "Alverca",
-    "away": "Moreirense",
-    "utcDate": "2026-12-07T20:15:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567375,
-    "week": 14,
-    "home": "Acad. Viseu",
-    "away": "Arouca",
-    "utcDate": "2026-12-11T20:15:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567380,
-    "week": 14,
-    "home": "Estoril Praia",
-    "away": "Santa Clara",
-    "utcDate": "2026-12-12T15:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567374,
-    "week": 14,
-    "home": "Marítimo",
-    "away": "Rio Ave",
-    "utcDate": "2026-12-12T18:00:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567376,
-    "week": 14,
-    "home": "Gil Vicente",
-    "away": "Sporting CP",
-    "utcDate": "2026-12-12T20:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567377,
-    "week": 14,
-    "home": "Casa Pia",
-    "away": "CD Nacional",
-    "utcDate": "2026-12-13T15:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567379,
-    "week": 14,
-    "home": "Moreirense",
-    "away": "Famalicão",
-    "utcDate": "2026-12-13T15:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567378,
-    "week": 14,
-    "home": "Vitória SC",
-    "away": "Alverca",
-    "utcDate": "2026-12-13T18:00:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567382,
-    "week": 14,
-    "home": "Porto",
-    "away": "Amadora",
-    "utcDate": "2026-12-13T20:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567381,
-    "week": 14,
-    "home": "SL Benfica",
-    "away": "Braga",
-    "utcDate": "2026-12-14T20:15:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567388,
-    "week": 15,
-    "home": "Alverca",
-    "away": "Gil Vicente",
-    "utcDate": "2026-12-19T18:00:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567391,
-    "week": 15,
-    "home": "Arouca",
-    "away": "Casa Pia",
-    "utcDate": "2026-12-19T20:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567390,
-    "week": 15,
-    "home": "CD Nacional",
-    "away": "Moreirense",
-    "utcDate": "2026-12-20T15:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567386,
-    "week": 15,
-    "home": "Amadora",
-    "away": "Marítimo",
-    "utcDate": "2026-12-20T18:00:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567389,
-    "week": 15,
-    "home": "Santa Clara",
-    "away": "Vitória SC",
-    "utcDate": "2026-12-20T20:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567383,
-    "week": 15,
-    "home": "Rio Ave",
-    "away": "SL Benfica",
-    "utcDate": "2026-12-21T18:45:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567387,
-    "week": 15,
-    "home": "Famalicão",
-    "away": "Porto",
-    "utcDate": "2026-12-21T20:45:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567384,
-    "week": 15,
-    "home": "Braga",
-    "away": "Acad. Viseu",
-    "utcDate": "2026-12-22T18:45:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567385,
-    "week": 15,
-    "home": "Sporting CP",
-    "away": "Estoril Praia",
-    "utcDate": "2026-12-22T20:45:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567395,
-    "week": 16,
-    "home": "Santa Clara",
-    "away": "Amadora",
-    "utcDate": "2026-12-27T15:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567399,
-    "week": 16,
-    "home": "Marítimo",
-    "away": "Braga",
-    "utcDate": "2026-12-28T18:00:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567398,
-    "week": 16,
-    "home": "Gil Vicente",
-    "away": "Arouca",
-    "utcDate": "2026-12-28T18:45:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567394,
-    "week": 16,
-    "home": "Porto",
-    "away": "CD Nacional",
-    "utcDate": "2026-12-28T20:45:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567393,
-    "week": 16,
-    "home": "Casa Pia",
-    "away": "Famalicão",
-    "utcDate": "2026-12-29T18:45:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567397,
-    "week": 16,
-    "home": "SL Benfica",
-    "away": "Sporting CP",
-    "utcDate": "2026-12-29T20:45:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567400,
-    "week": 16,
-    "home": "Estoril Praia",
-    "away": "Alverca",
-    "utcDate": "2026-12-30T20:15:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567396,
-    "week": 16,
-    "home": "Moreirense",
-    "away": "Acad. Viseu",
-    "utcDate": "2027-01-03T15:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567392,
-    "week": 16,
-    "home": "Vitória SC",
-    "away": "Rio Ave",
-    "utcDate": "2027-01-03T20:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567409,
-    "week": 17,
-    "home": "Sporting CP",
-    "away": "Santa Clara",
-    "utcDate": "2027-01-02T20:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567401,
-    "week": 17,
-    "home": "Braga",
-    "away": "Porto",
-    "utcDate": "2027-01-10T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567405,
-    "week": 17,
-    "home": "Rio Ave",
-    "away": "Moreirense",
-    "utcDate": "2027-01-10T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567406,
-    "week": 17,
-    "home": "Arouca",
-    "away": "SL Benfica",
-    "utcDate": "2027-01-10T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567408,
-    "week": 17,
-    "home": "Acad. Viseu",
-    "away": "Casa Pia",
-    "utcDate": "2027-01-10T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567404,
-    "week": 17,
-    "home": "CD Nacional",
-    "away": "Gil Vicente",
-    "utcDate": "2027-01-10T15:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567407,
-    "week": 17,
-    "home": "Alverca",
-    "away": "Marítimo",
-    "utcDate": "2027-01-10T15:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567402,
-    "week": 17,
-    "home": "Amadora",
-    "away": "Estoril Praia",
-    "utcDate": "2027-01-11T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567403,
-    "week": 17,
-    "home": "Famalicão",
-    "away": "Vitória SC",
-    "utcDate": "2027-01-11T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567416,
-    "week": 18,
-    "home": "Alverca",
-    "away": "Porto",
-    "utcDate": "2027-01-15T20:15:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567412,
-    "week": 18,
-    "home": "Braga",
-    "away": "Moreirense",
-    "utcDate": "2027-01-16T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567415,
-    "week": 18,
-    "home": "CD Nacional",
-    "away": "Santa Clara",
-    "utcDate": "2027-01-16T15:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567411,
-    "week": 18,
-    "home": "Sporting CP",
-    "away": "Amadora",
-    "utcDate": "2027-01-16T20:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567414,
-    "week": 18,
-    "home": "Casa Pia",
-    "away": "Marítimo",
-    "utcDate": "2027-01-17T15:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567417,
-    "week": 18,
-    "home": "Acad. Viseu",
-    "away": "SL Benfica",
-    "utcDate": "2027-01-17T18:00:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567413,
-    "week": 18,
-    "home": "Rio Ave",
-    "away": "Gil Vicente",
-    "utcDate": "2027-01-17T20:30:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567410,
-    "week": 18,
-    "home": "Famalicão",
-    "away": "Estoril Praia",
-    "utcDate": "2027-01-18T18:45:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567418,
-    "week": 18,
-    "home": "Arouca",
-    "away": "Vitória SC",
-    "utcDate": "2027-01-18T20:45:00Z",
-    "status": "TIMED",
-    "venue": "TIMED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567419,
-    "week": 19,
-    "home": "Amadora",
-    "away": "Alverca",
-    "utcDate": "2027-01-24T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567420,
-    "week": 19,
-    "home": "Moreirense",
-    "away": "Arouca",
-    "utcDate": "2027-01-24T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567421,
-    "week": 19,
-    "home": "Estoril Praia",
-    "away": "CD Nacional",
-    "utcDate": "2027-01-24T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567422,
-    "week": 19,
-    "home": "Porto",
-    "away": "Rio Ave",
-    "utcDate": "2027-01-24T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567423,
-    "week": 19,
-    "home": "SL Benfica",
-    "away": "Casa Pia",
-    "utcDate": "2027-01-24T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567424,
-    "week": 19,
-    "home": "Santa Clara",
-    "away": "Acad. Viseu",
-    "utcDate": "2027-01-24T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567425,
-    "week": 19,
-    "home": "Marítimo",
-    "away": "Famalicão",
-    "utcDate": "2027-01-24T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567426,
-    "week": 19,
-    "home": "Gil Vicente",
-    "away": "Braga",
-    "utcDate": "2027-01-24T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567427,
-    "week": 19,
-    "home": "Vitória SC",
-    "away": "Sporting CP",
-    "utcDate": "2027-01-24T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567428,
-    "week": 20,
-    "home": "Casa Pia",
-    "away": "Gil Vicente",
-    "utcDate": "2027-01-31T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567429,
-    "week": 20,
-    "home": "CD Nacional",
-    "away": "Vitória SC",
-    "utcDate": "2027-01-31T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567430,
-    "week": 20,
-    "home": "SL Benfica",
-    "away": "Moreirense",
-    "utcDate": "2027-01-31T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567431,
-    "week": 20,
-    "home": "Braga",
-    "away": "Amadora",
-    "utcDate": "2027-01-31T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567432,
-    "week": 20,
-    "home": "Arouca",
-    "away": "Porto",
-    "utcDate": "2027-01-31T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567433,
-    "week": 20,
-    "home": "Famalicão",
-    "away": "Santa Clara",
-    "utcDate": "2027-01-31T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567434,
-    "week": 20,
-    "home": "Acad. Viseu",
-    "away": "Marítimo",
-    "utcDate": "2027-01-31T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567435,
-    "week": 20,
-    "home": "Rio Ave",
-    "away": "Estoril Praia",
-    "utcDate": "2027-01-31T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567436,
-    "week": 20,
-    "home": "Alverca",
-    "away": "Sporting CP",
-    "utcDate": "2027-01-31T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567437,
-    "week": 21,
-    "home": "Marítimo",
-    "away": "Arouca",
-    "utcDate": "2027-02-07T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567438,
-    "week": 21,
-    "home": "Santa Clara",
-    "away": "Alverca",
-    "utcDate": "2027-02-07T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567439,
-    "week": 21,
-    "home": "Estoril Praia",
-    "away": "SL Benfica",
-    "utcDate": "2027-02-07T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567440,
-    "week": 21,
-    "home": "Sporting CP",
-    "away": "Rio Ave",
-    "utcDate": "2027-02-07T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567441,
-    "week": 21,
-    "home": "Porto",
-    "away": "Acad. Viseu",
-    "utcDate": "2027-02-07T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567442,
-    "week": 21,
-    "home": "Amadora",
-    "away": "CD Nacional",
-    "utcDate": "2027-02-07T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567443,
-    "week": 21,
-    "home": "Vitória SC",
-    "away": "Braga",
-    "utcDate": "2027-02-07T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567444,
-    "week": 21,
-    "home": "Gil Vicente",
-    "away": "Famalicão",
-    "utcDate": "2027-02-07T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567445,
-    "week": 21,
-    "home": "Moreirense",
-    "away": "Casa Pia",
-    "utcDate": "2027-02-07T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567446,
-    "week": 22,
-    "home": "Arouca",
-    "away": "Estoril Praia",
-    "utcDate": "2027-02-14T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567447,
-    "week": 22,
-    "home": "CD Nacional",
-    "away": "Sporting CP",
-    "utcDate": "2027-02-14T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567448,
-    "week": 22,
-    "home": "Moreirense",
-    "away": "Porto",
-    "utcDate": "2027-02-14T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567449,
-    "week": 22,
-    "home": "Braga",
-    "away": "Alverca",
-    "utcDate": "2027-02-14T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567450,
-    "week": 22,
-    "home": "Acad. Viseu",
-    "away": "Gil Vicente",
-    "utcDate": "2027-02-14T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567451,
-    "week": 22,
-    "home": "SL Benfica",
-    "away": "Marítimo",
-    "utcDate": "2027-02-14T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567452,
-    "week": 22,
-    "home": "Casa Pia",
-    "away": "Vitória SC",
-    "utcDate": "2027-02-14T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567453,
-    "week": 22,
-    "home": "Famalicão",
-    "away": "Amadora",
-    "utcDate": "2027-02-14T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567454,
-    "week": 22,
-    "home": "Rio Ave",
-    "away": "Santa Clara",
-    "utcDate": "2027-02-14T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567455,
-    "week": 23,
-    "home": "Vitória SC",
-    "away": "Acad. Viseu",
-    "utcDate": "2027-02-21T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567456,
-    "week": 23,
-    "home": "Marítimo",
-    "away": "Moreirense",
-    "utcDate": "2027-02-21T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567457,
-    "week": 23,
-    "home": "Estoril Praia",
-    "away": "Braga",
-    "utcDate": "2027-02-21T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567458,
-    "week": 23,
-    "home": "Gil Vicente",
-    "away": "SL Benfica",
-    "utcDate": "2027-02-21T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567459,
-    "week": 23,
-    "home": "Porto",
-    "away": "Casa Pia",
-    "utcDate": "2027-02-21T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567460,
-    "week": 23,
-    "home": "Sporting CP",
-    "away": "Famalicão",
-    "utcDate": "2027-02-21T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567461,
-    "week": 23,
-    "home": "Santa Clara",
-    "away": "Arouca",
-    "utcDate": "2027-02-21T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567462,
-    "week": 23,
-    "home": "Amadora",
-    "away": "Rio Ave",
-    "utcDate": "2027-02-21T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567463,
-    "week": 23,
-    "home": "Alverca",
-    "away": "CD Nacional",
-    "utcDate": "2027-02-21T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567464,
-    "week": 24,
-    "home": "Rio Ave",
-    "away": "Alverca",
-    "utcDate": "2027-02-28T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567465,
-    "week": 24,
-    "home": "Marítimo",
-    "away": "Gil Vicente",
-    "utcDate": "2027-02-28T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567466,
-    "week": 24,
-    "home": "Casa Pia",
-    "away": "Estoril Praia",
-    "utcDate": "2027-02-28T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567467,
-    "week": 24,
-    "home": "Moreirense",
-    "away": "Vitória SC",
-    "utcDate": "2027-02-28T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567468,
-    "week": 24,
-    "home": "SL Benfica",
-    "away": "Porto",
-    "utcDate": "2027-02-28T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567469,
-    "week": 24,
-    "home": "Famalicão",
-    "away": "CD Nacional",
-    "utcDate": "2027-02-28T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567470,
-    "week": 24,
-    "home": "Braga",
-    "away": "Santa Clara",
-    "utcDate": "2027-02-28T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567471,
-    "week": 24,
-    "home": "Arouca",
-    "away": "Sporting CP",
-    "utcDate": "2027-02-28T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567472,
-    "week": 24,
-    "home": "Acad. Viseu",
-    "away": "Amadora",
-    "utcDate": "2027-02-28T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567473,
-    "week": 25,
-    "home": "Gil Vicente",
-    "away": "Moreirense",
-    "utcDate": "2027-03-07T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567474,
-    "week": 25,
-    "home": "Porto",
-    "away": "Marítimo",
-    "utcDate": "2027-03-07T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567475,
-    "week": 25,
-    "home": "Alverca",
-    "away": "Famalicão",
-    "utcDate": "2027-03-07T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567476,
-    "week": 25,
-    "home": "Santa Clara",
-    "away": "Casa Pia",
-    "utcDate": "2027-03-07T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567477,
-    "week": 25,
-    "home": "Sporting CP",
-    "away": "Braga",
-    "utcDate": "2027-03-07T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567478,
-    "week": 25,
-    "home": "Amadora",
-    "away": "Arouca",
-    "utcDate": "2027-03-07T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567479,
-    "week": 25,
-    "home": "Vitória SC",
-    "away": "SL Benfica",
-    "utcDate": "2027-03-07T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567480,
-    "week": 25,
-    "home": "CD Nacional",
-    "away": "Rio Ave",
-    "utcDate": "2027-03-07T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567481,
-    "week": 25,
-    "home": "Estoril Praia",
-    "away": "Acad. Viseu",
-    "utcDate": "2027-03-07T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567482,
-    "week": 26,
-    "home": "Marítimo",
-    "away": "Vitória SC",
-    "utcDate": "2027-03-14T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567483,
-    "week": 26,
-    "home": "SL Benfica",
-    "away": "Santa Clara",
-    "utcDate": "2027-03-14T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567484,
-    "week": 26,
-    "home": "Arouca",
-    "away": "Alverca",
-    "utcDate": "2027-03-14T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567485,
-    "week": 26,
-    "home": "Acad. Viseu",
-    "away": "Sporting CP",
-    "utcDate": "2027-03-14T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567486,
-    "week": 26,
-    "home": "Porto",
-    "away": "Gil Vicente",
-    "utcDate": "2027-03-14T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567487,
-    "week": 26,
-    "home": "Casa Pia",
-    "away": "Amadora",
-    "utcDate": "2027-03-14T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567488,
-    "week": 26,
-    "home": "Braga",
-    "away": "CD Nacional",
-    "utcDate": "2027-03-14T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567489,
-    "week": 26,
-    "home": "Famalicão",
-    "away": "Rio Ave",
-    "utcDate": "2027-03-14T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567490,
-    "week": 26,
-    "home": "Moreirense",
-    "away": "Estoril Praia",
-    "utcDate": "2027-03-14T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567491,
-    "week": 27,
-    "home": "CD Nacional",
-    "away": "Arouca",
-    "utcDate": "2027-03-21T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567492,
-    "week": 27,
-    "home": "Vitória SC",
-    "away": "Gil Vicente",
-    "utcDate": "2027-03-21T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567493,
-    "week": 27,
-    "home": "Amadora",
-    "away": "Moreirense",
-    "utcDate": "2027-03-21T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567494,
-    "week": 27,
-    "home": "Alverca",
-    "away": "SL Benfica",
-    "utcDate": "2027-03-21T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567495,
-    "week": 27,
-    "home": "Estoril Praia",
-    "away": "Porto",
-    "utcDate": "2027-03-21T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567496,
-    "week": 27,
-    "home": "Santa Clara",
-    "away": "Marítimo",
-    "utcDate": "2027-03-21T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567497,
-    "week": 27,
-    "home": "Sporting CP",
-    "away": "Casa Pia",
-    "utcDate": "2027-03-21T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567498,
-    "week": 27,
-    "home": "Rio Ave",
-    "away": "Acad. Viseu",
-    "utcDate": "2027-03-21T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567499,
-    "week": 27,
-    "home": "Famalicão",
-    "away": "Braga",
-    "utcDate": "2027-03-21T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567500,
-    "week": 28,
-    "home": "Arouca",
-    "away": "Famalicão",
-    "utcDate": "2027-04-04T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567501,
-    "week": 28,
-    "home": "Gil Vicente",
-    "away": "Santa Clara",
-    "utcDate": "2027-04-04T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567502,
-    "week": 28,
-    "home": "Casa Pia",
-    "away": "Alverca",
-    "utcDate": "2027-04-04T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567503,
-    "week": 28,
-    "home": "Moreirense",
-    "away": "Sporting CP",
-    "utcDate": "2027-04-04T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567504,
-    "week": 28,
-    "home": "Acad. Viseu",
-    "away": "CD Nacional",
-    "utcDate": "2027-04-04T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567505,
-    "week": 28,
-    "home": "Braga",
-    "away": "Rio Ave",
-    "utcDate": "2027-04-04T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567506,
-    "week": 28,
-    "home": "Marítimo",
-    "away": "Estoril Praia",
-    "utcDate": "2027-04-04T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567507,
-    "week": 28,
-    "home": "Porto",
-    "away": "Vitória SC",
-    "utcDate": "2027-04-04T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567508,
-    "week": 28,
-    "home": "SL Benfica",
-    "away": "Amadora",
-    "utcDate": "2027-04-04T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567509,
-    "week": 29,
-    "home": "Sporting CP",
-    "away": "Porto",
-    "utcDate": "2027-04-11T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567510,
-    "week": 29,
-    "home": "Famalicão",
-    "away": "SL Benfica",
-    "utcDate": "2027-04-11T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567511,
-    "week": 29,
-    "home": "CD Nacional",
-    "away": "Marítimo",
-    "utcDate": "2027-04-11T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567512,
-    "week": 29,
-    "home": "Santa Clara",
-    "away": "Moreirense",
-    "utcDate": "2027-04-11T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567513,
-    "week": 29,
-    "home": "Rio Ave",
-    "away": "Arouca",
-    "utcDate": "2027-04-11T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567514,
-    "week": 29,
-    "home": "Braga",
-    "away": "Casa Pia",
-    "utcDate": "2027-04-11T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567515,
-    "week": 29,
-    "home": "Alverca",
-    "away": "Acad. Viseu",
-    "utcDate": "2027-04-11T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567516,
-    "week": 29,
-    "home": "Amadora",
-    "away": "Vitória SC",
-    "utcDate": "2027-04-11T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567517,
-    "week": 29,
-    "home": "Estoril Praia",
-    "away": "Gil Vicente",
-    "utcDate": "2027-04-11T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567518,
-    "week": 30,
-    "home": "SL Benfica",
-    "away": "CD Nacional",
-    "utcDate": "2027-04-18T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567519,
-    "week": 30,
-    "home": "Porto",
-    "away": "Santa Clara",
-    "utcDate": "2027-04-18T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567520,
-    "week": 30,
-    "home": "Marítimo",
-    "away": "Sporting CP",
-    "utcDate": "2027-04-18T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567521,
-    "week": 30,
-    "home": "Moreirense",
-    "away": "Alverca",
-    "utcDate": "2027-04-18T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567522,
-    "week": 30,
-    "home": "Acad. Viseu",
-    "away": "Famalicão",
-    "utcDate": "2027-04-18T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567523,
-    "week": 30,
-    "home": "Vitória SC",
-    "away": "Estoril Praia",
-    "utcDate": "2027-04-18T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567524,
-    "week": 30,
-    "home": "Casa Pia",
-    "away": "Rio Ave",
-    "utcDate": "2027-04-18T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567525,
-    "week": 30,
-    "home": "Gil Vicente",
-    "away": "Amadora",
-    "utcDate": "2027-04-18T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567526,
-    "week": 30,
-    "home": "Arouca",
-    "away": "Braga",
-    "utcDate": "2027-04-18T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567527,
-    "week": 31,
-    "home": "Alverca",
-    "away": "Vitória SC",
-    "utcDate": "2027-04-25T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567528,
-    "week": 31,
-    "home": "Rio Ave",
-    "away": "Marítimo",
-    "utcDate": "2027-04-25T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567529,
-    "week": 31,
-    "home": "CD Nacional",
-    "away": "Casa Pia",
-    "utcDate": "2027-04-25T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567530,
-    "week": 31,
-    "home": "Amadora",
-    "away": "Porto",
-    "utcDate": "2027-04-25T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567531,
-    "week": 31,
-    "home": "Sporting CP",
-    "away": "Gil Vicente",
-    "utcDate": "2027-04-25T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567532,
-    "week": 31,
-    "home": "Braga",
-    "away": "SL Benfica",
-    "utcDate": "2027-04-25T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567533,
-    "week": 31,
-    "home": "Santa Clara",
-    "away": "Estoril Praia",
-    "utcDate": "2027-04-25T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567534,
-    "week": 31,
-    "home": "Arouca",
-    "away": "Acad. Viseu",
-    "utcDate": "2027-04-25T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567535,
-    "week": 31,
-    "home": "Famalicão",
-    "away": "Moreirense",
-    "utcDate": "2027-04-25T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567536,
-    "week": 32,
-    "home": "Gil Vicente",
-    "away": "Alverca",
-    "utcDate": "2027-05-02T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567537,
-    "week": 32,
-    "home": "Vitória SC",
-    "away": "Santa Clara",
-    "utcDate": "2027-05-02T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567538,
-    "week": 32,
-    "home": "Estoril Praia",
-    "away": "Sporting CP",
-    "utcDate": "2027-05-02T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567539,
-    "week": 32,
-    "home": "Porto",
-    "away": "Famalicão",
-    "utcDate": "2027-05-02T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567540,
-    "week": 32,
-    "home": "Moreirense",
-    "away": "CD Nacional",
-    "utcDate": "2027-05-02T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567541,
-    "week": 32,
-    "home": "Casa Pia",
-    "away": "Arouca",
-    "utcDate": "2027-05-02T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567542,
-    "week": 32,
-    "home": "Acad. Viseu",
-    "away": "Braga",
-    "utcDate": "2027-05-02T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567543,
-    "week": 32,
-    "home": "Marítimo",
-    "away": "Amadora",
-    "utcDate": "2027-05-02T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567544,
-    "week": 32,
-    "home": "SL Benfica",
-    "away": "Rio Ave",
-    "utcDate": "2027-05-02T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567552,
-    "week": 33,
-    "home": "Sporting CP",
-    "away": "SL Benfica",
-    "utcDate": "2027-05-09T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567553,
-    "week": 33,
-    "home": "Amadora",
-    "away": "Santa Clara",
-    "utcDate": "2027-05-09T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567545,
-    "week": 33,
-    "home": "Rio Ave",
-    "away": "Vitória SC",
-    "utcDate": "2027-05-09T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567546,
-    "week": 33,
-    "home": "Acad. Viseu",
-    "away": "Moreirense",
-    "utcDate": "2027-05-09T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567547,
-    "week": 33,
-    "home": "Famalicão",
-    "away": "Casa Pia",
-    "utcDate": "2027-05-09T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567548,
-    "week": 33,
-    "home": "Braga",
-    "away": "Marítimo",
-    "utcDate": "2027-05-09T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567549,
-    "week": 33,
-    "home": "Alverca",
-    "away": "Estoril Praia",
-    "utcDate": "2027-05-09T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567550,
-    "week": 33,
-    "home": "Arouca",
-    "away": "Gil Vicente",
-    "utcDate": "2027-05-09T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567551,
-    "week": 33,
-    "home": "CD Nacional",
-    "away": "Porto",
-    "utcDate": "2027-05-09T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567554,
-    "week": 34,
-    "home": "Marítimo",
-    "away": "Alverca",
-    "utcDate": "2027-05-16T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567555,
-    "week": 34,
-    "home": "Gil Vicente",
-    "away": "CD Nacional",
-    "utcDate": "2027-05-16T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567556,
-    "week": 34,
-    "home": "SL Benfica",
-    "away": "Arouca",
-    "utcDate": "2027-05-16T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567557,
-    "week": 34,
-    "home": "Estoril Praia",
-    "away": "Amadora",
-    "utcDate": "2027-05-16T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567558,
-    "week": 34,
-    "home": "Porto",
-    "away": "Braga",
-    "utcDate": "2027-05-16T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567559,
-    "week": 34,
-    "home": "Casa Pia",
-    "away": "Acad. Viseu",
-    "utcDate": "2027-05-16T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567560,
-    "week": 34,
-    "home": "Vitória SC",
-    "away": "Famalicão",
-    "utcDate": "2027-05-16T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567561,
-    "week": 34,
-    "home": "Santa Clara",
-    "away": "Sporting CP",
-    "utcDate": "2027-05-16T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
-  },
-  {
-    "id": 567562,
-    "week": 34,
-    "home": "Moreirense",
-    "away": "Rio Ave",
-    "utcDate": "2027-05-16T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": "SCHEDULED",
-    "home_score": null,
-    "away_score": null,
-    "h1_home": null,
-    "h1_away": null,
-    "h2_home": null,
-    "h2_away": null
+    "utcDate": "2026-11-29T20:30:00Z"
   }
 ]
