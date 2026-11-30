@@ -1,0 +1,2270 @@
+[
+  {
+    "id": 558516,
+    "week": 13,
+    "home": "Lecce",
+    "away": "Atalanta",
+    "utcDate": "2026-11-30T17:30:00Z",
+    "status": "IN_PLAY",
+    "venue": ""
+  },
+  {
+    "id": 558510,
+    "week": 13,
+    "home": "Cagliari",
+    "away": "Milan",
+    "utcDate": "2026-11-30T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558502,
+    "week": 14,
+    "home": "Bologna",
+    "away": "Roma",
+    "utcDate": "2026-12-04T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558507,
+    "week": 14,
+    "home": "Monza",
+    "away": "Como 1907",
+    "utcDate": "2026-12-05T14:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558501,
+    "week": 14,
+    "home": "Frosinone",
+    "away": "Inter",
+    "utcDate": "2026-12-05T17:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558508,
+    "week": 14,
+    "home": "Napoli",
+    "away": "Lecce",
+    "utcDate": "2026-12-05T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558499,
+    "week": 14,
+    "home": "Genoa",
+    "away": "Torino",
+    "utcDate": "2026-12-06T11:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558504,
+    "week": 14,
+    "home": "Lazio",
+    "away": "Atalanta",
+    "utcDate": "2026-12-06T14:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558500,
+    "week": 14,
+    "home": "Juventus",
+    "away": "Udinese",
+    "utcDate": "2026-12-06T17:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558505,
+    "week": 14,
+    "home": "Milan",
+    "away": "Parma",
+    "utcDate": "2026-12-06T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558506,
+    "week": 14,
+    "home": "Venezia FC",
+    "away": "Sassuolo",
+    "utcDate": "2026-12-07T17:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558503,
+    "week": 14,
+    "home": "Fiorentina",
+    "away": "Cagliari",
+    "utcDate": "2026-12-07T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558491,
+    "week": 15,
+    "home": "Udinese",
+    "away": "Frosinone",
+    "utcDate": "2026-12-11T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558494,
+    "week": 15,
+    "home": "Cagliari",
+    "away": "Venezia FC",
+    "utcDate": "2026-12-12T14:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558492,
+    "week": 15,
+    "home": "Lecce",
+    "away": "Sassuolo",
+    "utcDate": "2026-12-12T17:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558490,
+    "week": 15,
+    "home": "Como 1907",
+    "away": "Bologna",
+    "utcDate": "2026-12-12T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558498,
+    "week": 15,
+    "home": "Lazio",
+    "away": "Roma",
+    "utcDate": "2026-12-13T11:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558495,
+    "week": 15,
+    "home": "Inter",
+    "away": "Torino",
+    "utcDate": "2026-12-13T14:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558493,
+    "week": 15,
+    "home": "Parma",
+    "away": "Fiorentina",
+    "utcDate": "2026-12-13T17:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558489,
+    "week": 15,
+    "home": "Napoli",
+    "away": "Milan",
+    "utcDate": "2026-12-13T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558497,
+    "week": 15,
+    "home": "Atalanta",
+    "away": "Genoa",
+    "utcDate": "2026-12-14T17:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558496,
+    "week": 15,
+    "home": "Juventus",
+    "away": "Monza",
+    "utcDate": "2026-12-14T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558482,
+    "week": 16,
+    "home": "Frosinone",
+    "away": "Lazio",
+    "utcDate": "2026-12-18T17:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558486,
+    "week": 16,
+    "home": "Lecce",
+    "away": "Inter",
+    "utcDate": "2026-12-18T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558480,
+    "week": 16,
+    "home": "Sassuolo",
+    "away": "Parma",
+    "utcDate": "2026-12-19T14:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558479,
+    "week": 16,
+    "home": "Milan",
+    "away": "Como 1907",
+    "utcDate": "2026-12-19T17:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558481,
+    "week": 16,
+    "home": "Roma",
+    "away": "Juventus",
+    "utcDate": "2026-12-19T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558484,
+    "week": 16,
+    "home": "Fiorentina",
+    "away": "Bologna",
+    "utcDate": "2026-12-20T11:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558487,
+    "week": 16,
+    "home": "Torino",
+    "away": "Cagliari",
+    "utcDate": "2026-12-20T14:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558488,
+    "week": 16,
+    "home": "Venezia FC",
+    "away": "Monza",
+    "utcDate": "2026-12-20T14:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558485,
+    "week": 16,
+    "home": "Genoa",
+    "away": "Udinese",
+    "utcDate": "2026-12-20T17:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558483,
+    "week": 16,
+    "home": "Atalanta",
+    "away": "Napoli",
+    "utcDate": "2026-12-20T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558473,
+    "week": 17,
+    "home": "Cagliari",
+    "away": "Genoa",
+    "utcDate": "2027-01-02T11:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558474,
+    "week": 17,
+    "home": "Torino",
+    "away": "Venezia FC",
+    "utcDate": "2027-01-02T14:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558478,
+    "week": 17,
+    "home": "Fiorentina",
+    "away": "Lazio",
+    "utcDate": "2027-01-02T14:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558471,
+    "week": 17,
+    "home": "Roma",
+    "away": "Frosinone",
+    "utcDate": "2027-01-02T17:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558475,
+    "week": 17,
+    "home": "Monza",
+    "away": "Milan",
+    "utcDate": "2027-01-02T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558476,
+    "week": 17,
+    "home": "Inter",
+    "away": "Sassuolo",
+    "utcDate": "2027-01-03T11:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558469,
+    "week": 17,
+    "home": "Udinese",
+    "away": "Atalanta",
+    "utcDate": "2027-01-03T14:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558470,
+    "week": 17,
+    "home": "Como 1907",
+    "away": "Lecce",
+    "utcDate": "2027-01-03T14:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558472,
+    "week": 17,
+    "home": "Parma",
+    "away": "Napoli",
+    "utcDate": "2027-01-03T17:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558477,
+    "week": 17,
+    "home": "Bologna",
+    "away": "Juventus",
+    "utcDate": "2027-01-03T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558461,
+    "week": 18,
+    "home": "Genoa",
+    "away": "Monza",
+    "utcDate": "2027-01-05T17:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558462,
+    "week": 18,
+    "home": "Venezia FC",
+    "away": "Roma",
+    "utcDate": "2027-01-05T17:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558464,
+    "week": 18,
+    "home": "Milan",
+    "away": "Fiorentina",
+    "utcDate": "2027-01-05T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558465,
+    "week": 18,
+    "home": "Juventus",
+    "away": "Torino",
+    "utcDate": "2027-01-06T11:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558459,
+    "week": 18,
+    "home": "Frosinone",
+    "away": "Bologna",
+    "utcDate": "2027-01-06T14:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558468,
+    "week": 18,
+    "home": "Lecce",
+    "away": "Parma",
+    "utcDate": "2027-01-06T14:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558466,
+    "week": 18,
+    "home": "Atalanta",
+    "away": "Como 1907",
+    "utcDate": "2027-01-06T17:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558467,
+    "week": 18,
+    "home": "Lazio",
+    "away": "Inter",
+    "utcDate": "2027-01-06T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558460,
+    "week": 18,
+    "home": "Sassuolo",
+    "away": "Udinese",
+    "utcDate": "2027-01-07T17:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558463,
+    "week": 18,
+    "home": "Napoli",
+    "away": "Cagliari",
+    "utcDate": "2027-01-07T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558452,
+    "week": 19,
+    "home": "Monza",
+    "away": "Frosinone",
+    "utcDate": "2027-01-09T14:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558458,
+    "week": 19,
+    "home": "Roma",
+    "away": "Milan",
+    "utcDate": "2027-01-09T17:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558455,
+    "week": 19,
+    "home": "Bologna",
+    "away": "Genoa",
+    "utcDate": "2027-01-09T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558457,
+    "week": 19,
+    "home": "Como 1907",
+    "away": "Lazio",
+    "utcDate": "2027-01-10T11:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558449,
+    "week": 19,
+    "home": "Fiorentina",
+    "away": "Lecce",
+    "utcDate": "2027-01-10T14:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558454,
+    "week": 19,
+    "home": "Parma",
+    "away": "Venezia FC",
+    "utcDate": "2027-01-10T14:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558451,
+    "week": 19,
+    "home": "Torino",
+    "away": "Atalanta",
+    "utcDate": "2027-01-10T17:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558453,
+    "week": 19,
+    "home": "Inter",
+    "away": "Juventus",
+    "utcDate": "2027-01-10T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558456,
+    "week": 19,
+    "home": "Cagliari",
+    "away": "Sassuolo",
+    "utcDate": "2027-01-11T17:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558450,
+    "week": 19,
+    "home": "Udinese",
+    "away": "Napoli",
+    "utcDate": "2027-01-11T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558439,
+    "week": 20,
+    "home": "Milan",
+    "away": "Torino",
+    "utcDate": "2027-01-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558440,
+    "week": 20,
+    "home": "Parma",
+    "away": "Inter",
+    "utcDate": "2027-01-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558441,
+    "week": 20,
+    "home": "Juventus",
+    "away": "Genoa",
+    "utcDate": "2027-01-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558442,
+    "week": 20,
+    "home": "Lecce",
+    "away": "Udinese",
+    "utcDate": "2027-01-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558443,
+    "week": 20,
+    "home": "Cagliari",
+    "away": "Como 1907",
+    "utcDate": "2027-01-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558444,
+    "week": 20,
+    "home": "Sassuolo",
+    "away": "Monza",
+    "utcDate": "2027-01-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558445,
+    "week": 20,
+    "home": "Napoli",
+    "away": "Fiorentina",
+    "utcDate": "2027-01-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558446,
+    "week": 20,
+    "home": "Lazio",
+    "away": "Bologna",
+    "utcDate": "2027-01-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558447,
+    "week": 20,
+    "home": "Venezia FC",
+    "away": "Frosinone",
+    "utcDate": "2027-01-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558448,
+    "week": 20,
+    "home": "Atalanta",
+    "away": "Roma",
+    "utcDate": "2027-01-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558429,
+    "week": 21,
+    "home": "Lecce",
+    "away": "Torino",
+    "utcDate": "2027-01-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558430,
+    "week": 21,
+    "home": "Juventus",
+    "away": "Cagliari",
+    "utcDate": "2027-01-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558431,
+    "week": 21,
+    "home": "Inter",
+    "away": "Venezia FC",
+    "utcDate": "2027-01-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558432,
+    "week": 21,
+    "home": "Fiorentina",
+    "away": "Sassuolo",
+    "utcDate": "2027-01-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558433,
+    "week": 21,
+    "home": "Frosinone",
+    "away": "Milan",
+    "utcDate": "2027-01-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558434,
+    "week": 21,
+    "home": "Roma",
+    "away": "Udinese",
+    "utcDate": "2027-01-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558435,
+    "week": 21,
+    "home": "Bologna",
+    "away": "Atalanta",
+    "utcDate": "2027-01-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558436,
+    "week": 21,
+    "home": "Genoa",
+    "away": "Parma",
+    "utcDate": "2027-01-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558437,
+    "week": 21,
+    "home": "Como 1907",
+    "away": "Napoli",
+    "utcDate": "2027-01-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558438,
+    "week": 21,
+    "home": "Monza",
+    "away": "Lazio",
+    "utcDate": "2027-01-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558419,
+    "week": 22,
+    "home": "Milan",
+    "away": "Juventus",
+    "utcDate": "2027-01-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558420,
+    "week": 22,
+    "home": "Monza",
+    "away": "Roma",
+    "utcDate": "2027-01-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558421,
+    "week": 22,
+    "home": "Torino",
+    "away": "Frosinone",
+    "utcDate": "2027-01-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558422,
+    "week": 22,
+    "home": "Udinese",
+    "away": "Bologna",
+    "utcDate": "2027-01-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558423,
+    "week": 22,
+    "home": "Sassuolo",
+    "away": "Como 1907",
+    "utcDate": "2027-01-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558424,
+    "week": 22,
+    "home": "Genoa",
+    "away": "Lecce",
+    "utcDate": "2027-01-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558425,
+    "week": 22,
+    "home": "Cagliari",
+    "away": "Parma",
+    "utcDate": "2027-01-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558426,
+    "week": 22,
+    "home": "Atalanta",
+    "away": "Fiorentina",
+    "utcDate": "2027-01-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558427,
+    "week": 22,
+    "home": "Lazio",
+    "away": "Venezia FC",
+    "utcDate": "2027-01-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558428,
+    "week": 22,
+    "home": "Napoli",
+    "away": "Inter",
+    "utcDate": "2027-01-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558409,
+    "week": 23,
+    "home": "Juventus",
+    "away": "Sassuolo",
+    "utcDate": "2027-02-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558410,
+    "week": 23,
+    "home": "Inter",
+    "away": "Cagliari",
+    "utcDate": "2027-02-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558411,
+    "week": 23,
+    "home": "Como 1907",
+    "away": "Monza",
+    "utcDate": "2027-02-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558412,
+    "week": 23,
+    "home": "Lecce",
+    "away": "Napoli",
+    "utcDate": "2027-02-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558413,
+    "week": 23,
+    "home": "Venezia FC",
+    "away": "Genoa",
+    "utcDate": "2027-02-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558414,
+    "week": 23,
+    "home": "Roma",
+    "away": "Torino",
+    "utcDate": "2027-02-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558415,
+    "week": 23,
+    "home": "Atalanta",
+    "away": "Lazio",
+    "utcDate": "2027-02-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558416,
+    "week": 23,
+    "home": "Parma",
+    "away": "Frosinone",
+    "utcDate": "2027-02-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558417,
+    "week": 23,
+    "home": "Bologna",
+    "away": "Milan",
+    "utcDate": "2027-02-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558418,
+    "week": 23,
+    "home": "Fiorentina",
+    "away": "Udinese",
+    "utcDate": "2027-02-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558399,
+    "week": 24,
+    "home": "Napoli",
+    "away": "Juventus",
+    "utcDate": "2027-02-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558400,
+    "week": 24,
+    "home": "Monza",
+    "away": "Lecce",
+    "utcDate": "2027-02-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558401,
+    "week": 24,
+    "home": "Torino",
+    "away": "Sassuolo",
+    "utcDate": "2027-02-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558402,
+    "week": 24,
+    "home": "Frosinone",
+    "away": "Fiorentina",
+    "utcDate": "2027-02-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558403,
+    "week": 24,
+    "home": "Bologna",
+    "away": "Como 1907",
+    "utcDate": "2027-02-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558404,
+    "week": 24,
+    "home": "Roma",
+    "away": "Parma",
+    "utcDate": "2027-02-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558405,
+    "week": 24,
+    "home": "Udinese",
+    "away": "Venezia FC",
+    "utcDate": "2027-02-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558406,
+    "week": 24,
+    "home": "Genoa",
+    "away": "Atalanta",
+    "utcDate": "2027-02-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558407,
+    "week": 24,
+    "home": "Cagliari",
+    "away": "Lazio",
+    "utcDate": "2027-02-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558408,
+    "week": 24,
+    "home": "Inter",
+    "away": "Milan",
+    "utcDate": "2027-02-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558389,
+    "week": 25,
+    "home": "Como 1907",
+    "away": "Torino",
+    "utcDate": "2027-02-21T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558390,
+    "week": 25,
+    "home": "Atalanta",
+    "away": "Monza",
+    "utcDate": "2027-02-21T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558391,
+    "week": 25,
+    "home": "Udinese",
+    "away": "Parma",
+    "utcDate": "2027-02-21T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558392,
+    "week": 25,
+    "home": "Juventus",
+    "away": "Bologna",
+    "utcDate": "2027-02-21T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558393,
+    "week": 25,
+    "home": "Fiorentina",
+    "away": "Inter",
+    "utcDate": "2027-02-21T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558394,
+    "week": 25,
+    "home": "Sassuolo",
+    "away": "Roma",
+    "utcDate": "2027-02-21T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558395,
+    "week": 25,
+    "home": "Milan",
+    "away": "Genoa",
+    "utcDate": "2027-02-21T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558396,
+    "week": 25,
+    "home": "Venezia FC",
+    "away": "Cagliari",
+    "utcDate": "2027-02-21T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558397,
+    "week": 25,
+    "home": "Lecce",
+    "away": "Frosinone",
+    "utcDate": "2027-02-21T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558398,
+    "week": 25,
+    "home": "Lazio",
+    "away": "Napoli",
+    "utcDate": "2027-02-21T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558379,
+    "week": 26,
+    "home": "Inter",
+    "away": "Atalanta",
+    "utcDate": "2027-02-28T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558380,
+    "week": 26,
+    "home": "Cagliari",
+    "away": "Udinese",
+    "utcDate": "2027-02-28T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558381,
+    "week": 26,
+    "home": "Parma",
+    "away": "Sassuolo",
+    "utcDate": "2027-02-28T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558382,
+    "week": 26,
+    "home": "Genoa",
+    "away": "Lazio",
+    "utcDate": "2027-02-28T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558383,
+    "week": 26,
+    "home": "Roma",
+    "away": "Venezia FC",
+    "utcDate": "2027-02-28T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558384,
+    "week": 26,
+    "home": "Como 1907",
+    "away": "Milan",
+    "utcDate": "2027-02-28T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558385,
+    "week": 26,
+    "home": "Torino",
+    "away": "Fiorentina",
+    "utcDate": "2027-02-28T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558386,
+    "week": 26,
+    "home": "Bologna",
+    "away": "Lecce",
+    "utcDate": "2027-02-28T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558387,
+    "week": 26,
+    "home": "Monza",
+    "away": "Juventus",
+    "utcDate": "2027-02-28T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558388,
+    "week": 26,
+    "home": "Frosinone",
+    "away": "Napoli",
+    "utcDate": "2027-02-28T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558369,
+    "week": 27,
+    "home": "Udinese",
+    "away": "Inter",
+    "utcDate": "2027-03-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558370,
+    "week": 27,
+    "home": "Atalanta",
+    "away": "Torino",
+    "utcDate": "2027-03-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558371,
+    "week": 27,
+    "home": "Napoli",
+    "away": "Parma",
+    "utcDate": "2027-03-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558372,
+    "week": 27,
+    "home": "Lecce",
+    "away": "Como 1907",
+    "utcDate": "2027-03-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558373,
+    "week": 27,
+    "home": "Lazio",
+    "away": "Frosinone",
+    "utcDate": "2027-03-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558374,
+    "week": 27,
+    "home": "Sassuolo",
+    "away": "Bologna",
+    "utcDate": "2027-03-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558375,
+    "week": 27,
+    "home": "Monza",
+    "away": "Genoa",
+    "utcDate": "2027-03-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558376,
+    "week": 27,
+    "home": "Fiorentina",
+    "away": "Venezia FC",
+    "utcDate": "2027-03-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558377,
+    "week": 27,
+    "home": "Milan",
+    "away": "Cagliari",
+    "utcDate": "2027-03-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558378,
+    "week": 27,
+    "home": "Juventus",
+    "away": "Roma",
+    "utcDate": "2027-03-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558359,
+    "week": 28,
+    "home": "Bologna",
+    "away": "Napoli",
+    "utcDate": "2027-03-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558360,
+    "week": 28,
+    "home": "Cagliari",
+    "away": "Fiorentina",
+    "utcDate": "2027-03-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558361,
+    "week": 28,
+    "home": "Milan",
+    "away": "Sassuolo",
+    "utcDate": "2027-03-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558362,
+    "week": 28,
+    "home": "Genoa",
+    "away": "Roma",
+    "utcDate": "2027-03-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558363,
+    "week": 28,
+    "home": "Parma",
+    "away": "Lecce",
+    "utcDate": "2027-03-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558364,
+    "week": 28,
+    "home": "Torino",
+    "away": "Inter",
+    "utcDate": "2027-03-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558365,
+    "week": 28,
+    "home": "Frosinone",
+    "away": "Monza",
+    "utcDate": "2027-03-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558366,
+    "week": 28,
+    "home": "Como 1907",
+    "away": "Udinese",
+    "utcDate": "2027-03-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558367,
+    "week": 28,
+    "home": "Lazio",
+    "away": "Juventus",
+    "utcDate": "2027-03-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558368,
+    "week": 28,
+    "home": "Venezia FC",
+    "away": "Atalanta",
+    "utcDate": "2027-03-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558349,
+    "week": 29,
+    "home": "Napoli",
+    "away": "Venezia FC",
+    "utcDate": "2027-03-21T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558350,
+    "week": 29,
+    "home": "Udinese",
+    "away": "Torino",
+    "utcDate": "2027-03-21T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558351,
+    "week": 29,
+    "home": "Juventus",
+    "away": "Como 1907",
+    "utcDate": "2027-03-21T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558352,
+    "week": 29,
+    "home": "Fiorentina",
+    "away": "Genoa",
+    "utcDate": "2027-03-21T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558353,
+    "week": 29,
+    "home": "Parma",
+    "away": "Lazio",
+    "utcDate": "2027-03-21T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558354,
+    "week": 29,
+    "home": "Sassuolo",
+    "away": "Cagliari",
+    "utcDate": "2027-03-21T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558355,
+    "week": 29,
+    "home": "Monza",
+    "away": "Bologna",
+    "utcDate": "2027-03-21T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558356,
+    "week": 29,
+    "home": "Inter",
+    "away": "Frosinone",
+    "utcDate": "2027-03-21T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558357,
+    "week": 29,
+    "home": "Roma",
+    "away": "Lecce",
+    "utcDate": "2027-03-21T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558358,
+    "week": 29,
+    "home": "Atalanta",
+    "away": "Milan",
+    "utcDate": "2027-03-21T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558339,
+    "week": 30,
+    "home": "Lecce",
+    "away": "Lazio",
+    "utcDate": "2027-04-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558340,
+    "week": 30,
+    "home": "Cagliari",
+    "away": "Napoli",
+    "utcDate": "2027-04-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558341,
+    "week": 30,
+    "home": "Como 1907",
+    "away": "Fiorentina",
+    "utcDate": "2027-04-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558342,
+    "week": 30,
+    "home": "Sassuolo",
+    "away": "Atalanta",
+    "utcDate": "2027-04-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558343,
+    "week": 30,
+    "home": "Roma",
+    "away": "Bologna",
+    "utcDate": "2027-04-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558344,
+    "week": 30,
+    "home": "Milan",
+    "away": "Monza",
+    "utcDate": "2027-04-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558345,
+    "week": 30,
+    "home": "Genoa",
+    "away": "Inter",
+    "utcDate": "2027-04-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558346,
+    "week": 30,
+    "home": "Torino",
+    "away": "Juventus",
+    "utcDate": "2027-04-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558347,
+    "week": 30,
+    "home": "Venezia FC",
+    "away": "Parma",
+    "utcDate": "2027-04-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558348,
+    "week": 30,
+    "home": "Frosinone",
+    "away": "Udinese",
+    "utcDate": "2027-04-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558336,
+    "week": 31,
+    "home": "Juventus",
+    "away": "Lecce",
+    "utcDate": "2027-04-11T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558337,
+    "week": 31,
+    "home": "Napoli",
+    "away": "Sassuolo",
+    "utcDate": "2027-04-11T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558338,
+    "week": 31,
+    "home": "Fiorentina",
+    "away": "Milan",
+    "utcDate": "2027-04-11T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558329,
+    "week": 31,
+    "home": "Lazio",
+    "away": "Torino",
+    "utcDate": "2027-04-11T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558330,
+    "week": 31,
+    "home": "Cagliari",
+    "away": "Atalanta",
+    "utcDate": "2027-04-11T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558331,
+    "week": 31,
+    "home": "Parma",
+    "away": "Como 1907",
+    "utcDate": "2027-04-11T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558332,
+    "week": 31,
+    "home": "Bologna",
+    "away": "Venezia FC",
+    "utcDate": "2027-04-11T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558333,
+    "week": 31,
+    "home": "Frosinone",
+    "away": "Genoa",
+    "utcDate": "2027-04-11T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558334,
+    "week": 31,
+    "home": "Inter",
+    "away": "Roma",
+    "utcDate": "2027-04-11T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558335,
+    "week": 31,
+    "home": "Udinese",
+    "away": "Monza",
+    "utcDate": "2027-04-11T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558319,
+    "week": 32,
+    "home": "Monza",
+    "away": "Inter",
+    "utcDate": "2027-04-18T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558320,
+    "week": 32,
+    "home": "Fiorentina",
+    "away": "Parma",
+    "utcDate": "2027-04-18T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558321,
+    "week": 32,
+    "home": "Roma",
+    "away": "Lazio",
+    "utcDate": "2027-04-18T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558322,
+    "week": 32,
+    "home": "Como 1907",
+    "away": "Frosinone",
+    "utcDate": "2027-04-18T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558323,
+    "week": 32,
+    "home": "Sassuolo",
+    "away": "Lecce",
+    "utcDate": "2027-04-18T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558324,
+    "week": 32,
+    "home": "Bologna",
+    "away": "Cagliari",
+    "utcDate": "2027-04-18T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558325,
+    "week": 32,
+    "home": "Atalanta",
+    "away": "Udinese",
+    "utcDate": "2027-04-18T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558326,
+    "week": 32,
+    "home": "Venezia FC",
+    "away": "Juventus",
+    "utcDate": "2027-04-18T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558327,
+    "week": 32,
+    "home": "Milan",
+    "away": "Napoli",
+    "utcDate": "2027-04-18T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558328,
+    "week": 32,
+    "home": "Torino",
+    "away": "Genoa",
+    "utcDate": "2027-04-18T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558309,
+    "week": 33,
+    "home": "Frosinone",
+    "away": "Roma",
+    "utcDate": "2027-04-25T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558310,
+    "week": 33,
+    "home": "Cagliari",
+    "away": "Monza",
+    "utcDate": "2027-04-25T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558311,
+    "week": 33,
+    "home": "Napoli",
+    "away": "Udinese",
+    "utcDate": "2027-04-25T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558312,
+    "week": 33,
+    "home": "Parma",
+    "away": "Atalanta",
+    "utcDate": "2027-04-25T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558313,
+    "week": 33,
+    "home": "Lazio",
+    "away": "Como 1907",
+    "utcDate": "2027-04-25T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558314,
+    "week": 33,
+    "home": "Juventus",
+    "away": "Fiorentina",
+    "utcDate": "2027-04-25T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558315,
+    "week": 33,
+    "home": "Genoa",
+    "away": "Sassuolo",
+    "utcDate": "2027-04-25T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558316,
+    "week": 33,
+    "home": "Lecce",
+    "away": "Milan",
+    "utcDate": "2027-04-25T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558317,
+    "week": 33,
+    "home": "Venezia FC",
+    "away": "Torino",
+    "utcDate": "2027-04-25T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558318,
+    "week": 33,
+    "home": "Inter",
+    "away": "Bologna",
+    "utcDate": "2027-04-25T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558299,
+    "week": 34,
+    "home": "Atalanta",
+    "away": "Juventus",
+    "utcDate": "2027-05-02T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558300,
+    "week": 34,
+    "home": "Torino",
+    "away": "Parma",
+    "utcDate": "2027-05-02T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558301,
+    "week": 34,
+    "home": "Milan",
+    "away": "Lazio",
+    "utcDate": "2027-05-02T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558302,
+    "week": 34,
+    "home": "Udinese",
+    "away": "Genoa",
+    "utcDate": "2027-05-02T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558303,
+    "week": 34,
+    "home": "Sassuolo",
+    "away": "Frosinone",
+    "utcDate": "2027-05-02T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558304,
+    "week": 34,
+    "home": "Bologna",
+    "away": "Fiorentina",
+    "utcDate": "2027-05-02T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558305,
+    "week": 34,
+    "home": "Como 1907",
+    "away": "Inter",
+    "utcDate": "2027-05-02T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558306,
+    "week": 34,
+    "home": "Monza",
+    "away": "Venezia FC",
+    "utcDate": "2027-05-02T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558307,
+    "week": 34,
+    "home": "Lecce",
+    "away": "Cagliari",
+    "utcDate": "2027-05-02T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558308,
+    "week": 34,
+    "home": "Roma",
+    "away": "Napoli",
+    "utcDate": "2027-05-02T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558289,
+    "week": 35,
+    "home": "Parma",
+    "away": "Milan",
+    "utcDate": "2027-05-09T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558290,
+    "week": 35,
+    "home": "Genoa",
+    "away": "Cagliari",
+    "utcDate": "2027-05-09T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558291,
+    "week": 35,
+    "home": "Lazio",
+    "away": "Sassuolo",
+    "utcDate": "2027-05-09T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558292,
+    "week": 35,
+    "home": "Napoli",
+    "away": "Monza",
+    "utcDate": "2027-05-09T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558293,
+    "week": 35,
+    "home": "Inter",
+    "away": "Lecce",
+    "utcDate": "2027-05-09T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558294,
+    "week": 35,
+    "home": "Venezia FC",
+    "away": "Como 1907",
+    "utcDate": "2027-05-09T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558295,
+    "week": 35,
+    "home": "Udinese",
+    "away": "Juventus",
+    "utcDate": "2027-05-09T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558296,
+    "week": 35,
+    "home": "Torino",
+    "away": "Bologna",
+    "utcDate": "2027-05-09T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558297,
+    "week": 35,
+    "home": "Frosinone",
+    "away": "Atalanta",
+    "utcDate": "2027-05-09T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558298,
+    "week": 35,
+    "home": "Fiorentina",
+    "away": "Roma",
+    "utcDate": "2027-05-09T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558279,
+    "week": 36,
+    "home": "Napoli",
+    "away": "Genoa",
+    "utcDate": "2027-05-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558280,
+    "week": 36,
+    "home": "Lecce",
+    "away": "Fiorentina",
+    "utcDate": "2027-05-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558281,
+    "week": 36,
+    "home": "Lazio",
+    "away": "Udinese",
+    "utcDate": "2027-05-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558282,
+    "week": 36,
+    "home": "Bologna",
+    "away": "Frosinone",
+    "utcDate": "2027-05-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558283,
+    "week": 36,
+    "home": "Como 1907",
+    "away": "Atalanta",
+    "utcDate": "2027-05-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558284,
+    "week": 36,
+    "home": "Juventus",
+    "away": "Inter",
+    "utcDate": "2027-05-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558285,
+    "week": 36,
+    "home": "Sassuolo",
+    "away": "Venezia FC",
+    "utcDate": "2027-05-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558286,
+    "week": 36,
+    "home": "Monza",
+    "away": "Parma",
+    "utcDate": "2027-05-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558287,
+    "week": 36,
+    "home": "Milan",
+    "away": "Roma",
+    "utcDate": "2027-05-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558288,
+    "week": 36,
+    "home": "Cagliari",
+    "away": "Torino",
+    "utcDate": "2027-05-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558269,
+    "week": 37,
+    "home": "Roma",
+    "away": "Como 1907",
+    "utcDate": "2027-05-23T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558270,
+    "week": 37,
+    "home": "Parma",
+    "away": "Juventus",
+    "utcDate": "2027-05-23T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558271,
+    "week": 37,
+    "home": "Torino",
+    "away": "Napoli",
+    "utcDate": "2027-05-23T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558272,
+    "week": 37,
+    "home": "Atalanta",
+    "away": "Lecce",
+    "utcDate": "2027-05-23T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558273,
+    "week": 37,
+    "home": "Inter",
+    "away": "Lazio",
+    "utcDate": "2027-05-23T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558274,
+    "week": 37,
+    "home": "Udinese",
+    "away": "Sassuolo",
+    "utcDate": "2027-05-23T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558275,
+    "week": 37,
+    "home": "Frosinone",
+    "away": "Cagliari",
+    "utcDate": "2027-05-23T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558276,
+    "week": 37,
+    "home": "Fiorentina",
+    "away": "Monza",
+    "utcDate": "2027-05-23T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558277,
+    "week": 37,
+    "home": "Venezia FC",
+    "away": "Milan",
+    "utcDate": "2027-05-23T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558278,
+    "week": 37,
+    "home": "Genoa",
+    "away": "Bologna",
+    "utcDate": "2027-05-23T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558259,
+    "week": 38,
+    "home": "Milan",
+    "away": "Udinese",
+    "utcDate": "2027-05-30T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558260,
+    "week": 38,
+    "home": "Juventus",
+    "away": "Frosinone",
+    "utcDate": "2027-05-30T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558261,
+    "week": 38,
+    "home": "Monza",
+    "away": "Torino",
+    "utcDate": "2027-05-30T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558262,
+    "week": 38,
+    "home": "Sassuolo",
+    "away": "Inter",
+    "utcDate": "2027-05-30T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558263,
+    "week": 38,
+    "home": "Cagliari",
+    "away": "Roma",
+    "utcDate": "2027-05-30T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558264,
+    "week": 38,
+    "home": "Lazio",
+    "away": "Fiorentina",
+    "utcDate": "2027-05-30T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558265,
+    "week": 38,
+    "home": "Como 1907",
+    "away": "Genoa",
+    "utcDate": "2027-05-30T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558266,
+    "week": 38,
+    "home": "Napoli",
+    "away": "Atalanta",
+    "utcDate": "2027-05-30T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558267,
+    "week": 38,
+    "home": "Lecce",
+    "away": "Venezia FC",
+    "utcDate": "2027-05-30T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558268,
+    "week": 38,
+    "home": "Bologna",
+    "away": "Parma",
+    "utcDate": "2027-05-30T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  }
+]

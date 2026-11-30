@@ -1,0 +1,1622 @@
+[
+  {
+    "id": 558812,
+    "week": 15,
+    "home": "Telstar",
+    "away": "Groningen",
+    "utcDate": "2026-12-04T19:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558816,
+    "week": 15,
+    "home": "Willem II",
+    "away": "Feyenoord",
+    "utcDate": "2026-12-05T15:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558817,
+    "week": 15,
+    "home": "Sparta",
+    "away": "NEC",
+    "utcDate": "2026-12-05T17:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558814,
+    "week": 15,
+    "home": "AZ",
+    "away": "PSV",
+    "utcDate": "2026-12-05T19:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558813,
+    "week": 15,
+    "home": "Sittard",
+    "away": "Zwolle",
+    "utcDate": "2026-12-05T20:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558815,
+    "week": 15,
+    "home": "Heerenveen",
+    "away": "Cambuur",
+    "utcDate": "2026-12-06T11:15:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558811,
+    "week": 15,
+    "home": "Ajax",
+    "away": "Utrecht",
+    "utcDate": "2026-12-06T13:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558818,
+    "week": 15,
+    "home": "Go Ahead",
+    "away": "Twente",
+    "utcDate": "2026-12-06T13:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558810,
+    "week": 15,
+    "home": "Den Haag",
+    "away": "Excelsior",
+    "utcDate": "2026-12-06T15:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558804,
+    "week": 16,
+    "home": "Utrecht",
+    "away": "Sittard",
+    "utcDate": "2026-12-12T15:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558809,
+    "week": 16,
+    "home": "Heerenveen",
+    "away": "Go Ahead",
+    "utcDate": "2026-12-12T17:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558802,
+    "week": 16,
+    "home": "Zwolle",
+    "away": "Excelsior",
+    "utcDate": "2026-12-12T20:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558805,
+    "week": 16,
+    "home": "PSV",
+    "away": "Telstar",
+    "utcDate": "2026-12-13T11:15:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558803,
+    "week": 16,
+    "home": "Groningen",
+    "away": "Feyenoord",
+    "utcDate": "2026-12-13T13:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558806,
+    "week": 16,
+    "home": "Willem II",
+    "away": "Den Haag",
+    "utcDate": "2026-12-13T13:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558807,
+    "week": 16,
+    "home": "AZ",
+    "away": "NEC",
+    "utcDate": "2026-12-13T15:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558801,
+    "week": 16,
+    "home": "Ajax",
+    "away": "Cambuur",
+    "utcDate": "2026-12-13T19:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558808,
+    "week": 16,
+    "home": "Twente",
+    "away": "Sparta",
+    "utcDate": "2027-02-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558794,
+    "week": 17,
+    "home": "Telstar",
+    "away": "Willem II",
+    "utcDate": "2026-12-18T19:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558800,
+    "week": 17,
+    "home": "Excelsior",
+    "away": "AZ",
+    "utcDate": "2026-12-19T15:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558793,
+    "week": 17,
+    "home": "Sittard",
+    "away": "Sparta",
+    "utcDate": "2026-12-19T17:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558799,
+    "week": 17,
+    "home": "Utrecht",
+    "away": "Heerenveen",
+    "utcDate": "2026-12-19T20:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558798,
+    "week": 17,
+    "home": "NEC",
+    "away": "Den Haag",
+    "utcDate": "2026-12-20T11:15:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558792,
+    "week": 17,
+    "home": "Cambuur",
+    "away": "Groningen",
+    "utcDate": "2026-12-20T13:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558797,
+    "week": 17,
+    "home": "Feyenoord",
+    "away": "Twente",
+    "utcDate": "2026-12-20T13:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558796,
+    "week": 17,
+    "home": "Go Ahead",
+    "away": "Ajax",
+    "utcDate": "2026-12-20T15:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558795,
+    "week": 17,
+    "home": "PSV",
+    "away": "Zwolle",
+    "utcDate": "2026-12-20T19:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558791,
+    "week": 18,
+    "home": "Twente",
+    "away": "Sittard",
+    "utcDate": "2027-01-08T19:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558787,
+    "week": 18,
+    "home": "Sparta",
+    "away": "Excelsior",
+    "utcDate": "2027-01-09T15:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558790,
+    "week": 18,
+    "home": "Zwolle",
+    "away": "Utrecht",
+    "utcDate": "2027-01-09T17:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558789,
+    "week": 18,
+    "home": "Willem II",
+    "away": "Ajax",
+    "utcDate": "2027-01-09T19:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558788,
+    "week": 18,
+    "home": "AZ",
+    "away": "Heerenveen",
+    "utcDate": "2027-01-09T20:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558785,
+    "week": 18,
+    "home": "NEC",
+    "away": "Cambuur",
+    "utcDate": "2027-01-10T11:15:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558783,
+    "week": 18,
+    "home": "Feyenoord",
+    "away": "PSV",
+    "utcDate": "2027-01-10T13:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558784,
+    "week": 18,
+    "home": "Den Haag",
+    "away": "Telstar",
+    "utcDate": "2027-01-10T13:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558786,
+    "week": 18,
+    "home": "Groningen",
+    "away": "Go Ahead",
+    "utcDate": "2027-01-10T15:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558778,
+    "week": 19,
+    "home": "Heerenveen",
+    "away": "Sparta",
+    "utcDate": "2027-01-15T19:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558776,
+    "week": 19,
+    "home": "Telstar",
+    "away": "NEC",
+    "utcDate": "2027-01-16T15:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558777,
+    "week": 19,
+    "home": "Excelsior",
+    "away": "Feyenoord",
+    "utcDate": "2027-01-16T17:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558780,
+    "week": 19,
+    "home": "Den Haag",
+    "away": "Zwolle",
+    "utcDate": "2027-01-16T19:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558779,
+    "week": 19,
+    "home": "Sittard",
+    "away": "PSV",
+    "utcDate": "2027-01-16T20:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558782,
+    "week": 19,
+    "home": "Utrecht",
+    "away": "Twente",
+    "utcDate": "2027-01-17T11:15:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558774,
+    "week": 19,
+    "home": "Go Ahead",
+    "away": "AZ",
+    "utcDate": "2027-01-17T13:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558781,
+    "week": 19,
+    "home": "Ajax",
+    "away": "Groningen",
+    "utcDate": "2027-01-17T13:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558775,
+    "week": 19,
+    "home": "Cambuur",
+    "away": "Willem II",
+    "utcDate": "2027-01-17T15:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558770,
+    "week": 20,
+    "home": "Excelsior",
+    "away": "Sittard",
+    "utcDate": "2027-01-22T19:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558768,
+    "week": 20,
+    "home": "Ajax",
+    "away": "Telstar",
+    "utcDate": "2027-01-23T15:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558772,
+    "week": 20,
+    "home": "Feyenoord",
+    "away": "Zwolle",
+    "utcDate": "2027-01-23T17:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558766,
+    "week": 20,
+    "home": "Twente",
+    "away": "Heerenveen",
+    "utcDate": "2027-01-23T19:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558767,
+    "week": 20,
+    "home": "PSV",
+    "away": "Den Haag",
+    "utcDate": "2027-01-23T20:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558773,
+    "week": 20,
+    "home": "Go Ahead",
+    "away": "Cambuur",
+    "utcDate": "2027-01-24T11:15:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558765,
+    "week": 20,
+    "home": "NEC",
+    "away": "Willem II",
+    "utcDate": "2027-01-24T13:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558771,
+    "week": 20,
+    "home": "Sparta",
+    "away": "Groningen",
+    "utcDate": "2027-01-24T13:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558769,
+    "week": 20,
+    "home": "AZ",
+    "away": "Utrecht",
+    "utcDate": "2027-01-24T15:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558763,
+    "week": 21,
+    "home": "Utrecht",
+    "away": "Excelsior",
+    "utcDate": "2027-01-29T19:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558762,
+    "week": 21,
+    "home": "Sparta",
+    "away": "Telstar",
+    "utcDate": "2027-01-30T15:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558756,
+    "week": 21,
+    "home": "Den Haag",
+    "away": "Go Ahead",
+    "utcDate": "2027-01-30T17:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558761,
+    "week": 21,
+    "home": "Willem II",
+    "away": "PSV",
+    "utcDate": "2027-01-30T19:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558758,
+    "week": 21,
+    "home": "Zwolle",
+    "away": "Sittard",
+    "utcDate": "2027-01-30T20:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558757,
+    "week": 21,
+    "home": "Heerenveen",
+    "away": "Ajax",
+    "utcDate": "2027-01-31T11:15:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558759,
+    "week": 21,
+    "home": "Twente",
+    "away": "Cambuur",
+    "utcDate": "2027-01-31T13:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558760,
+    "week": 21,
+    "home": "AZ",
+    "away": "Feyenoord",
+    "utcDate": "2027-01-31T13:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558764,
+    "week": 21,
+    "home": "Groningen",
+    "away": "NEC",
+    "utcDate": "2027-01-31T15:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558747,
+    "week": 22,
+    "home": "Telstar",
+    "away": "Heerenveen",
+    "utcDate": "2027-02-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558748,
+    "week": 22,
+    "home": "Sittard",
+    "away": "Den Haag",
+    "utcDate": "2027-02-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558749,
+    "week": 22,
+    "home": "Feyenoord",
+    "away": "NEC",
+    "utcDate": "2027-02-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558750,
+    "week": 22,
+    "home": "Cambuur",
+    "away": "Utrecht",
+    "utcDate": "2027-02-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558751,
+    "week": 22,
+    "home": "PSV",
+    "away": "Twente",
+    "utcDate": "2027-02-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558752,
+    "week": 22,
+    "home": "Groningen",
+    "away": "AZ",
+    "utcDate": "2027-02-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558753,
+    "week": 22,
+    "home": "Go Ahead",
+    "away": "Zwolle",
+    "utcDate": "2027-02-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558754,
+    "week": 22,
+    "home": "Excelsior",
+    "away": "Ajax",
+    "utcDate": "2027-02-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558755,
+    "week": 22,
+    "home": "Willem II",
+    "away": "Sparta",
+    "utcDate": "2027-02-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558738,
+    "week": 23,
+    "home": "NEC",
+    "away": "Sparta",
+    "utcDate": "2027-02-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558739,
+    "week": 23,
+    "home": "Feyenoord",
+    "away": "Telstar",
+    "utcDate": "2027-02-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558740,
+    "week": 23,
+    "home": "Utrecht",
+    "away": "Den Haag",
+    "utcDate": "2027-02-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558741,
+    "week": 23,
+    "home": "AZ",
+    "away": "Sittard",
+    "utcDate": "2027-02-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558742,
+    "week": 23,
+    "home": "Heerenveen",
+    "away": "Willem II",
+    "utcDate": "2027-02-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558743,
+    "week": 23,
+    "home": "Zwolle",
+    "away": "Groningen",
+    "utcDate": "2027-02-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558744,
+    "week": 23,
+    "home": "Ajax",
+    "away": "Go Ahead",
+    "utcDate": "2027-02-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558745,
+    "week": 23,
+    "home": "PSV",
+    "away": "Cambuur",
+    "utcDate": "2027-02-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558746,
+    "week": 23,
+    "home": "Twente",
+    "away": "Excelsior",
+    "utcDate": "2027-02-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558729,
+    "week": 24,
+    "home": "Sparta",
+    "away": "PSV",
+    "utcDate": "2027-02-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558730,
+    "week": 24,
+    "home": "NEC",
+    "away": "AZ",
+    "utcDate": "2027-02-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558731,
+    "week": 24,
+    "home": "Cambuur",
+    "away": "Zwolle",
+    "utcDate": "2027-02-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558732,
+    "week": 24,
+    "home": "Excelsior",
+    "away": "Heerenveen",
+    "utcDate": "2027-02-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558733,
+    "week": 24,
+    "home": "Den Haag",
+    "away": "Twente",
+    "utcDate": "2027-02-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558734,
+    "week": 24,
+    "home": "Ajax",
+    "away": "Feyenoord",
+    "utcDate": "2027-02-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558735,
+    "week": 24,
+    "home": "Willem II",
+    "away": "Groningen",
+    "utcDate": "2027-02-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558736,
+    "week": 24,
+    "home": "Sittard",
+    "away": "Utrecht",
+    "utcDate": "2027-02-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558737,
+    "week": 24,
+    "home": "Telstar",
+    "away": "Go Ahead",
+    "utcDate": "2027-02-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558720,
+    "week": 25,
+    "home": "Twente",
+    "away": "AZ",
+    "utcDate": "2027-03-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558721,
+    "week": 25,
+    "home": "Feyenoord",
+    "away": "Heerenveen",
+    "utcDate": "2027-03-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558722,
+    "week": 25,
+    "home": "Go Ahead",
+    "away": "Excelsior",
+    "utcDate": "2027-03-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558723,
+    "week": 25,
+    "home": "PSV",
+    "away": "Utrecht",
+    "utcDate": "2027-03-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558724,
+    "week": 25,
+    "home": "Den Haag",
+    "away": "Ajax",
+    "utcDate": "2027-03-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558725,
+    "week": 25,
+    "home": "Groningen",
+    "away": "Telstar",
+    "utcDate": "2027-03-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558726,
+    "week": 25,
+    "home": "Zwolle",
+    "away": "Willem II",
+    "utcDate": "2027-03-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558727,
+    "week": 25,
+    "home": "Sittard",
+    "away": "NEC",
+    "utcDate": "2027-03-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558728,
+    "week": 25,
+    "home": "Sparta",
+    "away": "Cambuur",
+    "utcDate": "2027-03-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558711,
+    "week": 26,
+    "home": "Ajax",
+    "away": "Zwolle",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558712,
+    "week": 26,
+    "home": "Cambuur",
+    "away": "Den Haag",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558713,
+    "week": 26,
+    "home": "Excelsior",
+    "away": "NEC",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558714,
+    "week": 26,
+    "home": "Go Ahead",
+    "away": "Feyenoord",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558715,
+    "week": 26,
+    "home": "Telstar",
+    "away": "PSV",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558716,
+    "week": 26,
+    "home": "AZ",
+    "away": "Sparta",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558717,
+    "week": 26,
+    "home": "Willem II",
+    "away": "Twente",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558718,
+    "week": 26,
+    "home": "Utrecht",
+    "away": "Groningen",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558719,
+    "week": 26,
+    "home": "Heerenveen",
+    "away": "Sittard",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558702,
+    "week": 27,
+    "home": "Utrecht",
+    "away": "Sparta",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558703,
+    "week": 27,
+    "home": "Feyenoord",
+    "away": "Cambuur",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558704,
+    "week": 27,
+    "home": "AZ",
+    "away": "Excelsior",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558705,
+    "week": 27,
+    "home": "Zwolle",
+    "away": "Heerenveen",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558706,
+    "week": 27,
+    "home": "Telstar",
+    "away": "Sittard",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558707,
+    "week": 27,
+    "home": "NEC",
+    "away": "Ajax",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558708,
+    "week": 27,
+    "home": "Groningen",
+    "away": "PSV",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558709,
+    "week": 27,
+    "home": "Den Haag",
+    "away": "Willem II",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558710,
+    "week": 27,
+    "home": "Twente",
+    "away": "Go Ahead",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558693,
+    "week": 28,
+    "home": "PSV",
+    "away": "AZ",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558694,
+    "week": 28,
+    "home": "Sittard",
+    "away": "Feyenoord",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558695,
+    "week": 28,
+    "home": "Heerenveen",
+    "away": "Groningen",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558696,
+    "week": 28,
+    "home": "Ajax",
+    "away": "Twente",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558697,
+    "week": 28,
+    "home": "Cambuur",
+    "away": "Telstar",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558698,
+    "week": 28,
+    "home": "Excelsior",
+    "away": "Zwolle",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558699,
+    "week": 28,
+    "home": "Sparta",
+    "away": "Den Haag",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558700,
+    "week": 28,
+    "home": "Go Ahead",
+    "away": "NEC",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558701,
+    "week": 28,
+    "home": "Willem II",
+    "away": "Utrecht",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558684,
+    "week": 29,
+    "home": "Den Haag",
+    "away": "Feyenoord",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558685,
+    "week": 29,
+    "home": "Cambuur",
+    "away": "Sittard",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558686,
+    "week": 29,
+    "home": "NEC",
+    "away": "Heerenveen",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558687,
+    "week": 29,
+    "home": "Groningen",
+    "away": "Excelsior",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558688,
+    "week": 29,
+    "home": "Willem II",
+    "away": "AZ",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558689,
+    "week": 29,
+    "home": "Utrecht",
+    "away": "Ajax",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558690,
+    "week": 29,
+    "home": "Telstar",
+    "away": "Twente",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558691,
+    "week": 29,
+    "home": "Zwolle",
+    "away": "PSV",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558692,
+    "week": 29,
+    "home": "Sparta",
+    "away": "Go Ahead",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558675,
+    "week": 30,
+    "home": "Twente",
+    "away": "NEC",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558676,
+    "week": 30,
+    "home": "Heerenveen",
+    "away": "Den Haag",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558677,
+    "week": 30,
+    "home": "Excelsior",
+    "away": "Willem II",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558678,
+    "week": 30,
+    "home": "Go Ahead",
+    "away": "Utrecht",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558679,
+    "week": 30,
+    "home": "AZ",
+    "away": "Cambuur",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558680,
+    "week": 30,
+    "home": "Zwolle",
+    "away": "Telstar",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558681,
+    "week": 30,
+    "home": "Sittard",
+    "away": "Groningen",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558682,
+    "week": 30,
+    "home": "Feyenoord",
+    "away": "Sparta",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558683,
+    "week": 30,
+    "home": "PSV",
+    "away": "Ajax",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558666,
+    "week": 31,
+    "home": "Go Ahead",
+    "away": "PSV",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558667,
+    "week": 31,
+    "home": "Heerenveen",
+    "away": "Utrecht",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558668,
+    "week": 31,
+    "home": "Sparta",
+    "away": "Twente",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558669,
+    "week": 31,
+    "home": "Groningen",
+    "away": "Den Haag",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558670,
+    "week": 31,
+    "home": "NEC",
+    "away": "Zwolle",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558671,
+    "week": 31,
+    "home": "Ajax",
+    "away": "Sittard",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558672,
+    "week": 31,
+    "home": "Excelsior",
+    "away": "Cambuur",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558673,
+    "week": 31,
+    "home": "Telstar",
+    "away": "AZ",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558674,
+    "week": 31,
+    "home": "Feyenoord",
+    "away": "Willem II",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558657,
+    "week": 32,
+    "home": "PSV",
+    "away": "Excelsior",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558658,
+    "week": 32,
+    "home": "Utrecht",
+    "away": "Feyenoord",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558659,
+    "week": 32,
+    "home": "Twente",
+    "away": "Groningen",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558660,
+    "week": 32,
+    "home": "Zwolle",
+    "away": "Sparta",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558661,
+    "week": 32,
+    "home": "Sittard",
+    "away": "Go Ahead",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558662,
+    "week": 32,
+    "home": "Cambuur",
+    "away": "Heerenveen",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558663,
+    "week": 32,
+    "home": "AZ",
+    "away": "Ajax",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558664,
+    "week": 32,
+    "home": "Den Haag",
+    "away": "NEC",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558665,
+    "week": 32,
+    "home": "Willem II",
+    "away": "Telstar",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 558648,
+    "week": 33,
+    "home": "AZ",
+    "away": "Zwolle",
+    "utcDate": "2027-05-16T12:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558649,
+    "week": 33,
+    "home": "Go Ahead",
+    "away": "Heerenveen",
+    "utcDate": "2027-05-16T12:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558650,
+    "week": 33,
+    "home": "Twente",
+    "away": "Feyenoord",
+    "utcDate": "2027-05-16T12:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558651,
+    "week": 33,
+    "home": "Ajax",
+    "away": "Sparta",
+    "utcDate": "2027-05-16T12:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558652,
+    "week": 33,
+    "home": "Excelsior",
+    "away": "Den Haag",
+    "utcDate": "2027-05-16T12:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558653,
+    "week": 33,
+    "home": "PSV",
+    "away": "NEC",
+    "utcDate": "2027-05-16T12:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558654,
+    "week": 33,
+    "home": "Sittard",
+    "away": "Willem II",
+    "utcDate": "2027-05-16T12:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558655,
+    "week": 33,
+    "home": "Utrecht",
+    "away": "Telstar",
+    "utcDate": "2027-05-16T12:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558656,
+    "week": 33,
+    "home": "Groningen",
+    "away": "Cambuur",
+    "utcDate": "2027-05-16T12:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558639,
+    "week": 34,
+    "home": "NEC",
+    "away": "Utrecht",
+    "utcDate": "2027-05-23T12:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558640,
+    "week": 34,
+    "home": "Heerenveen",
+    "away": "PSV",
+    "utcDate": "2027-05-23T12:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558641,
+    "week": 34,
+    "home": "Sparta",
+    "away": "Sittard",
+    "utcDate": "2027-05-23T12:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558642,
+    "week": 34,
+    "home": "Cambuur",
+    "away": "Ajax",
+    "utcDate": "2027-05-23T12:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558643,
+    "week": 34,
+    "home": "Zwolle",
+    "away": "Twente",
+    "utcDate": "2027-05-23T12:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558644,
+    "week": 34,
+    "home": "Feyenoord",
+    "away": "Groningen",
+    "utcDate": "2027-05-23T12:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558645,
+    "week": 34,
+    "home": "Den Haag",
+    "away": "AZ",
+    "utcDate": "2027-05-23T12:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558646,
+    "week": 34,
+    "home": "Telstar",
+    "away": "Excelsior",
+    "utcDate": "2027-05-23T12:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558647,
+    "week": 34,
+    "home": "Willem II",
+    "away": "Go Ahead",
+    "utcDate": "2027-05-23T12:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  }
+]
