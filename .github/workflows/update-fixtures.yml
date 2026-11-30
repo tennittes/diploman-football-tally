@@ -2,25 +2,29 @@ name: Update Fixtures
 
 on:
   schedule:
-    - cron: "9 0 * * *" # Runs daily at 00:09 UTC (before daily angle select at 00:14 UTC)
+    - cron: "55 23 * * *" # Runs daily at 23:55 UTC (gives a ~19 min buffer before daily-angle-select at 00:14 UTC)
   workflow_dispatch: {}
 
 permissions:
   contents: write
+
+concurrency:
+  group: repo-main-writer
+  cancel-in-progress: false
 
 jobs:
   update-fixtures:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: main
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: "20"
+          node-version: "22"
 
       - name: Run fixture sync script
         env:
@@ -36,5 +40,6 @@ jobs:
             echo "No fixture or result changes detected."
             exit 0
           fi
-          git commit -m "chore: sync completed results and upcoming fixtures across 8 leagues"
+          git commit -m "chore: sync completed results and upcoming fixtures across 8 leagues [skip ci]"
+          git pull --rebase origin main
           git push
