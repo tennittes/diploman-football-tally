@@ -18,6 +18,20 @@ const COMPETITIONS = [
   { id: "bsa", code: "BSA", matchesFile: "bsa-matches.json", fixturesFile: "bsa-fixtures.json" }
 ];
 
+const UNFINISHED_STATUSES = new Set([
+  "SCHEDULED",
+  "TIMED",
+  "IN_PLAY",
+  "PAUSED",
+  "LIVE",
+  "POSTPONED",
+  "SUSPENDED",
+  "CANCELLED",
+  "UPCOMING",
+  "NOT_STARTED",
+  "NS"
+]);
+
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
@@ -39,7 +53,7 @@ function readJsonArray(filePath) {
 
 function hasValidFinishedScores(m) {
   const st = String(m.status || "").toUpperCase();
-  if (st === "SCHEDULED" || st === "TIMED" || st === "POSTPONED" || st === "UPCOMING" || st === "NOT_STARTED" || st === "NS") {
+  if (UNFINISHED_STATUSES.has(st)) {
     return false;
   }
   const hasHome = m.home_score !== null && m.home_score !== undefined && m.home_score !== "" && !Number.isNaN(Number(m.home_score));
@@ -88,7 +102,7 @@ function normalizeUpcomingFixture(apiMatch) {
     away: (apiMatch.awayTeam && (apiMatch.awayTeam.shortName || apiMatch.awayTeam.name)) || "Away",
     utcDate: apiMatch.utcDate || "",
     status: String(apiMatch.status || "SCHEDULED").toUpperCase(),
-    venue: apiMatch.venue || String(apiMatch.status || "SCHEDULED").toUpperCase()
+    venue: apiMatch.venue || ""
   };
 }
 
@@ -174,6 +188,10 @@ function syncUpcomingFixtures(apiMatches) {
 }
 
 async function run() {
+  if (!API_KEY) {
+    throw new Error("Missing FOOTBALL_DATA_API_KEY environment variable.");
+  }
+
   if (!fs.existsSync(DATA_DIR)) {
     fs.mkdirSync(DATA_DIR, { recursive: true });
   }
