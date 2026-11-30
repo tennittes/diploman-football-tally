@@ -1,16 +1,16 @@
-// scripts/extract_football_summary.js — Builds state/footballtally/daily_metrics_summary.json From Match Datasets
+// scripts/extract_football_summary.js — Builds state/footballtally/daily_metrics_summary.json From Match & Fixture Datasets
 const fs = require("fs");
 const path = require("path");
 
 const LEAGUE_FILE_MAP = [
-  { code: "BL1", name: "Bundesliga", file: "bl1-matches.json" },
-  { code: "BSA", name: "Campeonato Brasileiro Serie A", file: "bsa-matches.json" },
-  { code: "DED", name: "Eredivisie", file: "ded-matches.json" },
-  { code: "FL1", name: "Ligue 1", file: "fl1-matches.json" },
-  { code: "PD", name: "La Liga", file: "pd-matches.json" },
-  { code: "PL", name: "Premier League", file: "pl-matches.json" },
-  { code: "PPL", name: "Primeira Liga", file: "ppl-matches.json" },
-  { code: "SA", name: "Serie A", file: "sa-matches.json" }
+  { code: "BL1", name: "Bundesliga", file: "bl1-matches.json", fixturesFile: "bl1-fixtures.json" },
+  { code: "BSA", name: "Campeonato Brasileiro Serie A", file: "bsa-matches.json", fixturesFile: "bsa-fixtures.json" },
+  { code: "DED", name: "Eredivisie", file: "ded-matches.json", fixturesFile: "ded-fixtures.json" },
+  { code: "FL1", name: "Ligue 1", file: "fl1-matches.json", fixturesFile: "fl1-fixtures.json" },
+  { code: "PD", name: "La Liga", file: "pd-matches.json", fixturesFile: "pd-fixtures.json" },
+  { code: "PL", name: "Premier League", file: "pl-matches.json", fixturesFile: "pl-fixtures.json" },
+  { code: "PPL", name: "Primeira Liga", file: "ppl-matches.json", fixturesFile: "ppl-fixtures.json" },
+  { code: "SA", name: "Serie A", file: "sa-matches.json", fixturesFile: "sa-fixtures.json" }
 ];
 
 const UNFINISHED_STATUSES = new Set([
@@ -49,6 +49,29 @@ function isCompletedMatch(m) {
   if (m.home_score === null || m.home_score === undefined || m.home_score === "") return false;
   if (m.away_score === null || m.away_score === undefined || m.away_score === "") return false;
   return Number.isFinite(Number(m.home_score)) && Number.isFinite(Number(m.away_score));
+}
+
+function normalizeUpcomingFixtures(rawFixtures, runDateUtc) {
+  const list = Array.isArray(rawFixtures) ? rawFixtures : [];
+  return list
+    .filter((f) => {
+      if (!f || typeof f !== "object") return false;
+      const st = String(f.status || "SCHEDULED").toUpperCase();
+      if (st === "FINISHED" || st === "AWARDED" || st === "CANCELLED") return false;
+      const dateIso = String(f.utcDate || "").slice(0, 10);
+      return !dateIso || dateIso >= runDateUtc;
+    })
+    .slice()
+    .sort((a, b) => String(a.utcDate || "").localeCompare(String(b.utcDate || "")))
+    .map((f) => ({
+      id: f.id ?? null,
+      week: toNum(f.week, 1),
+      home: f.home || "Home",
+      away: f.away || "Away",
+      utcDate: f.utcDate || "",
+      status: String(f.status || "SCHEDULED").toUpperCase(),
+      venue: f.venue || ""
+    }));
 }
 
 function computeLeagueStandingsFromMatches(matches) {
@@ -119,19 +142,65 @@ function computeLeagueStandingsFromMatches(matches) {
   }));
 }
 
+function selectMostActiveLeague(leagueSummaries) {
+  const withMatches = leagueSummaries.filter((l) => l.completed_match_count > 0);
+  if (withMatches.length === 0) {
+    return leagueSummaries.find((l) => l.code === "PL") || leagueSummaries[0] || null;
+  }
+
+  return withMatches
+    .slice()
+    .sort((a, b) => {
+      // 1. Most recent completed match calendar date (YYYY-MM-DD)
+      const dateCmp = String(b.latest_match_date || "").localeCompare(String(a.latest_match_date || ""));
+      if (dateCmp !== 0) return dateCmp;
+
+      // 2. More matches completed on that latest date (e.g., full weekend slate vs single Friday kickoff)
+      if (b.latest_date_match_count !== a.latest_date_match_count) {
+        return b.latest_date_match_count - a.latest_date_match_count;
+      }
+
+      // 3. Exact latest kickoff timestamp (ISO-8601 UTC)
+      const tsCmp = String(b.latest_match_utc || "").localeCompare(String(a.latest_match_utc || ""));
+      if (tsCmp !== 0) return tsCmp;
+
+      // 4. Tie-breaker preference for PL
+      if (a.code === "PL") return -1;
+      if (b.code === "PL") return 1;
+      return a.code.localeCompare(b.code);
+    })[0];
+}
+
 function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
   const leagueSummaries = [];
   let latestMatchIso = runDateUtc;
 
   for (const lg of LEAGUE_FILE_MAP) {
     const matchFile = path.join(dataDir, lg.file);
+    const fixtureFile = path.join(dataDir, lg.fixturesFile);
     const rawMatches = loadJson(matchFile, []);
+    const rawFixtures = loadJson(fixtureFile, []);
     const matches = Array.isArray(rawMatches) ? rawMatches.filter(isCompletedMatch) : [];
+    const upcomingFixtures = normalizeUpcomingFixtures(rawFixtures, runDateUtc);
+
+    let leagueLatestUtc = "";
+    let leagueLatestDate = "";
+    const dateCounts = new Map();
 
     for (const m of matches) {
-      const matchIso = m && m.utcDate ? String(m.utcDate).slice(0, 10) : "";
-      if (matchIso && matchIso > latestMatchIso) {
-        latestMatchIso = matchIso;
+      const fullUtc = m && m.utcDate ? String(m.utcDate).trim() : "";
+      const matchIso = fullUtc.slice(0, 10);
+      if (fullUtc && fullUtc > leagueLatestUtc) {
+        leagueLatestUtc = fullUtc;
+      }
+      if (matchIso) {
+        dateCounts.set(matchIso, (dateCounts.get(matchIso) || 0) + 1);
+        if (matchIso > leagueLatestDate) {
+          leagueLatestDate = matchIso;
+        }
+        if (matchIso > latestMatchIso) {
+          latestMatchIso = matchIso;
+        }
       }
     }
 
@@ -146,9 +215,22 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
     const topWp = byWpDesc[0] || { club: "Leader", weak_points: 0 };
     const lowestWp = byWpAsc[0] || { club: "Leader", weak_points: 0 };
 
+    const nextWeek = upcomingFixtures.length > 0 ? upcomingFixtures[0].week : null;
+    const nextSlate = nextWeek !== null
+      ? upcomingFixtures.filter((f) => f.week === nextWeek).slice(0, 10)
+      : upcomingFixtures.slice(0, 5);
+
     leagueSummaries.push({
       code: lg.code,
       name: lg.name,
+      completed_match_count: matches.length,
+      upcoming_fixture_count: upcomingFixtures.length,
+      latest_match_utc: leagueLatestUtc,
+      latest_match_date: leagueLatestDate,
+      latest_date_match_count: leagueLatestDate ? dateCounts.get(leagueLatestDate) || 0 : 0,
+      next_fixture_date: upcomingFixtures.length > 0 ? upcomingFixtures[0].utcDate.slice(0, 10) : null,
+      next_fixture: upcomingFixtures[0] || null,
+      next_fixtures: nextSlate,
       dft_leader: topDft.club,
       dft_leader_pts: topDft.dft_pts,
       std_leader: topStd.club,
@@ -167,10 +249,13 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
   }
 
   const active =
-    leagueSummaries.find((l) => l.code === "PL") ||
-    leagueSummaries[0] || {
+    selectMostActiveLeague(leagueSummaries) || {
       code: "PL",
       name: "Premier League",
+      upcoming_fixture_count: 0,
+      next_fixture_date: null,
+      next_fixture: null,
+      next_fixtures: [],
       dft_leader: "Leader",
       dft_leader_pts: 0,
       std_leader: "Leader",
@@ -195,6 +280,10 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
     tracked_league_count: leagueSummaries.length,
     active_league_code: active.code,
     active_league_name: active.name,
+    next_fixture_date_utc: active.next_fixture_date,
+    upcoming_fixture_count: active.upcoming_fixture_count,
+    next_fixture: active.next_fixture,
+    next_fixtures: active.next_fixtures,
     top_primary_entity: active.dft_leader,
     top_primary_score: active.dft_leader_pts,
     top_weak_points_club: active.top_weak_points_club,
@@ -237,6 +326,10 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
     leagues: leagueSummaries.map((l) => ({
       code: l.code,
       name: l.name,
+      latest_match_date: l.latest_match_date,
+      next_fixture_date: l.next_fixture_date,
+      upcoming_fixture_count: l.upcoming_fixture_count,
+      next_fixture: l.next_fixture,
       dft_leader: l.dft_leader,
       dft_leader_pts: l.dft_leader_pts,
       std_leader: l.std_leader,
@@ -274,6 +367,8 @@ if (require.main === module) {
           run_date_utc: summary.run_date_utc,
           latest_match_date_utc: summary.latest_match_date_utc,
           active_league_code: summary.active_league_code,
+          next_fixture_date_utc: summary.next_fixture_date_utc,
+          upcoming_fixture_count: summary.upcoming_fixture_count,
           top_primary_entity: summary.top_primary_entity,
           top_primary_score: summary.top_primary_score,
           top_weak_points_club: summary.top_weak_points_club,
@@ -289,4 +384,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { extractFootballSummary, computeLeagueStandingsFromMatches };
+module.exports = { extractFootballSummary, computeLeagueStandingsFromMatches, selectMostActiveLeague };
