@@ -2,7 +2,7 @@ name: Update Core League Tables & Matches
 
 on:
   schedule:
-    - cron: '0 4 * * 2,5' # Runs every Tuesday and Friday at 04:00 UTC
+    - cron: '0 0 * * *' # Runs daily at 00:00 UTC (12:00 AM UTC / 1:00 AM WAT)
   workflow_dispatch:
 
 permissions:
@@ -34,4 +34,8 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add data/*-matches.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update active matchday datasets [skip ci]" && git push)
+          if ! git diff --quiet || ! git diff --staged --quiet; then
+            git commit -m "Auto-update active matchday datasets [skip ci]"
+            git pull --rebase origin main
+            git push
+          fi
