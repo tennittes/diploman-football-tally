@@ -13,6 +13,20 @@ const LEAGUE_FILE_MAP = [
   { code: "SA", name: "Serie A", file: "sa-matches.json" }
 ];
 
+const UNFINISHED_STATUSES = new Set([
+  "SCHEDULED",
+  "TIMED",
+  "IN_PLAY",
+  "PAUSED",
+  "LIVE",
+  "POSTPONED",
+  "SUSPENDED",
+  "CANCELLED",
+  "UPCOMING",
+  "NOT_STARTED",
+  "NS"
+]);
+
 function loadJson(filePath, fallback) {
   if (!fs.existsSync(filePath)) return fallback;
   return JSON.parse(fs.readFileSync(filePath, "utf8"));
@@ -26,6 +40,15 @@ function saveJson(filePath, data) {
 function toNum(val, fallback = 0) {
   const n = Number(val);
   return Number.isFinite(n) ? n : fallback;
+}
+
+function isCompletedMatch(m) {
+  if (!m || typeof m !== "object") return false;
+  const st = String(m.status || "").toUpperCase();
+  if (UNFINISHED_STATUSES.has(st)) return false;
+  if (m.home_score === null || m.home_score === undefined || m.home_score === "") return false;
+  if (m.away_score === null || m.away_score === undefined || m.away_score === "") return false;
+  return Number.isFinite(Number(m.home_score)) && Number.isFinite(Number(m.away_score));
 }
 
 function computeLeagueStandingsFromMatches(matches) {
@@ -45,6 +68,8 @@ function computeLeagueStandingsFromMatches(matches) {
   };
 
   for (const m of matches) {
+    if (!isCompletedMatch(m)) continue;
+
     const home = m.home || "Home";
     const away = m.away || "Away";
     const hStat = ensureClub(home);
@@ -100,15 +125,17 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
 
   for (const lg of LEAGUE_FILE_MAP) {
     const matchFile = path.join(dataDir, lg.file);
-    const matches = loadJson(matchFile, []);
-    if (Array.isArray(matches) && matches.length > 0) {
-      const lastMatch = matches[matches.length - 1];
-      if (lastMatch && lastMatch.utcDate && lastMatch.utcDate.slice(0, 10) > latestMatchIso) {
-        latestMatchIso = lastMatch.utcDate.slice(0, 10);
+    const rawMatches = loadJson(matchFile, []);
+    const matches = Array.isArray(rawMatches) ? rawMatches.filter(isCompletedMatch) : [];
+
+    for (const m of matches) {
+      const matchIso = m && m.utcDate ? String(m.utcDate).slice(0, 10) : "";
+      if (matchIso && matchIso > latestMatchIso) {
+        latestMatchIso = matchIso;
       }
     }
 
-    const clubs = computeLeagueStandingsFromMatches(Array.isArray(matches) ? matches : []);
+    const clubs = computeLeagueStandingsFromMatches(matches);
     const byDft = clubs.slice().sort((a, b) => b.dft_pts - a.dft_pts || b.std_pts - a.std_pts);
     const byStd = clubs.slice().sort((a, b) => b.std_pts - a.std_pts || b.dft_pts - a.dft_pts);
     const byWpDesc = clubs.slice().sort((a, b) => b.weak_points - a.weak_points || b.std_pts - a.std_pts);
