@@ -134,10 +134,9 @@ function escapeXml(str) {
     .replace(/&/g, "&")
     .replace(/</g, "<")
     .replace(/>/g, ">")
-    .replace(/"/g, """)
-    .replace(/'/g, "'");
+    .replace(/\u0022/g, """)
+    .replace(/\u0027/g, "'");
 }
-
 function truncateLabel(str, maxChars) {
   const clean = String(str ?? "").trim();
   if (clean.length <= maxChars) return clean;
