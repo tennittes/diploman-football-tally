@@ -130,12 +130,13 @@ function selectMarqueeUpcomingFixture(nextFixtures, fallbackFixture, priorityClu
    SVG -> PNG 1200x600 TELEMETRY CARD RENDERER (@resvg/resvg-js)
    =========================== */
 function escapeXml(str) {
+  const amp = String.fromCharCode(38);
   return String(str ?? "")
-    .replace(/&/g, "&")
-    .replace(/</g, "<")
-    .replace(/>/g, ">")
-    .replace(/\u0022/g, """)
-    .replace(/\u0027/g, "'");
+    .replace(/&/g, amp + "amp;")
+    .replace(/</g, amp + "lt;")
+    .replace(/>/g, amp + "gt;")
+    .replace(/\u0022/g, amp + "quot;")
+    .replace(/\u0027/g, amp + "apos;");
 }
 function truncateLabel(str, maxChars) {
   const clean = String(str ?? "").trim();
