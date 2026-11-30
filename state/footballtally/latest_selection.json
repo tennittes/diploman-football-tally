@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
-  "run_date_utc": "2026-11-29",
+  "run_date_utc": "2026-11-30",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
   "is_thursday_rollover": false,
-  "selected_angle_id": "10",
+  "selected_angle_id": "04",
   "angle_name": "",
-  "family": "execution_momentum",
-  "opening_class": "entity_first",
-  "headline_skeleton": "[Entity] Maintains Lead Position After Latest Cycle",
-  "lede_rule": "Sentence 1 states the ongoing lead; Sentence 2 points to what comes next in the cycle.",
+  "family": "tier_shifts",
+  "opening_class": "contrast_first",
+  "headline_skeleton": "[PrimaryLeader] Tops Primary Tally While [SecondaryLeader] Leads Secondary",
+  "lede_rule": "Sentence 1 contrasts the two metric leaders; Sentence 2 explains what separates the rankings.",
   "weak_points_context": {
     "has_divergence": true,
     "top_club": "Arsenal",
@@ -23,10 +23,11 @@
     "06",
     "09",
     "01",
-    "07"
+    "07",
+    "10"
   ],
   "excluded_recent_families": [
-    "baseline_deviations",
-    "tier_shifts"
+    "tier_shifts",
+    "execution_momentum"
   ]
 }
