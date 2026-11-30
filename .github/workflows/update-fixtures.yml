@@ -2,7 +2,7 @@ name: Update Fixtures
 
 on:
   schedule:
-    - cron: "9 0 * * *" # 00:09 UTC (matches daily angle select schedule)
+    - cron: "9 0 * * *" # Runs daily at 00:09 UTC (before daily angle select at 00:14 UTC)
   workflow_dispatch: {}
 
 permissions:
@@ -27,14 +27,14 @@ jobs:
           FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
         run: node scripts/update-fixtures.js
 
-      - name: Commit and push updated match files
+      - name: Commit and push updated data files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/*-matches.json
+          git add data/*-matches.json data/*-fixtures.json
           if git diff --staged --quiet; then
-            echo "No fixture changes detected."
+            echo "No fixture or result changes detected."
             exit 0
           fi
-          git commit -m "chore: sync upcoming fixtures across 8 leagues"
+          git commit -m "chore: sync completed results and upcoming fixtures across 8 leagues"
           git push
