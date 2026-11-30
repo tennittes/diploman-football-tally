@@ -1,13 +1,8 @@
 name: Daily 25-Angle Selection & Queue — Football Tally
 
 on:
-  push:
-    paths:
-      - "nov2026/master-data.json"
-      - "*/master-data.json"
-      - "data/*-matches.json"
   schedule:
-    - cron: "0 1 * * *" # 01:00 UTC daily
+    - cron: "9 0 * * *" # Runs daily at 00:09 UTC (after tables, scorers & goalkeepers finish)
   workflow_dispatch:
     inputs:
       run_date_utc:
@@ -44,9 +39,10 @@ jobs:
             RUN_DATE=$(date -u +%F)
           fi
 
-          MASTER_FILE="nov2026/master-data.json"
+          CURR_FOLDER=$(date -u -d "$RUN_DATE" +%b%Y | tr '[:upper:]' '[:lower:]')
+          MASTER_FILE="${CURR_FOLDER}/master-data.json"
           if [ ! -f "$MASTER_FILE" ]; then
-            FOUND_MASTER=$(find . -maxdepth 2 -name "master-data.json" | head -n 1)
+            FOUND_MASTER=$(find . -maxdepth 2 -name "master-data.json" | sort | tail -n 1)
             if [ -n "$FOUND_MASTER" ]; then
               MASTER_FILE="${FOUND_MASTER#./}"
             fi
@@ -135,6 +131,7 @@ jobs:
             git add "assets/cards"
           fi
           if ! git diff --staged --quiet; then
-            git commit -m "chore(${VERTICAL}): extract, select angle & queue Diploman Times brief for ${RUN_DATE}"
+            git commit -m "chore(${VERTICAL}): extract, select angle & queue Diploman Times brief for ${RUN_DATE} [skip ci]"
+            git pull --rebase origin main
             git push
           fi
