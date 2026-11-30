@@ -2,7 +2,7 @@ name: Daily 25-Angle Selection & Queue — Football Tally
 
 on:
   schedule:
-    - cron: "14 0 * * *" # Runs daily at 00:14 UTC (after Update Fixtures at 00:09 UTC)
+    - cron: "14 0 * * *" # Runs daily at 00:14 UTC (after Update Fixtures at 23:55 UTC)
   workflow_dispatch:
     inputs:
       run_date_utc:
@@ -12,6 +12,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: repo-main-writer
+  cancel-in-progress: false
 
 jobs:
   extract-select-queue:
