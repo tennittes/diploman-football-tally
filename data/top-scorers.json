@@ -56,6 +56,14 @@
     "assists": 3
   },
   {
+    "player": "Vangelis Pavlidis",
+    "club": "Sport Lisboa e Benfica",
+    "league": "Primeira Liga",
+    "leagueShort": "PPL",
+    "goals": 13,
+    "assists": 4
+  },
+  {
     "player": "Donyell Malen",
     "club": "AS Roma",
     "league": "Serie A",
@@ -102,14 +110,6 @@
     "leagueShort": "BSA",
     "goals": 11,
     "assists": 7
-  },
-  {
-    "player": "Vangelis Pavlidis",
-    "club": "Sport Lisboa e Benfica",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
-    "goals": 11,
-    "assists": 3
   },
   {
     "player": "Carlos Vinícius",
@@ -272,6 +272,14 @@
     "assists": 3
   },
   {
+    "player": "Nikola Krstović",
+    "club": "Atalanta BC",
+    "league": "Serie A",
+    "leagueShort": "SA",
+    "goals": 8,
+    "assists": 2
+  },
+  {
     "player": "Antonio Raimondo",
     "club": "Frosinone Calcio",
     "league": "Serie A",
@@ -316,14 +324,6 @@
     "club": "Rayo Vallecano de Madrid",
     "league": "La Liga",
     "leagueShort": "PD",
-    "goals": 7,
-    "assists": 2
-  },
-  {
-    "player": "Nikola Krstović",
-    "club": "Atalanta BC",
-    "league": "Serie A",
-    "leagueShort": "SA",
     "goals": 7,
     "assists": 2
   },
@@ -392,20 +392,20 @@
     "assists": 0
   },
   {
+    "player": "Adrien Rabiot",
+    "club": "AC Milan",
+    "league": "Serie A",
+    "leagueShort": "SA",
+    "goals": 6,
+    "assists": 6
+  },
+  {
     "player": "Evanilson",
     "club": "AFC Bournemouth",
     "league": "Premier League",
     "leagueShort": "PL",
     "goals": 6,
     "assists": 5
-  },
-  {
-    "player": "Tijjani Noslin",
-    "club": "SS Lazio",
-    "league": "Serie A",
-    "leagueShort": "SA",
-    "goals": 6,
-    "assists": 4
   },
   {
     "player": "Gabriel Veiga",
