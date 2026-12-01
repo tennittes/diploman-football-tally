@@ -1468,5 +1468,35 @@
     "h2_away": 0,
     "utcDate": "2026-11-29T20:30:00Z",
     "venue": "FINISHED"
+  },
+  {
+    "id": 567359,
+    "week": 12,
+    "home": "Casa Pia",
+    "away": "Braga",
+    "utcDate": "2026-11-30T20:15:00Z",
+    "status": "FINISHED",
+    "venue": "",
+    "home_score": 1,
+    "away_score": 1,
+    "h1_home": 1,
+    "h1_away": 0,
+    "h2_home": 0,
+    "h2_away": 1
+  },
+  {
+    "id": 567360,
+    "week": 12,
+    "home": "SL Benfica",
+    "away": "Famalicão",
+    "utcDate": "2026-11-30T20:15:00Z",
+    "status": "FINISHED",
+    "venue": "",
+    "home_score": 4,
+    "away_score": 0,
+    "h1_home": 1,
+    "h1_away": 0,
+    "h2_home": 3,
+    "h2_away": 0
   }
 ]

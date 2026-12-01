@@ -1790,5 +1790,35 @@
     "h2_away": 0,
     "utcDate": "2026-11-29T19:45:00Z",
     "venue": "FINISHED"
+  },
+  {
+    "id": 558516,
+    "week": 13,
+    "home": "Lecce",
+    "away": "Atalanta",
+    "utcDate": "2026-11-30T17:30:00Z",
+    "status": "FINISHED",
+    "venue": "",
+    "home_score": 1,
+    "away_score": 2,
+    "h1_home": 1,
+    "h1_away": 2,
+    "h2_home": 0,
+    "h2_away": 0
+  },
+  {
+    "id": 558510,
+    "week": 13,
+    "home": "Cagliari",
+    "away": "Milan",
+    "utcDate": "2026-11-30T19:45:00Z",
+    "status": "FINISHED",
+    "venue": "",
+    "home_score": 0,
+    "away_score": 1,
+    "h1_home": 0,
+    "h1_away": 1,
+    "h2_home": 0,
+    "h2_away": 0
   }
 ]
