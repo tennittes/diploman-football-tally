@@ -12,10 +12,10 @@
   "lede_rule": "Sentence 1 contrasts the two metric leaders; Sentence 2 explains what separates the rankings.",
   "weak_points_context": {
     "has_divergence": true,
-    "top_club": "Cruzeiro",
-    "max_weak_points": 41,
-    "lowest_club": "Internacional",
-    "min_weak_points": 14
+    "top_club": "Porto",
+    "max_weak_points": 18,
+    "lowest_club": "Estoril Praia",
+    "min_weak_points": 0
   },
   "excluded_recent_ids": [
     "08",

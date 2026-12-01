@@ -4,132 +4,123 @@
   "latest_match_date_utc": "2026-12-01",
   "vertical": "footballtally",
   "tracked_league_count": 8,
-  "active_league_code": "BSA",
-  "active_league_name": "Campeonato Brasileiro Serie A",
-  "next_fixture_date_utc": "2026-12-03",
-  "upcoming_fixture_count": 10,
+  "active_league_code": "PPL",
+  "active_league_name": "Primeira Liga",
+  "next_fixture_date_utc": "2026-12-04",
+  "upcoming_fixture_count": 199,
   "next_fixture": {
-    "id": 555110,
-    "week": 38,
-    "home": "Paranaense",
-    "away": "São Paulo",
-    "utcDate": "2026-12-03T00:30:00Z",
+    "id": 567365,
+    "week": 13,
+    "home": "Sporting CP",
+    "away": "Marítimo",
+    "utcDate": "2026-12-04T20:15:00Z",
     "status": "TIMED",
     "venue": ""
   },
   "next_fixtures": [
     {
-      "id": 555110,
-      "week": 38,
-      "home": "Paranaense",
-      "away": "São Paulo",
-      "utcDate": "2026-12-03T00:30:00Z",
+      "id": 567365,
+      "week": 13,
+      "home": "Sporting CP",
+      "away": "Marítimo",
+      "utcDate": "2026-12-04T20:15:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 555111,
-      "week": 38,
-      "home": "Bahia",
-      "away": "Mineiro",
-      "utcDate": "2026-12-03T00:30:00Z",
+      "id": 567369,
+      "week": 13,
+      "home": "CD Nacional",
+      "away": "SL Benfica",
+      "utcDate": "2026-12-05T15:30:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 555112,
-      "week": 38,
-      "home": "Bragantino",
-      "away": "Fluminense",
-      "utcDate": "2026-12-03T00:30:00Z",
+      "id": 567368,
+      "week": 13,
+      "home": "Santa Clara",
+      "away": "Porto",
+      "utcDate": "2026-12-05T18:00:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 555113,
-      "week": 38,
-      "home": "Cruzeiro",
-      "away": "Internacional",
-      "utcDate": "2026-12-03T00:30:00Z",
+      "id": 567372,
+      "week": 13,
+      "home": "Braga",
+      "away": "Arouca",
+      "utcDate": "2026-12-05T20:30:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 555114,
-      "week": 38,
-      "home": "Flamengo",
-      "away": "Chapecoense",
-      "utcDate": "2026-12-03T00:30:00Z",
+      "id": 567366,
+      "week": 13,
+      "home": "Amadora",
+      "away": "Gil Vicente",
+      "utcDate": "2026-12-06T15:30:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 555115,
-      "week": 38,
-      "home": "Grêmio",
-      "away": "Mirassol",
-      "utcDate": "2026-12-03T00:30:00Z",
+      "id": 567371,
+      "week": 13,
+      "home": "Rio Ave",
+      "away": "Casa Pia",
+      "utcDate": "2026-12-06T15:30:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 555116,
-      "week": 38,
-      "home": "Palmeiras",
-      "away": "Coritiba",
-      "utcDate": "2026-12-03T00:30:00Z",
+      "id": 567370,
+      "week": 13,
+      "home": "Estoril Praia",
+      "away": "Vitória SC",
+      "utcDate": "2026-12-06T18:00:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 555117,
-      "week": 38,
-      "home": "Clube do Remo",
-      "away": "Corinthians",
-      "utcDate": "2026-12-03T00:30:00Z",
+      "id": 567373,
+      "week": 13,
+      "home": "Famalicão",
+      "away": "Acad. Viseu",
+      "utcDate": "2026-12-06T20:30:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 555118,
-      "week": 38,
-      "home": "Santos",
-      "away": "Botafogo",
-      "utcDate": "2026-12-03T00:30:00Z",
-      "status": "TIMED",
-      "venue": ""
-    },
-    {
-      "id": 555119,
-      "week": 38,
-      "home": "Vasco da Gama",
-      "away": "Vitória",
-      "utcDate": "2026-12-03T00:30:00Z",
+      "id": 567367,
+      "week": 13,
+      "home": "Alverca",
+      "away": "Moreirense",
+      "utcDate": "2026-12-07T20:15:00Z",
       "status": "TIMED",
       "venue": ""
     }
   ],
-  "top_primary_entity": "Flamengo",
-  "top_primary_score": 53,
-  "top_weak_points_club": "Cruzeiro",
-  "maxWeakPoints": 41,
-  "lowest_weak_points_club": "Internacional",
-  "minWeakPoints": 14,
+  "top_primary_entity": "SL Benfica",
+  "top_primary_score": 21,
+  "top_weak_points_club": "Porto",
+  "maxWeakPoints": 18,
+  "lowest_weak_points_club": "Estoril Praia",
+  "minWeakPoints": 0,
   "hasWeakPointsDivergence": true,
   "maxPositiveDelta": 3,
   "maxNegativeDelta": 0,
   "flatTopWatchCount": 0,
   "hasPostSpikeReversion": false,
   "creepStreakDays": 2,
-  "hasPrimarySecondarySplit": false,
-  "hasInverseDivergence": false,
+  "hasPrimarySecondarySplit": true,
+  "hasInverseDivergence": true,
   "hasThroughputGap": false,
   "hasStabilityLead": false,
-  "hasDualTopTier": true,
+  "hasDualTopTier": false,
   "maxZoneClusterCount": 3,
   "hasCorridorOrDerbyDriver": false,
   "isTopMarginTight": false,
-  "hasBottomTierDrag": false,
+  "hasBottomTierDrag": true,
   "hasTierCrossover": true,
   "hasFiscalOrFundingTrigger": false,
   "hasLeadershipOrTacticalShift": false,
@@ -142,140 +133,140 @@
   "active_league_standings": {
     "dft_top3": [
       {
-        "club": "Flamengo",
-        "code": "FLA",
-        "dft_pts": 53,
-        "std_pts": 81,
-        "weak_points": 28
+        "club": "SL Benfica",
+        "code": "SL ",
+        "dft_pts": 21,
+        "std_pts": 31,
+        "weak_points": 10
       },
       {
-        "club": "Palmeiras",
-        "code": "PAL",
-        "dft_pts": 38,
-        "std_pts": 74,
-        "weak_points": 36
+        "club": "Porto",
+        "code": "POR",
+        "dft_pts": 18,
+        "std_pts": 36,
+        "weak_points": 18
       },
       {
-        "club": "Fluminense",
-        "code": "FLU",
-        "dft_pts": 33,
-        "std_pts": 63,
-        "weak_points": 30
+        "club": "Santa Clara",
+        "code": "SAN",
+        "dft_pts": 15,
+        "std_pts": 24,
+        "weak_points": 9
       }
     ],
     "dft_bottom3": [
       {
-        "club": "Chapecoense",
-        "code": "CHA",
-        "dft_pts": 10,
-        "std_pts": 24,
-        "weak_points": 14
+        "club": "Estoril Praia",
+        "code": "EST",
+        "dft_pts": 2,
+        "std_pts": 2,
+        "weak_points": 0
       },
       {
-        "club": "Clube do Remo",
-        "code": "CLU",
-        "dft_pts": 15,
-        "std_pts": 32,
-        "weak_points": 17
+        "club": "Amadora",
+        "code": "AMA",
+        "dft_pts": 3,
+        "std_pts": 11,
+        "weak_points": 8
       },
       {
-        "club": "Corinthians",
-        "code": "COR",
-        "dft_pts": 16,
-        "std_pts": 44,
-        "weak_points": 28
+        "club": "Marítimo",
+        "code": "MAR",
+        "dft_pts": 4,
+        "std_pts": 8,
+        "weak_points": 4
       }
     ],
     "std_top3": [
       {
-        "club": "Flamengo",
-        "code": "FLA",
-        "dft_pts": 53,
-        "std_pts": 81,
-        "weak_points": 28
+        "club": "Porto",
+        "code": "POR",
+        "dft_pts": 18,
+        "std_pts": 36,
+        "weak_points": 18
       },
       {
-        "club": "Palmeiras",
-        "code": "PAL",
-        "dft_pts": 38,
-        "std_pts": 74,
-        "weak_points": 36
+        "club": "SL Benfica",
+        "code": "SL ",
+        "dft_pts": 21,
+        "std_pts": 31,
+        "weak_points": 10
       },
       {
-        "club": "Cruzeiro",
-        "code": "CRU",
-        "dft_pts": 28,
-        "std_pts": 69,
-        "weak_points": 41
+        "club": "Santa Clara",
+        "code": "SAN",
+        "dft_pts": 15,
+        "std_pts": 24,
+        "weak_points": 9
       }
     ],
     "std_bottom3": [
       {
-        "club": "Chapecoense",
-        "code": "CHA",
-        "dft_pts": 10,
-        "std_pts": 24,
-        "weak_points": 14
+        "club": "Estoril Praia",
+        "code": "EST",
+        "dft_pts": 2,
+        "std_pts": 2,
+        "weak_points": 0
       },
       {
-        "club": "Clube do Remo",
-        "code": "CLU",
-        "dft_pts": 15,
-        "std_pts": 32,
-        "weak_points": 17
+        "club": "Marítimo",
+        "code": "MAR",
+        "dft_pts": 4,
+        "std_pts": 8,
+        "weak_points": 4
       },
       {
-        "club": "Grêmio",
-        "code": "GRÊ",
-        "dft_pts": 25,
-        "std_pts": 41,
-        "weak_points": 16
+        "club": "Rio Ave",
+        "code": "RIO",
+        "dft_pts": 5,
+        "std_pts": 8,
+        "weak_points": 3
       }
     ],
     "weak_points_top3": [
       {
-        "club": "Cruzeiro",
-        "code": "CRU",
-        "dft_pts": 28,
-        "std_pts": 69,
-        "weak_points": 41
+        "club": "Porto",
+        "code": "POR",
+        "dft_pts": 18,
+        "std_pts": 36,
+        "weak_points": 18
       },
       {
-        "club": "Palmeiras",
-        "code": "PAL",
-        "dft_pts": 38,
-        "std_pts": 74,
-        "weak_points": 36
+        "club": "Gil Vicente",
+        "code": "GIL",
+        "dft_pts": 9,
+        "std_pts": 21,
+        "weak_points": 12
       },
       {
-        "club": "Bahia",
-        "code": "BAH",
-        "dft_pts": 24,
-        "std_pts": 57,
-        "weak_points": 33
+        "club": "Acad. Viseu",
+        "code": "ACA",
+        "dft_pts": 8,
+        "std_pts": 20,
+        "weak_points": 12
       }
     ],
     "weak_points_bottom3": [
       {
-        "club": "Internacional",
-        "code": "INT",
-        "dft_pts": 27,
-        "std_pts": 41,
-        "weak_points": 14
+        "club": "Estoril Praia",
+        "code": "EST",
+        "dft_pts": 2,
+        "std_pts": 2,
+        "weak_points": 0
       },
       {
-        "club": "Chapecoense",
-        "code": "CHA",
-        "dft_pts": 10,
-        "std_pts": 24,
-        "weak_points": 14
+        "club": "Casa Pia",
+        "code": "CAS",
+        "dft_pts": 6,
+        "std_pts": 9,
+        "weak_points": 3
       },
       {
-        "club": "Vitória",
-        "code": "VIT",
-        "dft_pts": 29,
-        "std_pts": 44,
-        "weak_points": 15
+        "club": "Rio Ave",
+        "code": "RIO",
+        "dft_pts": 5,
+        "std_pts": 8,
+        "weak_points": 3
       }
     ]
   },
@@ -379,7 +370,7 @@
     {
       "code": "PD",
       "name": "La Liga",
-      "latest_match_date": "2026-11-29",
+      "latest_match_date": "2026-11-30",
       "next_fixture_date": "2026-12-02",
       "upcoming_fixture_count": 241,
       "next_fixture": {
@@ -427,7 +418,7 @@
     {
       "code": "PPL",
       "name": "Primeira Liga",
-      "latest_match_date": "2026-11-29",
+      "latest_match_date": "2026-11-30",
       "next_fixture_date": "2026-12-04",
       "upcoming_fixture_count": 199,
       "next_fixture": {
@@ -439,8 +430,8 @@
         "status": "TIMED",
         "venue": ""
       },
-      "dft_leader": "Porto",
-      "dft_leader_pts": 18,
+      "dft_leader": "SL Benfica",
+      "dft_leader_pts": 21,
       "std_leader": "Porto",
       "std_leader_pts": 36,
       "top_weak_points_club": "Porto",
@@ -451,7 +442,7 @@
     {
       "code": "SA",
       "name": "Serie A",
-      "latest_match_date": "2026-11-29",
+      "latest_match_date": "2026-11-30",
       "next_fixture_date": "2026-12-04",
       "upcoming_fixture_count": 250,
       "next_fixture": {
