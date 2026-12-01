@@ -64,6 +64,14 @@
       "angle_name": "",
       "family": "tier_shifts",
       "opening_class": "spread_first"
+    },
+    {
+      "run_date_utc": "2026-12-01",
+      "vertical": "footballtally",
+      "angle_id": "04",
+      "angle_name": "",
+      "family": "tier_shifts",
+      "opening_class": "contrast_first"
     }
   ]
 }

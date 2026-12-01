@@ -2,6 +2,54 @@
   "newsReports": [
     {
       "type": "scored_brief",
+      "id": "scored-ftb-2026-12-01",
+      "run_date_utc": "2026-12-01",
+      "status": "queued",
+      "published": false,
+      "publish_after_utc": "2026-12-01T00:00:00.000Z",
+      "prepared_at_utc": "2026-12-01T08:44:05.708Z",
+      "queued_at_utc": "2026-12-01T08:44:05.708Z",
+      "target_url": "https://www.diplomantimes.com",
+      "vertical": "footballtally",
+      "source_domain": "https://footballtally.diplomantimes.com/",
+      "angle_id": "04",
+      "angle_name": "",
+      "angle_family": "tier_shifts",
+      "opening_class": "contrast_first",
+      "headline_skeleton": "[PrimaryLeader] Tops Primary Tally While [SecondaryLeader] Leads Secondary",
+      "lede_rule": "Sentence 1 contrasts the two metric leaders; Sentence 2 explains what separates the rankings.",
+      "weak_points_context": {
+        "has_divergence": true,
+        "top_club": "Cruzeiro",
+        "max_weak_points": 41,
+        "lowest_club": "Internacional",
+        "min_weak_points": 14
+      },
+      "title": "Palmeiras (38 Pts) Tracks Flamengo (53 Pts) as Campeonato Brasileiro Serie A Two-Half Pace Settles",
+      "summary": "Palmeiras sits on 38 two-half points behind Flamengo (53 points) in the Campeonato Brasileiro Serie A standings, with fixtures resuming 2026-12-03.",
+      "social_excerpt": "Palmeiras (38 Pts) Tracks Flamengo (53 Pts) as Campeonato Brasileiro Serie A Two-Half Pace Settles\n\nPalmeiras sits on 38 two-half points behind Flamengo (53 points) in the Campeonato Brasileiro Serie A standings, with fixtures resuming 2026-12-03.\n\nRead the full multi-league telemetry brief: https://www.diplomantimes.com",
+      "labels": [
+        "News Report",
+        "Diploman Times",
+        "Football Tally",
+        "BSA",
+        "Angle 04"
+      ],
+      "featured_image": {
+        "src": "https://raw.githubusercontent.com/tennittes/diploman-football-tally/main/assets/cards/ftb-2026-12-01.png",
+        "alt": "Campeonato Brasileiro Serie A Football Tally Telemetry — 2026-12-01",
+        "target_url": "https://www.diplomantimes.com"
+      },
+      "lead_narrative": "Following recent matchday swings in the Campeonato Brasileiro Serie A (BSA), Palmeiras holds second place on 38 DFT points as of 2026-12-01, trailing leader Flamengo (53 points) by 15 points. Standard full-time standings remain anchored by Flamengo on 81 points.",
+      "story_body": [
+        "At the top of the Campeonato Brasileiro Serie A two-half standings, the leading trio sits at 1. Flamengo (53 pts, +28 WP), 2. Palmeiras (38 pts, +36 WP), and 3. Fluminense (33 pts, +30 WP). Flamengo holds a 15-point cushion over Palmeiras and leads third-placed Fluminense by 20 points.",
+        "The standard full-time standings present a contrasting picture, led by Flamengo (81 pts, +28 WP), Palmeiras (74 pts, +36 WP), and Cruzeiro (69 pts, +41 WP). Flamengo stays 7 points clear of Palmeiras in full-time points, and Weak Points (STD minus DFT) show the largest positive cushions on Cruzeiro (+41 WP: 69 STD vs 28 DFT), Palmeiras (+36 WP: 74 STD vs 38 DFT), and Bahia (+33 WP: 57 STD vs 24 DFT) while Internacional posts the lowest Weak Points tally at +14 WP, reflecting points collected from draws or single-half wins.",
+        "At the opposite end of the Campeonato Brasileiro Serie A two-half table, Chapecoense (10 pts, +14 WP), Clube do Remo (15 pts, +17 WP), and Corinthians (16 pts, +28 WP) sit under sustained points pressure, while Chapecoense (24 pts), Clube do Remo (32 pts), and Grêmio (41 pts) occupy the lower full-time spots.",
+        "Attention now turns to the next Campeonato Brasileiro Serie A slate opening on 2026-12-03 with Flamengo vs. Chapecoense, alongside tracked leaders across other top-flight competitions including Bundesliga (RB Leipzig on 18 two-half pts; Dortmund on 24 full-time pts; max WP: Dortmund +13), Eredivisie (PSV on 30 two-half pts; PSV on 32 full-time pts; max WP: Twente +15), Ligue 1 (PSG on 18 two-half pts; PSG on 29 full-time pts; max WP: Paris FC +13), La Liga (Barça on 31 two-half pts; Barça on 39 full-time pts; max WP: Atleti +17), Premier League (Brentford on 16 two-half pts; Arsenal on 29 full-time pts; max WP: Arsenal +15), Primeira Liga (Porto on 18 two-half pts; Porto on 36 full-time pts; max WP: Porto +18), and Serie A (Roma on 26 two-half pts; Lazio on 35 full-time pts; max WP: Inter +18)."
+      ]
+    },
+    {
+      "type": "scored_brief",
       "id": "scored-ftb-2026-11-30",
       "run_date_utc": "2026-11-30",
       "status": "published",

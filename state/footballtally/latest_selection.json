@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
-  "run_date_utc": "2026-11-30",
+  "run_date_utc": "2026-12-01",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
   "is_thursday_rollover": false,
-  "selected_angle_id": "05",
+  "selected_angle_id": "04",
   "angle_name": "",
   "family": "tier_shifts",
-  "opening_class": "spread_first",
-  "headline_skeleton": "Gap Widens Across Top Tier as [Entity] Sets Pace",
-  "lede_rule": "Sentence 1 captures the top-tier spread; Sentence 2 identifies the key movers.",
+  "opening_class": "contrast_first",
+  "headline_skeleton": "[PrimaryLeader] Tops Primary Tally While [SecondaryLeader] Leads Secondary",
+  "lede_rule": "Sentence 1 contrasts the two metric leaders; Sentence 2 explains what separates the rankings.",
   "weak_points_context": {
     "has_divergence": true,
     "top_club": "Cruzeiro",
@@ -24,10 +24,11 @@
     "09",
     "01",
     "07",
-    "10"
+    "10",
+    "05"
   ],
   "excluded_recent_families": [
-    "tier_shifts",
-    "execution_momentum"
+    "execution_momentum",
+    "tier_shifts"
   ]
 }
