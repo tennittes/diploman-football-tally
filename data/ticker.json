@@ -1,228 +1,52 @@
 {
-  "updated_at": "2026-12-01T16:02:52.828Z",
+  "updated_at": "2026-12-02T21:32:42.184Z",
   "leagues": {
     "pl": [
       {
-        "home": "Nottingham",
-        "away": "Chelsea",
-        "home_score": 3,
-        "away_score": 2,
-        "week": 12,
+        "home": "Coventry City",
+        "away": "Ipswich Town",
+        "home_score": 2,
+        "away_score": 0,
+        "week": 13,
         "h1_home": 1,
         "h1_away": 0,
-        "h2_home": 2,
-        "h2_away": 2
+        "h2_home": 1,
+        "h2_away": 0
       },
       {
-        "home": "Leeds United",
-        "away": "Coventry City",
-        "home_score": 3,
+        "home": "Chelsea",
+        "away": "Crystal Palace",
+        "home_score": 2,
+        "away_score": 1,
+        "week": 13,
+        "h1_home": 0,
+        "h1_away": 0,
+        "h2_home": 2,
+        "h2_away": 1
+      },
+      {
+        "home": "Man City",
+        "away": "Leeds United",
+        "home_score": 2,
         "away_score": 0,
-        "week": 12,
+        "week": 13,
         "h1_home": 2,
         "h1_away": 0,
-        "h2_home": 1,
-        "h2_away": 0
-      },
-      {
-        "home": "Man United",
-        "away": "Brentford",
-        "home_score": 0,
-        "away_score": 4,
-        "week": 12,
-        "h1_home": 0,
-        "h1_away": 2,
-        "h2_home": 0,
-        "h2_away": 2
-      },
-      {
-        "home": "Ipswich Town",
-        "away": "Aston Villa",
-        "home_score": 2,
-        "away_score": 2,
-        "week": 12,
-        "h1_home": 1,
-        "h1_away": 2,
-        "h2_home": 1,
-        "h2_away": 0
-      },
-      {
-        "home": "Everton",
-        "away": "Liverpool",
-        "home_score": 1,
-        "away_score": 1,
-        "week": 12,
-        "h1_home": 1,
-        "h1_away": 1,
         "h2_home": 0,
         "h2_away": 0
-      },
-      {
-        "home": "Fulham",
-        "away": "Bournemouth",
-        "home_score": 1,
-        "away_score": 2,
-        "week": 12,
-        "h1_home": 1,
-        "h1_away": 1,
-        "h2_home": 0,
-        "h2_away": 1
-      },
-      {
-        "home": "Brighton Hove",
-        "away": "Newcastle",
-        "home_score": 0,
-        "away_score": 1,
-        "week": 12,
-        "h1_home": 0,
-        "h1_away": 1,
-        "h2_home": 0,
-        "h2_away": 0
-      },
-      {
-        "home": "Sunderland",
-        "away": "Tottenham",
-        "home_score": 0,
-        "away_score": 2,
-        "week": 12,
-        "h1_home": 0,
-        "h1_away": 1,
-        "h2_home": 0,
-        "h2_away": 1
-      },
-      {
-        "home": "Crystal Palace",
-        "away": "Hull City",
-        "home_score": 2,
-        "away_score": 3,
-        "week": 12,
-        "h1_home": 0,
-        "h1_away": 1,
-        "h2_home": 2,
-        "h2_away": 2
-      },
-      {
-        "home": "Arsenal",
-        "away": "Man City",
-        "home_score": 2,
-        "away_score": 2,
-        "week": 12,
-        "h1_home": 1,
-        "h1_away": 1,
-        "h2_home": 1,
-        "h2_away": 1
       }
     ],
     "pd": [
       {
-        "home": "Levante",
-        "away": "Santander",
-        "home_score": 1,
-        "away_score": 3,
-        "week": 14,
-        "h1_home": 1,
-        "h1_away": 0,
-        "h2_home": 0,
-        "h2_away": 3
-      },
-      {
-        "home": "Real Betis",
-        "away": "Rayo Vallecano",
-        "home_score": 0,
-        "away_score": 1,
-        "week": 14,
-        "h1_home": 0,
-        "h1_away": 0,
-        "h2_home": 0,
-        "h2_away": 1
-      },
-      {
-        "home": "Málaga",
-        "away": "Athletic",
-        "home_score": 3,
-        "away_score": 4,
-        "week": 14,
-        "h1_home": 1,
-        "h1_away": 4,
-        "h2_home": 2,
-        "h2_away": 0
-      },
-      {
-        "home": "Elche",
-        "away": "Atleti",
-        "home_score": 2,
-        "away_score": 3,
-        "week": 14,
-        "h1_home": 1,
-        "h1_away": 3,
-        "h2_home": 1,
-        "h2_away": 0
-      },
-      {
-        "home": "Real Madrid",
-        "away": "Alavés",
-        "home_score": 1,
-        "away_score": 2,
-        "week": 14,
-        "h1_home": 0,
-        "h1_away": 1,
-        "h2_home": 1,
-        "h2_away": 1
-      },
-      {
-        "home": "Valencia",
-        "away": "Osasuna",
-        "home_score": 1,
-        "away_score": 1,
-        "week": 14,
-        "h1_home": 0,
-        "h1_away": 0,
-        "h2_home": 1,
-        "h2_away": 1
-      },
-      {
-        "home": "Deportivo",
-        "away": "Barça",
-        "home_score": 1,
-        "away_score": 5,
-        "week": 14,
-        "h1_home": 1,
-        "h1_away": 2,
-        "h2_home": 0,
-        "h2_away": 3
-      },
-      {
-        "home": "Celta",
-        "away": "Villarreal",
-        "home_score": 1,
-        "away_score": 2,
-        "week": 14,
-        "h1_home": 1,
-        "h1_away": 1,
-        "h2_home": 0,
-        "h2_away": 1
-      },
-      {
         "home": "Real Sociedad",
-        "away": "Sevilla FC",
-        "home_score": 2,
-        "away_score": 4,
-        "week": 14,
-        "h1_home": 0,
-        "h1_away": 2,
-        "h2_home": 2,
-        "h2_away": 2
-      },
-      {
-        "home": "Espanyol",
-        "away": "Getafe",
+        "away": "Real Madrid",
         "home_score": 0,
-        "away_score": 0,
-        "week": 14,
+        "away_score": 4,
+        "week": 23,
         "h1_home": 0,
         "h1_away": 0,
         "h2_home": 0,
-        "h2_away": 0
+        "h2_away": 4
       }
     ],
     "sa": [
