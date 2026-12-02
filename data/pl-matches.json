@@ -1564,14 +1564,12 @@
     "week": 13,
     "home": "Coventry City",
     "away": "Ipswich Town",
-    "utcDate": "2026-12-01T20:00:00Z",
-    "status": "FINISHED",
-    "venue": "",
     "home_score": 2,
     "away_score": 0,
     "h1_home": 1,
     "h1_away": 0,
     "h2_home": 1,
-    "h2_away": 0
+    "h2_away": 0,
+    "utcDate": "2026-12-01T20:00:00Z"
   }
 ]
