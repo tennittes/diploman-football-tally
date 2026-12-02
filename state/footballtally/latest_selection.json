@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
-  "run_date_utc": "2026-12-01",
+  "run_date_utc": "2026-12-02",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
   "is_thursday_rollover": false,
-  "selected_angle_id": "04",
+  "selected_angle_id": "02",
   "angle_name": "",
-  "family": "tier_shifts",
-  "opening_class": "contrast_first",
-  "headline_skeleton": "[PrimaryLeader] Tops Primary Tally While [SecondaryLeader] Leads Secondary",
-  "lede_rule": "Sentence 1 contrasts the two metric leaders; Sentence 2 explains what separates the rankings.",
+  "family": "baseline_deviations",
+  "opening_class": "metric_first",
+  "headline_skeleton": "[Delta] Dip Tests [Entity] Amid Shifting Standings",
+  "lede_rule": "Sentence 1 reports the drop; Sentence 2 notes the effect on top-tier separation.",
   "weak_points_context": {
     "has_divergence": true,
     "top_club": "Porto",
@@ -25,10 +25,10 @@
     "01",
     "07",
     "10",
-    "05"
+    "05",
+    "04"
   ],
   "excluded_recent_families": [
-    "execution_momentum",
     "tier_shifts"
   ]
 }
