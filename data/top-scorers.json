@@ -20,7 +20,7 @@
     "club": "FC Barcelona",
     "league": "La Liga",
     "leagueShort": "PD",
-    "goals": 18,
+    "goals": 19,
     "assists": 2
   },
   {
@@ -144,6 +144,14 @@
     "assists": 1
   },
   {
+    "player": "Erling Haaland",
+    "club": "Manchester City FC",
+    "league": "Premier League",
+    "leagueShort": "PL",
+    "goals": 11,
+    "assists": 0
+  },
+  {
     "player": "Thom van Bergen",
     "club": "FC Groningen",
     "league": "Eredivisie",
@@ -158,14 +166,6 @@
     "leagueShort": "BL1",
     "goals": 10,
     "assists": 2
-  },
-  {
-    "player": "Erling Haaland",
-    "club": "Manchester City FC",
-    "league": "Premier League",
-    "leagueShort": "PL",
-    "goals": 10,
-    "assists": 0
   },
   {
     "player": "Lassine Sinayoko",
@@ -416,6 +416,14 @@
     "assists": 4
   },
   {
+    "player": "Oliver McBurnie",
+    "club": "Hull City AFC",
+    "league": "Premier League",
+    "leagueShort": "PL",
+    "goals": 6,
+    "assists": 3
+  },
+  {
     "player": "Michael Olise",
     "club": "FC Bayern München",
     "league": "Bundesliga",
@@ -430,6 +438,14 @@
     "leagueShort": "BL1",
     "goals": 6,
     "assists": 3
+  },
+  {
+    "player": "Thierno Barry",
+    "club": "Everton FC",
+    "league": "Premier League",
+    "leagueShort": "PL",
+    "goals": 6,
+    "assists": 2
   },
   {
     "player": "Pierre-Emerick Aubameyang",
@@ -454,14 +470,6 @@
     "leagueShort": "FL1",
     "goals": 6,
     "assists": 2
-  },
-  {
-    "player": "Thierno Barry",
-    "club": "Everton FC",
-    "league": "Premier League",
-    "leagueShort": "PL",
-    "goals": 6,
-    "assists": 1
   },
   {
     "player": "Marcus Tavernier",
@@ -586,14 +594,6 @@
   {
     "player": "Rayan Cherki",
     "club": "Manchester City FC",
-    "league": "Premier League",
-    "leagueShort": "PL",
-    "goals": 5,
-    "assists": 2
-  },
-  {
-    "player": "Dominic Calvert-Lewin",
-    "club": "Leeds United FC",
     "league": "Premier League",
     "leagueShort": "PL",
     "goals": 5,
