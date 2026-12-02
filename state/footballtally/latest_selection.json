@@ -12,10 +12,10 @@
   "lede_rule": "Sentence 1 reports the drop; Sentence 2 notes the effect on top-tier separation.",
   "weak_points_context": {
     "has_divergence": true,
-    "top_club": "Porto",
-    "max_weak_points": 18,
-    "lowest_club": "Estoril Praia",
-    "min_weak_points": 0
+    "top_club": "Arsenal",
+    "max_weak_points": 15,
+    "lowest_club": "Crystal Palace",
+    "min_weak_points": 3
   },
   "excluded_recent_ids": [
     "08",

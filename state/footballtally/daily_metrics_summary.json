@@ -4,108 +4,108 @@
   "latest_match_date_utc": "2026-12-02",
   "vertical": "footballtally",
   "tracked_league_count": 8,
-  "active_league_code": "PPL",
-  "active_league_name": "Primeira Liga",
-  "next_fixture_date_utc": "2026-12-04",
-  "upcoming_fixture_count": 199,
+  "active_league_code": "PL",
+  "active_league_name": "Premier League",
+  "next_fixture_date_utc": "2026-12-02",
+  "upcoming_fixture_count": 259,
   "next_fixture": {
-    "id": 567365,
+    "id": 560663,
     "week": 13,
-    "home": "Sporting CP",
-    "away": "Marítimo",
-    "utcDate": "2026-12-04T20:15:00Z",
+    "home": "Liverpool",
+    "away": "Sunderland",
+    "utcDate": "2026-12-02T19:30:00Z",
     "status": "TIMED",
     "venue": ""
   },
   "next_fixtures": [
     {
-      "id": 567365,
+      "id": 560663,
       "week": 13,
-      "home": "Sporting CP",
-      "away": "Marítimo",
-      "utcDate": "2026-12-04T20:15:00Z",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "utcDate": "2026-12-02T19:30:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 567369,
+      "id": 560664,
       "week": 13,
-      "home": "CD Nacional",
-      "away": "SL Benfica",
-      "utcDate": "2026-12-05T15:30:00Z",
+      "home": "Hull City",
+      "away": "Nottingham",
+      "utcDate": "2026-12-02T19:30:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 567368,
+      "id": 560665,
       "week": 13,
-      "home": "Santa Clara",
-      "away": "Porto",
-      "utcDate": "2026-12-05T18:00:00Z",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "utcDate": "2026-12-02T19:30:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 567372,
+      "id": 560669,
       "week": 13,
-      "home": "Braga",
-      "away": "Arouca",
-      "utcDate": "2026-12-05T20:30:00Z",
+      "home": "Man City",
+      "away": "Leeds United",
+      "utcDate": "2026-12-02T19:30:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 567366,
+      "id": 560666,
       "week": 13,
-      "home": "Amadora",
-      "away": "Gil Vicente",
-      "utcDate": "2026-12-06T15:30:00Z",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "utcDate": "2026-12-02T20:15:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 567371,
+      "id": 560667,
       "week": 13,
-      "home": "Rio Ave",
-      "away": "Casa Pia",
-      "utcDate": "2026-12-06T15:30:00Z",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "utcDate": "2026-12-02T20:15:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 567370,
+      "id": 560670,
       "week": 13,
-      "home": "Estoril Praia",
-      "away": "Vitória SC",
-      "utcDate": "2026-12-06T18:00:00Z",
+      "home": "Newcastle",
+      "away": "Man United",
+      "utcDate": "2026-12-02T20:15:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 567373,
+      "id": 560671,
       "week": 13,
-      "home": "Famalicão",
-      "away": "Acad. Viseu",
-      "utcDate": "2026-12-06T20:30:00Z",
+      "home": "Bournemouth",
+      "away": "Brighton Hove",
+      "utcDate": "2026-12-02T20:15:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 567367,
+      "id": 560662,
       "week": 13,
-      "home": "Alverca",
-      "away": "Moreirense",
-      "utcDate": "2026-12-07T20:15:00Z",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "utcDate": "2026-12-03T20:00:00Z",
       "status": "TIMED",
       "venue": ""
     }
   ],
-  "top_primary_entity": "SL Benfica",
-  "top_primary_score": 21,
-  "top_weak_points_club": "Porto",
-  "maxWeakPoints": 18,
-  "lowest_weak_points_club": "Estoril Praia",
-  "minWeakPoints": 0,
+  "top_primary_entity": "Brentford",
+  "top_primary_score": 16,
+  "top_weak_points_club": "Arsenal",
+  "maxWeakPoints": 15,
+  "lowest_weak_points_club": "Crystal Palace",
+  "minWeakPoints": 3,
   "hasWeakPointsDivergence": true,
   "maxPositiveDelta": 3,
   "maxNegativeDelta": 0,
@@ -119,7 +119,7 @@
   "hasDualTopTier": false,
   "maxZoneClusterCount": 3,
   "hasCorridorOrDerbyDriver": false,
-  "isTopMarginTight": false,
+  "isTopMarginTight": true,
   "hasBottomTierDrag": true,
   "hasTierCrossover": true,
   "hasFiscalOrFundingTrigger": false,
@@ -133,140 +133,140 @@
   "active_league_standings": {
     "dft_top3": [
       {
-        "club": "SL Benfica",
-        "code": "SL ",
-        "dft_pts": 21,
-        "std_pts": 31,
-        "weak_points": 10
+        "club": "Brentford",
+        "code": "BRE",
+        "dft_pts": 16,
+        "std_pts": 20,
+        "weak_points": 4
       },
       {
-        "club": "Porto",
-        "code": "POR",
-        "dft_pts": 18,
-        "std_pts": 36,
-        "weak_points": 18
-      },
-      {
-        "club": "Santa Clara",
-        "code": "SAN",
+        "club": "Brighton Hove",
+        "code": "BRI",
         "dft_pts": 15,
-        "std_pts": 24,
-        "weak_points": 9
+        "std_pts": 22,
+        "weak_points": 7
+      },
+      {
+        "club": "Bournemouth",
+        "code": "BOU",
+        "dft_pts": 15,
+        "std_pts": 21,
+        "weak_points": 6
       }
     ],
     "dft_bottom3": [
       {
-        "club": "Estoril Praia",
-        "code": "EST",
+        "club": "Man United",
+        "code": "MAN",
         "dft_pts": 2,
-        "std_pts": 2,
-        "weak_points": 0
-      },
-      {
-        "club": "Amadora",
-        "code": "AMA",
-        "dft_pts": 3,
-        "std_pts": 11,
-        "weak_points": 8
-      },
-      {
-        "club": "Marítimo",
-        "code": "MAR",
-        "dft_pts": 4,
         "std_pts": 8,
-        "weak_points": 4
+        "weak_points": 6
+      },
+      {
+        "club": "Sunderland",
+        "code": "SUN",
+        "dft_pts": 2,
+        "std_pts": 9,
+        "weak_points": 7
+      },
+      {
+        "club": "Crystal Palace",
+        "code": "CRY",
+        "dft_pts": 4,
+        "std_pts": 7,
+        "weak_points": 3
       }
     ],
     "std_top3": [
       {
-        "club": "Porto",
-        "code": "POR",
-        "dft_pts": 18,
-        "std_pts": 36,
-        "weak_points": 18
+        "club": "Arsenal",
+        "code": "ARS",
+        "dft_pts": 14,
+        "std_pts": 29,
+        "weak_points": 15
       },
       {
-        "club": "SL Benfica",
-        "code": "SL ",
-        "dft_pts": 21,
-        "std_pts": 31,
-        "weak_points": 10
+        "club": "Man City",
+        "code": "MAN",
+        "dft_pts": 12,
+        "std_pts": 23,
+        "weak_points": 11
       },
       {
-        "club": "Santa Clara",
-        "code": "SAN",
+        "club": "Brighton Hove",
+        "code": "BRI",
         "dft_pts": 15,
-        "std_pts": 24,
-        "weak_points": 9
+        "std_pts": 22,
+        "weak_points": 7
       }
     ],
     "std_bottom3": [
       {
-        "club": "Estoril Praia",
-        "code": "EST",
-        "dft_pts": 2,
-        "std_pts": 2,
-        "weak_points": 0
-      },
-      {
-        "club": "Marítimo",
-        "code": "MAR",
+        "club": "Crystal Palace",
+        "code": "CRY",
         "dft_pts": 4,
-        "std_pts": 8,
-        "weak_points": 4
+        "std_pts": 7,
+        "weak_points": 3
       },
       {
-        "club": "Rio Ave",
-        "code": "RIO",
-        "dft_pts": 5,
+        "club": "Man United",
+        "code": "MAN",
+        "dft_pts": 2,
         "std_pts": 8,
-        "weak_points": 3
+        "weak_points": 6
+      },
+      {
+        "club": "Sunderland",
+        "code": "SUN",
+        "dft_pts": 2,
+        "std_pts": 9,
+        "weak_points": 7
       }
     ],
     "weak_points_top3": [
       {
-        "club": "Porto",
-        "code": "POR",
-        "dft_pts": 18,
-        "std_pts": 36,
-        "weak_points": 18
+        "club": "Arsenal",
+        "code": "ARS",
+        "dft_pts": 14,
+        "std_pts": 29,
+        "weak_points": 15
       },
       {
-        "club": "Gil Vicente",
-        "code": "GIL",
-        "dft_pts": 9,
-        "std_pts": 21,
-        "weak_points": 12
+        "club": "Man City",
+        "code": "MAN",
+        "dft_pts": 12,
+        "std_pts": 23,
+        "weak_points": 11
       },
       {
-        "club": "Acad. Viseu",
-        "code": "ACA",
-        "dft_pts": 8,
-        "std_pts": 20,
-        "weak_points": 12
+        "club": "Liverpool",
+        "code": "LIV",
+        "dft_pts": 12,
+        "std_pts": 22,
+        "weak_points": 10
       }
     ],
     "weak_points_bottom3": [
       {
-        "club": "Estoril Praia",
-        "code": "EST",
-        "dft_pts": 2,
-        "std_pts": 2,
-        "weak_points": 0
-      },
-      {
-        "club": "Casa Pia",
-        "code": "CAS",
-        "dft_pts": 6,
-        "std_pts": 9,
+        "club": "Crystal Palace",
+        "code": "CRY",
+        "dft_pts": 4,
+        "std_pts": 7,
         "weak_points": 3
       },
       {
-        "club": "Rio Ave",
-        "code": "RIO",
-        "dft_pts": 5,
-        "std_pts": 8,
-        "weak_points": 3
+        "club": "Brentford",
+        "code": "BRE",
+        "dft_pts": 16,
+        "std_pts": 20,
+        "weak_points": 4
+      },
+      {
+        "club": "Tottenham",
+        "code": "TOT",
+        "dft_pts": 13,
+        "std_pts": 18,
+        "weak_points": 5
       }
     ]
   },
@@ -379,7 +379,7 @@
         "home": "Real Sociedad",
         "away": "Real Madrid",
         "utcDate": "2026-12-02T18:00:00Z",
-        "status": "TIMED",
+        "status": "IN_PLAY",
         "venue": ""
       },
       "dft_leader": "Barça",
@@ -394,7 +394,7 @@
     {
       "code": "PL",
       "name": "Premier League",
-      "latest_match_date": "2026-11-29",
+      "latest_match_date": "2026-12-01",
       "next_fixture_date": "2026-12-02",
       "upcoming_fixture_count": 259,
       "next_fixture": {
