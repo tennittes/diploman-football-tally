@@ -247,6 +247,19 @@
     "utcDate": "2026-02-06T00:30:00Z"
   },
   {
+    "id": 554750,
+    "week": 2,
+    "home": "Paranaense",
+    "away": "Corinthians",
+    "home_score": 0,
+    "away_score": 1,
+    "h1_home": 0,
+    "h1_away": 1,
+    "h2_home": 0,
+    "h2_away": 0,
+    "utcDate": "2026-02-19T22:30:00Z"
+  },
+  {
     "id": 554769,
     "week": 3,
     "home": "Vitória",
@@ -377,19 +390,6 @@
     "utcDate": "2026-02-13T00:30:00Z"
   },
   {
-    "id": 554750,
-    "week": 2,
-    "home": "Paranaense",
-    "away": "Corinthians",
-    "home_score": 0,
-    "away_score": 1,
-    "h1_home": 0,
-    "h1_away": 1,
-    "h2_home": 0,
-    "h2_away": 0,
-    "utcDate": "2026-02-19T22:30:00Z"
-  },
-  {
     "id": 554772,
     "week": 4,
     "home": "Bragantino",
@@ -479,6 +479,45 @@
     "h2_home": 1,
     "h2_away": 0,
     "utcDate": "2026-02-26T22:00:00Z"
+  },
+  {
+    "id": 554770,
+    "week": 4,
+    "home": "Bahia",
+    "away": "Chapecoense",
+    "home_score": 2,
+    "away_score": 0,
+    "h1_home": 2,
+    "h1_away": 0,
+    "h2_home": 0,
+    "h2_away": 0,
+    "utcDate": "2026-07-17T22:30:00Z"
+  },
+  {
+    "id": 554771,
+    "week": 4,
+    "home": "Botafogo",
+    "away": "Vitória",
+    "home_score": 0,
+    "away_score": 0,
+    "h1_home": 0,
+    "h1_away": 0,
+    "h2_home": 0,
+    "h2_away": 0,
+    "utcDate": "2026-07-23T22:30:00Z"
+  },
+  {
+    "id": 554775,
+    "week": 4,
+    "home": "Flamengo",
+    "away": "Mirassol",
+    "home_score": 2,
+    "away_score": 0,
+    "h1_home": 2,
+    "h1_away": 0,
+    "h2_home": 0,
+    "h2_away": 0,
+    "utcDate": "2026-09-02T22:30:00Z"
   },
   {
     "id": 554786,
@@ -596,6 +635,19 @@
     "h2_home": 0,
     "h2_away": 1,
     "utcDate": "2026-03-13T00:30:00Z"
+  },
+  {
+    "id": 554780,
+    "week": 5,
+    "home": "Paranaense",
+    "away": "Botafogo",
+    "home_score": 4,
+    "away_score": 1,
+    "h1_home": 2,
+    "h1_away": 1,
+    "h2_home": 2,
+    "h2_away": 0,
+    "utcDate": "2026-03-29T22:30:00Z"
   },
   {
     "id": 554799,
@@ -986,19 +1038,6 @@
     "h2_home": 0,
     "h2_away": 0,
     "utcDate": "2026-03-22T23:30:00Z"
-  },
-  {
-    "id": 554780,
-    "week": 5,
-    "home": "Paranaense",
-    "away": "Botafogo",
-    "home_score": 4,
-    "away_score": 1,
-    "h1_home": 2,
-    "h1_away": 1,
-    "h2_home": 2,
-    "h2_away": 0,
-    "utcDate": "2026-03-29T22:30:00Z"
   },
   {
     "id": 554821,
@@ -2327,19 +2366,6 @@
     "utcDate": "2026-07-16T22:30:00Z"
   },
   {
-    "id": 554770,
-    "week": 4,
-    "home": "Bahia",
-    "away": "Chapecoense",
-    "home_score": 2,
-    "away_score": 0,
-    "h1_home": 2,
-    "h1_away": 0,
-    "h2_home": 0,
-    "h2_away": 0,
-    "utcDate": "2026-07-17T22:30:00Z"
-  },
-  {
     "id": 554925,
     "week": 19,
     "home": "Fluminense",
@@ -2429,19 +2455,6 @@
     "h2_home": 0,
     "h2_away": 2,
     "utcDate": "2026-07-23T00:30:00Z"
-  },
-  {
-    "id": 554771,
-    "week": 4,
-    "home": "Botafogo",
-    "away": "Vitória",
-    "home_score": 0,
-    "away_score": 0,
-    "h1_home": 0,
-    "h1_away": 0,
-    "h2_home": 0,
-    "h2_away": 0,
-    "utcDate": "2026-07-23T22:30:00Z"
   },
   {
     "id": 554923,
@@ -2663,6 +2676,58 @@
     "h2_home": 0,
     "h2_away": 1,
     "utcDate": "2026-07-31T00:30:00Z"
+  },
+  {
+    "id": 554941,
+    "week": 21,
+    "home": "Botafogo",
+    "away": "Grêmio",
+    "home_score": 3,
+    "away_score": 2,
+    "h1_home": 1,
+    "h1_away": 1,
+    "h2_home": 2,
+    "h2_away": 1,
+    "utcDate": "2026-09-16T22:30:00Z"
+  },
+  {
+    "id": 554948,
+    "week": 21,
+    "home": "São Paulo",
+    "away": "Santos",
+    "home_score": 1,
+    "away_score": 2,
+    "h1_home": 1,
+    "h1_away": 1,
+    "h2_home": 0,
+    "h2_away": 1,
+    "utcDate": "2026-10-02T23:00:00Z"
+  },
+  {
+    "id": 554940,
+    "week": 21,
+    "home": "Mineiro",
+    "away": "Bragantino",
+    "home_score": 1,
+    "away_score": 0,
+    "h1_home": 1,
+    "h1_away": 0,
+    "h2_home": 0,
+    "h2_away": 0,
+    "utcDate": "2026-10-03T21:30:00Z"
+  },
+  {
+    "id": 554942,
+    "week": 21,
+    "home": "Chapecoense",
+    "away": "Vasco da Gama",
+    "home_score": 0,
+    "away_score": 2,
+    "h1_home": 0,
+    "h1_away": 1,
+    "h2_home": 0,
+    "h2_away": 1,
+    "utcDate": "2026-11-14T23:30:00Z"
   },
   {
     "id": 554956,
@@ -3185,19 +3250,6 @@
     "utcDate": "2026-08-31T23:00:00Z"
   },
   {
-    "id": 554775,
-    "week": 4,
-    "home": "Flamengo",
-    "away": "Mirassol",
-    "home_score": 2,
-    "away_score": 0,
-    "h1_home": 2,
-    "h1_away": 0,
-    "h2_home": 0,
-    "h2_away": 0,
-    "utcDate": "2026-09-02T22:30:00Z"
-  },
-  {
     "id": 554991,
     "week": 26,
     "home": "Bragantino",
@@ -3458,19 +3510,6 @@
     "utcDate": "2026-09-14T23:00:00Z"
   },
   {
-    "id": 554941,
-    "week": 21,
-    "home": "Botafogo",
-    "away": "Grêmio",
-    "home_score": 3,
-    "away_score": 2,
-    "h1_home": 1,
-    "h1_away": 1,
-    "h2_home": 2,
-    "h2_away": 1,
-    "utcDate": "2026-09-16T22:30:00Z"
-  },
-  {
     "id": 555011,
     "week": 28,
     "home": "Mineiro",
@@ -3599,32 +3638,6 @@
     "h2_home": 1,
     "h2_away": 0,
     "utcDate": "2026-09-20T22:30:00Z"
-  },
-  {
-    "id": 554948,
-    "week": 21,
-    "home": "São Paulo",
-    "away": "Santos",
-    "home_score": 1,
-    "away_score": 2,
-    "h1_home": 1,
-    "h1_away": 1,
-    "h2_home": 0,
-    "h2_away": 1,
-    "utcDate": "2026-10-02T23:00:00Z"
-  },
-  {
-    "id": 554940,
-    "week": 21,
-    "home": "Mineiro",
-    "away": "Bragantino",
-    "home_score": 1,
-    "away_score": 0,
-    "h1_home": 1,
-    "h1_away": 0,
-    "h2_home": 0,
-    "h2_away": 0,
-    "utcDate": "2026-10-03T21:30:00Z"
   },
   {
     "id": 555022,
@@ -4420,19 +4433,6 @@
     "utcDate": "2026-11-14T21:30:00Z"
   },
   {
-    "id": 554942,
-    "week": 21,
-    "home": "Chapecoense",
-    "away": "Vasco da Gama",
-    "home_score": 0,
-    "away_score": 2,
-    "h1_home": 0,
-    "h1_away": 1,
-    "h2_home": 0,
-    "h2_away": 1,
-    "utcDate": "2026-11-14T23:30:00Z"
-  },
-  {
     "id": 555081,
     "week": 35,
     "home": "Coritiba",
@@ -4667,19 +4667,6 @@
     "utcDate": "2026-11-24T00:00:00Z"
   },
   {
-    "id": 555102,
-    "week": 37,
-    "home": "Chapecoense",
-    "away": "Palmeiras",
-    "home_score": 3,
-    "away_score": 0,
-    "h1_home": 2,
-    "h1_away": 0,
-    "h2_home": 1,
-    "h2_away": 0,
-    "utcDate": "2026-11-24T21:00:00Z"
-  },
-  {
     "id": 555091,
     "week": 36,
     "home": "Mineiro",
@@ -4691,6 +4678,19 @@
     "h2_home": 1,
     "h2_away": 1,
     "utcDate": "2026-11-25T23:00:00Z"
+  },
+  {
+    "id": 555102,
+    "week": 37,
+    "home": "Chapecoense",
+    "away": "Palmeiras",
+    "home_score": 3,
+    "away_score": 0,
+    "h1_home": 2,
+    "h1_away": 0,
+    "h2_home": 1,
+    "h2_away": 0,
+    "utcDate": "2026-11-24T21:00:00Z"
   },
   {
     "id": 555108,

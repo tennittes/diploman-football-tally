@@ -221,6 +221,19 @@
     "utcDate": "2026-08-17T19:15:00Z"
   },
   {
+    "id": 567271,
+    "week": 2,
+    "home": "Braga",
+    "away": "Gil Vicente",
+    "home_score": 1,
+    "away_score": 2,
+    "h1_home": 1,
+    "h1_away": 0,
+    "h2_home": 0,
+    "h2_away": 2,
+    "utcDate": "2026-10-19T19:15:00Z"
+  },
+  {
     "id": 567283,
     "week": 3,
     "home": "Marítimo",
@@ -310,6 +323,32 @@
     "h2_home": 0,
     "h2_away": 0,
     "utcDate": "2026-08-24T19:15:00Z"
+  },
+  {
+    "id": 567282,
+    "week": 3,
+    "home": "Moreirense",
+    "away": "SL Benfica",
+    "home_score": 0,
+    "away_score": 4,
+    "h1_home": 0,
+    "h1_away": 1,
+    "h2_home": 0,
+    "h2_away": 3,
+    "utcDate": "2026-09-09T19:45:00Z"
+  },
+  {
+    "id": 567276,
+    "week": 3,
+    "home": "Amadora",
+    "away": "Braga",
+    "home_score": 2,
+    "away_score": 1,
+    "h1_home": 1,
+    "h1_away": 1,
+    "h2_home": 1,
+    "h2_away": 0,
+    "utcDate": "2026-09-10T19:15:00Z"
   },
   {
     "id": 567291,
@@ -544,32 +583,6 @@
     "h2_home": 0,
     "h2_away": 0,
     "utcDate": "2026-09-07T19:15:00Z"
-  },
-  {
-    "id": 567282,
-    "week": 3,
-    "home": "Moreirense",
-    "away": "SL Benfica",
-    "home_score": 0,
-    "away_score": 4,
-    "h1_home": 0,
-    "h1_away": 1,
-    "h2_home": 0,
-    "h2_away": 3,
-    "utcDate": "2026-09-09T19:45:00Z"
-  },
-  {
-    "id": 567276,
-    "week": 3,
-    "home": "Amadora",
-    "away": "Braga",
-    "home_score": 2,
-    "away_score": 1,
-    "h1_home": 1,
-    "h1_away": 1,
-    "h2_home": 1,
-    "h2_away": 0,
-    "utcDate": "2026-09-10T19:15:00Z"
   },
   {
     "id": 567306,
@@ -921,19 +934,6 @@
     "h2_home": 0,
     "h2_away": 3,
     "utcDate": "2026-10-12T19:15:00Z"
-  },
-  {
-    "id": 567271,
-    "week": 2,
-    "home": "Braga",
-    "away": "Gil Vicente",
-    "home_score": 1,
-    "away_score": 2,
-    "h1_home": 1,
-    "h1_away": 0,
-    "h2_home": 0,
-    "h2_away": 2,
-    "utcDate": "2026-10-19T19:15:00Z"
   },
   {
     "id": 567329,
