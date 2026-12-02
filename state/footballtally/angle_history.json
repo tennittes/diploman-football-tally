@@ -80,6 +80,14 @@
       "angle_name": "",
       "family": "baseline_deviations",
       "opening_class": "metric_first"
+    },
+    {
+      "run_date_utc": "2026-12-03",
+      "vertical": "footballtally",
+      "angle_id": "03",
+      "angle_name": "",
+      "family": "baseline_deviations",
+      "opening_class": "streak_first"
     }
   ]
 }

@@ -2,6 +2,54 @@
   "newsReports": [
     {
       "type": "scored_brief",
+      "id": "scored-ftb-2026-12-03",
+      "run_date_utc": "2026-12-03",
+      "status": "scheduled_future",
+      "published": false,
+      "publish_after_utc": "2026-12-03T00:00:00.000Z",
+      "prepared_at_utc": "2026-12-02T23:29:18.186Z",
+      "queued_at_utc": null,
+      "target_url": "https://www.diplomantimes.com",
+      "vertical": "footballtally",
+      "source_domain": "https://footballtally.diplomantimes.com/",
+      "angle_id": "03",
+      "angle_name": "",
+      "angle_family": "baseline_deviations",
+      "opening_class": "streak_first",
+      "headline_skeleton": "Multi-Day Climb Lifts [Entity] Into Primary Spotlight",
+      "lede_rule": "Sentence 1 highlights sustained momentum; Sentence 2 contextualizes the current standing.",
+      "weak_points_context": {
+        "has_divergence": true,
+        "top_club": "Arsenal",
+        "max_weak_points": 15,
+        "lowest_club": "Crystal Palace",
+        "min_weak_points": 3
+      },
+      "title": "Man United and Sunderland Stall in Premier League Two-Half Table as Brentford Holds 16 Pts",
+      "summary": "Man United (2 pts) and Sunderland (2 pts) remain mired near the foot of the Premier League DFT standings, with fixtures resuming 2026-12-03.",
+      "social_excerpt": "Man United and Sunderland Stall in Premier League Two-Half Table as Brentford Holds 16 Pts\n\nMan United (2 pts) and Sunderland (2 pts) remain mired near the foot of the Premier League DFT standings, with fixtures resuming 2026-12-03.\n\nRead the full multi-league telemetry brief: https://www.diplomantimes.com",
+      "labels": [
+        "News Report",
+        "Diploman Times",
+        "Football Tally",
+        "PL",
+        "Angle 03"
+      ],
+      "featured_image": {
+        "src": "https://raw.githubusercontent.com/tennittes/diploman-football-tally/main/assets/cards/ftb-2026-12-03.png",
+        "alt": "Premier League Football Tally Telemetry — 2026-12-03",
+        "target_url": "https://www.diplomantimes.com"
+      },
+      "lead_narrative": "Two-half point accumulation remains stalled at the foot of the Premier League (PL) table on 2026-12-03, with Man United (2 pts) and Sunderland (2 pts) unable to close the gap. At the top, Brentford continues to pace the division on 16 DFT points.",
+      "story_body": [
+        "At the top of the Premier League two-half standings, the leading trio sits at 1. Brentford (16 pts, +4 WP), 2. Brighton Hove (15 pts, +7 WP), and 3. Bournemouth (15 pts, +6 WP). Brentford holds a 1-point cushion over Brighton Hove and leads third-placed Bournemouth by 1 points.",
+        "The standard full-time standings present a contrasting picture, led by Arsenal (29 pts, +15 WP), Man City (23 pts, +11 WP), and Brighton Hove (22 pts, +7 WP). Arsenal stays 6 points clear of Man City in full-time points, and Weak Points (STD minus DFT) show the largest positive cushions on Arsenal (+15 WP: 29 STD vs 14 DFT), Man City (+11 WP: 23 STD vs 12 DFT), and Liverpool (+10 WP: 22 STD vs 12 DFT) while Crystal Palace posts the lowest Weak Points tally at +3 WP, reflecting points collected from draws or single-half wins.",
+        "At the opposite end of the Premier League two-half table, Man United (2 pts, +6 WP), Sunderland (2 pts, +7 WP), and Crystal Palace (4 pts, +3 WP) sit under sustained points pressure, while Crystal Palace (7 pts), Man United (8 pts), and Sunderland (9 pts) occupy the lower full-time spots.",
+        "Attention now turns to the next Premier League slate opening on 2026-12-03 with Tottenham vs. Fulham, alongside tracked leaders across other top-flight competitions including Bundesliga (RB Leipzig on 18 two-half pts; Dortmund on 24 full-time pts; max WP: Dortmund +13), Campeonato Brasileiro Serie A (Flamengo on 53 two-half pts; Flamengo on 81 full-time pts; max WP: Cruzeiro +41), Eredivisie (PSV on 30 two-half pts; PSV on 32 full-time pts; max WP: Twente +15), Ligue 1 (PSG on 18 two-half pts; PSG on 29 full-time pts; max WP: Paris FC +13), La Liga (Barça on 31 two-half pts; Barça on 39 full-time pts; max WP: Atleti +17), Primeira Liga (SL Benfica on 21 two-half pts; Porto on 36 full-time pts; max WP: Porto +18), and Serie A (Roma on 26 two-half pts; Lazio on 35 full-time pts; max WP: Inter +18)."
+      ]
+    },
+    {
+      "type": "scored_brief",
       "id": "scored-ftb-2026-12-02",
       "run_date_utc": "2026-12-02",
       "status": "published",
