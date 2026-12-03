@@ -29,15 +29,15 @@
     "league": "Brasileirao",
     "leagueShort": "BSA",
     "goals": 16,
-    "assists": 4
+    "assists": 5
   },
   {
     "player": "Kaio Jorge",
     "club": "Cruzeiro EC",
     "league": "Brasileirao",
     "leagueShort": "BSA",
-    "goals": 15,
-    "assists": 2
+    "goals": 16,
+    "assists": 3
   },
   {
     "player": "Samuel Lino",
@@ -72,6 +72,14 @@
     "assists": 3
   },
   {
+    "player": "Lamine Yamal",
+    "club": "FC Barcelona",
+    "league": "La Liga",
+    "leagueShort": "PD",
+    "goals": 12,
+    "assists": 11
+  },
+  {
     "player": "Carlos Renê",
     "club": "EC Vitória",
     "league": "Brasileirao",
@@ -94,14 +102,6 @@
     "leagueShort": "PD",
     "goals": 12,
     "assists": 0
-  },
-  {
-    "player": "Lamine Yamal",
-    "club": "FC Barcelona",
-    "league": "La Liga",
-    "leagueShort": "PD",
-    "goals": 11,
-    "assists": 11
   },
   {
     "player": "Matheus Pereira",
@@ -448,6 +448,14 @@
     "assists": 2
   },
   {
+    "player": "Harvey Barnes",
+    "club": "Newcastle United FC",
+    "league": "Premier League",
+    "leagueShort": "PL",
+    "goals": 6,
+    "assists": 2
+  },
+  {
     "player": "Pierre-Emerick Aubameyang",
     "club": "RC Deportivo La Coruña",
     "league": "La Liga",
@@ -586,14 +594,6 @@
   {
     "player": "Morgan Rogers",
     "club": "Chelsea FC",
-    "league": "Premier League",
-    "leagueShort": "PL",
-    "goals": 5,
-    "assists": 2
-  },
-  {
-    "player": "Rayan Cherki",
-    "club": "Manchester City FC",
     "league": "Premier League",
     "leagueShort": "PL",
     "goals": 5,
