@@ -18,6 +18,15 @@ const COMPETITIONS = [
   { id: "bsa", code: "BSA", matchesFile: "bsa-matches.json", fixturesFile: "bsa-fixtures.json" }
 ];
 
+const FINISHED_STATUSES = new Set([
+  "FINISHED",
+  "AWARDED",
+  "COMPLETED",
+  "FT",
+  "DONE",
+  "FULL_TIME"
+]);
+
 const UNFINISHED_STATUSES = new Set([
   "SCHEDULED",
   "TIMED",
@@ -27,6 +36,7 @@ const UNFINISHED_STATUSES = new Set([
   "POSTPONED",
   "SUSPENDED",
   "CANCELLED",
+  "CANCELED",
   "UPCOMING",
   "NOT_STARTED",
   "NS"
@@ -51,31 +61,58 @@ function readJsonArray(filePath) {
   }
 }
 
+function isValidNumber(val) {
+  return val !== null && val !== undefined && val !== "" && !Number.isNaN(Number(val));
+}
+
 function hasValidFinishedScores(m) {
-  const st = String(m.status || "").toUpperCase();
+  if (!m || typeof m !== "object") return false;
+  const st = String(m.status || "").toUpperCase().trim();
   if (UNFINISHED_STATUSES.has(st)) {
     return false;
   }
-  const hasHome = m.home_score !== null && m.home_score !== undefined && m.home_score !== "" && !Number.isNaN(Number(m.home_score));
-  const hasAway = m.away_score !== null && m.away_score !== undefined && m.away_score !== "" && !Number.isNaN(Number(m.away_score));
-  if (!hasHome || !hasAway) return false;
-  return st === "FINISHED" || st === "AWARDED" || st === "COMPLETED" || st === "FT" || st === "DONE" || st === "";
+  return isValidNumber(m.home_score) && isValidNumber(m.away_score);
+}
+
+function isApiMatchFinished(apiMatch) {
+  if (!apiMatch || typeof apiMatch !== "object") return false;
+  const st = String(apiMatch.status || "").toUpperCase().trim();
+  if (FINISHED_STATUSES.has(st)) return true;
+  if (UNFINISHED_STATUSES.has(st)) return false;
+
+  const ftHome = apiMatch.score && apiMatch.score.fullTime ? apiMatch.score.fullTime.home : null;
+  const ftAway = apiMatch.score && apiMatch.score.fullTime ? apiMatch.score.fullTime.away : null;
+  return isValidNumber(ftHome) && isValidNumber(ftAway);
+}
+
+function hasKickoffPassed(utcDate, status, nowMs) {
+  if (!utcDate) return false;
+  const st = String(status || "").toUpperCase().trim();
+  if (st === "POSTPONED" || st === "CANCELED" || st === "CANCELLED" || st === "SUSPENDED") {
+    return false;
+  }
+  const ts = new Date(utcDate).getTime();
+  if (Number.isNaN(ts)) return false;
+  return ts <= nowMs;
 }
 
 function normalizeFinishedMatch(apiMatch) {
   const ftHome = apiMatch.score && apiMatch.score.fullTime ? apiMatch.score.fullTime.home : null;
   const ftAway = apiMatch.score && apiMatch.score.fullTime ? apiMatch.score.fullTime.away : null;
-  if (ftHome === null || ftAway === null) return null;
+  if (!isValidNumber(ftHome) || !isValidNumber(ftAway)) return null;
 
   const htHome = apiMatch.score && apiMatch.score.halfTime ? apiMatch.score.halfTime.home : null;
   const htAway = apiMatch.score && apiMatch.score.halfTime ? apiMatch.score.halfTime.away : null;
 
   const hs = Number(ftHome);
   const as = Number(ftAway);
-  const h1h = htHome !== null && htHome !== undefined ? Number(htHome) : 0;
-  const h1a = htAway !== null && htAway !== undefined ? Number(htAway) : 0;
+  const h1h = isValidNumber(htHome) ? Number(htHome) : 0;
+  const h1a = isValidNumber(htAway) ? Number(htAway) : 0;
   const h2h = hs - h1h;
   const h2a = as - h1a;
+
+  const rawStatus = String(apiMatch.status || "FINISHED").toUpperCase().trim();
+  const normalizedStatus = FINISHED_STATUSES.has(rawStatus) ? rawStatus : "FINISHED";
 
   return {
     id: apiMatch.id,
@@ -83,7 +120,7 @@ function normalizeFinishedMatch(apiMatch) {
     home: (apiMatch.homeTeam && (apiMatch.homeTeam.shortName || apiMatch.homeTeam.name)) || "Home",
     away: (apiMatch.awayTeam && (apiMatch.awayTeam.shortName || apiMatch.awayTeam.name)) || "Away",
     utcDate: apiMatch.utcDate || "",
-    status: String(apiMatch.status || "FINISHED").toUpperCase(),
+    status: normalizedStatus,
     venue: apiMatch.venue || "",
     home_score: hs,
     away_score: as,
@@ -101,9 +138,16 @@ function normalizeUpcomingFixture(apiMatch) {
     home: (apiMatch.homeTeam && (apiMatch.homeTeam.shortName || apiMatch.homeTeam.name)) || "Home",
     away: (apiMatch.awayTeam && (apiMatch.awayTeam.shortName || apiMatch.awayTeam.name)) || "Away",
     utcDate: apiMatch.utcDate || "",
-    status: String(apiMatch.status || "SCHEDULED").toUpperCase(),
+    status: String(apiMatch.status || "SCHEDULED").toUpperCase().trim(),
     venue: apiMatch.venue || ""
   };
+}
+
+function getRecordKey(item) {
+  if (item && item.id !== null && item.id !== undefined && item.id !== "") {
+    return `id:${item.id}`;
+  }
+  return `${item.home || ""}|${item.away || ""}|${item.week || ""}|${item.utcDate || ""}`;
 }
 
 async function fetchCompetitionMatches(code) {
@@ -135,22 +179,28 @@ function syncCompletedMatches(existingMatches, apiMatches) {
 
   for (const item of existingMatches) {
     if (!hasValidFinishedScores(item)) continue;
-    const key = item.id != null
-      ? `id:${item.id}`
-      : `${item.home || ""}|${item.away || ""}|${item.week || ""}|${item.utcDate || ""}`;
-    byKey.set(key, { ...item });
+    byKey.set(getRecordKey(item), {
+      ...item,
+      week: Number(item.week || 1),
+      home_score: Number(item.home_score),
+      away_score: Number(item.away_score),
+      h1_home: isValidNumber(item.h1_home) ? Number(item.h1_home) : 0,
+      h1_away: isValidNumber(item.h1_away) ? Number(item.h1_away) : 0,
+      h2_home: isValidNumber(item.h2_home)
+        ? Number(item.h2_home)
+        : Number(item.home_score) - (isValidNumber(item.h1_home) ? Number(item.h1_home) : 0),
+      h2_away: isValidNumber(item.h2_away)
+        ? Number(item.h2_away)
+        : Number(item.away_score) - (isValidNumber(item.h1_away) ? Number(item.h1_away) : 0)
+    });
   }
 
   for (const raw of apiMatches) {
-    const st = String(raw.status || "").toUpperCase();
-    if (st !== "FINISHED" && st !== "AWARDED") continue;
+    if (!isApiMatchFinished(raw)) continue;
     const norm = normalizeFinishedMatch(raw);
     if (!norm) continue;
 
-    const key = norm.id != null
-      ? `id:${norm.id}`
-      : `${norm.home}|${norm.away}|${norm.week}|${norm.utcDate}`;
-
+    const key = getRecordKey(norm);
     const prev = byKey.get(key);
     if (!prev) {
       byKey.set(key, norm);
@@ -158,14 +208,17 @@ function syncCompletedMatches(existingMatches, apiMatches) {
       byKey.set(key, {
         ...prev,
         week: norm.week || prev.week,
+        home: prev.home || norm.home,
+        away: prev.away || norm.away,
         utcDate: norm.utcDate || prev.utcDate,
+        status: norm.status || prev.status,
         venue: norm.venue || prev.venue,
-        home_score: prev.home_score !== undefined ? prev.home_score : norm.home_score,
-        away_score: prev.away_score !== undefined ? prev.away_score : norm.away_score,
-        h1_home: prev.h1_home !== undefined ? prev.h1_home : norm.h1_home,
-        h1_away: prev.h1_away !== undefined ? prev.h1_away : norm.h1_away,
-        h2_home: prev.h2_home !== undefined ? prev.h2_home : norm.h2_home,
-        h2_away: prev.h2_away !== undefined ? prev.h2_away : norm.h2_away
+        home_score: norm.home_score,
+        away_score: norm.away_score,
+        h1_home: norm.h1_home,
+        h1_away: norm.h1_away,
+        h2_home: norm.h2_home,
+        h2_away: norm.h2_away
       });
     }
   }
@@ -173,15 +226,14 @@ function syncCompletedMatches(existingMatches, apiMatches) {
   return sortByWeekAndDate(Array.from(byKey.values()));
 }
 
-function syncUpcomingFixtures(apiMatches) {
+function syncUpcomingFixtures(apiMatches, completedKeys, nowMs) {
   const byKey = new Map();
   for (const raw of apiMatches) {
-    const st = String(raw.status || "").toUpperCase();
-    if (st === "FINISHED" || st === "AWARDED") continue;
+    if (isApiMatchFinished(raw)) continue;
     const fix = normalizeUpcomingFixture(raw);
-    const key = fix.id != null
-      ? `id:${fix.id}`
-      : `${fix.home}|${fix.away}|${fix.week}|${fix.utcDate}`;
+    const key = getRecordKey(fix);
+    if (completedKeys.has(key) || byKey.has(key)) continue;
+    if (hasKickoffPassed(fix.utcDate, fix.status, nowMs)) continue;
     byKey.set(key, fix);
   }
   return sortByWeekAndDate(Array.from(byKey.values()));
@@ -196,6 +248,8 @@ async function run() {
     fs.mkdirSync(DATA_DIR, { recursive: true });
   }
 
+  const nowMs = Date.now();
+
   for (let i = 0; i < COMPETITIONS.length; i++) {
     const comp = COMPETITIONS[i];
     const matchesPath = path.join(DATA_DIR, comp.matchesFile);
@@ -205,7 +259,8 @@ async function run() {
     try {
       const apiMatches = await fetchCompetitionMatches(comp.code);
       const cleanMatches = syncCompletedMatches(existingMatches, apiMatches);
-      const upcomingFixtures = syncUpcomingFixtures(apiMatches);
+      const completedKeys = new Set(cleanMatches.map((m) => getRecordKey(m)));
+      const upcomingFixtures = syncUpcomingFixtures(apiMatches, completedKeys, nowMs);
 
       fs.writeFileSync(matchesPath, JSON.stringify(cleanMatches, null, 2) + "\n", "utf8");
       fs.writeFileSync(fixturesPath, JSON.stringify(upcomingFixtures, null, 2) + "\n", "utf8");
