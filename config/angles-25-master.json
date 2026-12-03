@@ -92,6 +92,141 @@
       "condition": { "leaderStreakRuns_gte": 1 },
       "headline_skeleton": "[Entity] Maintains Lead Position After Latest Cycle",
       "lede_rule": "Sentence 1 states the ongoing lead; Sentence 2 points to what comes next in the cycle."
+    },
+    {
+      "id": "11",
+      "family": "cross_league_telemetry",
+      "opening_class": "entity_first",
+      "verticals": ["footballtally"],
+      "condition": {},
+      "headline_skeleton": "[League] ([Entity]) and [SecondLeague] ([SecondLeader]) Lead DFT Standings",
+      "lede_rule": "Sentence 1 names the leading DFT sides across tracked leagues; Sentence 2 compares their point totals."
+    },
+    {
+      "id": "12",
+      "family": "tier_shifts",
+      "opening_class": "spread_first",
+      "verticals": ["footballtally"],
+      "condition": {},
+      "headline_skeleton": "Top-Three Standings Swing Between [Entity], [RunnerUp], and [ThirdClub] in [League]",
+      "lede_rule": "Sentence 1 identifies the top-three clubs in the swing; Sentence 2 notes the point spread across the podium."
+    },
+    {
+      "id": "13",
+      "family": "tier_shifts",
+      "opening_class": "metric_first",
+      "verticals": ["footballtally"],
+      "condition": { "isTopMarginTight": true },
+      "headline_skeleton": "[Margin]-Point Gap Separates Top Three in [League] DFT Standings Behind [Entity]",
+      "lede_rule": "Sentence 1 states the point margin across the top three; Sentence 2 lists the clubs involved."
+    },
+    {
+      "id": "14",
+      "family": "tier_shifts",
+      "opening_class": "tail_first",
+      "verticals": ["footballtally"],
+      "condition": { "hasBottomTierDrag": true },
+      "headline_skeleton": "[TailClub] and [SecondTailClub] Anchor Bottom of [League] DFT Table",
+      "lede_rule": "Sentence 1 highlights lower-table point deficits; Sentence 2 contrasts the frontrunner at the top."
+    },
+    {
+      "id": "15",
+      "family": "tier_shifts",
+      "opening_class": "entity_first",
+      "verticals": ["footballtally"],
+      "condition": { "hasTierCrossover": true },
+      "headline_skeleton": "[RunnerUp] Pressures [Entity] in [League] DFT Top Tier",
+      "lede_rule": "Sentence 1 states the runner-up's DFT tally and gap to the leader; Sentence 2 notes third-place positioning."
+    },
+    {
+      "id": "16",
+      "family": "execution_momentum",
+      "opening_class": "metric_first",
+      "verticals": ["footballtally"],
+      "condition": { "hasExecutionOrSweepMilestone": true },
+      "headline_skeleton": "Two-Half Depth Keeps [Entity] Clear of [League] Chasing Pack",
+      "lede_rule": "Sentence 1 states the leader's two-half point cushion; Sentence 2 names the nearest chaser."
+    },
+    {
+      "id": "17",
+      "family": "baseline_deviations",
+      "opening_class": "contrast_first",
+      "verticals": ["footballtally"],
+      "condition": { "hasPrimarySecondarySplit": true },
+      "headline_skeleton": "Half-By-Half Efficiency Reshapes [League] Table Around [Entity] and [StdLeader]",
+      "lede_rule": "Sentence 1 contrasts the two-half leader with the full-time leader; Sentence 2 contextualizes the split."
+    },
+    {
+      "id": "18",
+      "family": "execution_momentum",
+      "opening_class": "metric_first",
+      "verticals": ["footballtally"],
+      "condition": { "hasInverseDivergence": true },
+      "headline_skeleton": "Weak Points Audit Highlights [TopWpClub] ([WpDelta] WP) in [League]",
+      "lede_rule": "Sentence 1 reports the Weak Points differential (STD minus DFT); Sentence 2 notes the DFT table leader."
+    },
+    {
+      "id": "19",
+      "family": "execution_momentum",
+      "opening_class": "milestone_first",
+      "verticals": ["footballtally"],
+      "condition": { "hasExecutionOrSweepMilestone": true },
+      "headline_skeleton": "[Entity] Reaches [Score] DFT Points to Lead [League] Two-Half Standings",
+      "lede_rule": "Sentence 1 reports the leader's DFT milestone; Sentence 2 names the nearest challengers."
+    },
+    {
+      "id": "20",
+      "family": "baseline_deviations",
+      "opening_class": "contrast_first",
+      "verticals": ["footballtally"],
+      "condition": { "hasPrimarySecondarySplit": true },
+      "headline_skeleton": "Single-Half Volatility Separates [StdLeader] and [Entity] in [League] Race",
+      "lede_rule": "Sentence 1 notes single-half and full-time table separation; Sentence 2 states the DFT pace-setter."
+    },
+    {
+      "id": "21",
+      "family": "baseline_deviations",
+      "opening_class": "streak_first",
+      "verticals": ["footballtally"],
+      "condition": { "creepStreakDays_gte": 2 },
+      "headline_skeleton": "[Entity] Two-Half Trajectory Outpaces [League] Field at [Score] DFT Points",
+      "lede_rule": "Sentence 1 states the cumulative two-half trajectory and points; Sentence 2 notes the lead over the runner-up."
+    },
+    {
+      "id": "22",
+      "family": "cross_league_telemetry",
+      "opening_class": "contrast_first",
+      "verticals": ["footballtally"],
+      "condition": {},
+      "headline_skeleton": "Midweek Telemetry: [Entity] ([Score] DFT) vs. [StdLeader] ([StdScore] STD) in [League]",
+      "lede_rule": "Sentence 1 compares DFT and STD leaders for the slate; Sentence 2 notes the gap to the runner-up."
+    },
+    {
+      "id": "23",
+      "family": "temporal_rollover_trajectory",
+      "opening_class": "rollover_first",
+      "verticals": ["footballtally"],
+      "condition": {},
+      "headline_skeleton": "Weekly Football Rollover: [Entity] ([Score] DFT) and [StdLeader] ([StdScore] STD) Lead [League]",
+      "lede_rule": "Sentence 1 summarizes the weekly rollover result across tracked matches; Sentence 2 highlights the top performer and key metric divergence."
+    },
+    {
+      "id": "24",
+      "family": "execution_momentum",
+      "opening_class": "entity_first",
+      "verticals": ["footballtally"],
+      "condition": { "leaderStreakRuns_gte": 1 },
+      "headline_skeleton": "[Entity] Defends [League] DFT Summit on [Score] Points Against [RunnerUp]",
+      "lede_rule": "Sentence 1 states the defended top DFT spot and score; Sentence 2 lists the pursuing clubs."
+    },
+    {
+      "id": "25",
+      "family": "execution_momentum",
+      "opening_class": "metric_first",
+      "verticals": ["footballtally"],
+      "condition": {},
+      "headline_skeleton": "Cumulative Two-Half Index: [Entity] Sets [League] Pace on [Score] DFT Points",
+      "lede_rule": "Sentence 1 states the cumulative DFT pace and Weak Points context; Sentence 2 compares against the runner-up."
     }
   ]
 }
