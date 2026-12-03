@@ -312,6 +312,45 @@
     "utcDate": "2026-08-23T14:45:00Z"
   },
   {
+    "id": 558233,
+    "week": 3,
+    "home": "NEC",
+    "away": "Excelsior",
+    "home_score": 2,
+    "away_score": 2,
+    "h1_home": 1,
+    "h1_away": 1,
+    "h2_home": 1,
+    "h2_away": 1,
+    "utcDate": "2026-09-08T16:45:00Z"
+  },
+  {
+    "id": 558239,
+    "week": 3,
+    "home": "Twente",
+    "away": "Telstar",
+    "home_score": 1,
+    "away_score": 0,
+    "h1_home": 0,
+    "h1_away": 0,
+    "h2_home": 1,
+    "h2_away": 0,
+    "utcDate": "2026-09-09T16:45:00Z"
+  },
+  {
+    "id": 558240,
+    "week": 3,
+    "home": "Ajax",
+    "away": "Willem II",
+    "home_score": 5,
+    "away_score": 1,
+    "h1_home": 2,
+    "h1_away": 0,
+    "h2_home": 3,
+    "h2_away": 1,
+    "utcDate": "2026-09-15T18:00:00Z"
+  },
+  {
     "id": 558241,
     "week": 4,
     "home": "Groningen",
@@ -546,32 +585,6 @@
     "utcDate": "2026-09-08T12:00:00Z"
   },
   {
-    "id": 558233,
-    "week": 3,
-    "home": "NEC",
-    "away": "Excelsior",
-    "home_score": 2,
-    "away_score": 2,
-    "h1_home": 1,
-    "h1_away": 1,
-    "h2_home": 1,
-    "h2_away": 1,
-    "utcDate": "2026-09-08T16:45:00Z"
-  },
-  {
-    "id": 558239,
-    "week": 3,
-    "home": "Twente",
-    "away": "Telstar",
-    "home_score": 1,
-    "away_score": 0,
-    "h1_home": 0,
-    "h1_away": 0,
-    "h2_home": 1,
-    "h2_away": 0,
-    "utcDate": "2026-09-09T16:45:00Z"
-  },
-  {
     "id": 558899,
     "week": 6,
     "home": "AZ",
@@ -687,19 +700,6 @@
     "h2_home": 2,
     "h2_away": 0,
     "utcDate": "2026-09-13T18:00:00Z"
-  },
-  {
-    "id": 558240,
-    "week": 3,
-    "home": "Ajax",
-    "away": "Willem II",
-    "home_score": 5,
-    "away_score": 1,
-    "h1_home": 2,
-    "h1_away": 0,
-    "h2_home": 3,
-    "h2_away": 1,
-    "utcDate": "2026-09-15T18:00:00Z"
   },
   {
     "id": 558888,

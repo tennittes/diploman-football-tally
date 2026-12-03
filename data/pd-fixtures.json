@@ -729,24 +729,6 @@
     "venue": ""
   },
   {
-    "id": 564855,
-    "week": 23,
-    "home": "Real Sociedad",
-    "away": "Real Madrid",
-    "utcDate": "2026-12-02T18:00:00Z",
-    "status": "IN_PLAY",
-    "venue": ""
-  },
-  {
-    "id": 564857,
-    "week": 23,
-    "home": "Barça",
-    "away": "Atleti",
-    "utcDate": "2026-12-02T20:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 564848,
     "week": 23,
     "home": "Athletic",
