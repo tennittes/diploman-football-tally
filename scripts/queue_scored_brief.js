@@ -151,14 +151,17 @@ function promoteDueScheduledItems(items, nowIso = new Date().toISOString()) {
    SVG-FIRST -> @resvg/resvg-js 1200x600 PNG RENDERER
    =========================== */
 function escapeXml(str) {
-  const apos = String.fromCharCode(39);
+  const amp = String.fromCharCode(38);
+  const lt = String.fromCharCode(60);
+  const gt = String.fromCharCode(62);
   const quot = String.fromCharCode(34);
+  const apos = String.fromCharCode(39);
   return String(str ?? "")
-    .split("&").join("&")
-    .split("<").join("<")
-    .split(">").join(">")
-    .split(quot).join(""")
-    .split(apos).join("'");
+    .split(amp).join(amp + "amp;")
+    .split(lt).join(amp + "lt;")
+    .split(gt).join(amp + "gt;")
+    .split(quot).join(amp + "quot;")
+    .split(apos).join(amp + "apos;");
 }
 function wrapSvgLines(text, maxCharsPerLine = 66, maxLines = 2) {
   const words = String(text ?? "").trim().split(/\s+/).filter(Boolean);
