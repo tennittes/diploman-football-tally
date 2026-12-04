@@ -152,13 +152,12 @@ function promoteDueScheduledItems(items, nowIso = new Date().toISOString()) {
    =========================== */
 function escapeXml(str) {
   return String(str ?? "")
-    .replace(/&/g, "&")
-    .replace(/</g, "<")
-    .replace(/>/g, ">")
-    .replace(/"/g, """)
-    .replace(/'/g, "'");
+    .split("&").join("&")
+    .split("<").join("<")
+    .split(">").join(">")
+    .split('"').join(""")
+    .split("'").join("'");
 }
-
 function wrapSvgLines(text, maxCharsPerLine = 66, maxLines = 2) {
   const words = String(text ?? "").trim().split(/\s+/).filter(Boolean);
   if (!words.length) return [""];
