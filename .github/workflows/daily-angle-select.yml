@@ -6,10 +6,6 @@ on:
       - "dec2026/master-data.json"
       - "*/master-data.json"
       - "data/*-matches.json"
-    paths-ignore:
-      - "news-queue.json"
-      - "state/**"
-      - "assets/cards/**"
   schedule:
     - cron: "0 4 * * *" # 04:00 UTC (05:00 WAT) daily prep ahead of 6am-8am WAT publish window
   workflow_dispatch:
