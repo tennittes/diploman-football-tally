@@ -2,6 +2,56 @@
   "newsReports": [
     {
       "type": "scored_brief",
+      "id": "scored-ftb-2026-12-04",
+      "run_date_utc": "2026-12-04",
+      "status": "queued",
+      "published": false,
+      "publish_after_utc": "2026-12-04T06:00:00.000Z",
+      "publish_window_utc": "05:00-07:00 UTC",
+      "publish_window_wat": "06:00-08:00 WAT",
+      "prepared_at_utc": "2026-12-04T10:23:10.175Z",
+      "queued_at_utc": "2026-12-04T10:23:10.175Z",
+      "target_url": "https://www.diplomantimes.com",
+      "vertical": "footballtally",
+      "source_domain": "https://footballtally.diplomantimes.com/",
+      "angle_id": "23",
+      "angle_name": "",
+      "angle_family": "temporal_rollover_trajectory",
+      "opening_class": "rollover_first",
+      "headline_skeleton": "Weekly Football Rollover: [Entity] ([Score] DFT) and [StdLeader] ([StdScore] STD) Lead [League]",
+      "lede_rule": "Sentence 1 summarizes the weekly rollover result across tracked matches; Sentence 2 highlights the top performer and key metric divergence.",
+      "weak_points_context": {
+        "has_divergence": true,
+        "top_club": "Cruzeiro",
+        "max_weak_points": 43,
+        "lowest_club": "Internacional",
+        "min_weak_points": 13
+      },
+      "title": "Weekly Football Rollover: Flamengo (53 DFT) and Flamengo (82 STD) Lead Campeonato Brasileiro Serie A",
+      "summary": "Weekly Friday rollover confirms Flamengo atop Campeonato Brasileiro Serie A DFT (53 pts) and Flamengo atop STD (82 pts).",
+      "social_excerpt": "Weekly Football Rollover: Flamengo (53 DFT) and Flamengo (82 STD) Lead Campeonato Brasileiro Serie A\n\nWeekly Friday rollover confirms Flamengo atop Campeonato Brasileiro Serie A DFT (53 pts) and Flamengo atop STD (82 pts).\n\nRead the full multi-league telemetry brief: https://www.diplomantimes.com",
+      "labels": [
+        "News Report",
+        "Diploman Times",
+        "Football Tally",
+        "BSA",
+        "Angle 23"
+      ],
+      "featured_image": {
+        "src": "https://raw.githubusercontent.com/tennittes/diploman-football-tally/main/assets/cards/ftb-2026-12-04.png",
+        "alt": "Campeonato Brasileiro Serie A Football Tally Telemetry — 2026-12-04",
+        "target_url": "https://www.diplomantimes.com"
+      },
+      "lead_narrative": "Closing the weekly rollover window on 2026-12-04, Flamengo anchors the Campeonato Brasileiro Serie A (BSA) two-half standings on 53 DFT points while Flamengo leads the standard full-time table on 82 points.",
+      "story_body": [
+        "At the top of the Campeonato Brasileiro Serie A two-half standings, the leading trio sits at 1. Flamengo (53 pts, +29 WP), 2. Palmeiras (38 pts, +37 WP), and 3. Fluminense (33 pts, +30 WP). Flamengo holds a 15-point cushion over Palmeiras and leads third-placed Fluminense by 20 points.",
+        "The standard full-time standings present a contrasting picture, led by Flamengo (82 pts, +29 WP), Palmeiras (75 pts, +37 WP), and Cruzeiro (72 pts, +43 WP). Flamengo stays 7 points clear of Palmeiras in full-time points, and Weak Points (STD minus DFT) show the largest positive cushions on Cruzeiro (+43 WP: 72 STD vs 29 DFT), Palmeiras (+37 WP: 75 STD vs 38 DFT), and Bahia (+35 WP: 60 STD vs 25 DFT) while Internacional posts the lowest Weak Points tally at +13 WP, reflecting points collected from draws or single-half wins.",
+        "At the opposite end of the Campeonato Brasileiro Serie A two-half table, Chapecoense (10 pts, +15 WP), Clube do Remo (15 pts, +17 WP), and Corinthians (17 pts, +30 WP) sit under sustained points pressure, while Chapecoense (25 pts), Clube do Remo (32 pts), and Internacional (41 pts) occupy the lower full-time spots.",
+        "Across other tracked top-flight competitions on 2026-12-04, table leaders include Bundesliga (RB Leipzig on 18 two-half pts; Dortmund on 24 full-time pts; max WP: Dortmund +13), Eredivisie (PSV on 30 two-half pts; PSV on 32 full-time pts; max WP: Twente +15), Ligue 1 (PSG on 18 two-half pts; PSG on 29 full-time pts; max WP: Paris FC +13), La Liga (Barça on 32 two-half pts; Barça on 42 full-time pts; max WP: Real Madrid +18), Premier League (Brentford on 17 two-half pts; Arsenal on 30 full-time pts; max WP: Arsenal +15), Primeira Liga (SL Benfica on 21 two-half pts; Porto on 36 full-time pts; max WP: Porto +18), and Serie A (Roma on 26 two-half pts; Lazio on 35 full-time pts; max WP: Inter +18)."
+      ]
+    },
+    {
+      "type": "scored_brief",
       "id": "scored-ftb-2026-12-03",
       "run_date_utc": "2026-12-03",
       "status": "queued",
