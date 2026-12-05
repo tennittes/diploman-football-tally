@@ -2,6 +2,9 @@ name: Update Ticker Data Feed
 
 on:
   workflow_call:
+    secrets:
+      FOOTBALL_DATA_API_KEY:
+        required: false
   schedule:
     # Runs daily at 04:30 UTC (after overnight fixture/table updates and before 06:00-08:00 WAT publish window)
     - cron: "30 4 * * *"
