@@ -168,6 +168,14 @@
     "assists": 2
   },
   {
+    "player": "Brynjolfur Darri Willumsson",
+    "club": "FC Groningen",
+    "league": "Eredivisie",
+    "leagueShort": "DED",
+    "goals": 10,
+    "assists": 1
+  },
+  {
     "player": "Lassine Sinayoko",
     "club": "Paris FC",
     "league": "Ligue 1",
@@ -224,14 +232,6 @@
     "assists": 2
   },
   {
-    "player": "Brynjolfur Darri Willumsson",
-    "club": "FC Groningen",
-    "league": "Eredivisie",
-    "leagueShort": "DED",
-    "goals": 9,
-    "assists": 1
-  },
-  {
     "player": "Luis Suárez",
     "club": "Sporting Clube de Portugal",
     "league": "Primeira Liga",
@@ -280,6 +280,14 @@
     "assists": 2
   },
   {
+    "player": "Roberto Fernández",
+    "club": "RCD Espanyol de Barcelona",
+    "league": "La Liga",
+    "leagueShort": "PD",
+    "goals": 8,
+    "assists": 0
+  },
+  {
     "player": "Antonio Raimondo",
     "club": "Frosinone Calcio",
     "league": "Serie A",
@@ -312,6 +320,14 @@
     "assists": 4
   },
   {
+    "player": "Michael Olise",
+    "club": "FC Bayern München",
+    "league": "Bundesliga",
+    "leagueShort": "BL1",
+    "goals": 7,
+    "assists": 3
+  },
+  {
     "player": "Ruben van Bommel",
     "club": "PSV",
     "league": "Eredivisie",
@@ -336,6 +352,14 @@
     "assists": 2
   },
   {
+    "player": "Lucas Boyé",
+    "club": "Deportivo Alavés",
+    "league": "La Liga",
+    "leagueShort": "PD",
+    "goals": 7,
+    "assists": 1
+  },
+  {
     "player": "Adrián",
     "club": "Málaga CF",
     "league": "La Liga",
@@ -356,14 +380,6 @@
     "club": "Liverpool FC",
     "league": "Premier League",
     "leagueShort": "PL",
-    "goals": 7,
-    "assists": 0
-  },
-  {
-    "player": "Roberto Fernández",
-    "club": "RCD Espanyol de Barcelona",
-    "league": "La Liga",
-    "leagueShort": "PD",
     "goals": 7,
     "assists": 0
   },
@@ -424,14 +440,6 @@
     "assists": 3
   },
   {
-    "player": "Michael Olise",
-    "club": "FC Bayern München",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
-    "goals": 6,
-    "assists": 3
-  },
-  {
     "player": "Christopher Nkunku",
     "club": "RB Leipzig",
     "league": "Bundesliga",
@@ -452,14 +460,6 @@
     "club": "Newcastle United FC",
     "league": "Premier League",
     "leagueShort": "PL",
-    "goals": 6,
-    "assists": 2
-  },
-  {
-    "player": "Pierre-Emerick Aubameyang",
-    "club": "RC Deportivo La Coruña",
-    "league": "La Liga",
-    "leagueShort": "PD",
     "goals": 6,
     "assists": 2
   },
@@ -520,6 +520,14 @@
     "assists": 1
   },
   {
+    "player": "Ferrán Torres",
+    "club": "Paris Saint-Germain FC",
+    "league": "Ligue 1",
+    "leagueShort": "FL1",
+    "goals": 6,
+    "assists": 1
+  },
+  {
     "player": "Abdallah Sima",
     "club": "Racing Club de Lens",
     "league": "Ligue 1",
@@ -574,14 +582,6 @@
     "leagueShort": "FL1",
     "goals": 6,
     "assists": 0
-  },
-  {
-    "player": "Florian Thauvin",
-    "club": "Racing Club de Lens",
-    "league": "Ligue 1",
-    "leagueShort": "FL1",
-    "goals": 5,
-    "assists": 9
   },
   {
     "player": "João Pedro",
