@@ -1,6 +1,7 @@
 name: Update Ticker Data Feed
 
 on:
+  workflow_call:
   schedule:
     # Runs daily at 04:30 UTC (after overnight fixture/table updates and before 06:00-08:00 WAT publish window)
     - cron: "30 4 * * *"
@@ -10,7 +11,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: diploman-football-tally-ticker-sync
+  group: diploman-football-tally-main-write
   cancel-in-progress: false
 
 jobs:
@@ -43,7 +44,7 @@ jobs:
           if [ -f "data/ticker.json" ]; then
             git add data/ticker.json
           fi
-          if ! git diff --quiet || ! git diff --staged --quiet; then
+          if ! git diff --staged --quiet; then
             git commit -m "Auto-update live ticker payload [skip ci]"
             git pull --rebase --autostash origin main
             git push
