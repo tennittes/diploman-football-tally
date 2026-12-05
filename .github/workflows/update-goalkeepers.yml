@@ -1,6 +1,7 @@
 name: Update Goalkeepers Data
 
 on:
+  workflow_call:
   schedule:
     - cron: '6 0 * * *' # Runs daily at 00:06 UTC (staggered after update-tables & update-scorers)
   workflow_dispatch:
@@ -8,17 +9,23 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: diploman-football-tally-main-write
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
+        with:
+          ref: main
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: '18'
+          node-version: '22'
 
       - name: Run Goalkeeper Generator Script
         run: node scripts/update-goalkeepers.js
@@ -30,6 +37,6 @@ jobs:
           git add data/top-goalkeepers.json
           if ! git diff --quiet || ! git diff --staged --quiet; then
             git commit -m "Auto-update goalkeeper statistics [skip ci]"
-            git pull --rebase origin main
+            git pull --rebase --autostash origin main
             git push https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git HEAD:main
           fi
