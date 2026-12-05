@@ -1,24 +1,32 @@
 name: Update Global Top Scorers & Assists
 
 on:
+  workflow_call:
   schedule:
     - cron: '3 0 * * *' # Runs daily at 00:03 UTC (staggered 3 mins after update-tables)
   workflow_dispatch:      # Allows manual trigger from Actions tab
 
+permissions:
+  contents: write
+
+concurrency:
+  group: diploman-football-tally-main-write
+  cancel-in-progress: false
+
 jobs:
   sourcing-and-output:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write     # Required to push commits back to the repo
-    
+
     steps:
       - name: Checkout repository files
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
+        with:
+          ref: main
 
       - name: Set up Node.js environment
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: '18'
+          node-version: '22'
 
       - name: Execute Data Sourcing Script
         env:
@@ -26,8 +34,16 @@ jobs:
         run: node scripts/generate-scorers.js
 
       - name: Commit and push top-scorers.json output
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          file_pattern: 'data/top-scorers.json'
-          commit_message: "Auto-update live player stats from football-data.org [skip ci]"
-          branch: main
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -f "data/top-scorers.json" ]; then
+            git add data/top-scorers.json
+          fi
+          if ! git diff --staged --quiet; then
+            git commit -m "Auto-update live player stats from football-data.org [skip ci]"
+            git pull --rebase --autostash origin main
+            git push
+          else
+            echo "No changes in data/top-scorers.json to commit."
+          fi
