@@ -1,0 +1,33 @@
+name: Unified Football Updates
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: diploman-football-tally-main-write
+  cancel-in-progress: false
+
+jobs:
+  fixtures:
+    uses: ./.github/workflows/update-fixtures.yml
+    secrets: inherit
+
+  tables:
+    needs: fixtures
+    uses: ./.github/workflows/update-tables.yml
+    secrets: inherit
+
+  scorers:
+    needs: tables
+    uses: ./.github/workflows/update-scorers.yml
+    secrets: inherit
+
+  goalkeepers:
+    needs: scorers
+    uses: ./.github/workflows/update-goalkeepers.yml
+    secrets: inherit
+
+  ticker-sync:
+    needs: goalkeepers
+    uses: ./.github/workflows/ticker-sync.yml
+    secrets: inherit
