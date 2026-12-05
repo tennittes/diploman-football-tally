@@ -2,6 +2,9 @@ name: Update Goalkeepers Data
 
 on:
   workflow_call:
+    secrets:
+      FOOTBALL_DATA_API_KEY:
+        required: false
   schedule:
     - cron: '6 0 * * *' # Runs daily at 00:06 UTC (staggered after update-tables & update-scorers)
   workflow_dispatch:
