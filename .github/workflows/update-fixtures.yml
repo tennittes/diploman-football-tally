@@ -2,6 +2,9 @@ name: Update Fixtures
 
 on:
   workflow_call:
+    secrets:
+      FOOTBALL_DATA_API_KEY:
+        required: false
   schedule:
     - cron: "55 23 * * *" # Runs daily at 23:55 UTC (gives a ~19 min buffer before daily-angle-select at 00:14 UTC)
   workflow_dispatch: {}
