@@ -2,6 +2,9 @@ name: Update Global Top Scorers & Assists
 
 on:
   workflow_call:
+    secrets:
+      FOOTBALL_DATA_API_KEY:
+        required: false
   schedule:
     - cron: '3 0 * * *' # Runs daily at 00:03 UTC (staggered 3 mins after update-tables)
   workflow_dispatch:      # Allows manual trigger from Actions tab
