@@ -1384,5 +1384,20 @@
     "h2_away": 2,
     "utcDate": "2026-11-29T18:30:00Z",
     "status": "FINISHED"
+  },
+  {
+    "id": 565882,
+    "week": 12,
+    "home": "Bayern",
+    "away": "SC Paderborn",
+    "utcDate": "2026-12-04T19:30:00Z",
+    "status": "FINISHED",
+    "venue": "",
+    "home_score": 1,
+    "away_score": 0,
+    "h1_home": 1,
+    "h1_away": 0,
+    "h2_home": 0,
+    "h2_away": 0
   }
 ]

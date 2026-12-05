@@ -9,15 +9,6 @@
     "venue": ""
   },
   {
-    "id": 564770,
-    "week": 15,
-    "home": "Alavés",
-    "away": "Espanyol",
-    "utcDate": "2026-12-04T20:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 564772,
     "week": 15,
     "home": "Santander",
@@ -225,15 +216,6 @@
     "venue": ""
   },
   {
-    "id": 564789,
-    "week": 17,
-    "home": "Getafe",
-    "away": "Levante",
-    "utcDate": "2026-12-20T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
     "id": 564795,
     "week": 17,
     "home": "Rayo Vallecano",
@@ -248,6 +230,15 @@
     "home": "Celta",
     "away": "Atleti",
     "utcDate": "2026-12-20T15:15:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 564789,
+    "week": 17,
+    "home": "Getafe",
+    "away": "Levante",
+    "utcDate": "2026-12-20T17:30:00Z",
     "status": "TIMED",
     "venue": ""
   },

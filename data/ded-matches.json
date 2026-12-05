@@ -1762,5 +1762,20 @@
     "h2_away": 0,
     "utcDate": "2026-11-29T19:00:00Z",
     "status": "FINISHED"
+  },
+  {
+    "id": 558812,
+    "week": 15,
+    "home": "Telstar",
+    "away": "Groningen",
+    "utcDate": "2026-12-04T19:00:00Z",
+    "status": "FINISHED",
+    "venue": "",
+    "home_score": 1,
+    "away_score": 1,
+    "h1_home": 0,
+    "h1_away": 1,
+    "h2_home": 1,
+    "h2_away": 0
   }
 ]

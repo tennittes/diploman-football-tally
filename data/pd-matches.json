@@ -1946,6 +1946,21 @@
     "status": "FINISHED"
   },
   {
+    "id": 564770,
+    "week": 15,
+    "home": "Alavés",
+    "away": "Espanyol",
+    "utcDate": "2026-12-04T20:00:00Z",
+    "status": "FINISHED",
+    "venue": "",
+    "home_score": 2,
+    "away_score": 2,
+    "h1_home": 1,
+    "h1_away": 1,
+    "h2_home": 1,
+    "h2_away": 1
+  },
+  {
     "id": 564855,
     "week": 23,
     "home": "Real Sociedad",
