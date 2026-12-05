@@ -10,24 +10,29 @@ concurrency:
 jobs:
   fixtures:
     uses: ./.github/workflows/update-fixtures.yml
-    secrets: inherit
+    secrets:
+      FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
 
   tables:
     needs: fixtures
     uses: ./.github/workflows/update-tables.yml
-    secrets: inherit
+    secrets:
+      FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
 
   scorers:
     needs: tables
     uses: ./.github/workflows/update-scorers.yml
-    secrets: inherit
+    secrets:
+      FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
 
   goalkeepers:
     needs: scorers
     uses: ./.github/workflows/update-goalkeepers.yml
-    secrets: inherit
+    secrets:
+      FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
 
   ticker-sync:
     needs: goalkeepers
     uses: ./.github/workflows/ticker-sync.yml
-    secrets: inherit
+    secrets:
+      FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
