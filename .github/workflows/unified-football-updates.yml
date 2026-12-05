@@ -3,6 +3,9 @@ name: Unified Football Updates
 on:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 concurrency:
   group: diploman-football-tally-main-write
   cancel-in-progress: false
