@@ -7,7 +7,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: diploman-football-tally-main-write
+  group: diploman-football-tally-unified-orchestrator
   cancel-in-progress: false
 
 jobs:
