@@ -2,6 +2,9 @@ name: Update Core League Tables & Matches
 
 on:
   workflow_call:
+    secrets:
+      FOOTBALL_DATA_API_KEY:
+        required: false
   schedule:
     - cron: '0 0 * * *' # Runs daily at 00:00 UTC (12:00 AM UTC / 1:00 AM WAT)
   workflow_dispatch:
