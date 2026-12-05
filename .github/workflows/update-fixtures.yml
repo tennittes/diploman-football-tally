@@ -1,6 +1,7 @@
 name: Update Fixtures
 
 on:
+  workflow_call:
   schedule:
     - cron: "55 23 * * *" # Runs daily at 23:55 UTC (gives a ~19 min buffer before daily-angle-select at 00:14 UTC)
   workflow_dispatch: {}
@@ -9,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: repo-main-writer
+  group: diploman-football-tally-main-write
   cancel-in-progress: false
 
 jobs:
@@ -41,5 +42,5 @@ jobs:
             exit 0
           fi
           git commit -m "chore: sync completed results and upcoming fixtures across 8 leagues [skip ci]"
-          git pull --rebase origin main
+          git pull --rebase --autostash origin main
           git push
