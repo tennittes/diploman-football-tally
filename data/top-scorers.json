@@ -1,21 +1,5 @@
 [
   {
-    "player": "Pedro",
-    "club": "CR Flamengo",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 21,
-    "assists": 7
-  },
-  {
-    "player": "Kevin Viveros",
-    "club": "CA Paranaense",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 21,
-    "assists": 3
-  },
-  {
     "player": "Raphinha",
     "club": "FC Barcelona",
     "league": "La Liga",
@@ -24,44 +8,12 @@
     "assists": 2
   },
   {
-    "player": "Gabriel Barbosa",
-    "club": "Santos FC",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 16,
-    "assists": 5
-  },
-  {
-    "player": "Kaio Jorge",
-    "club": "Cruzeiro EC",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 16,
-    "assists": 3
-  },
-  {
-    "player": "Samuel Lino",
-    "club": "CR Flamengo",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 14,
-    "assists": 9
-  },
-  {
     "player": "Kylian Mbappé",
     "club": "Real Madrid CF",
     "league": "La Liga",
     "leagueShort": "PD",
     "goals": 14,
     "assists": 3
-  },
-  {
-    "player": "Vangelis Pavlidis",
-    "club": "Sport Lisboa e Benfica",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
-    "goals": 13,
-    "assists": 4
   },
   {
     "player": "Donyell Malen",
@@ -80,22 +32,6 @@
     "assists": 11
   },
   {
-    "player": "Carlos Renê",
-    "club": "EC Vitória",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 12,
-    "assists": 3
-  },
-  {
-    "player": "Jonathan Calleri",
-    "club": "São Paulo FC",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 12,
-    "assists": 2
-  },
-  {
     "player": "Yassir Zabiri",
     "club": "Real Racing Club de Santander",
     "league": "La Liga",
@@ -104,42 +40,10 @@
     "assists": 0
   },
   {
-    "player": "Matheus Pereira",
-    "club": "Cruzeiro EC",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 11,
-    "assists": 7
-  },
-  {
-    "player": "Carlos Vinícius",
-    "club": "Grêmio FBPA",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 11,
-    "assists": 2
-  },
-  {
-    "player": "Luciano Juba",
-    "club": "EC Bahia",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 11,
-    "assists": 2
-  },
-  {
     "player": "Gustavo Varela",
     "club": "AC Monza",
     "league": "Serie A",
     "leagueShort": "SA",
-    "goals": 11,
-    "assists": 1
-  },
-  {
-    "player": "Niclas Füllkrug",
-    "club": "SV Werder Bremen",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
     "goals": 11,
     "assists": 1
   },
@@ -152,106 +56,10 @@
     "assists": 0
   },
   {
-    "player": "Thom van Bergen",
-    "club": "FC Groningen",
-    "league": "Eredivisie",
-    "leagueShort": "DED",
-    "goals": 10,
-    "assists": 3
-  },
-  {
-    "player": "Patrik Schick",
-    "club": "Bayer 04 Leverkusen",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
-    "goals": 10,
-    "assists": 2
-  },
-  {
-    "player": "Brynjolfur Darri Willumsson",
-    "club": "FC Groningen",
-    "league": "Eredivisie",
-    "leagueShort": "DED",
-    "goals": 10,
-    "assists": 1
-  },
-  {
-    "player": "Lassine Sinayoko",
-    "club": "Paris FC",
-    "league": "Ligue 1",
-    "leagueShort": "FL1",
-    "goals": 9,
-    "assists": 5
-  },
-  {
-    "player": "Amine Gouiri",
-    "club": "Olympique de Marseille",
-    "league": "Ligue 1",
-    "leagueShort": "FL1",
-    "goals": 9,
-    "assists": 4
-  },
-  {
-    "player": "Sven Mijnans",
-    "club": "PSV",
-    "league": "Eredivisie",
-    "leagueShort": "DED",
-    "goals": 9,
-    "assists": 4
-  },
-  {
-    "player": "Wout Weghorst",
-    "club": "FC Twente '65",
-    "league": "Eredivisie",
-    "leagueShort": "DED",
-    "goals": 9,
-    "assists": 3
-  },
-  {
-    "player": "Sepe Elye Wahi",
-    "club": "OGC Nice",
-    "league": "Ligue 1",
-    "leagueShort": "FL1",
-    "goals": 9,
-    "assists": 2
-  },
-  {
-    "player": "Søren Tengstedt",
-    "club": "Go Ahead Eagles",
-    "league": "Eredivisie",
-    "leagueShort": "DED",
-    "goals": 9,
-    "assists": 2
-  },
-  {
-    "player": "Milan Zonneveld",
-    "club": "Sparta Rotterdam",
-    "league": "Eredivisie",
-    "leagueShort": "DED",
-    "goals": 9,
-    "assists": 2
-  },
-  {
-    "player": "Luis Suárez",
-    "club": "Sporting Clube de Portugal",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
-    "goals": 9,
-    "assists": 1
-  },
-  {
     "player": "Ante Budimir",
     "club": "CA Osasuna",
     "league": "La Liga",
     "leagueShort": "PD",
-    "goals": 9,
-    "assists": 0
-  },
-  {
-    "player": "Esteban Lepaul",
-    "club": "Stade Rennais FC 1901",
-    "league": "Ligue 1",
-    "leagueShort": "FL1",
     "goals": 9,
     "assists": 0
   },
@@ -296,58 +104,10 @@
     "assists": 0
   },
   {
-    "player": "Artem Stepanov",
-    "club": "FC Utrecht",
-    "league": "Eredivisie",
-    "leagueShort": "DED",
-    "goals": 8,
-    "assists": 0
-  },
-  {
-    "player": "Rafik el Arguioui",
-    "club": "SC Cambuur-Leeuwarden",
-    "league": "Eredivisie",
-    "leagueShort": "DED",
-    "goals": 7,
-    "assists": 4
-  },
-  {
-    "player": "Gianluca Prestianni",
-    "club": "Sport Lisboa e Benfica",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
-    "goals": 7,
-    "assists": 4
-  },
-  {
-    "player": "Michael Olise",
-    "club": "FC Bayern München",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
-    "goals": 7,
-    "assists": 3
-  },
-  {
-    "player": "Ruben van Bommel",
-    "club": "PSV",
-    "league": "Eredivisie",
-    "leagueShort": "DED",
-    "goals": 7,
-    "assists": 3
-  },
-  {
     "player": "Sergio Camello",
     "club": "Rayo Vallecano de Madrid",
     "league": "La Liga",
     "leagueShort": "PD",
-    "goals": 7,
-    "assists": 2
-  },
-  {
-    "player": "Julian Brandt",
-    "club": "AFC Ajax",
-    "league": "Eredivisie",
-    "leagueShort": "DED",
     "goals": 7,
     "assists": 2
   },
@@ -368,14 +128,6 @@
     "assists": 1
   },
   {
-    "player": "Younes Ebnoutalib",
-    "club": "Eintracht Frankfurt",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
-    "goals": 7,
-    "assists": 1
-  },
-  {
     "player": "Alexander Isak",
     "club": "Liverpool FC",
     "league": "Premier League",
@@ -388,22 +140,6 @@
     "club": "Como 1907",
     "league": "Serie A",
     "leagueShort": "SA",
-    "goals": 7,
-    "assists": 0
-  },
-  {
-    "player": "Michael Gregoritsch",
-    "club": "FC Augsburg",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
-    "goals": 7,
-    "assists": 0
-  },
-  {
-    "player": "Phillip Tietz",
-    "club": "1. FSV Mainz 05",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
     "goals": 7,
     "assists": 0
   },
@@ -424,26 +160,10 @@
     "assists": 5
   },
   {
-    "player": "Gabriel Veiga",
-    "club": "FC Porto",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
-    "goals": 6,
-    "assists": 4
-  },
-  {
     "player": "Oliver McBurnie",
     "club": "Hull City AFC",
     "league": "Premier League",
     "leagueShort": "PL",
-    "goals": 6,
-    "assists": 3
-  },
-  {
-    "player": "Christopher Nkunku",
-    "club": "RB Leipzig",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
     "goals": 6,
     "assists": 3
   },
@@ -460,22 +180,6 @@
     "club": "Newcastle United FC",
     "league": "Premier League",
     "leagueShort": "PL",
-    "goals": 6,
-    "assists": 2
-  },
-  {
-    "player": "Jonathan Burkardt",
-    "club": "Eintracht Frankfurt",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
-    "goals": 6,
-    "assists": 2
-  },
-  {
-    "player": "Casper Tengstedt",
-    "club": "Toulouse FC",
-    "league": "Ligue 1",
-    "leagueShort": "FL1",
     "goals": 6,
     "assists": 2
   },
@@ -512,74 +216,10 @@
     "assists": 1
   },
   {
-    "player": "Igor Matanovic",
-    "club": "SC Freiburg",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
-    "goals": 6,
-    "assists": 1
-  },
-  {
-    "player": "Ferrán Torres",
-    "club": "Paris Saint-Germain FC",
-    "league": "Ligue 1",
-    "leagueShort": "FL1",
-    "goals": 6,
-    "assists": 1
-  },
-  {
-    "player": "Abdallah Sima",
-    "club": "Racing Club de Lens",
-    "league": "Ligue 1",
-    "leagueShort": "FL1",
-    "goals": 6,
-    "assists": 1
-  },
-  {
-    "player": "Borja Sainz",
-    "club": "FC Porto",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
-    "goals": 6,
-    "assists": 1
-  },
-  {
     "player": "Alphadjo Cisse",
     "club": "AC Milan",
     "league": "Serie A",
     "leagueShort": "SA",
-    "goals": 6,
-    "assists": 0
-  },
-  {
-    "player": "Felix Kalu Nmecha",
-    "club": "Borussia Dortmund",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
-    "goals": 6,
-    "assists": 0
-  },
-  {
-    "player": "Louis Mafouta",
-    "club": "Le Mans FC",
-    "league": "Ligue 1",
-    "leagueShort": "FL1",
-    "goals": 6,
-    "assists": 0
-  },
-  {
-    "player": "Cameron Archer",
-    "club": "AJ Auxerre",
-    "league": "Ligue 1",
-    "leagueShort": "FL1",
-    "goals": 6,
-    "assists": 0
-  },
-  {
-    "player": "Boulaye Dia",
-    "club": "Stade Rennais FC 1901",
-    "league": "Ligue 1",
-    "leagueShort": "FL1",
     "goals": 6,
     "assists": 0
   },
@@ -598,45 +238,5 @@
     "leagueShort": "PL",
     "goals": 5,
     "assists": 2
-  },
-  {
-    "player": "Leandro Antonetti",
-    "club": "CF Estrela da Amadora",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
-    "goals": 5,
-    "assists": 1
-  },
-  {
-    "player": "Pau Victor Delgado",
-    "club": "Sporting Clube de Braga",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
-    "goals": 5,
-    "assists": 1
-  },
-  {
-    "player": "André Clovis",
-    "club": "Académico de Viseu FC",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
-    "goals": 5,
-    "assists": 1
-  },
-  {
-    "player": "Georgios Koutsias",
-    "club": "FC Famalicão",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
-    "goals": 5,
-    "assists": 0
-  },
-  {
-    "player": "Barbero",
-    "club": "FC Arouca",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
-    "goals": 5,
-    "assists": 0
   }
 ]
