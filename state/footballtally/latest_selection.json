@@ -1,21 +1,21 @@
 {
   "schema_version": "1.0.0",
-  "run_date_utc": "2026-12-04",
+  "run_date_utc": "2026-12-05",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
-  "is_friday_rollover": true,
-  "selected_angle_id": "23",
+  "is_friday_rollover": false,
+  "selected_angle_id": "15",
   "angle_name": "",
-  "family": "temporal_rollover_trajectory",
-  "opening_class": "rollover_first",
-  "headline_skeleton": "Weekly Football Rollover: [Entity] ([Score] DFT) and [StdLeader] ([StdScore] STD) Lead [League]",
-  "lede_rule": "Sentence 1 summarizes the weekly rollover result across tracked matches; Sentence 2 highlights the top performer and key metric divergence.",
+  "family": "tier_shifts",
+  "opening_class": "entity_first",
+  "headline_skeleton": "[RunnerUp] Pressures [Entity] in [League] DFT Top Tier",
+  "lede_rule": "Sentence 1 states the runner-up's DFT tally and gap to the leader; Sentence 2 notes third-place positioning.",
   "weak_points_context": {
     "has_divergence": true,
-    "top_club": "Cruzeiro",
-    "max_weak_points": 43,
-    "lowest_club": "Internacional",
-    "min_weak_points": 13
+    "top_club": "Porto",
+    "max_weak_points": 18,
+    "lowest_club": "Estoril Praia",
+    "min_weak_points": 0
   },
   "excluded_recent_ids": [
     "08",
@@ -27,9 +27,11 @@
     "10",
     "05",
     "04",
-    "02"
+    "02",
+    "23"
   ],
   "excluded_recent_families": [
-    "baseline_deviations"
+    "baseline_deviations",
+    "temporal_rollover_trajectory"
   ]
 }

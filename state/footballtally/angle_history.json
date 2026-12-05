@@ -96,6 +96,14 @@
       "angle_name": "",
       "family": "temporal_rollover_trajectory",
       "opening_class": "rollover_first"
+    },
+    {
+      "run_date_utc": "2026-12-05",
+      "vertical": "footballtally",
+      "angle_id": "15",
+      "angle_name": "",
+      "family": "tier_shifts",
+      "opening_class": "entity_first"
     }
   ]
 }
