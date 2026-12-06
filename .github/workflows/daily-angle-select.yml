@@ -1,11 +1,13 @@
-name: Daily 25-Angle Selection & Queue — Football Tally
+name: Daily 31-Angle Selection & Queue — Football Tally
 
 on:
   push:
     paths:
+      - "nov2026/master-data.json"
       - "dec2026/master-data.json"
       - "*/master-data.json"
       - "data/*-matches.json"
+      - "data/*-fixtures.json"
   schedule:
     - cron: "0 4 * * *" # 04:00 UTC (05:00 WAT) daily prep ahead of 6am-8am WAT publish window
   workflow_dispatch:
@@ -81,9 +83,7 @@ jobs:
           fi
 
           node "$SCRIPT_PATH" \
-            --vertical "$VERTICAL" \
             --date "${{ steps.run_meta.outputs.run_date_utc }}" \
-            --master "${{ steps.run_meta.outputs.master_file }}" \
             --data-dir "data" \
             --out "$SUMMARY_PATH"
 
@@ -110,16 +110,20 @@ jobs:
           --date "${{ steps.extract_meta.outputs.effective_date }}"
           --metrics "state/${{ steps.run_meta.outputs.vertical }}/daily_metrics_summary.json"
 
-      - name: 3. Select daily headline angle (25-Angle Matrix)
+      - name: 3. Select daily headline angle (31-Angle Matrix)
         working-directory: ${{ github.workspace }}
-        run: >
-          node scripts/select_angle.js
-          --vertical "${{ steps.run_meta.outputs.vertical }}"
-          --date "${{ steps.extract_meta.outputs.effective_date }}"
-          --angles "config/angles-25-master.json"
-          --metrics "state/${{ steps.run_meta.outputs.vertical }}/daily_metrics_summary.json"
-          --history "state/${{ steps.run_meta.outputs.vertical }}/angle_history.json"
-          --out "state/${{ steps.run_meta.outputs.vertical }}/latest_selection.json"
+        run: |
+          ANGLES_FILE="config/angles-31-master.json"
+          if [ ! -f "$ANGLES_FILE" ]; then
+            ANGLES_FILE="config/angles-25-master.json"
+          fi
+          node scripts/select_angle.js \
+            --vertical "${{ steps.run_meta.outputs.vertical }}" \
+            --date "${{ steps.extract_meta.outputs.effective_date }}" \
+            --angles "$ANGLES_FILE" \
+            --metrics "state/${{ steps.run_meta.outputs.vertical }}/daily_metrics_summary.json" \
+            --history "state/${{ steps.run_meta.outputs.vertical }}/angle_history.json" \
+            --out "state/${{ steps.run_meta.outputs.vertical }}/latest_selection.json"
 
       - name: 4. Queue scored brief for Diploman Times (news-queue.json)
         working-directory: ${{ github.workspace }}
