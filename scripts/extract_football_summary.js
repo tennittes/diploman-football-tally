@@ -42,6 +42,14 @@ function toNum(val, fallback = 0) {
   return Number.isFinite(n) ? n : fallback;
 }
 
+function isWeekdayDate(dateStr) {
+  const clean = String(dateStr || "").slice(0, 10);
+  const d = new Date(`${clean}T00:00:00Z`);
+  if (Number.isNaN(d.getTime())) return true;
+  const dow = d.getUTCDay();
+  return dow >= 1 && dow <= 5;
+}
+
 function isCompletedMatch(m) {
   if (!m || typeof m !== "object") return false;
   const st = String(m.status || "").toUpperCase();
@@ -173,7 +181,8 @@ function selectMostActiveLeague(leagueSummaries) {
 
 function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
   const leagueSummaries = [];
-  let latestMatchIso = runDateUtc;
+  let latestMatchIso = null;
+  let newMatchesCountOnDate = 0;
 
   for (const lg of LEAGUE_FILE_MAP) {
     const matchFile = path.join(dataDir, lg.file);
@@ -185,6 +194,7 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
 
     let leagueLatestUtc = "";
     let leagueLatestDate = "";
+    let leagueMatchesOnDate = 0;
     const dateCounts = new Map();
 
     for (const m of matches) {
@@ -198,8 +208,12 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
         if (matchIso > leagueLatestDate) {
           leagueLatestDate = matchIso;
         }
-        if (matchIso > latestMatchIso) {
+        if (!latestMatchIso || matchIso > latestMatchIso) {
           latestMatchIso = matchIso;
+        }
+        if (matchIso === runDateUtc) {
+          leagueMatchesOnDate += 1;
+          newMatchesCountOnDate += 1;
         }
       }
     }
@@ -225,6 +239,7 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
       name: lg.name,
       completed_match_count: matches.length,
       upcoming_fixture_count: upcomingFixtures.length,
+      matches_on_run_date: leagueMatchesOnDate,
       latest_match_utc: leagueLatestUtc,
       latest_match_date: leagueLatestDate,
       latest_date_match_count: leagueLatestDate ? dateCounts.get(leagueLatestDate) || 0 : 0,
@@ -272,10 +287,22 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
       weak_points_bottom3: []
     };
 
+  const resolvedMatchdayDate = latestMatchIso || runDateUtc;
+  const hasNewMatchOutcomes = newMatchesCountOnDate > 0;
+  const isQuietWeekdayRotation = isWeekdayDate(runDateUtc) && !hasNewMatchOutcomes;
+  const effectiveDataDate = hasNewMatchOutcomes ? runDateUtc : resolvedMatchdayDate;
+
   const summary = {
-    schema_version: "1.0.0",
+    schema_version: "2.0.0",
     run_date_utc: runDateUtc,
-    latest_match_date_utc: latestMatchIso,
+    effective_data_date: effectiveDataDate,
+    latest_match_date_utc: resolvedMatchdayDate,
+    latest_matchday_date: resolvedMatchdayDate,
+    hasNewMatchOutcomes,
+    has_new_matches: hasNewMatchOutcomes,
+    newMatchesCountOnDate,
+    isQuietWeekdayRotation,
+    is_quiet_weekday_rotation: isQuietWeekdayRotation,
     vertical: "footballtally",
     tracked_league_count: leagueSummaries.length,
     active_league_code: active.code,
@@ -290,7 +317,10 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
     maxWeakPoints: active.top_weak_points,
     lowest_weak_points_club: active.lowest_weak_points_club,
     minWeakPoints: active.lowest_weak_points,
-    hasWeakPointsDivergence: Math.abs(active.top_weak_points) >= 4 || Math.abs(active.lowest_weak_points) >= 4,
+    hasWeakPointsDivergence:
+      Math.abs(active.top_weak_points) >= 4 ||
+      Math.abs(active.lowest_weak_points) >= 4 ||
+      active.top_weak_points !== active.lowest_weak_points,
     maxPositiveDelta: 3,
     maxNegativeDelta: 0,
     flatTopWatchCount: 0,
@@ -365,7 +395,10 @@ if (require.main === module) {
           status: "EXTRACTED",
           vertical: summary.vertical,
           run_date_utc: summary.run_date_utc,
+          effective_data_date: summary.effective_data_date,
           latest_match_date_utc: summary.latest_match_date_utc,
+          hasNewMatchOutcomes: summary.hasNewMatchOutcomes,
+          isQuietWeekdayRotation: summary.isQuietWeekdayRotation,
           active_league_code: summary.active_league_code,
           next_fixture_date_utc: summary.next_fixture_date_utc,
           upcoming_fixture_count: summary.upcoming_fixture_count,
