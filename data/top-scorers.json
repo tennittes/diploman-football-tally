@@ -1,51 +1,11 @@
 [
   {
-    "player": "Pedro",
-    "club": "CR Flamengo",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 21,
-    "assists": 7
-  },
-  {
-    "player": "Kevin Viveros",
-    "club": "CA Paranaense",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 21,
-    "assists": 3
-  },
-  {
     "player": "Raphinha",
     "club": "FC Barcelona",
     "league": "La Liga",
     "leagueShort": "PD",
     "goals": 21,
     "assists": 2
-  },
-  {
-    "player": "Gabriel Barbosa",
-    "club": "Santos FC",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 16,
-    "assists": 5
-  },
-  {
-    "player": "Kaio Jorge",
-    "club": "Cruzeiro EC",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 16,
-    "assists": 3
-  },
-  {
-    "player": "Samuel Lino",
-    "club": "CR Flamengo",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 14,
-    "assists": 9
   },
   {
     "player": "Kylian Mbappé",
@@ -72,22 +32,6 @@
     "assists": 11
   },
   {
-    "player": "Carlos Renê",
-    "club": "EC Vitória",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 12,
-    "assists": 3
-  },
-  {
-    "player": "Jonathan Calleri",
-    "club": "São Paulo FC",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 12,
-    "assists": 2
-  },
-  {
     "player": "Gustavo Varela",
     "club": "AC Monza",
     "league": "Serie A",
@@ -112,28 +56,12 @@
     "assists": 0
   },
   {
-    "player": "Matheus Pereira",
-    "club": "Cruzeiro EC",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 11,
-    "assists": 7
-  },
-  {
-    "player": "Carlos Vinícius",
-    "club": "Grêmio FBPA",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 11,
-    "assists": 2
-  },
-  {
-    "player": "Luciano Juba",
-    "club": "EC Bahia",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 11,
-    "assists": 2
+    "player": "Ante Budimir",
+    "club": "CA Osasuna",
+    "league": "La Liga",
+    "leagueShort": "PD",
+    "goals": 10,
+    "assists": 0
   },
   {
     "player": "Marcus Thuram-Ulien",
@@ -144,12 +72,12 @@
     "assists": 3
   },
   {
-    "player": "Ante Budimir",
-    "club": "CA Osasuna",
-    "league": "La Liga",
-    "leagueShort": "PD",
+    "player": "Nikola Krstović",
+    "club": "Atalanta BC",
+    "league": "Serie A",
+    "leagueShort": "SA",
     "goals": 9,
-    "assists": 0
+    "assists": 2
   },
   {
     "player": "Fermín López",
@@ -158,14 +86,6 @@
     "leagueShort": "PD",
     "goals": 8,
     "assists": 6
-  },
-  {
-    "player": "Nikola Krstović",
-    "club": "Atalanta BC",
-    "league": "Serie A",
-    "leagueShort": "SA",
-    "goals": 8,
-    "assists": 2
   },
   {
     "player": "Francesco Esposito",
@@ -190,6 +110,14 @@
     "leagueShort": "SA",
     "goals": 8,
     "assists": 0
+  },
+  {
+    "player": "Thierno Barry",
+    "club": "Everton FC",
+    "league": "Premier League",
+    "leagueShort": "PL",
+    "goals": 7,
+    "assists": 2
   },
   {
     "player": "Dominic Calvert-Lewin",
@@ -262,14 +190,6 @@
     "leagueShort": "PL",
     "goals": 6,
     "assists": 3
-  },
-  {
-    "player": "Thierno Barry",
-    "club": "Everton FC",
-    "league": "Premier League",
-    "leagueShort": "PL",
-    "goals": 6,
-    "assists": 2
   },
   {
     "player": "Harvey Barnes",
