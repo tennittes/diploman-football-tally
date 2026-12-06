@@ -14,10 +14,10 @@
   "lede_rule": "Sentence 1 evaluates Weak Points conversion and lower-table pressure across the week's baseline; Sentence 2 names the contrasting outlier clubs.",
   "weak_points_context": {
     "has_divergence": true,
-    "top_club": "Dortmund",
-    "max_weak_points": 13,
-    "lowest_club": "M'gladbach",
-    "min_weak_points": 2
+    "top_club": "Arsenal",
+    "max_weak_points": 15,
+    "lowest_club": "Crystal Palace",
+    "min_weak_points": 3
   },
   "excluded_recent_ids": [
     "03",
