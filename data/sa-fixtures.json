@@ -1,32 +1,5 @@
 [
   {
-    "id": 558507,
-    "week": 14,
-    "home": "Monza",
-    "away": "Como 1907",
-    "utcDate": "2026-12-05T14:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 558501,
-    "week": 14,
-    "home": "Frosinone",
-    "away": "Inter",
-    "utcDate": "2026-12-05T17:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 558508,
-    "week": 14,
-    "home": "Napoli",
-    "away": "Lecce",
-    "utcDate": "2026-12-05T19:45:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 558499,
     "week": 14,
     "home": "Genoa",

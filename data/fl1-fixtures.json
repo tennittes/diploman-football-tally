@@ -1,50 +1,5 @@
 [
   {
-    "id": 559606,
-    "week": 13,
-    "home": "Lille",
-    "away": "Auxerre",
-    "utcDate": "2026-12-05T16:15:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 559604,
-    "week": 13,
-    "home": "Monaco",
-    "away": "Angers SCO",
-    "utcDate": "2026-12-05T19:45:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 559605,
-    "week": 13,
-    "home": "RC Lens",
-    "away": "Le Havre",
-    "utcDate": "2026-12-05T19:45:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 559610,
-    "week": 13,
-    "home": "Strasbourg",
-    "away": "Lorient",
-    "utcDate": "2026-12-05T19:45:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 559611,
-    "week": 13,
-    "home": "Paris FC",
-    "away": "Le Mans",
-    "utcDate": "2026-12-05T19:45:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 559603,
     "week": 13,
     "home": "Troyes",

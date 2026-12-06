@@ -9,33 +9,6 @@
     "venue": ""
   },
   {
-    "id": 567369,
-    "week": 13,
-    "home": "CD Nacional",
-    "away": "SL Benfica",
-    "utcDate": "2026-12-05T15:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 567368,
-    "week": 13,
-    "home": "Santa Clara",
-    "away": "Porto",
-    "utcDate": "2026-12-05T18:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 567372,
-    "week": 13,
-    "home": "Braga",
-    "away": "Arouca",
-    "utcDate": "2026-12-05T20:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 567366,
     "week": 13,
     "home": "Amadora",
