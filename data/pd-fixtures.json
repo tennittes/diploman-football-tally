@@ -9,33 +9,6 @@
     "venue": ""
   },
   {
-    "id": 564768,
-    "week": 15,
-    "home": "Osasuna",
-    "away": "Elche",
-    "utcDate": "2026-12-06T13:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 564775,
-    "week": 15,
-    "home": "Athletic",
-    "away": "Real Madrid",
-    "utcDate": "2026-12-06T15:15:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 564774,
-    "week": 15,
-    "home": "Getafe",
-    "away": "Valencia",
-    "utcDate": "2026-12-06T17:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 564771,
     "week": 15,
     "home": "Atleti",

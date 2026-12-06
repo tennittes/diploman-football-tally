@@ -1,23 +1,5 @@
 [
   {
-    "id": 565876,
-    "week": 12,
-    "home": "Schalke",
-    "away": "Dortmund",
-    "utcDate": "2026-12-06T14:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 565880,
-    "week": 12,
-    "home": "Elversberg",
-    "away": "Stuttgart",
-    "utcDate": "2026-12-06T16:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 565888,
     "week": 13,
     "home": "HSV",

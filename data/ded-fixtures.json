@@ -1,29 +1,11 @@
 [
   {
-    "id": 558811,
-    "week": 15,
-    "home": "Ajax",
-    "away": "Utrecht",
-    "utcDate": "2026-12-06T13:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 558818,
-    "week": 15,
-    "home": "Go Ahead",
-    "away": "Twente",
-    "utcDate": "2026-12-06T13:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 558810,
     "week": 15,
     "home": "Den Haag",
     "away": "Excelsior",
-    "utcDate": "2026-12-06T15:45:00Z",
-    "status": "TIMED",
+    "utcDate": "2026-12-06T00:00:00Z",
+    "status": "POSTPONED",
     "venue": ""
   },
   {

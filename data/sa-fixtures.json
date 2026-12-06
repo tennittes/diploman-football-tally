@@ -1,23 +1,5 @@
 [
   {
-    "id": 558504,
-    "week": 14,
-    "home": "Lazio",
-    "away": "Atalanta",
-    "utcDate": "2026-12-06T14:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 558500,
-    "week": 14,
-    "home": "Juventus",
-    "away": "Udinese",
-    "utcDate": "2026-12-06T17:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 558505,
     "week": 14,
     "home": "Milan",

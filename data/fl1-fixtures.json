@@ -1,23 +1,5 @@
 [
   {
-    "id": 559603,
-    "week": 13,
-    "home": "Troyes",
-    "away": "Olympique Lyon",
-    "utcDate": "2026-12-06T14:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 559608,
-    "week": 13,
-    "home": "Stade Rennais",
-    "away": "Brest",
-    "utcDate": "2026-12-06T16:15:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 559607,
     "week": 13,
     "home": "Marseille",

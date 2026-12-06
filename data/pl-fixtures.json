@@ -1,32 +1,5 @@
 [
   {
-    "id": 560675,
-    "week": 14,
-    "home": "Newcastle",
-    "away": "Sunderland",
-    "utcDate": "2026-12-06T14:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 560681,
-    "week": 14,
-    "home": "Everton",
-    "away": "Fulham",
-    "utcDate": "2026-12-06T14:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 560672,
-    "week": 14,
-    "home": "Tottenham",
-    "away": "Arsenal",
-    "utcDate": "2026-12-06T16:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 560686,
     "week": 15,
     "home": "Ipswich Town",
