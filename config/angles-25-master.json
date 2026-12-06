@@ -1,6 +1,7 @@
 {
-  "schema_version": "1.0.0",
-  "rotation_window_runs": 7,
+  "schema_version": "2.0.0",
+  "angle_bank_size": 31,
+  "rotation_window_runs": 12,
   "avoid_consecutive_opening_class": true,
   "angles": [
     {
@@ -204,6 +205,7 @@
     {
       "id": "23",
       "family": "temporal_rollover_trajectory",
+      "role": "friday_anchor",
       "opening_class": "rollover_first",
       "verticals": ["footballtally"],
       "condition": {},
@@ -227,6 +229,84 @@
       "condition": {},
       "headline_skeleton": "Cumulative Two-Half Index: [Entity] Sets [League] Pace on [Score] DFT Points",
       "lede_rule": "Sentence 1 states the cumulative DFT pace and Weak Points context; Sentence 2 compares against the runner-up."
+    },
+    {
+      "id": "26",
+      "family": "weekend_and_quiet_cycle_synthesis",
+      "name": "structural_asymmetry_deep_dive",
+      "role": "saturday_deep_dive",
+      "weekend_slot": "saturday",
+      "weekend_days": ["saturday"],
+      "opening_class": "contrast_first",
+      "verticals": ["footballtally"],
+      "condition": {},
+      "headline_skeleton": "Deep Lens: How [Entity] ([Score] DFT) and [TopWpClub] ([WpDelta] WP) Split [League]",
+      "lede_rule": "Sentence 1 examines structural divergence between DFT leaders and Weak Points leaders without repeating Friday's headline; Sentence 2 cites exact comparative readings."
+    },
+    {
+      "id": "27",
+      "family": "weekend_and_quiet_cycle_synthesis",
+      "name": "lower_tier_vulnerability_audit",
+      "role": "saturday_deep_dive",
+      "weekend_slot": "saturday",
+      "weekend_days": ["saturday"],
+      "opening_class": "entity_first",
+      "verticals": ["footballtally"],
+      "condition": {},
+      "headline_skeleton": "Deep Lens: Lower-Tier Two-Half Audit Around [TailClub] ([TailScore] DFT) in [League]",
+      "lede_rule": "Sentence 1 shifts focus to trailing clubs in the held dataset; Sentence 2 contrasts them against the top-tier DFT benchmark."
+    },
+    {
+      "id": "28",
+      "family": "weekend_and_quiet_cycle_synthesis",
+      "name": "zonal_and_cross_league_benchmark",
+      "role": "saturday_deep_dive",
+      "weekend_slot": "saturday",
+      "weekend_days": ["saturday"],
+      "opening_class": "cluster_first",
+      "verticals": ["footballtally"],
+      "condition": {},
+      "headline_skeleton": "Cross-League Lens: [League] ([Entity]) vs. [SecondLeague] ([SecondLeader])",
+      "lede_rule": "Sentence 1 compares cross-league DFT leaders using structural totals; Sentence 2 names top clubs and exact figures."
+    },
+    {
+      "id": "29",
+      "family": "weekend_and_quiet_cycle_synthesis",
+      "name": "weekly_balance_synthesis",
+      "role": "sunday_synthesis",
+      "weekend_slot": "sunday",
+      "weekend_days": ["sunday"],
+      "opening_class": "qualifier_first",
+      "verticals": ["footballtally"],
+      "condition": {},
+      "headline_skeleton": "Weekly Synthesis: [Entity] ([Score] DFT) and [StdLeader] ([StdScore] STD) Lead [League]",
+      "lede_rule": "Sentence 1 synthesizes the full-week standing balance across DFT and STD tables; Sentence 2 highlights the net leader and runner-up margin."
+    },
+    {
+      "id": "30",
+      "family": "weekend_and_quiet_cycle_synthesis",
+      "name": "delivery_and_pressure_audit",
+      "role": "sunday_synthesis",
+      "weekend_slot": "sunday",
+      "weekend_days": ["sunday"],
+      "opening_class": "process_first",
+      "verticals": ["footballtally"],
+      "condition": {},
+      "headline_skeleton": "Weekly Synthesis: Weak Points & Trailing Pressure Around [TopWpClub] ([WpDelta] WP) in [League]",
+      "lede_rule": "Sentence 1 evaluates Weak Points conversion and lower-table pressure across the week's baseline; Sentence 2 names the contrasting outlier clubs."
+    },
+    {
+      "id": "31",
+      "family": "weekend_and_quiet_cycle_synthesis",
+      "name": "pre_cycle_threshold_benchmark",
+      "role": "sunday_synthesis",
+      "weekend_slot": "sunday",
+      "weekend_days": ["sunday"],
+      "opening_class": "metric_first",
+      "verticals": ["footballtally"],
+      "condition": {},
+      "headline_skeleton": "Table Benchmark: [Entity] ([Score] DFT) Sets [Margin]-Pt Top-Three Spread in [League]",
+      "lede_rule": "Sentence 1 establishes the threshold points and margins heading into the next active matchday cycle; Sentence 2 lists the top three pacesetters."
     }
   ]
 }
