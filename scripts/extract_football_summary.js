@@ -28,7 +28,7 @@ const UNFINISHED_STATUSES = new Set([
 ]);
 
 function loadJson(filePath, fallback) {
-  if (!fs.existsSync(filePath)) return fallback;
+  if (!filePath || !fs.existsSync(filePath)) return fallback;
   return JSON.parse(fs.readFileSync(filePath, "utf8"));
 }
 
@@ -40,6 +40,10 @@ function saveJson(filePath, data) {
 function toNum(val, fallback = 0) {
   const n = Number(val);
   return Number.isFinite(n) ? n : fallback;
+}
+
+function hasVal(val) {
+  return val !== null && val !== undefined && val !== "" && Number.isFinite(Number(val));
 }
 
 function isWeekdayDate(dateStr) {
@@ -54,9 +58,34 @@ function isCompletedMatch(m) {
   if (!m || typeof m !== "object") return false;
   const st = String(m.status || "").toUpperCase();
   if (UNFINISHED_STATUSES.has(st)) return false;
-  if (m.home_score === null || m.home_score === undefined || m.home_score === "") return false;
-  if (m.away_score === null || m.away_score === undefined || m.away_score === "") return false;
-  return Number.isFinite(Number(m.home_score)) && Number.isFinite(Number(m.away_score));
+  if (!hasVal(m.home_score) || !hasVal(m.away_score)) return false;
+  return true;
+}
+
+function resolveHalfScores(m, hs, as) {
+  const htHome = hasVal(m.ht_home) ? toNum(m.ht_home, 0) : hasVal(m.halftime_home) ? toNum(m.halftime_home, 0) : null;
+  const htAway = hasVal(m.ht_away) ? toNum(m.ht_away, 0) : hasVal(m.halftime_away) ? toNum(m.halftime_away, 0) : null;
+
+  let h1h = hasVal(m.h1_home) ? toNum(m.h1_home, 0) : htHome;
+  let h1a = hasVal(m.h1_away) ? toNum(m.h1_away, 0) : htAway;
+
+  let h2h = hasVal(m.h2_home)
+    ? toNum(m.h2_home, 0)
+    : h1h !== null
+    ? Math.max(0, hs - h1h)
+    : 0;
+  let h2a = hasVal(m.h2_away)
+    ? toNum(m.h2_away, 0)
+    : h1a !== null
+    ? Math.max(0, as - h1a)
+    : 0;
+
+  return {
+    h1h: h1h ?? 0,
+    h1a: h1a ?? 0,
+    h2h,
+    h2a
+  };
 }
 
 function normalizeUpcomingFixtures(rawFixtures, runDateUtc) {
@@ -108,10 +137,7 @@ function computeLeagueStandingsFromMatches(matches) {
 
     const hs = toNum(m.home_score, 0);
     const as = toNum(m.away_score, 0);
-    const h1h = toNum(m.h1_home, 0);
-    const h1a = toNum(m.h1_away, 0);
-    const h2h = toNum(m.h2_home, 0);
-    const h2a = toNum(m.h2_away, 0);
+    const { h1h, h1a, h2h, h2a } = resolveHalfScores(m, hs, as);
 
     // STD (3-1-0 full-time)
     if (hs > as) hStat.std_pts += 3;
@@ -230,9 +256,10 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
     const lowestWp = byWpAsc[0] || { club: "Leader", weak_points: 0 };
 
     const nextWeek = upcomingFixtures.length > 0 ? upcomingFixtures[0].week : null;
-    const nextSlate = nextWeek !== null
-      ? upcomingFixtures.filter((f) => f.week === nextWeek).slice(0, 10)
-      : upcomingFixtures.slice(0, 5);
+    const nextSlate =
+      nextWeek !== null
+        ? upcomingFixtures.filter((f) => f.week === nextWeek).slice(0, 10)
+        : upcomingFixtures.slice(0, 5);
 
     leagueSummaries.push({
       code: lg.code,
