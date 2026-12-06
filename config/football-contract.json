@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "vertical": "footballtally",
   "display_name": "Diploman Football Tally",
   "domain": "https://footballtally.diplomantimes.com/",
@@ -17,15 +17,16 @@
   "coverage": {
     "scope_type": "leagues",
     "expected_count": 8,
+    "expected_league_count": 8,
     "leagues": [
+      { "code": "BL1", "name": "Bundesliga" },
+      { "code": "BSA", "name": "Campeonato Brasileiro Serie A" },
+      { "code": "DED", "name": "Eredivisie" },
+      { "code": "FL1", "name": "Ligue 1" },
+      { "code": "PD", "name": "La Liga" },
       { "code": "PL", "name": "Premier League" },
-      { "code": "LL", "name": "La Liga" },
-      { "code": "SA", "name": "Serie A" },
-      { "code": "BL", "name": "Bundesliga" },
-      { "code": "L1", "name": "Ligue 1" },
-      { "code": "UCL", "name": "UEFA Champions League" },
-      { "code": "UEL", "name": "UEFA Europa League" },
-      { "code": "NPFL", "name": "Nigeria Premier Football League" }
+      { "code": "PPL", "name": "Primeira Liga" },
+      { "code": "SA", "name": "Serie A" }
     ]
   },
   "metrics": {
@@ -51,6 +52,10 @@
         "loss": 0
       }
     }
+  },
+  "weak_points_rules": {
+    "formula": "STD - DFT",
+    "require_divergence_flag": false
   },
   "required_summary_fields": [
     "run_date_utc",
