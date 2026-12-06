@@ -1,102 +1,55 @@
 {
-  "schema_version": "1.0.0",
-  "run_date_utc": "2026-12-05",
+  "schema_version": "2.0.0",
+  "run_date_utc": "2026-12-06",
+  "effective_data_date": "2026-12-05",
   "latest_match_date_utc": "2026-12-05",
+  "latest_matchday_date": "2026-12-05",
+  "hasNewMatchOutcomes": false,
+  "has_new_matches": false,
+  "newMatchesCountOnDate": 0,
+  "isQuietWeekdayRotation": false,
+  "is_quiet_weekday_rotation": false,
   "vertical": "footballtally",
   "tracked_league_count": 8,
-  "active_league_code": "PPL",
-  "active_league_name": "Primeira Liga",
-  "next_fixture_date_utc": "2026-12-05",
-  "upcoming_fixture_count": 198,
+  "active_league_code": "BL1",
+  "active_league_name": "Bundesliga",
+  "next_fixture_date_utc": "2026-12-06",
+  "upcoming_fixture_count": 200,
   "next_fixture": {
-    "id": 567369,
-    "week": 13,
-    "home": "CD Nacional",
-    "away": "SL Benfica",
-    "utcDate": "2026-12-05T15:30:00Z",
+    "id": 565876,
+    "week": 12,
+    "home": "Schalke",
+    "away": "Dortmund",
+    "utcDate": "2026-12-06T14:30:00Z",
     "status": "TIMED",
     "venue": ""
   },
   "next_fixtures": [
     {
-      "id": 567369,
-      "week": 13,
-      "home": "CD Nacional",
-      "away": "SL Benfica",
-      "utcDate": "2026-12-05T15:30:00Z",
+      "id": 565876,
+      "week": 12,
+      "home": "Schalke",
+      "away": "Dortmund",
+      "utcDate": "2026-12-06T14:30:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 567368,
-      "week": 13,
-      "home": "Santa Clara",
-      "away": "Porto",
-      "utcDate": "2026-12-05T18:00:00Z",
-      "status": "TIMED",
-      "venue": ""
-    },
-    {
-      "id": 567372,
-      "week": 13,
-      "home": "Braga",
-      "away": "Arouca",
-      "utcDate": "2026-12-05T20:30:00Z",
-      "status": "TIMED",
-      "venue": ""
-    },
-    {
-      "id": 567366,
-      "week": 13,
-      "home": "Amadora",
-      "away": "Gil Vicente",
-      "utcDate": "2026-12-06T15:30:00Z",
-      "status": "TIMED",
-      "venue": ""
-    },
-    {
-      "id": 567371,
-      "week": 13,
-      "home": "Rio Ave",
-      "away": "Casa Pia",
-      "utcDate": "2026-12-06T15:30:00Z",
-      "status": "TIMED",
-      "venue": ""
-    },
-    {
-      "id": 567370,
-      "week": 13,
-      "home": "Estoril Praia",
-      "away": "Vitória SC",
-      "utcDate": "2026-12-06T18:00:00Z",
-      "status": "TIMED",
-      "venue": ""
-    },
-    {
-      "id": 567373,
-      "week": 13,
-      "home": "Famalicão",
-      "away": "Acad. Viseu",
-      "utcDate": "2026-12-06T20:30:00Z",
-      "status": "TIMED",
-      "venue": ""
-    },
-    {
-      "id": 567367,
-      "week": 13,
-      "home": "Alverca",
-      "away": "Moreirense",
-      "utcDate": "2026-12-07T20:15:00Z",
+      "id": 565880,
+      "week": 12,
+      "home": "Elversberg",
+      "away": "Stuttgart",
+      "utcDate": "2026-12-06T16:30:00Z",
       "status": "TIMED",
       "venue": ""
     }
   ],
-  "top_primary_entity": "SL Benfica",
-  "top_primary_score": 21,
-  "top_weak_points_club": "Porto",
-  "maxWeakPoints": 18,
-  "lowest_weak_points_club": "Estoril Praia",
-  "minWeakPoints": 0,
+  "top_primary_entity": "RB Leipzig",
+  "top_primary_score": 18,
+  "top_weak_points_club": "Dortmund",
+  "maxWeakPoints": 13,
+  "lowest_weak_points_club": "M'gladbach",
+  "minWeakPoints": 2,
   "hasWeakPointsDivergence": true,
   "maxPositiveDelta": 3,
   "maxNegativeDelta": 0,
@@ -124,139 +77,139 @@
   "active_league_standings": {
     "dft_top3": [
       {
-        "club": "SL Benfica",
-        "code": "SL ",
-        "dft_pts": 21,
-        "std_pts": 31,
-        "weak_points": 10
-      },
-      {
-        "club": "Porto",
-        "code": "POR",
+        "club": "RB Leipzig",
+        "code": "RB ",
         "dft_pts": 18,
-        "std_pts": 36,
-        "weak_points": 18
+        "std_pts": 22,
+        "weak_points": 4
       },
       {
-        "club": "Sporting CP",
-        "code": "SPO",
+        "club": "Leverkusen",
+        "code": "LEV",
+        "dft_pts": 16,
+        "std_pts": 25,
+        "weak_points": 9
+      },
+      {
+        "club": "Bayern",
+        "code": "BAY",
         "dft_pts": 15,
-        "std_pts": 27,
-        "weak_points": 12
+        "std_pts": 26,
+        "weak_points": 11
       }
     ],
     "dft_bottom3": [
       {
-        "club": "Estoril Praia",
-        "code": "EST",
-        "dft_pts": 2,
-        "std_pts": 2,
-        "weak_points": 0
-      },
-      {
-        "club": "Amadora",
-        "code": "AMA",
+        "club": "M'gladbach",
+        "code": "M'G",
         "dft_pts": 3,
-        "std_pts": 11,
-        "weak_points": 8
+        "std_pts": 5,
+        "weak_points": 2
       },
       {
-        "club": "Moreirense",
-        "code": "MOR",
+        "club": "Schalke",
+        "code": "SCH",
         "dft_pts": 4,
-        "std_pts": 14,
-        "weak_points": 10
+        "std_pts": 7,
+        "weak_points": 3
+      },
+      {
+        "club": "Union Berlin",
+        "code": "UNI",
+        "dft_pts": 4,
+        "std_pts": 7,
+        "weak_points": 3
       }
     ],
     "std_top3": [
       {
-        "club": "Porto",
-        "code": "POR",
-        "dft_pts": 18,
-        "std_pts": 36,
-        "weak_points": 18
-      },
-      {
-        "club": "SL Benfica",
-        "code": "SL ",
-        "dft_pts": 21,
-        "std_pts": 31,
-        "weak_points": 10
-      },
-      {
-        "club": "Sporting CP",
-        "code": "SPO",
+        "club": "Bayern",
+        "code": "BAY",
         "dft_pts": 15,
-        "std_pts": 27,
-        "weak_points": 12
+        "std_pts": 26,
+        "weak_points": 11
+      },
+      {
+        "club": "Leverkusen",
+        "code": "LEV",
+        "dft_pts": 16,
+        "std_pts": 25,
+        "weak_points": 9
+      },
+      {
+        "club": "Freiburg",
+        "code": "FRE",
+        "dft_pts": 13,
+        "std_pts": 24,
+        "weak_points": 11
       }
     ],
     "std_bottom3": [
       {
-        "club": "Estoril Praia",
-        "code": "EST",
-        "dft_pts": 2,
-        "std_pts": 2,
-        "weak_points": 0
+        "club": "M'gladbach",
+        "code": "M'G",
+        "dft_pts": 3,
+        "std_pts": 5,
+        "weak_points": 2
       },
       {
-        "club": "Rio Ave",
-        "code": "RIO",
-        "dft_pts": 5,
-        "std_pts": 8,
+        "club": "Schalke",
+        "code": "SCH",
+        "dft_pts": 4,
+        "std_pts": 7,
         "weak_points": 3
       },
       {
-        "club": "Marítimo",
-        "code": "MAR",
-        "dft_pts": 5,
-        "std_pts": 8,
+        "club": "Union Berlin",
+        "code": "UNI",
+        "dft_pts": 4,
+        "std_pts": 7,
         "weak_points": 3
       }
     ],
     "weak_points_top3": [
       {
-        "club": "Porto",
-        "code": "POR",
-        "dft_pts": 18,
-        "std_pts": 36,
-        "weak_points": 18
+        "club": "Dortmund",
+        "code": "DOR",
+        "dft_pts": 11,
+        "std_pts": 24,
+        "weak_points": 13
       },
       {
-        "club": "Sporting CP",
-        "code": "SPO",
+        "club": "Bayern",
+        "code": "BAY",
         "dft_pts": 15,
-        "std_pts": 27,
-        "weak_points": 12
+        "std_pts": 26,
+        "weak_points": 11
       },
       {
-        "club": "Gil Vicente",
-        "code": "GIL",
-        "dft_pts": 9,
-        "std_pts": 21,
-        "weak_points": 12
+        "club": "Freiburg",
+        "code": "FRE",
+        "dft_pts": 13,
+        "std_pts": 24,
+        "weak_points": 11
       }
     ],
     "weak_points_bottom3": [
       {
-        "club": "Estoril Praia",
-        "code": "EST",
-        "dft_pts": 2,
-        "std_pts": 2,
-        "weak_points": 0
+        "club": "M'gladbach",
+        "code": "M'G",
+        "dft_pts": 3,
+        "std_pts": 5,
+        "weak_points": 2
       },
       {
-        "club": "Casa Pia",
-        "code": "CAS",
-        "dft_pts": 6,
-        "std_pts": 9,
+        "club": "Union Berlin",
+        "code": "UNI",
+        "dft_pts": 4,
+        "std_pts": 7,
         "weak_points": 3
       },
       {
-        "club": "Marítimo",
-        "code": "MAR",
-        "dft_pts": 5,
-        "std_pts": 8,
+        "club": "Schalke",
+        "code": "SCH",
+        "dft_pts": 4,
+        "std_pts": 7,
         "weak_points": 3
       }
     ]
@@ -265,15 +218,15 @@
     {
       "code": "BL1",
       "name": "Bundesliga",
-      "latest_match_date": "2026-12-04",
-      "next_fixture_date": "2026-12-05",
-      "upcoming_fixture_count": 206,
+      "latest_match_date": "2026-12-05",
+      "next_fixture_date": "2026-12-06",
+      "upcoming_fixture_count": 200,
       "next_fixture": {
-        "id": 565875,
+        "id": 565876,
         "week": 12,
-        "home": "Union Berlin",
-        "away": "HSV",
-        "utcDate": "2026-12-05T14:30:00Z",
+        "home": "Schalke",
+        "away": "Dortmund",
+        "utcDate": "2026-12-06T14:30:00Z",
         "status": "TIMED",
         "venue": ""
       },
@@ -283,8 +236,8 @@
       "std_leader_pts": 26,
       "top_weak_points_club": "Dortmund",
       "top_weak_points": 13,
-      "lowest_weak_points_club": "Union Berlin",
-      "lowest_weak_points": 3
+      "lowest_weak_points_club": "M'gladbach",
+      "lowest_weak_points": 2
     },
     {
       "code": "BSA",
@@ -305,39 +258,39 @@
     {
       "code": "DED",
       "name": "Eredivisie",
-      "latest_match_date": "2026-12-04",
-      "next_fixture_date": "2026-12-05",
-      "upcoming_fixture_count": 179,
+      "latest_match_date": "2026-12-05",
+      "next_fixture_date": "2026-12-06",
+      "upcoming_fixture_count": 175,
       "next_fixture": {
-        "id": 558816,
+        "id": 558815,
         "week": 15,
-        "home": "Willem II",
-        "away": "Feyenoord",
-        "utcDate": "2026-12-05T15:30:00Z",
+        "home": "Heerenveen",
+        "away": "Cambuur",
+        "utcDate": "2026-12-06T11:15:00Z",
         "status": "TIMED",
         "venue": ""
       },
       "dft_leader": "PSV",
-      "dft_leader_pts": 30,
+      "dft_leader_pts": 31,
       "std_leader": "PSV",
-      "std_leader_pts": 32,
+      "std_leader_pts": 35,
       "top_weak_points_club": "Twente",
       "top_weak_points": 15,
-      "lowest_weak_points_club": "PSV",
+      "lowest_weak_points_club": "Den Haag",
       "lowest_weak_points": 2
     },
     {
       "code": "FL1",
       "name": "Ligue 1",
       "latest_match_date": "2026-12-04",
-      "next_fixture_date": "2026-12-05",
-      "upcoming_fixture_count": 197,
+      "next_fixture_date": "2026-12-06",
+      "upcoming_fixture_count": 192,
       "next_fixture": {
-        "id": 559606,
+        "id": 559603,
         "week": 13,
-        "home": "Lille",
-        "away": "Auxerre",
-        "utcDate": "2026-12-05T16:15:00Z",
+        "home": "Troyes",
+        "away": "Olympique Lyon",
+        "utcDate": "2026-12-06T14:00:00Z",
         "status": "TIMED",
         "venue": ""
       },
@@ -354,14 +307,14 @@
       "code": "PD",
       "name": "La Liga",
       "latest_match_date": "2026-12-04",
-      "next_fixture_date": "2026-12-05",
-      "upcoming_fixture_count": 238,
+      "next_fixture_date": "2026-12-06",
+      "upcoming_fixture_count": 234,
       "next_fixture": {
-        "id": 564772,
+        "id": 564768,
         "week": 15,
-        "home": "Santander",
-        "away": "Deportivo",
-        "utcDate": "2026-12-05T13:00:00Z",
+        "home": "Osasuna",
+        "away": "Elche",
+        "utcDate": "2026-12-06T13:00:00Z",
         "status": "TIMED",
         "venue": ""
       },
@@ -378,14 +331,14 @@
       "code": "PL",
       "name": "Premier League",
       "latest_match_date": "2026-12-03",
-      "next_fixture_date": "2026-12-05",
-      "upcoming_fixture_count": 250,
+      "next_fixture_date": "2026-12-06",
+      "upcoming_fixture_count": 243,
       "next_fixture": {
-        "id": 560676,
+        "id": 560675,
         "week": 14,
-        "home": "Chelsea",
-        "away": "Liverpool",
-        "utcDate": "2026-12-05T12:30:00Z",
+        "home": "Newcastle",
+        "away": "Sunderland",
+        "utcDate": "2026-12-06T14:00:00Z",
         "status": "TIMED",
         "venue": ""
       },
@@ -401,39 +354,39 @@
     {
       "code": "PPL",
       "name": "Primeira Liga",
-      "latest_match_date": "2026-12-04",
-      "next_fixture_date": "2026-12-05",
-      "upcoming_fixture_count": 198,
+      "latest_match_date": "2026-12-05",
+      "next_fixture_date": "2026-12-06",
+      "upcoming_fixture_count": 195,
       "next_fixture": {
-        "id": 567369,
+        "id": 567366,
         "week": 13,
-        "home": "CD Nacional",
-        "away": "SL Benfica",
-        "utcDate": "2026-12-05T15:30:00Z",
+        "home": "Amadora",
+        "away": "Gil Vicente",
+        "utcDate": "2026-12-06T15:30:00Z",
         "status": "TIMED",
         "venue": ""
       },
       "dft_leader": "SL Benfica",
-      "dft_leader_pts": 21,
+      "dft_leader_pts": 24,
       "std_leader": "Porto",
-      "std_leader_pts": 36,
+      "std_leader_pts": 37,
       "top_weak_points_club": "Porto",
-      "top_weak_points": 18,
+      "top_weak_points": 19,
       "lowest_weak_points_club": "Estoril Praia",
       "lowest_weak_points": 0
     },
     {
       "code": "SA",
       "name": "Serie A",
-      "latest_match_date": "2026-12-04",
-      "next_fixture_date": "2026-12-05",
-      "upcoming_fixture_count": 249,
+      "latest_match_date": "2026-12-05",
+      "next_fixture_date": "2026-12-06",
+      "upcoming_fixture_count": 246,
       "next_fixture": {
-        "id": 558507,
+        "id": 558499,
         "week": 14,
-        "home": "Monza",
-        "away": "Como 1907",
-        "utcDate": "2026-12-05T14:00:00Z",
+        "home": "Genoa",
+        "away": "Torino",
+        "utcDate": "2026-12-06T11:30:00Z",
         "status": "TIMED",
         "venue": ""
       },

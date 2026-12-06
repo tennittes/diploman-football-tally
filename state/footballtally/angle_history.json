@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "vertical": "footballtally",
   "entries": [
     {
@@ -104,6 +104,16 @@
       "angle_name": "",
       "family": "tier_shifts",
       "opening_class": "entity_first"
+    },
+    {
+      "run_date_utc": "2026-12-06",
+      "effective_data_date": "2026-12-05",
+      "cadence_mode": "sunday_synthesis",
+      "vertical": "footballtally",
+      "angle_id": "30",
+      "angle_name": "delivery_and_pressure_audit",
+      "family": "weekend_and_quiet_cycle_synthesis",
+      "opening_class": "process_first"
     }
   ]
 }

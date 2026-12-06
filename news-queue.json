@@ -2,6 +2,60 @@
   "newsReports": [
     {
       "type": "scored_brief",
+      "id": "scored-ftb-2026-12-06",
+      "run_date_utc": "2026-12-06",
+      "effective_data_date": "2026-12-05",
+      "latest_matchday_date": "2026-12-05",
+      "is_quiet_weekday_rotation": false,
+      "cadence_mode": "sunday_synthesis",
+      "status": "queued",
+      "published": false,
+      "publish_after_utc": "2026-12-06T06:00:00.000Z",
+      "publish_window_utc": "05:00-07:00 UTC",
+      "publish_window_wat": "06:00-08:00 WAT",
+      "prepared_at_utc": "2026-12-06T11:30:14.985Z",
+      "queued_at_utc": "2026-12-06T11:30:14.985Z",
+      "target_url": "https://www.diplomantimes.com",
+      "vertical": "footballtally",
+      "source_domain": "https://footballtally.diplomantimes.com/",
+      "angle_id": "30",
+      "angle_name": "delivery_and_pressure_audit",
+      "angle_family": "weekend_and_quiet_cycle_synthesis",
+      "opening_class": "process_first",
+      "headline_skeleton": "Weekly Synthesis: Weak Points & Trailing Pressure Around [TopWpClub] ([WpDelta] WP) in [League]",
+      "lede_rule": "Sentence 1 evaluates Weak Points conversion and lower-table pressure across the week's baseline; Sentence 2 names the contrasting outlier clubs.",
+      "weak_points_context": {
+        "has_divergence": true,
+        "top_club": "Dortmund",
+        "max_weak_points": 13,
+        "lowest_club": "M'gladbach",
+        "min_weak_points": 2
+      },
+      "title": "Weekly Synthesis: Weak Points & Trailing Pressure Around Dortmund (+13 WP) in Bundesliga",
+      "summary": "Weekly synthesis audits Weak Points and lower-table pressure around Dortmund (+13 WP) on 2026-12-06 (latest matchday 2026-12-05).",
+      "social_excerpt": "Weekly Synthesis: Weak Points & Trailing Pressure Around Dortmund (+13 WP) in Bundesliga\n\nWeekly synthesis audits Weak Points and lower-table pressure around Dortmund (+13 WP) on 2026-12-06 (latest matchday 2026-12-05).\n\nRead the full multi-league telemetry brief: https://www.diplomantimes.com",
+      "labels": [
+        "News Report",
+        "Diploman Times",
+        "Football Tally",
+        "BL1",
+        "Angle 30"
+      ],
+      "featured_image": {
+        "src": "https://raw.githubusercontent.com/tennittes/diploman-football-tally/main/assets/cards/ftb-2026-12-06.png",
+        "alt": "Bundesliga Football Tally Telemetry — 2026-12-06",
+        "target_url": "https://www.diplomantimes.com"
+      },
+      "lead_narrative": "Auditing conversion and trailing pressure on 2026-12-06 (latest matchday 2026-12-05) highlights Dortmund at +13 WP alongside M'gladbach (3 DFT pts) in the Bundesliga (BL1), while RB Leipzig holds 18 DFT points.",
+      "story_body": [
+        "At the top of the Bundesliga two-half standings as of 2026-12-06 (latest matchday 2026-12-05), the leading trio sits at 1. RB Leipzig (18 pts, +4 WP), 2. Leverkusen (16 pts, +9 WP), and 3. Bayern (15 pts, +11 WP). RB Leipzig holds a 2-point cushion over Leverkusen and leads third-placed Bayern by 3 points.",
+        "The standard full-time standings present a contrasting picture, led by Bayern (26 pts, +11 WP), Leverkusen (25 pts, +9 WP), and Freiburg (24 pts, +11 WP). Bayern stays 1 points clear of Leverkusen in full-time points, and Weak Points (STD minus DFT) show the largest positive cushions on Dortmund (+13 WP: 24 STD vs 11 DFT), Bayern (+11 WP: 26 STD vs 15 DFT), and Freiburg (+11 WP: 24 STD vs 13 DFT) while M'gladbach posts the lowest Weak Points tally at +2 WP, reflecting points collected from draws or single-half wins.",
+        "At the opposite end of the Bundesliga two-half table, M'gladbach (3 pts, +2 WP), Schalke (4 pts, +3 WP), and Union Berlin (4 pts, +3 WP) sit under sustained points pressure, while M'gladbach (5 pts), Schalke (7 pts), and Union Berlin (7 pts) occupy the lower full-time spots.",
+        "Across other tracked top-flight competitions on 2026-12-06 (latest matchday 2026-12-05), table leaders include Campeonato Brasileiro Serie A (Flamengo on 53 two-half pts; Flamengo on 82 full-time pts; max WP: Cruzeiro +43), Eredivisie (PSV on 31 two-half pts; PSV on 35 full-time pts; max WP: Twente +15), Ligue 1 (PSG on 19 two-half pts; PSG on 32 full-time pts; max WP: PSG +13), La Liga (Barça on 32 two-half pts; Barça on 42 full-time pts; max WP: Real Madrid +18), Premier League (Brentford on 17 two-half pts; Arsenal on 30 full-time pts; max WP: Arsenal +15), Primeira Liga (SL Benfica on 24 two-half pts; Porto on 37 full-time pts; max WP: Porto +19), and Serie A (Roma on 26 two-half pts; Lazio on 35 full-time pts; max WP: Inter +18)."
+      ]
+    },
+    {
+      "type": "scored_brief",
       "id": "scored-ftb-2026-12-05",
       "run_date_utc": "2026-12-05",
       "status": "queued",

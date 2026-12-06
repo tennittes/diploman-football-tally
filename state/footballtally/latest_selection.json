@@ -1,24 +1,25 @@
 {
-  "schema_version": "1.0.0",
-  "run_date_utc": "2026-12-05",
+  "schema_version": "2.0.0",
+  "run_date_utc": "2026-12-06",
+  "effective_data_date": "2026-12-05",
+  "cadence_mode": "sunday_synthesis",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
   "is_friday_rollover": false,
-  "selected_angle_id": "15",
-  "angle_name": "",
-  "family": "tier_shifts",
-  "opening_class": "entity_first",
-  "headline_skeleton": "[RunnerUp] Pressures [Entity] in [League] DFT Top Tier",
-  "lede_rule": "Sentence 1 states the runner-up's DFT tally and gap to the leader; Sentence 2 notes third-place positioning.",
+  "selected_angle_id": "30",
+  "angle_name": "delivery_and_pressure_audit",
+  "family": "weekend_and_quiet_cycle_synthesis",
+  "opening_class": "process_first",
+  "headline_skeleton": "Weekly Synthesis: Weak Points & Trailing Pressure Around [TopWpClub] ([WpDelta] WP) in [League]",
+  "lede_rule": "Sentence 1 evaluates Weak Points conversion and lower-table pressure across the week's baseline; Sentence 2 names the contrasting outlier clubs.",
   "weak_points_context": {
     "has_divergence": true,
-    "top_club": "Porto",
-    "max_weak_points": 18,
-    "lowest_club": "Estoril Praia",
-    "min_weak_points": 0
+    "top_club": "Dortmund",
+    "max_weak_points": 13,
+    "lowest_club": "M'gladbach",
+    "min_weak_points": 2
   },
   "excluded_recent_ids": [
-    "08",
     "03",
     "06",
     "09",
@@ -28,10 +29,11 @@
     "05",
     "04",
     "02",
-    "23"
+    "23",
+    "15"
   ],
   "excluded_recent_families": [
-    "baseline_deviations",
-    "temporal_rollover_trajectory"
+    "temporal_rollover_trajectory",
+    "tier_shifts"
   ]
 }
