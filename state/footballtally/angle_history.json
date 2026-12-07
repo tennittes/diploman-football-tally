@@ -114,6 +114,16 @@
       "angle_name": "delivery_and_pressure_audit",
       "family": "weekend_and_quiet_cycle_synthesis",
       "opening_class": "process_first"
+    },
+    {
+      "run_date_utc": "2026-12-07",
+      "effective_data_date": "2026-12-06",
+      "cadence_mode": "quiet_weekday_synthesis",
+      "vertical": "footballtally",
+      "angle_id": "31",
+      "angle_name": "pre_cycle_threshold_benchmark",
+      "family": "weekend_and_quiet_cycle_synthesis",
+      "opening_class": "metric_first"
     }
   ]
 }

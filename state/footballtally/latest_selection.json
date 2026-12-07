@@ -1,26 +1,25 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-06",
-  "effective_data_date": "2026-12-05",
-  "cadence_mode": "sunday_synthesis",
+  "run_date_utc": "2026-12-07",
+  "effective_data_date": "2026-12-06",
+  "cadence_mode": "quiet_weekday_synthesis",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
   "is_friday_rollover": false,
-  "selected_angle_id": "30",
-  "angle_name": "delivery_and_pressure_audit",
+  "selected_angle_id": "31",
+  "angle_name": "pre_cycle_threshold_benchmark",
   "family": "weekend_and_quiet_cycle_synthesis",
-  "opening_class": "process_first",
-  "headline_skeleton": "Weekly Synthesis: Weak Points & Trailing Pressure Around [TopWpClub] ([WpDelta] WP) in [League]",
-  "lede_rule": "Sentence 1 evaluates Weak Points conversion and lower-table pressure across the week's baseline; Sentence 2 names the contrasting outlier clubs.",
+  "opening_class": "metric_first",
+  "headline_skeleton": "Table Benchmark: [Entity] ([Score] DFT) Sets [Margin]-Pt Top-Three Spread in [League]",
+  "lede_rule": "Sentence 1 establishes the threshold points and margins heading into the next active matchday cycle; Sentence 2 lists the top three pacesetters.",
   "weak_points_context": {
     "has_divergence": true,
-    "top_club": "Arsenal",
-    "max_weak_points": 15,
-    "lowest_club": "Crystal Palace",
-    "min_weak_points": 3
+    "top_club": "Porto",
+    "max_weak_points": 19,
+    "lowest_club": "Estoril Praia",
+    "min_weak_points": 1
   },
   "excluded_recent_ids": [
-    "03",
     "06",
     "09",
     "01",
@@ -29,11 +28,13 @@
     "05",
     "04",
     "02",
+    "03",
     "23",
-    "15"
+    "15",
+    "30"
   ],
   "excluded_recent_families": [
-    "temporal_rollover_trajectory",
-    "tier_shifts"
+    "tier_shifts",
+    "weekend_and_quiet_cycle_synthesis"
   ]
 }
