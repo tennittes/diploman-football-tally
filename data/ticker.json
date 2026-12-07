@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T18:25:27.284Z",
+  "updated_at": "2026-12-07T10:42:26.864Z",
   "leagues": {
     "pl": [
       {
@@ -100,6 +100,17 @@
         "h1_away": 1,
         "h2_home": 1,
         "h2_away": 1
+      },
+      {
+        "home": "Tottenham",
+        "away": "Arsenal",
+        "home_score": 1,
+        "away_score": 1,
+        "week": 14,
+        "h1_home": 1,
+        "h1_away": 0,
+        "h2_home": 0,
+        "h2_away": 1
       }
     ],
     "pd": [
@@ -192,6 +203,28 @@
         "h1_away": 2,
         "h2_home": 1,
         "h2_away": 0
+      },
+      {
+        "home": "Juventus",
+        "away": "Udinese",
+        "home_score": 4,
+        "away_score": 0,
+        "week": 14,
+        "h1_home": 1,
+        "h1_away": 0,
+        "h2_home": 3,
+        "h2_away": 0
+      },
+      {
+        "home": "Milan",
+        "away": "Parma",
+        "home_score": 1,
+        "away_score": 0,
+        "week": 14,
+        "h1_home": 0,
+        "h1_away": 0,
+        "h2_home": 1,
+        "h2_away": 0
       }
     ],
     "bl1": [
@@ -282,6 +315,17 @@
         "h1_away": 1,
         "h2_home": 0,
         "h2_away": 0
+      },
+      {
+        "home": "Elversberg",
+        "away": "Stuttgart",
+        "home_score": 5,
+        "away_score": 2,
+        "week": 12,
+        "h1_home": 3,
+        "h1_away": 0,
+        "h2_home": 2,
+        "h2_away": 2
       }
     ],
     "fl1": [
@@ -372,6 +416,17 @@
         "h1_away": 1,
         "h2_home": 2,
         "h2_away": 2
+      },
+      {
+        "home": "Marseille",
+        "away": "Nice",
+        "home_score": 1,
+        "away_score": 0,
+        "week": 13,
+        "h1_home": 0,
+        "h1_away": 0,
+        "h2_home": 1,
+        "h2_away": 0
       }
     ],
     "ded": [
@@ -529,6 +584,28 @@
         "h1_home": 2,
         "h1_away": 1,
         "h2_home": 0,
+        "h2_away": 1
+      },
+      {
+        "home": "Estoril Praia",
+        "away": "Vitória SC",
+        "home_score": 0,
+        "away_score": 0,
+        "week": 13,
+        "h1_home": 0,
+        "h1_away": 0,
+        "h2_home": 0,
+        "h2_away": 0
+      },
+      {
+        "home": "Famalicão",
+        "away": "Acad. Viseu",
+        "home_score": 3,
+        "away_score": 1,
+        "week": 13,
+        "h1_home": 1,
+        "h1_away": 0,
+        "h2_home": 2,
         "h2_away": 1
       }
     ],
