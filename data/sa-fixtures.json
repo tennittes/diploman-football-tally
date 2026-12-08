@@ -1,23 +1,5 @@
 [
   {
-    "id": 558506,
-    "week": 14,
-    "home": "Venezia FC",
-    "away": "Sassuolo",
-    "utcDate": "2026-12-07T17:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 558503,
-    "week": 14,
-    "home": "Fiorentina",
-    "away": "Cagliari",
-    "utcDate": "2026-12-07T19:45:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 558491,
     "week": 15,
     "home": "Udinese",
