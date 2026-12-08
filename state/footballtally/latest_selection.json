@@ -1,26 +1,25 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-07",
-  "effective_data_date": "2026-12-06",
+  "run_date_utc": "2026-12-08",
+  "effective_data_date": "2026-12-07",
   "cadence_mode": "quiet_weekday_synthesis",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
   "is_friday_rollover": false,
-  "selected_angle_id": "31",
-  "angle_name": "pre_cycle_threshold_benchmark",
+  "selected_angle_id": "29",
+  "angle_name": "weekly_balance_synthesis",
   "family": "weekend_and_quiet_cycle_synthesis",
-  "opening_class": "metric_first",
-  "headline_skeleton": "Table Benchmark: [Entity] ([Score] DFT) Sets [Margin]-Pt Top-Three Spread in [League]",
-  "lede_rule": "Sentence 1 establishes the threshold points and margins heading into the next active matchday cycle; Sentence 2 lists the top three pacesetters.",
+  "opening_class": "qualifier_first",
+  "headline_skeleton": "Weekly Synthesis: [Entity] ([Score] DFT) and [StdLeader] ([StdScore] STD) Lead [League]",
+  "lede_rule": "Sentence 1 synthesizes the full-week standing balance across DFT and STD tables; Sentence 2 highlights the net leader and runner-up margin.",
   "weak_points_context": {
     "has_divergence": true,
-    "top_club": "Porto",
-    "max_weak_points": 19,
-    "lowest_club": "Estoril Praia",
-    "min_weak_points": 1
+    "top_club": "Inter",
+    "max_weak_points": 18,
+    "lowest_club": "Monza",
+    "min_weak_points": 0
   },
   "excluded_recent_ids": [
-    "06",
     "09",
     "01",
     "07",
@@ -31,10 +30,10 @@
     "03",
     "23",
     "15",
-    "30"
+    "30",
+    "31"
   ],
   "excluded_recent_families": [
-    "tier_shifts",
     "weekend_and_quiet_cycle_synthesis"
   ]
 }
