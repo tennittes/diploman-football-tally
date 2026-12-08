@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T15:56:36.107Z",
+  "updated_at": "2026-12-08T15:46:05.410Z",
   "leagues": {
     "pl": [
       {
@@ -223,6 +223,28 @@
         "week": 14,
         "h1_home": 0,
         "h1_away": 0,
+        "h2_home": 1,
+        "h2_away": 0
+      },
+      {
+        "home": "Venezia FC",
+        "away": "Sassuolo",
+        "home_score": 2,
+        "away_score": 1,
+        "week": 14,
+        "h1_home": 0,
+        "h1_away": 1,
+        "h2_home": 2,
+        "h2_away": 0
+      },
+      {
+        "home": "Fiorentina",
+        "away": "Cagliari",
+        "home_score": 3,
+        "away_score": 1,
+        "week": 14,
+        "h1_home": 2,
+        "h1_away": 1,
         "h2_home": 1,
         "h2_away": 0
       }
@@ -607,6 +629,17 @@
         "h1_away": 0,
         "h2_home": 2,
         "h2_away": 1
+      },
+      {
+        "home": "Alverca",
+        "away": "Moreirense",
+        "home_score": 4,
+        "away_score": 2,
+        "week": 13,
+        "h1_home": 2,
+        "h1_away": 0,
+        "h2_home": 2,
+        "h2_away": 2
       }
     ],
     "bsa": [
