@@ -2,6 +2,60 @@
   "newsReports": [
     {
       "type": "scored_brief",
+      "id": "scored-ftb-2026-12-09",
+      "run_date_utc": "2026-12-09",
+      "effective_data_date": "2026-12-07",
+      "latest_matchday_date": "2026-12-07",
+      "is_quiet_weekday_rotation": true,
+      "cadence_mode": "midweek_synthesis",
+      "status": "queued",
+      "published": false,
+      "publish_after_utc": "2026-12-09T06:00:00.000Z",
+      "publish_window_utc": "05:00-07:00 UTC",
+      "publish_window_wat": "06:00-08:00 WAT",
+      "prepared_at_utc": "2026-12-09T09:29:05.110Z",
+      "queued_at_utc": "2026-12-09T09:29:05.110Z",
+      "target_url": "https://www.diplomantimes.com",
+      "vertical": "footballtally",
+      "source_domain": "https://footballtally.diplomantimes.com/",
+      "angle_id": "26",
+      "angle_name": "structural_asymmetry_deep_dive",
+      "angle_family": "weekend_and_quiet_cycle_synthesis",
+      "opening_class": "contrast_first",
+      "headline_skeleton": "Deep Lens: How [Entity] ([Score] DFT) and [TopWpClub] ([WpDelta] WP) Split [League]",
+      "lede_rule": "Sentence 1 examines structural divergence between DFT leaders and Weak Points leaders without repeating Friday's headline; Sentence 2 cites exact comparative readings.",
+      "weak_points_context": {
+        "has_divergence": true,
+        "top_club": "Paris FC",
+        "max_weak_points": 14,
+        "lowest_club": "Strasbourg",
+        "min_weak_points": 2
+      },
+      "title": "Deep Lens: How PSG (19 DFT) and Paris FC (+14 WP) Split Ligue 1",
+      "summary": "Weekend structural lens compares PSG (19 DFT) against Paris FC (+14 WP) on 2026-12-09 (latest matchday 2026-12-07).",
+      "social_excerpt": "Deep Lens: How PSG (19 DFT) and Paris FC (+14 WP) Split Ligue 1\n\nWeekend structural lens compares PSG (19 DFT) against Paris FC (+14 WP) on 2026-12-09 (latest matchday 2026-12-07).\n\nRead the full multi-league telemetry brief: https://www.diplomantimes.com",
+      "labels": [
+        "News Report",
+        "Diploman Times",
+        "Football Tally",
+        "FL1",
+        "Angle 26"
+      ],
+      "featured_image": {
+        "src": "https://raw.githubusercontent.com/tennittes/diploman-football-tally/main/assets/cards/ftb-2026-12-09.png",
+        "alt": "Ligue 1 Football Tally Telemetry — 2026-12-09",
+        "target_url": "https://www.diplomantimes.com"
+      },
+      "lead_narrative": "Examining structural asymmetry on 2026-12-09 (latest matchday 2026-12-07) pairs Ligue 1 (FL1) two-half leader PSG (19 DFT pts) against Weak Points leader Paris FC (+14 WP: 24 STD vs. 10 DFT) and tight-margin club Strasbourg (+2 WP).",
+      "story_body": [
+        "At the top of the Ligue 1 two-half standings as of 2026-12-09 (latest matchday 2026-12-07), the leading trio sits at 1. PSG (19 pts, +13 WP), 2. Olympique Lyon (13 pts, +10 WP), and 3. Monaco (12 pts, +11 WP). PSG holds a 6-point cushion over Olympique Lyon and leads third-placed Monaco by 7 points.",
+        "The standard full-time standings present a contrasting picture, led by PSG (32 pts, +13 WP), Marseille (24 pts, +13 WP), and Paris FC (24 pts, +14 WP). PSG stays 8 points clear of Marseille in full-time points, and Weak Points (STD minus DFT) show the largest positive cushions on Paris FC (+14 WP: 24 STD vs 10 DFT), PSG (+13 WP: 32 STD vs 19 DFT), and Marseille (+13 WP: 24 STD vs 11 DFT) while Strasbourg posts the lowest Weak Points tally at +2 WP, reflecting points collected from draws or single-half wins.",
+        "At the opposite end of the Ligue 1 two-half table, Le Havre (2 pts, +3 WP), Angers SCO (4 pts, +4 WP), and Troyes (5 pts, +6 WP) sit under sustained points pressure, while Le Havre (5 pts), Angers SCO (8 pts), and Troyes (11 pts) occupy the lower full-time spots.",
+        "Across other tracked top-flight competitions on 2026-12-09 (latest matchday 2026-12-07), table leaders include Bundesliga (RB Leipzig on 18 two-half pts; Dortmund on 27 full-time pts; max WP: Dortmund +15), Campeonato Brasileiro Serie A (Flamengo on 53 two-half pts; Flamengo on 82 full-time pts; max WP: Cruzeiro +43), Eredivisie (PSV on 31 two-half pts; PSV on 35 full-time pts; max WP: Twente +15), La Liga (Barça on 35 two-half pts; Barça on 45 full-time pts; max WP: Real Madrid +19), Premier League (Brentford on 18 two-half pts; Arsenal on 31 full-time pts; max WP: Arsenal +15), Primeira Liga (SL Benfica on 24 two-half pts; Porto on 37 full-time pts; max WP: Porto +19), and Serie A (Roma on 26 two-half pts; Lazio on 36 full-time pts; max WP: Inter +18)."
+      ]
+    },
+    {
+      "type": "scored_brief",
       "id": "scored-ftb-2026-12-08",
       "run_date_utc": "2026-12-08",
       "effective_data_date": "2026-12-07",

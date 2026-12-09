@@ -14,10 +14,10 @@
   "lede_rule": "Sentence 1 examines structural divergence between DFT leaders and Weak Points leaders without repeating Friday's headline; Sentence 2 cites exact comparative readings.",
   "weak_points_context": {
     "has_divergence": true,
-    "top_club": "Inter",
-    "max_weak_points": 18,
-    "lowest_club": "Monza",
-    "min_weak_points": 0
+    "top_club": "Paris FC",
+    "max_weak_points": 14,
+    "lowest_club": "Strasbourg",
+    "min_weak_points": 2
   },
   "excluded_recent_ids": [
     "01",

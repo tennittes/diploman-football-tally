@@ -11,132 +11,123 @@
   "is_quiet_weekday_rotation": true,
   "vertical": "footballtally",
   "tracked_league_count": 8,
-  "active_league_code": "SA",
-  "active_league_name": "Serie A",
+  "active_league_code": "FL1",
+  "active_league_name": "Ligue 1",
   "next_fixture_date_utc": "2026-12-11",
-  "upcoming_fixture_count": 240,
+  "upcoming_fixture_count": 189,
   "next_fixture": {
-    "id": 558491,
-    "week": 15,
-    "home": "Udinese",
-    "away": "Frosinone",
+    "id": 559602,
+    "week": 14,
+    "home": "Auxerre",
+    "away": "Toulouse",
     "utcDate": "2026-12-11T19:45:00Z",
     "status": "TIMED",
     "venue": ""
   },
   "next_fixtures": [
     {
-      "id": 558491,
-      "week": 15,
-      "home": "Udinese",
-      "away": "Frosinone",
+      "id": 559602,
+      "week": 14,
+      "home": "Auxerre",
+      "away": "Toulouse",
       "utcDate": "2026-12-11T19:45:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558494,
-      "week": 15,
-      "home": "Cagliari",
-      "away": "Venezia FC",
-      "utcDate": "2026-12-12T14:00:00Z",
+      "id": 559596,
+      "week": 14,
+      "home": "PSG",
+      "away": "Paris FC",
+      "utcDate": "2026-12-12T16:15:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558492,
-      "week": 15,
-      "home": "Lecce",
-      "away": "Sassuolo",
-      "utcDate": "2026-12-12T17:00:00Z",
-      "status": "TIMED",
-      "venue": ""
-    },
-    {
-      "id": 558490,
-      "week": 15,
-      "home": "Como 1907",
-      "away": "Bologna",
+      "id": 559595,
+      "week": 14,
+      "home": "Nice",
+      "away": "RC Lens",
       "utcDate": "2026-12-12T19:45:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558498,
-      "week": 15,
-      "home": "Lazio",
-      "away": "Roma",
-      "utcDate": "2026-12-13T11:30:00Z",
+      "id": 559597,
+      "week": 14,
+      "home": "Angers SCO",
+      "away": "Strasbourg",
+      "utcDate": "2026-12-12T19:45:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558495,
-      "week": 15,
-      "home": "Inter",
-      "away": "Torino",
+      "id": 559598,
+      "week": 14,
+      "home": "Brest",
+      "away": "Troyes",
+      "utcDate": "2026-12-12T19:45:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 559599,
+      "week": 14,
+      "home": "Le Havre",
+      "away": "Le Mans",
+      "utcDate": "2026-12-12T19:45:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 559601,
+      "week": 14,
+      "home": "Lorient",
+      "away": "Lille",
       "utcDate": "2026-12-13T14:00:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558493,
-      "week": 15,
-      "home": "Parma",
-      "away": "Fiorentina",
-      "utcDate": "2026-12-13T17:00:00Z",
+      "id": 559600,
+      "week": 14,
+      "home": "Stade Rennais",
+      "away": "Monaco",
+      "utcDate": "2026-12-13T16:15:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558489,
-      "week": 15,
-      "home": "Napoli",
-      "away": "Milan",
+      "id": 559594,
+      "week": 14,
+      "home": "Olympique Lyon",
+      "away": "Marseille",
       "utcDate": "2026-12-13T19:45:00Z",
-      "status": "TIMED",
-      "venue": ""
-    },
-    {
-      "id": 558497,
-      "week": 15,
-      "home": "Atalanta",
-      "away": "Genoa",
-      "utcDate": "2026-12-14T17:30:00Z",
-      "status": "TIMED",
-      "venue": ""
-    },
-    {
-      "id": 558496,
-      "week": 15,
-      "home": "Juventus",
-      "away": "Monza",
-      "utcDate": "2026-12-14T19:45:00Z",
       "status": "TIMED",
       "venue": ""
     }
   ],
-  "top_primary_entity": "Roma",
-  "top_primary_score": 26,
-  "top_weak_points_club": "Inter",
-  "maxWeakPoints": 18,
-  "lowest_weak_points_club": "Monza",
-  "minWeakPoints": 0,
+  "top_primary_entity": "PSG",
+  "top_primary_score": 19,
+  "top_weak_points_club": "Paris FC",
+  "maxWeakPoints": 14,
+  "lowest_weak_points_club": "Strasbourg",
+  "minWeakPoints": 2,
   "hasWeakPointsDivergence": true,
   "maxPositiveDelta": 3,
   "maxNegativeDelta": 0,
   "flatTopWatchCount": 0,
   "hasPostSpikeReversion": false,
   "creepStreakDays": 2,
-  "hasPrimarySecondarySplit": true,
-  "hasInverseDivergence": true,
+  "hasPrimarySecondarySplit": false,
+  "hasInverseDivergence": false,
   "hasThroughputGap": false,
   "hasStabilityLead": false,
-  "hasDualTopTier": false,
+  "hasDualTopTier": true,
   "maxZoneClusterCount": 3,
   "hasCorridorOrDerbyDriver": false,
   "isTopMarginTight": false,
-  "hasBottomTierDrag": false,
+  "hasBottomTierDrag": true,
   "hasTierCrossover": true,
   "hasFiscalOrFundingTrigger": false,
   "hasLeadershipOrTacticalShift": false,
@@ -149,140 +140,140 @@
   "active_league_standings": {
     "dft_top3": [
       {
-        "club": "Roma",
-        "code": "ROM",
-        "dft_pts": 26,
-        "std_pts": 33,
-        "weak_points": 7
+        "club": "PSG",
+        "code": "PSG",
+        "dft_pts": 19,
+        "std_pts": 32,
+        "weak_points": 13
       },
       {
-        "club": "Lazio",
-        "code": "LAZ",
-        "dft_pts": 20,
-        "std_pts": 36,
-        "weak_points": 16
+        "club": "Olympique Lyon",
+        "code": "OLY",
+        "dft_pts": 13,
+        "std_pts": 23,
+        "weak_points": 10
       },
       {
-        "club": "Milan",
-        "code": "MIL",
-        "dft_pts": 18,
-        "std_pts": 33,
-        "weak_points": 15
+        "club": "Monaco",
+        "code": "MON",
+        "dft_pts": 12,
+        "std_pts": 23,
+        "weak_points": 11
       }
     ],
     "dft_bottom3": [
       {
-        "club": "Sassuolo",
-        "code": "SAS",
-        "dft_pts": 4,
-        "std_pts": 9,
-        "weak_points": 5
-      },
-      {
-        "club": "Venezia FC",
-        "code": "VEN",
-        "dft_pts": 4,
-        "std_pts": 10,
-        "weak_points": 6
-      },
-      {
-        "club": "Parma",
-        "code": "PAR",
-        "dft_pts": 5,
-        "std_pts": 8,
+        "club": "Le Havre",
+        "code": "LE ",
+        "dft_pts": 2,
+        "std_pts": 5,
         "weak_points": 3
+      },
+      {
+        "club": "Angers SCO",
+        "code": "ANG",
+        "dft_pts": 4,
+        "std_pts": 8,
+        "weak_points": 4
+      },
+      {
+        "club": "Troyes",
+        "code": "TRO",
+        "dft_pts": 5,
+        "std_pts": 11,
+        "weak_points": 6
       }
     ],
     "std_top3": [
       {
-        "club": "Lazio",
-        "code": "LAZ",
-        "dft_pts": 20,
-        "std_pts": 36,
-        "weak_points": 16
+        "club": "PSG",
+        "code": "PSG",
+        "dft_pts": 19,
+        "std_pts": 32,
+        "weak_points": 13
       },
       {
-        "club": "Roma",
-        "code": "ROM",
-        "dft_pts": 26,
-        "std_pts": 33,
-        "weak_points": 7
+        "club": "Marseille",
+        "code": "MAR",
+        "dft_pts": 11,
+        "std_pts": 24,
+        "weak_points": 13
       },
       {
-        "club": "Milan",
-        "code": "MIL",
-        "dft_pts": 18,
-        "std_pts": 33,
-        "weak_points": 15
+        "club": "Paris FC",
+        "code": "PAR",
+        "dft_pts": 10,
+        "std_pts": 24,
+        "weak_points": 14
       }
     ],
     "std_bottom3": [
       {
-        "club": "Parma",
-        "code": "PAR",
-        "dft_pts": 5,
-        "std_pts": 8,
+        "club": "Le Havre",
+        "code": "LE ",
+        "dft_pts": 2,
+        "std_pts": 5,
         "weak_points": 3
       },
       {
-        "club": "Sassuolo",
-        "code": "SAS",
+        "club": "Angers SCO",
+        "code": "ANG",
         "dft_pts": 4,
-        "std_pts": 9,
-        "weak_points": 5
+        "std_pts": 8,
+        "weak_points": 4
       },
       {
-        "club": "Udinese",
-        "code": "UDI",
+        "club": "Troyes",
+        "code": "TRO",
         "dft_pts": 5,
-        "std_pts": 9,
-        "weak_points": 4
+        "std_pts": 11,
+        "weak_points": 6
       }
     ],
     "weak_points_top3": [
       {
-        "club": "Inter",
-        "code": "INT",
-        "dft_pts": 15,
-        "std_pts": 33,
-        "weak_points": 18
+        "club": "Paris FC",
+        "code": "PAR",
+        "dft_pts": 10,
+        "std_pts": 24,
+        "weak_points": 14
       },
       {
-        "club": "Lazio",
-        "code": "LAZ",
-        "dft_pts": 20,
-        "std_pts": 36,
-        "weak_points": 16
+        "club": "PSG",
+        "code": "PSG",
+        "dft_pts": 19,
+        "std_pts": 32,
+        "weak_points": 13
       },
       {
-        "club": "Milan",
-        "code": "MIL",
-        "dft_pts": 18,
-        "std_pts": 33,
-        "weak_points": 15
+        "club": "Marseille",
+        "code": "MAR",
+        "dft_pts": 11,
+        "std_pts": 24,
+        "weak_points": 13
       }
     ],
     "weak_points_bottom3": [
       {
-        "club": "Monza",
-        "code": "MON",
-        "dft_pts": 13,
+        "club": "Strasbourg",
+        "code": "STR",
+        "dft_pts": 11,
         "std_pts": 13,
-        "weak_points": 0
-      },
-      {
-        "club": "Fiorentina",
-        "code": "FIO",
-        "dft_pts": 10,
-        "std_pts": 12,
         "weak_points": 2
       },
       {
-        "club": "Parma",
-        "code": "PAR",
-        "dft_pts": 5,
-        "std_pts": 8,
+        "club": "Le Havre",
+        "code": "LE ",
+        "dft_pts": 2,
+        "std_pts": 5,
         "weak_points": 3
+      },
+      {
+        "club": "Angers SCO",
+        "code": "ANG",
+        "dft_pts": 4,
+        "std_pts": 8,
+        "weak_points": 4
       }
     ]
   },
