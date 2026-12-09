@@ -137,13 +137,13 @@
     },
     {
       "run_date_utc": "2026-12-09",
-      "effective_data_date": "2026-12-07",
-      "cadence_mode": "midweek_synthesis",
+      "effective_data_date": "2026-12-09",
+      "cadence_mode": "midweek_matchday_active",
       "vertical": "footballtally",
-      "angle_id": "26",
-      "angle_name": "structural_asymmetry_deep_dive",
-      "family": "weekend_and_quiet_cycle_synthesis",
-      "opening_class": "contrast_first"
+      "angle_id": "16",
+      "angle_name": "",
+      "family": "execution_momentum",
+      "opening_class": "metric_first"
     }
   ]
 }
