@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-08",
+  "run_date_utc": "2026-12-09",
   "effective_data_date": "2026-12-07",
   "cadence_mode": "quiet_weekday_synthesis",
   "vertical": "footballtally",
@@ -20,7 +20,6 @@
     "min_weak_points": 0
   },
   "excluded_recent_ids": [
-    "09",
     "01",
     "07",
     "10",
@@ -31,7 +30,8 @@
     "23",
     "15",
     "30",
-    "31"
+    "31",
+    "29"
   ],
   "excluded_recent_families": [
     "weekend_and_quiet_cycle_synthesis"

@@ -2,6 +2,60 @@
   "newsReports": [
     {
       "type": "scored_brief",
+      "id": "scored-ftb-2026-12-09",
+      "run_date_utc": "2026-12-09",
+      "effective_data_date": "2026-12-07",
+      "latest_matchday_date": "2026-12-07",
+      "is_quiet_weekday_rotation": true,
+      "cadence_mode": "quiet_weekday_synthesis",
+      "status": "queued",
+      "published": false,
+      "publish_after_utc": "2026-12-09T06:00:00.000Z",
+      "publish_window_utc": "05:00-07:00 UTC",
+      "publish_window_wat": "06:00-08:00 WAT",
+      "prepared_at_utc": "2026-12-09T06:42:26.573Z",
+      "queued_at_utc": "2026-12-09T06:42:26.573Z",
+      "target_url": "https://www.diplomantimes.com",
+      "vertical": "footballtally",
+      "source_domain": "https://footballtally.diplomantimes.com/",
+      "angle_id": "29",
+      "angle_name": "weekly_balance_synthesis",
+      "angle_family": "weekend_and_quiet_cycle_synthesis",
+      "opening_class": "qualifier_first",
+      "headline_skeleton": "Weekly Synthesis: [Entity] ([Score] DFT) and [StdLeader] ([StdScore] STD) Lead [League]",
+      "lede_rule": "Sentence 1 synthesizes the full-week standing balance across DFT and STD tables; Sentence 2 highlights the net leader and runner-up margin.",
+      "weak_points_context": {
+        "has_divergence": true,
+        "top_club": "Inter",
+        "max_weak_points": 18,
+        "lowest_club": "Monza",
+        "min_weak_points": 0
+      },
+      "title": "Weekly Synthesis: Roma (26 DFT) and Lazio (36 STD) Lead Serie A",
+      "summary": "Weekly synthesis reviews Roma (26 DFT) and Lazio (36 STD) on 2026-12-09 (latest matchday 2026-12-07).",
+      "social_excerpt": "Weekly Synthesis: Roma (26 DFT) and Lazio (36 STD) Lead Serie A\n\nWeekly synthesis reviews Roma (26 DFT) and Lazio (36 STD) on 2026-12-09 (latest matchday 2026-12-07).\n\nRead the full multi-league telemetry brief: https://www.diplomantimes.com",
+      "labels": [
+        "News Report",
+        "Diploman Times",
+        "Football Tally",
+        "SA",
+        "Angle 29"
+      ],
+      "featured_image": {
+        "src": "https://raw.githubusercontent.com/tennittes/diploman-football-tally/main/assets/cards/ftb-2026-12-09.png",
+        "alt": "Serie A Football Tally Telemetry — 2026-12-09",
+        "target_url": "https://www.diplomantimes.com"
+      },
+      "lead_narrative": "Synthesizing the Serie A (SA) table on 2026-12-09 (latest matchday 2026-12-07), Roma leads two-half points on 26 DFT ahead of Lazio (20 DFT), while Lazio leads full-time standings on 36 STD points.",
+      "story_body": [
+        "At the top of the Serie A two-half standings as of 2026-12-09 (latest matchday 2026-12-07), the leading trio sits at 1. Roma (26 pts, +7 WP), 2. Lazio (20 pts, +16 WP), and 3. Milan (18 pts, +15 WP). Roma holds a 6-point cushion over Lazio and leads third-placed Milan by 8 points.",
+        "The standard full-time standings present a contrasting picture, led by Lazio (36 pts, +16 WP), Roma (33 pts, +7 WP), and Milan (33 pts, +15 WP). Lazio stays 3 points clear of Roma in full-time points, and Weak Points (STD minus DFT) show the largest positive cushions on Inter (+18 WP: 33 STD vs 15 DFT), Lazio (+16 WP: 36 STD vs 20 DFT), and Milan (+15 WP: 33 STD vs 18 DFT) while Monza posts the lowest Weak Points tally at 0 WP, reflecting points collected from draws or single-half wins.",
+        "At the opposite end of the Serie A two-half table, Sassuolo (4 pts, +5 WP), Venezia FC (4 pts, +6 WP), and Parma (5 pts, +3 WP) sit under sustained points pressure, while Parma (8 pts), Sassuolo (9 pts), and Udinese (9 pts) occupy the lower full-time spots.",
+        "Across other tracked top-flight competitions on 2026-12-09 (latest matchday 2026-12-07), table leaders include Bundesliga (RB Leipzig on 18 two-half pts; Dortmund on 27 full-time pts; max WP: Dortmund +15), Campeonato Brasileiro Serie A (Flamengo on 53 two-half pts; Flamengo on 82 full-time pts; max WP: Cruzeiro +43), Eredivisie (PSV on 31 two-half pts; PSV on 35 full-time pts; max WP: Twente +15), Ligue 1 (PSG on 19 two-half pts; PSG on 32 full-time pts; max WP: Paris FC +14), La Liga (Barça on 35 two-half pts; Barça on 45 full-time pts; max WP: Real Madrid +19), Premier League (Brentford on 18 two-half pts; Arsenal on 31 full-time pts; max WP: Arsenal +15), and Primeira Liga (SL Benfica on 24 two-half pts; Porto on 37 full-time pts; max WP: Porto +19)."
+      ]
+    },
+    {
+      "type": "scored_brief",
       "id": "scored-ftb-2026-12-08",
       "run_date_utc": "2026-12-08",
       "effective_data_date": "2026-12-07",
