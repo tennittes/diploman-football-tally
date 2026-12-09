@@ -15,7 +15,16 @@ function saveJson(filePath, data) {
 
 function getUtcDayOfWeek(dateStr) {
   const d = new Date(`${String(dateStr || "").slice(0, 10)}T00:00:00Z`);
-  return Number.isNaN(d.getTime()) ? null : d.getUTCDay(); // 0=Sun, 5=Fri, 6=Sat
+  return Number.isNaN(d.getTime()) ? null : d.getUTCDay(); // 0=Sun, 1=Mon, 2=Tue, 3=Wed, 4=Thu, 5=Fri, 6=Sat
+}
+
+function isMondayUtc(dateStr) {
+  return getUtcDayOfWeek(dateStr) === 1;
+}
+
+function isMidweekTueToFriUtc(dateStr) {
+  const dow = getUtcDayOfWeek(dateStr);
+  return dow !== null && dow >= 2 && dow <= 5;
 }
 
 function isFridayUtc(dateStr) {
@@ -72,8 +81,59 @@ function pickDeterministic(candidates, seedStr) {
   return candidates[hash % candidates.length];
 }
 
+function selectFromPool(searchPool, { recentIds, recentFamilies, lastAngleId, lastOpeningClass, metrics, seedStr, priorEntries }) {
+  // 1. Strictest: condition match + not in last 12 IDs + not in last 2 families + new opening_class
+  let candidates = searchPool.filter(
+    (a) =>
+      !recentIds.has(a.id) &&
+      (!a.family || !recentFamilies.has(a.family)) &&
+      (!lastOpeningClass || a.opening_class !== lastOpeningClass) &&
+      evaluateCondition(a.condition, metrics)
+  );
+
+  // 2. Relax opening_class while preserving 12-run ID cooldown & 2-run family cooldown
+  if (candidates.length === 0) {
+    candidates = searchPool.filter(
+      (a) =>
+        !recentIds.has(a.id) &&
+        (!a.family || !recentFamilies.has(a.family)) &&
+        evaluateCondition(a.condition, metrics)
+    );
+  }
+
+  // 3. Relax family cooldown while preserving 12-run ID cooldown
+  if (candidates.length === 0) {
+    candidates = searchPool.filter(
+      (a) => !recentIds.has(a.id) && evaluateCondition(a.condition, metrics)
+    );
+  }
+
+  // 4. Relax condition match while preserving 12-run ID cooldown
+  if (candidates.length === 0) {
+    candidates = searchPool.filter((a) => !recentIds.has(a.id));
+  }
+
+  // 5. Fallback to last-7 ID cooldown
+  if (candidates.length === 0) {
+    const last7 = new Set(priorEntries.slice(-7).map((e) => e.angle_id));
+    candidates = searchPool.filter((a) => !last7.has(a.id));
+  }
+
+  // 6. Never repeat the immediately preceding run's angle_id if alternatives exist
+  if (candidates.length === 0 && lastAngleId) {
+    candidates = searchPool.filter((a) => String(a.id) !== String(lastAngleId));
+  }
+
+  if (candidates.length === 0) {
+    candidates = searchPool;
+  }
+
+  return pickDeterministic(candidates, seedStr);
+}
+
 function selectDailyAngle({ vertical, runDateUtc, anglesPath, metricsPath, historyPath, contractPath }) {
   const activeVertical = vertical || "footballtally";
+  const isFootball = activeVertical === "footballtally";
   const contract = loadJson(contractPath, { domain: "https://www.diplomantimes.com/" });
   const resolvedAnglesPath = resolveAnglesFilePath(anglesPath);
   const anglesDoc = loadJson(resolvedAnglesPath, { angles: [] });
@@ -82,11 +142,12 @@ function selectDailyAngle({ vertical, runDateUtc, anglesPath, metricsPath, histo
   const historyDoc = loadJson(historyPath, { entries: [] });
   const historyEntries = Array.isArray(historyDoc.entries) ? historyDoc.entries : [];
 
+  const isMonday = isMondayUtc(runDateUtc);
+  const isMidweekTueToFri = isMidweekTueToFriUtc(runDateUtc);
   const isFriday = isFridayUtc(runDateUtc);
   const isSaturday = isSaturdayUtc(runDateUtc);
   const isSunday = isSundayUtc(runDateUtc);
   const hasNewMatches = Boolean(metrics.hasNewMatchOutcomes ?? metrics.has_new_matches);
-  const isQuietWeekday = Boolean(metrics.isQuietWeekdayRotation ?? metrics.is_quiet_weekday_rotation);
   const effectiveDataDate = metrics.effective_data_date || metrics.latest_match_date_utc || runDateUtc;
 
   const priorEntries = historyEntries.filter(
@@ -97,13 +158,14 @@ function selectDailyAngle({ vertical, runDateUtc, anglesPath, metricsPath, histo
   const recentIds = new Set(priorEntries.slice(-12).map((e) => e.angle_id));
   const recentFamilies = new Set(priorEntries.slice(-2).map((e) => e.family).filter(Boolean));
   const lastEntry = priorEntries.length ? priorEntries[priorEntries.length - 1] : null;
+  const lastAngleId = lastEntry ? lastEntry.angle_id : null;
   const lastOpeningClass = lastEntry ? lastEntry.opening_class : null;
 
   const eligibleForVertical = allAngles.filter((a) => {
     const hasSyntax = a.syntax && typeof a.syntax === "object" && Boolean(a.syntax[activeVertical]);
     const hasVerticalArray = Array.isArray(a.verticals) && a.verticals.includes(activeVertical);
     if (!hasSyntax && !hasVerticalArray) return false;
-    if (String(a.id) === "23" && !isFriday) return false;
+    if (!isFootball && String(a.id) === "23" && !isFriday) return false;
     return true;
   });
 
@@ -114,87 +176,114 @@ function selectDailyAngle({ vertical, runDateUtc, anglesPath, metricsPath, histo
   let chosen = null;
   let cadenceMode = "matchday_active";
 
-  if (isFriday) {
-    cadenceMode = "friday_rollover";
-    chosen = eligibleForVertical.find((a) => String(a.id) === "23") || null;
-  } else if (isSaturday || isSunday || (isQuietWeekday && !hasNewMatches)) {
-    cadenceMode = isSaturday
-      ? "saturday_deep_dive"
-      : isSunday
-      ? "sunday_synthesis"
-      : "quiet_weekday_synthesis";
+  if (isFootball) {
+    // Football Tally Cadence:
+    // - Sat, Sun, Mon: Primary match direct analysis days
+    // - Tue–Fri WITH new match outcomes: Direct match analysis (e.g., Champions League / midweek fixtures)
+    // - Tue–Fri WITHOUT new match outcomes: Midweek synthesis with strict anti-repetition
+    const isPrimaryWeekendMatchWindow = isSaturday || isSunday || isMonday;
 
-    const targetRole = isSaturday ? "saturday_deep_dive" : "sunday_synthesis";
-    const preferredIds = isSaturday ? ["26", "27", "28"] : ["29", "30", "31"];
-    const pool = eligibleForVertical.filter(
-      (a) => a.role === targetRole || preferredIds.includes(String(a.id))
-    );
+    if (isPrimaryWeekendMatchWindow || (isMidweekTueToFri && hasNewMatches)) {
+      cadenceMode = isPrimaryWeekendMatchWindow ? "matchday_active" : "midweek_matchday_active";
+      const directPool = eligibleForVertical.filter(
+        (a) => a.family !== "weekend_and_quiet_cycle_synthesis" && String(a.id) !== "23"
+      );
+      const searchPool = directPool.length > 0 ? directPool : eligibleForVertical;
 
-    if (pool.length > 0) {
-      let weekendCandidates = pool.filter(
+      chosen = selectFromPool(searchPool, {
+        recentIds,
+        recentFamilies,
+        lastAngleId,
+        lastOpeningClass,
+        metrics,
+        seedStr: `${runDateUtc}:${activeVertical}:${cadenceMode}`,
+        priorEntries
+      });
+    } else {
+      // Quiet Tue–Fri synthesis window (no new midweek matches)
+      cadenceMode = isFriday ? "friday_rollover_synthesis" : "midweek_synthesis";
+      const synthesisIds = new Set(["23", "26", "27", "28", "29", "30", "31"]);
+      const synthesisPool = eligibleForVertical.filter(
+        (a) => a.family === "weekend_and_quiet_cycle_synthesis" || synthesisIds.has(String(a.id))
+      );
+
+      // Prefer non-recent synthesis angles first; if exhausted, rotate across unused cross-slate angles
+      let freshSynthesis = synthesisPool.filter(
         (a) =>
           !recentIds.has(a.id) &&
+          String(a.id) !== String(lastAngleId) &&
           (!lastOpeningClass || a.opening_class !== lastOpeningClass) &&
           evaluateCondition(a.condition, metrics)
       );
-      if (weekendCandidates.length === 0) {
-        weekendCandidates = pool.filter((a) => !recentIds.has(a.id));
+      if (freshSynthesis.length === 0) {
+        freshSynthesis = synthesisPool.filter(
+          (a) => !recentIds.has(a.id) && String(a.id) !== String(lastAngleId)
+        );
       }
-      if (weekendCandidates.length === 0) {
-        weekendCandidates = pool;
+
+      if (freshSynthesis.length > 0) {
+        chosen = pickDeterministic(freshSynthesis, `${runDateUtc}:${activeVertical}:${cadenceMode}`);
+      } else {
+        const nonSynthesisPool = eligibleForVertical.filter(
+          (a) => !synthesisIds.has(String(a.id)) && a.family !== "weekend_and_quiet_cycle_synthesis"
+        );
+        const fallbackPool = nonSynthesisPool.length > 0 ? nonSynthesisPool : eligibleForVertical;
+        chosen = selectFromPool(fallbackPool, {
+          recentIds,
+          recentFamilies,
+          lastAngleId,
+          lastOpeningClass,
+          metrics,
+          seedStr: `${runDateUtc}:${activeVertical}:${cadenceMode}`,
+          priorEntries
+        });
       }
-      chosen = pickDeterministic(weekendCandidates, `${runDateUtc}:${activeVertical}:${cadenceMode}`);
     }
-  }
-
-  if (!chosen) {
-    const activePool = eligibleForVertical.filter(
-      (a) => a.family !== "weekend_and_quiet_cycle_synthesis"
-    );
-    const searchPool = activePool.length > 0 ? activePool : eligibleForVertical;
-
-    // 1. Strictest: condition match + not in last 12 IDs + not in last 2 families + new opening_class
-    let candidates = searchPool.filter(
-      (a) =>
-        !recentIds.has(a.id) &&
-        (!a.family || !recentFamilies.has(a.family)) &&
-        (!lastOpeningClass || a.opening_class !== lastOpeningClass) &&
-        evaluateCondition(a.condition, metrics)
-    );
-
-    // 2. Relax opening_class while preserving 12-run ID cooldown & 2-run family cooldown
-    if (candidates.length === 0) {
-      candidates = searchPool.filter(
-        (a) =>
-          !recentIds.has(a.id) &&
-          (!a.family || !recentFamilies.has(a.family)) &&
-          evaluateCondition(a.condition, metrics)
+  } else {
+    // Non-football verticals (Governance Score / Policing Intel): weekend synthesis + Friday rollover
+    if (isFriday) {
+      cadenceMode = "friday_rollover";
+      chosen = eligibleForVertical.find((a) => String(a.id) === "23") || null;
+    } else if (isSaturday || isSunday) {
+      cadenceMode = isSaturday ? "saturday_deep_dive" : "sunday_synthesis";
+      const targetRole = isSaturday ? "saturday_deep_dive" : "sunday_synthesis";
+      const preferredIds = isSaturday ? ["26", "27", "28"] : ["29", "30", "31"];
+      const pool = eligibleForVertical.filter(
+        (a) => a.role === targetRole || preferredIds.includes(String(a.id))
       );
+
+      if (pool.length > 0) {
+        let weekendCandidates = pool.filter(
+          (a) =>
+            !recentIds.has(a.id) &&
+            (!lastOpeningClass || a.opening_class !== lastOpeningClass) &&
+            evaluateCondition(a.condition, metrics)
+        );
+        if (weekendCandidates.length === 0) {
+          weekendCandidates = pool.filter((a) => !recentIds.has(a.id));
+        }
+        if (weekendCandidates.length === 0) {
+          weekendCandidates = pool;
+        }
+        chosen = pickDeterministic(weekendCandidates, `${runDateUtc}:${activeVertical}:${cadenceMode}`);
+      }
     }
 
-    // 3. Relax family cooldown while preserving 12-run ID cooldown
-    if (candidates.length === 0) {
-      candidates = searchPool.filter(
-        (a) => !recentIds.has(a.id) && evaluateCondition(a.condition, metrics)
+    if (!chosen) {
+      const activePool = eligibleForVertical.filter(
+        (a) => a.family !== "weekend_and_quiet_cycle_synthesis"
       );
+      const searchPool = activePool.length > 0 ? activePool : eligibleForVertical;
+      chosen = selectFromPool(searchPool, {
+        recentIds,
+        recentFamilies,
+        lastAngleId,
+        lastOpeningClass,
+        metrics,
+        seedStr: `${runDateUtc}:${activeVertical}`,
+        priorEntries
+      });
     }
-
-    // 4. Relax condition match while preserving 12-run ID cooldown
-    if (candidates.length === 0) {
-      candidates = searchPool.filter((a) => !recentIds.has(a.id));
-    }
-
-    // 5. Fallback to last-7 ID cooldown
-    if (candidates.length === 0) {
-      const last7 = new Set(priorEntries.slice(-7).map((e) => e.angle_id));
-      candidates = searchPool.filter((a) => !last7.has(a.id));
-    }
-
-    if (candidates.length === 0) {
-      candidates = searchPool;
-    }
-
-    chosen = pickDeterministic(candidates, `${runDateUtc}:${activeVertical}`);
   }
 
   const resolvedSkeleton =
