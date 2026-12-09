@@ -341,7 +341,13 @@ function buildFootballWeekendDraft(angleId, ctx) {
     gapTop3
   } = ctx;
 
-  const secondLeague = otherLeagues[0] || null;
+  const safeOtherLeagues = Array.isArray(otherLeagues) ? otherLeagues : [];
+  const seedBasis = String((typeof dateStr !== "undefined" ? dateStr : "") || dataRefPhrase || "");
+  const dateSeed = seedBasis
+    .split("")
+    .reduce((acc, ch) => (acc * 31 + ch.charCodeAt(0)) >>> 0, Number(angleId) || 1);
+  const secondLeague =
+    safeOtherLeagues.length > 0 ? safeOtherLeagues[dateSeed % safeOtherLeagues.length] : null;
   const wpVal = formatDelta(topWpClub.weak_points ?? 0);
   const lowWpVal = formatDelta(lowestWpClub.weak_points ?? 0);
 
