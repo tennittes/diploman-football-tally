@@ -176,35 +176,32 @@ function computeLeagueStandingsFromMatches(matches) {
   }));
 }
 
-function selectMostActiveLeague(leagueSummaries) {
-  const withMatches = leagueSummaries.filter((l) => l.completed_match_count > 0);
-  if (withMatches.length === 0) {
-    return leagueSummaries.find((l) => l.code === "PL") || leagueSummaries[0] || null;
+function getDaySeedIndex(dateStr, modulo) {
+  const clean = String(dateStr || "").slice(0, 10);
+  const parts = clean.split("-");
+  const dayNum = parts.length === 3 ? Number(parts[2]) : 1;
+  let hash = Number.isFinite(dayNum) ? dayNum : 1;
+  for (let i = 0; i < clean.length; i++) {
+    hash = (hash * 31 + clean.charCodeAt(i)) >>> 0;
   }
-
-  return withMatches
-    .slice()
-    .sort((a, b) => {
-      // 1. Most recent completed match calendar date (YYYY-MM-DD)
-      const dateCmp = String(b.latest_match_date || "").localeCompare(String(a.latest_match_date || ""));
-      if (dateCmp !== 0) return dateCmp;
-
-      // 2. More matches completed on that latest date (e.g., full weekend slate vs single Friday kickoff)
-      if (b.latest_date_match_count !== a.latest_date_match_count) {
-        return b.latest_date_match_count - a.latest_date_match_count;
-      }
-
-      // 3. Exact latest kickoff timestamp (ISO-8601 UTC)
-      const tsCmp = String(b.latest_match_utc || "").localeCompare(String(a.latest_match_utc || ""));
-      if (tsCmp !== 0) return tsCmp;
-
-      // 4. Tie-breaker preference for PL
-      if (a.code === "PL") return -1;
-      if (b.code === "PL") return 1;
-      return a.code.localeCompare(b.code);
-    })[0];
+  return hash % modulo;
 }
 
+function selectMostActiveLeague(leagueSummaries, runDateUtc = "", hasNewMatchOutcomes = false) {
+  if (!Array.isArray(leagueSummaries) || leagueSummaries.length === 0) return null;
+
+  const playedToday = hasNewMatchOutcomes
+    ? leagueSummaries.filter((l) => l.matches_on_run_date > 0)
+    : [];
+
+  if (playedToday.length > 0) {
+    const idx = getDaySeedIndex(runDateUtc, playedToday.length);
+    return playedToday[idx];
+  }
+
+  const idx = getDaySeedIndex(runDateUtc, leagueSummaries.length);
+  return leagueSummaries[idx];
+}
 function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
   const leagueSummaries = [];
   let latestMatchIso = null;
@@ -290,8 +287,9 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
     });
   }
 
+  const hasNewMatchOutcomes = newMatchesCountOnDate > 0;
   const active =
-    selectMostActiveLeague(leagueSummaries) || {
+    selectMostActiveLeague(leagueSummaries, runDateUtc, hasNewMatchOutcomes) || {
       code: "PL",
       name: "Premier League",
       upcoming_fixture_count: 0,
@@ -315,7 +313,6 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
     };
 
   const resolvedMatchdayDate = latestMatchIso || runDateUtc;
-  const hasNewMatchOutcomes = newMatchesCountOnDate > 0;
   const isQuietWeekdayRotation = isWeekdayDate(runDateUtc) && !hasNewMatchOutcomes;
   const effectiveDataDate = hasNewMatchOutcomes ? runDateUtc : resolvedMatchdayDate;
 
