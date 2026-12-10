@@ -2,6 +2,60 @@
   "newsReports": [
     {
       "type": "scored_brief",
+      "id": "scored-ftb-2026-12-10",
+      "run_date_utc": "2026-12-10",
+      "effective_data_date": "2026-12-09",
+      "latest_matchday_date": "2026-12-09",
+      "is_quiet_weekday_rotation": true,
+      "cadence_mode": "midweek_synthesis",
+      "status": "queued",
+      "published": false,
+      "publish_after_utc": "2026-12-10T06:00:00.000Z",
+      "publish_window_utc": "05:00-07:00 UTC",
+      "publish_window_wat": "06:00-08:00 WAT",
+      "prepared_at_utc": "2026-12-10T05:53:46.398Z",
+      "queued_at_utc": "2026-12-10T05:53:46.398Z",
+      "target_url": "https://www.diplomantimes.com",
+      "vertical": "footballtally",
+      "source_domain": "https://footballtally.diplomantimes.com/",
+      "angle_id": "26",
+      "angle_name": "structural_asymmetry_deep_dive",
+      "angle_family": "weekend_and_quiet_cycle_synthesis",
+      "opening_class": "contrast_first",
+      "headline_skeleton": "Deep Lens: How [Entity] ([Score] DFT) and [TopWpClub] ([WpDelta] WP) Split [League]",
+      "lede_rule": "Sentence 1 examines structural divergence between DFT leaders and Weak Points leaders without repeating Friday's headline; Sentence 2 cites exact comparative readings.",
+      "weak_points_context": {
+        "has_divergence": true,
+        "top_club": "Twente",
+        "max_weak_points": 15,
+        "lowest_club": "Den Haag",
+        "min_weak_points": 2
+      },
+      "title": "Deep Lens: How PSV (31 DFT) and Twente (+15 WP) Split Eredivisie",
+      "summary": "Weekend structural lens compares PSV (31 DFT) against Twente (+15 WP) on 2026-12-10 (latest matchday 2026-12-09).",
+      "social_excerpt": "Deep Lens: How PSV (31 DFT) and Twente (+15 WP) Split Eredivisie\n\nWeekend structural lens compares PSV (31 DFT) against Twente (+15 WP) on 2026-12-10 (latest matchday 2026-12-09).\n\nRead the full multi-league telemetry brief: https://www.diplomantimes.com",
+      "labels": [
+        "News Report",
+        "Diploman Times",
+        "Football Tally",
+        "DED",
+        "Angle 26"
+      ],
+      "featured_image": {
+        "src": "https://raw.githubusercontent.com/tennittes/diploman-football-tally/main/assets/cards/ftb-2026-12-10.png",
+        "alt": "Eredivisie Football Tally Telemetry — 2026-12-10",
+        "target_url": "https://www.diplomantimes.com"
+      },
+      "lead_narrative": "Examining structural asymmetry on 2026-12-10 (latest matchday 2026-12-09) pairs Eredivisie (DED) two-half leader PSV (31 DFT pts) against Weak Points leader Twente (+15 WP: 30 STD vs. 15 DFT) and tight-margin club Den Haag (+2 WP).",
+      "story_body": [
+        "At the top of the Eredivisie two-half standings as of 2026-12-10 (latest matchday 2026-12-09), the leading trio sits at 1. PSV (31 pts, +4 WP), 2. Ajax (21 pts, +11 WP), and 3. Heerenveen (17 pts, +13 WP). PSV holds a 10-point cushion over Ajax and leads third-placed Heerenveen by 14 points.",
+        "The standard full-time standings present a contrasting picture, led by PSV (35 pts, +4 WP), Ajax (32 pts, +11 WP), and Heerenveen (30 pts, +13 WP). PSV stays 3 points clear of Ajax in full-time points, and Weak Points (STD minus DFT) show the largest positive cushions on Twente (+15 WP: 30 STD vs 15 DFT), Sittard (+15 WP: 24 STD vs 9 DFT), and Heerenveen (+13 WP: 30 STD vs 17 DFT) while Den Haag posts the lowest Weak Points tally at +2 WP, reflecting points collected from draws or single-half wins.",
+        "At the opposite end of the Eredivisie two-half table, Willem II (3 pts, +4 WP), Telstar (4 pts, +7 WP), and Utrecht (6 pts, +9 WP) sit under sustained points pressure, while Willem II (7 pts), Den Haag (9 pts), and Telstar (11 pts) occupy the lower full-time spots.",
+        "Across other tracked top-flight competitions on 2026-12-10 (latest matchday 2026-12-09), table leaders include Bundesliga (RB Leipzig on 18 two-half pts; Dortmund on 27 full-time pts; max WP: Dortmund +15), Campeonato Brasileiro Serie A (Flamengo on 53 two-half pts; Flamengo on 82 full-time pts; max WP: Cruzeiro +43), Ligue 1 (PSG on 19 two-half pts; PSG on 32 full-time pts; max WP: Paris FC +14), La Liga (Barça on 35 two-half pts; Barça on 45 full-time pts; max WP: Real Madrid +19), Premier League (Brentford on 18 two-half pts; Arsenal on 31 full-time pts; max WP: Arsenal +15), Primeira Liga (SL Benfica on 24 two-half pts; Porto on 37 full-time pts; max WP: Porto +19), and Serie A (Roma on 26 two-half pts; Lazio on 36 full-time pts; max WP: Inter +18)."
+      ]
+    },
+    {
+      "type": "scored_brief",
       "id": "scored-ftb-2026-12-09",
       "run_date_utc": "2026-12-09",
       "effective_data_date": "2026-12-07",

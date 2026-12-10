@@ -144,6 +144,16 @@
       "angle_name": "",
       "family": "execution_momentum",
       "opening_class": "metric_first"
+    },
+    {
+      "run_date_utc": "2026-12-10",
+      "effective_data_date": "2026-12-09",
+      "cadence_mode": "midweek_synthesis",
+      "vertical": "footballtally",
+      "angle_id": "26",
+      "angle_name": "structural_asymmetry_deep_dive",
+      "family": "weekend_and_quiet_cycle_synthesis",
+      "opening_class": "contrast_first"
     }
   ]
 }
