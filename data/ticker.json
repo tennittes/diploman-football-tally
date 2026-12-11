@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T21:12:23.497Z",
+  "updated_at": "2026-12-11T22:14:33.927Z",
   "leagues": {
     "pl": [
       {
@@ -251,204 +251,28 @@
     ],
     "bl1": [
       {
-        "home": "Bayern",
-        "away": "SC Paderborn",
-        "home_score": 1,
-        "away_score": 0,
-        "week": 12,
-        "h1_home": 1,
-        "h1_away": 0,
-        "h2_home": 0,
-        "h2_away": 0
-      },
-      {
-        "home": "Union Berlin",
-        "away": "HSV",
-        "home_score": 1,
-        "away_score": 2,
-        "week": 12,
-        "h1_home": 1,
-        "h1_away": 1,
-        "h2_home": 0,
-        "h2_away": 1
-      },
-      {
-        "home": "Leverkusen",
-        "away": "M'gladbach",
-        "home_score": 3,
-        "away_score": 1,
-        "week": 12,
-        "h1_home": 0,
-        "h1_away": 1,
-        "h2_home": 3,
-        "h2_away": 0
-      },
-      {
-        "home": "RB Leipzig",
-        "away": "Mainz",
+        "home": "HSV",
+        "away": "Schalke",
         "home_score": 1,
         "away_score": 3,
-        "week": 12,
-        "h1_home": 1,
-        "h1_away": 1,
-        "h2_home": 0,
-        "h2_away": 2
-      },
-      {
-        "home": "Freiburg",
-        "away": "Hoffenheim",
-        "home_score": 1,
-        "away_score": 1,
-        "week": 12,
-        "h1_home": 1,
-        "h1_away": 1,
-        "h2_home": 0,
-        "h2_away": 0
-      },
-      {
-        "home": "Augsburg",
-        "away": "1. FC Köln",
-        "home_score": 2,
-        "away_score": 0,
-        "week": 12,
+        "week": 13,
         "h1_home": 0,
-        "h1_away": 0,
-        "h2_home": 2,
-        "h2_away": 0
-      },
-      {
-        "home": "Frankfurt",
-        "away": "Bremen",
-        "home_score": 2,
-        "away_score": 1,
-        "week": 12,
-        "h1_home": 1,
-        "h1_away": 1,
+        "h1_away": 3,
         "h2_home": 1,
         "h2_away": 0
-      },
-      {
-        "home": "Schalke",
-        "away": "Dortmund",
-        "home_score": 0,
-        "away_score": 1,
-        "week": 12,
-        "h1_home": 0,
-        "h1_away": 1,
-        "h2_home": 0,
-        "h2_away": 0
-      },
-      {
-        "home": "Elversberg",
-        "away": "Stuttgart",
-        "home_score": 5,
-        "away_score": 2,
-        "week": 12,
-        "h1_home": 3,
-        "h1_away": 0,
-        "h2_home": 2,
-        "h2_away": 2
       }
     ],
     "fl1": [
       {
-        "home": "Toulouse",
-        "away": "PSG",
-        "home_score": 0,
-        "away_score": 2,
-        "week": 13,
-        "h1_home": 0,
-        "h1_away": 2,
-        "h2_home": 0,
-        "h2_away": 0
-      },
-      {
-        "home": "Lille",
-        "away": "Auxerre",
+        "home": "Auxerre",
+        "away": "Toulouse",
         "home_score": 1,
         "away_score": 1,
-        "week": 13,
-        "h1_home": 0,
-        "h1_away": 1,
-        "h2_home": 1,
-        "h2_away": 0
-      },
-      {
-        "home": "Monaco",
-        "away": "Angers SCO",
-        "home_score": 2,
-        "away_score": 1,
-        "week": 13,
-        "h1_home": 1,
-        "h1_away": 1,
-        "h2_home": 1,
-        "h2_away": 0
-      },
-      {
-        "home": "RC Lens",
-        "away": "Le Havre",
-        "home_score": 0,
-        "away_score": 1,
-        "week": 13,
-        "h1_home": 0,
-        "h1_away": 1,
-        "h2_home": 0,
-        "h2_away": 0
-      },
-      {
-        "home": "Strasbourg",
-        "away": "Lorient",
-        "home_score": 0,
-        "away_score": 2,
-        "week": 13,
+        "week": 14,
         "h1_home": 0,
         "h1_away": 0,
-        "h2_home": 0,
-        "h2_away": 2
-      },
-      {
-        "home": "Paris FC",
-        "away": "Le Mans",
-        "home_score": 0,
-        "away_score": 0,
-        "week": 13,
-        "h1_home": 0,
-        "h1_away": 0,
-        "h2_home": 0,
-        "h2_away": 0
-      },
-      {
-        "home": "Troyes",
-        "away": "Olympique Lyon",
-        "home_score": 1,
-        "away_score": 2,
-        "week": 13,
-        "h1_home": 0,
-        "h1_away": 1,
         "h2_home": 1,
         "h2_away": 1
-      },
-      {
-        "home": "Stade Rennais",
-        "away": "Brest",
-        "home_score": 4,
-        "away_score": 3,
-        "week": 13,
-        "h1_home": 2,
-        "h1_away": 1,
-        "h2_home": 2,
-        "h2_away": 2
-      },
-      {
-        "home": "Marseille",
-        "away": "Nice",
-        "home_score": 1,
-        "away_score": 0,
-        "week": 13,
-        "h1_home": 0,
-        "h1_away": 0,
-        "h2_home": 1,
-        "h2_away": 0
       }
     ],
     "ded": [
