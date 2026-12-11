@@ -2,6 +2,60 @@
   "newsReports": [
     {
       "type": "scored_brief",
+      "id": "scored-ftb-2026-12-11",
+      "run_date_utc": "2026-12-11",
+      "effective_data_date": "2026-12-09",
+      "latest_matchday_date": "2026-12-09",
+      "is_quiet_weekday_rotation": true,
+      "cadence_mode": "friday_rollover_synthesis",
+      "status": "queued",
+      "published": false,
+      "publish_after_utc": "2026-12-11T06:00:00.000Z",
+      "publish_window_utc": "05:00-07:00 UTC",
+      "publish_window_wat": "06:00-08:00 WAT",
+      "prepared_at_utc": "2026-12-11T09:29:09.016Z",
+      "queued_at_utc": "2026-12-11T09:29:09.016Z",
+      "target_url": "https://www.diplomantimes.com",
+      "vertical": "footballtally",
+      "source_domain": "https://footballtally.diplomantimes.com/",
+      "angle_id": "27",
+      "angle_name": "lower_tier_vulnerability_audit",
+      "angle_family": "weekend_and_quiet_cycle_synthesis",
+      "opening_class": "entity_first",
+      "headline_skeleton": "Deep Lens: Lower-Tier Two-Half Audit Around [TailClub] ([TailScore] DFT) in [League]",
+      "lede_rule": "Sentence 1 shifts focus to trailing clubs in the held dataset; Sentence 2 contrasts them against the top-tier DFT benchmark.",
+      "weak_points_context": {
+        "has_divergence": true,
+        "top_club": "Real Madrid",
+        "max_weak_points": 19,
+        "lowest_club": "Málaga",
+        "min_weak_points": -1
+      },
+      "title": "Deep Lens: Lower-Tier Two-Half Audit Around Levante (4 DFT) in La Liga",
+      "summary": "Weekend lower-tier review contrasts Levante (4 DFT) with Barça (35 DFT) on 2026-12-11 (latest matchday 2026-12-09).",
+      "social_excerpt": "Deep Lens: Lower-Tier Two-Half Audit Around Levante (4 DFT) in La Liga\n\nWeekend lower-tier review contrasts Levante (4 DFT) with Barça (35 DFT) on 2026-12-11 (latest matchday 2026-12-09).\n\nRead the full multi-league telemetry brief: https://www.diplomantimes.com",
+      "labels": [
+        "News Report",
+        "Diploman Times",
+        "Football Tally",
+        "PD",
+        "Angle 27"
+      ],
+      "featured_image": {
+        "src": "https://raw.githubusercontent.com/tennittes/diploman-football-tally/main/assets/cards/ftb-2026-12-11.png",
+        "alt": "La Liga Football Tally Telemetry — 2026-12-11",
+        "target_url": "https://www.diplomantimes.com"
+      },
+      "lead_narrative": "A lower-tier two-half audit on 2026-12-11 (latest matchday 2026-12-09) spotlights Levante (4 DFT pts) and Getafe (5 DFT pts) in the La Liga (PD), contrasting their pace against frontrunner Barça (35 DFT pts).",
+      "story_body": [
+        "At the top of the La Liga two-half standings as of 2026-12-11 (latest matchday 2026-12-09), the leading trio sits at 1. Barça (35 pts, +10 WP), 2. Real Madrid (18 pts, +19 WP), and 3. Atleti (18 pts, +16 WP). Barça holds a 17-point cushion over Real Madrid and leads third-placed Atleti by 17 points.",
+        "The standard full-time standings present a contrasting picture, led by Barça (45 pts, +10 WP), Real Madrid (37 pts, +19 WP), and Atleti (34 pts, +16 WP). Barça stays 8 points clear of Real Madrid in full-time points, and Weak Points (STD minus DFT) show the largest positive cushions on Real Madrid (+19 WP: 37 STD vs 18 DFT), Real Betis (+18 WP: 30 STD vs 12 DFT), and Atleti (+16 WP: 34 STD vs 18 DFT) while Málaga posts the lowest Weak Points tally at -1 WP, reflecting points collected from draws or single-half wins.",
+        "At the opposite end of the La Liga two-half table, Levante (4 pts, +8 WP), Getafe (5 pts, +8 WP), and Valencia (5 pts, +11 WP) sit under sustained points pressure, while Málaga (5 pts), Elche (11 pts), and Levante (12 pts) occupy the lower full-time spots.",
+        "Across other tracked top-flight competitions on 2026-12-11 (latest matchday 2026-12-09), table leaders include Bundesliga (RB Leipzig on 18 two-half pts; Dortmund on 27 full-time pts; max WP: Dortmund +15), Campeonato Brasileiro Serie A (Flamengo on 53 two-half pts; Flamengo on 82 full-time pts; max WP: Cruzeiro +43), Eredivisie (PSV on 31 two-half pts; PSV on 35 full-time pts; max WP: Twente +15), Ligue 1 (PSG on 19 two-half pts; PSG on 32 full-time pts; max WP: Paris FC +14), Premier League (Brentford on 18 two-half pts; Arsenal on 31 full-time pts; max WP: Arsenal +15), Primeira Liga (SL Benfica on 24 two-half pts; Porto on 37 full-time pts; max WP: Porto +19), and Serie A (Roma on 26 two-half pts; Lazio on 36 full-time pts; max WP: Inter +18)."
+      ]
+    },
+    {
+      "type": "scored_brief",
       "id": "scored-ftb-2026-12-10",
       "run_date_utc": "2026-12-10",
       "effective_data_date": "2026-12-09",

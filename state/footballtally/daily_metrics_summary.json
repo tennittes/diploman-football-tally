@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-10",
+  "run_date_utc": "2026-12-11",
   "effective_data_date": "2026-12-09",
   "latest_match_date_utc": "2026-12-09",
   "latest_matchday_date": "2026-12-09",
@@ -11,108 +11,117 @@
   "is_quiet_weekday_rotation": true,
   "vertical": "footballtally",
   "tracked_league_count": 8,
-  "active_league_code": "DED",
-  "active_league_name": "Eredivisie",
-  "next_fixture_date_utc": "2026-12-12",
-  "upcoming_fixture_count": 171,
+  "active_league_code": "PD",
+  "active_league_name": "La Liga",
+  "next_fixture_date_utc": "2026-12-11",
+  "upcoming_fixture_count": 228,
   "next_fixture": {
-    "id": 558804,
+    "id": 564783,
     "week": 16,
-    "home": "Utrecht",
-    "away": "Sittard",
-    "utcDate": "2026-12-12T15:30:00Z",
+    "home": "Elche",
+    "away": "Sevilla FC",
+    "utcDate": "2026-12-11T20:00:00Z",
     "status": "TIMED",
     "venue": ""
   },
   "next_fixtures": [
     {
-      "id": 558804,
+      "id": 564783,
       "week": 16,
-      "home": "Utrecht",
-      "away": "Sittard",
-      "utcDate": "2026-12-12T15:30:00Z",
+      "home": "Elche",
+      "away": "Sevilla FC",
+      "utcDate": "2026-12-11T20:00:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558809,
+      "id": 564782,
       "week": 16,
-      "home": "Heerenveen",
-      "away": "Go Ahead",
-      "utcDate": "2026-12-12T17:45:00Z",
+      "home": "Levante",
+      "away": "Alavés",
+      "utcDate": "2026-12-12T13:00:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558802,
+      "id": 564784,
       "week": 16,
-      "home": "Zwolle",
-      "away": "Excelsior",
+      "home": "Villarreal",
+      "away": "Rayo Vallecano",
+      "utcDate": "2026-12-12T15:15:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 564779,
+      "week": 16,
+      "home": "Málaga",
+      "away": "Barça",
+      "utcDate": "2026-12-12T17:30:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 564785,
+      "week": 16,
+      "home": "Real Betis",
+      "away": "Santander",
       "utcDate": "2026-12-12T20:00:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558805,
+      "id": 564787,
       "week": 16,
-      "home": "PSV",
-      "away": "Telstar",
-      "utcDate": "2026-12-13T11:15:00Z",
+      "home": "Atleti",
+      "away": "Valencia",
+      "utcDate": "2026-12-13T13:00:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558803,
+      "id": 564781,
       "week": 16,
-      "home": "Groningen",
-      "away": "Feyenoord",
-      "utcDate": "2026-12-13T13:30:00Z",
+      "home": "Deportivo",
+      "away": "Athletic",
+      "utcDate": "2026-12-13T15:15:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558806,
+      "id": 564786,
       "week": 16,
-      "home": "Willem II",
-      "away": "Den Haag",
-      "utcDate": "2026-12-13T13:30:00Z",
+      "home": "Real Sociedad",
+      "away": "Getafe",
+      "utcDate": "2026-12-13T17:30:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558807,
+      "id": 564780,
       "week": 16,
-      "home": "AZ",
-      "away": "NEC",
-      "utcDate": "2026-12-13T15:45:00Z",
+      "home": "Real Madrid",
+      "away": "Osasuna",
+      "utcDate": "2026-12-13T20:00:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558801,
+      "id": 564778,
       "week": 16,
-      "home": "Ajax",
-      "away": "Cambuur",
-      "utcDate": "2026-12-13T19:00:00Z",
+      "home": "Espanyol",
+      "away": "Celta",
+      "utcDate": "2026-12-14T20:00:00Z",
       "status": "TIMED",
-      "venue": ""
-    },
-    {
-      "id": 558808,
-      "week": 16,
-      "home": "Twente",
-      "away": "Sparta",
-      "utcDate": "2027-02-06T00:00:00Z",
-      "status": "SCHEDULED",
       "venue": ""
     }
   ],
-  "top_primary_entity": "PSV",
-  "top_primary_score": 31,
-  "top_weak_points_club": "Twente",
-  "maxWeakPoints": 15,
-  "lowest_weak_points_club": "Den Haag",
-  "minWeakPoints": 2,
+  "top_primary_entity": "Barça",
+  "top_primary_score": 35,
+  "top_weak_points_club": "Real Madrid",
+  "maxWeakPoints": 19,
+  "lowest_weak_points_club": "Málaga",
+  "minWeakPoints": -1,
   "hasWeakPointsDivergence": true,
   "maxPositiveDelta": 3,
   "maxNegativeDelta": 0,
@@ -127,7 +136,7 @@
   "maxZoneClusterCount": 3,
   "hasCorridorOrDerbyDriver": false,
   "isTopMarginTight": false,
-  "hasBottomTierDrag": true,
+  "hasBottomTierDrag": false,
   "hasTierCrossover": true,
   "hasFiscalOrFundingTrigger": false,
   "hasLeadershipOrTacticalShift": false,
@@ -140,140 +149,140 @@
   "active_league_standings": {
     "dft_top3": [
       {
-        "club": "PSV",
-        "code": "PSV",
-        "dft_pts": 31,
-        "std_pts": 35,
-        "weak_points": 4
+        "club": "Barça",
+        "code": "BAR",
+        "dft_pts": 35,
+        "std_pts": 45,
+        "weak_points": 10
       },
       {
-        "club": "Ajax",
-        "code": "AJA",
-        "dft_pts": 21,
-        "std_pts": 32,
-        "weak_points": 11
+        "club": "Real Madrid",
+        "code": "REA",
+        "dft_pts": 18,
+        "std_pts": 37,
+        "weak_points": 19
       },
       {
-        "club": "Heerenveen",
-        "code": "HEE",
-        "dft_pts": 17,
-        "std_pts": 30,
-        "weak_points": 13
+        "club": "Atleti",
+        "code": "ATL",
+        "dft_pts": 18,
+        "std_pts": 34,
+        "weak_points": 16
       }
     ],
     "dft_bottom3": [
       {
-        "club": "Willem II",
-        "code": "WIL",
-        "dft_pts": 3,
-        "std_pts": 7,
-        "weak_points": 4
-      },
-      {
-        "club": "Telstar",
-        "code": "TEL",
+        "club": "Levante",
+        "code": "LEV",
         "dft_pts": 4,
-        "std_pts": 11,
-        "weak_points": 7
+        "std_pts": 12,
+        "weak_points": 8
       },
       {
-        "club": "Utrecht",
-        "code": "UTR",
-        "dft_pts": 6,
-        "std_pts": 15,
-        "weak_points": 9
+        "club": "Getafe",
+        "code": "GET",
+        "dft_pts": 5,
+        "std_pts": 13,
+        "weak_points": 8
+      },
+      {
+        "club": "Valencia",
+        "code": "VAL",
+        "dft_pts": 5,
+        "std_pts": 16,
+        "weak_points": 11
       }
     ],
     "std_top3": [
       {
-        "club": "PSV",
-        "code": "PSV",
-        "dft_pts": 31,
-        "std_pts": 35,
-        "weak_points": 4
+        "club": "Barça",
+        "code": "BAR",
+        "dft_pts": 35,
+        "std_pts": 45,
+        "weak_points": 10
       },
       {
-        "club": "Ajax",
-        "code": "AJA",
-        "dft_pts": 21,
-        "std_pts": 32,
-        "weak_points": 11
+        "club": "Real Madrid",
+        "code": "REA",
+        "dft_pts": 18,
+        "std_pts": 37,
+        "weak_points": 19
       },
       {
-        "club": "Heerenveen",
-        "code": "HEE",
-        "dft_pts": 17,
-        "std_pts": 30,
-        "weak_points": 13
+        "club": "Atleti",
+        "code": "ATL",
+        "dft_pts": 18,
+        "std_pts": 34,
+        "weak_points": 16
       }
     ],
     "std_bottom3": [
       {
-        "club": "Willem II",
-        "code": "WIL",
-        "dft_pts": 3,
-        "std_pts": 7,
-        "weak_points": 4
+        "club": "Málaga",
+        "code": "MÁL",
+        "dft_pts": 6,
+        "std_pts": 5,
+        "weak_points": -1
       },
       {
-        "club": "Den Haag",
-        "code": "DEN",
-        "dft_pts": 7,
-        "std_pts": 9,
+        "club": "Elche",
+        "code": "ELC",
+        "dft_pts": 9,
+        "std_pts": 11,
         "weak_points": 2
       },
       {
-        "club": "Telstar",
-        "code": "TEL",
+        "club": "Levante",
+        "code": "LEV",
         "dft_pts": 4,
-        "std_pts": 11,
-        "weak_points": 7
+        "std_pts": 12,
+        "weak_points": 8
       }
     ],
     "weak_points_top3": [
       {
-        "club": "Twente",
-        "code": "TWE",
-        "dft_pts": 15,
-        "std_pts": 30,
-        "weak_points": 15
+        "club": "Real Madrid",
+        "code": "REA",
+        "dft_pts": 18,
+        "std_pts": 37,
+        "weak_points": 19
       },
       {
-        "club": "Sittard",
-        "code": "SIT",
-        "dft_pts": 9,
-        "std_pts": 24,
-        "weak_points": 15
+        "club": "Real Betis",
+        "code": "REA",
+        "dft_pts": 12,
+        "std_pts": 30,
+        "weak_points": 18
       },
       {
-        "club": "Heerenveen",
-        "code": "HEE",
-        "dft_pts": 17,
-        "std_pts": 30,
-        "weak_points": 13
+        "club": "Atleti",
+        "code": "ATL",
+        "dft_pts": 18,
+        "std_pts": 34,
+        "weak_points": 16
       }
     ],
     "weak_points_bottom3": [
       {
-        "club": "Den Haag",
-        "code": "DEN",
-        "dft_pts": 7,
-        "std_pts": 9,
+        "club": "Málaga",
+        "code": "MÁL",
+        "dft_pts": 6,
+        "std_pts": 5,
+        "weak_points": -1
+      },
+      {
+        "club": "Elche",
+        "code": "ELC",
+        "dft_pts": 9,
+        "std_pts": 11,
         "weak_points": 2
       },
       {
-        "club": "PSV",
-        "code": "PSV",
-        "dft_pts": 31,
-        "std_pts": 35,
-        "weak_points": 4
-      },
-      {
-        "club": "Cambuur",
-        "code": "CAM",
-        "dft_pts": 15,
-        "std_pts": 19,
-        "weak_points": 4
+        "club": "Celta",
+        "code": "CEL",
+        "dft_pts": 8,
+        "std_pts": 13,
+        "weak_points": 5
       }
     ]
   },

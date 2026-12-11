@@ -154,6 +154,16 @@
       "angle_name": "structural_asymmetry_deep_dive",
       "family": "weekend_and_quiet_cycle_synthesis",
       "opening_class": "contrast_first"
+    },
+    {
+      "run_date_utc": "2026-12-11",
+      "effective_data_date": "2026-12-09",
+      "cadence_mode": "friday_rollover_synthesis",
+      "vertical": "footballtally",
+      "angle_id": "27",
+      "angle_name": "lower_tier_vulnerability_audit",
+      "family": "weekend_and_quiet_cycle_synthesis",
+      "opening_class": "entity_first"
     }
   ]
 }
