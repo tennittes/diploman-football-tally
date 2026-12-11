@@ -321,6 +321,7 @@ function generateFootballTelemetryCardPng(params) {
 
 function buildFootballWeekendDraft(angleId, ctx) {
   const {
+    dateStr,
     dataRefPhrase,
     topEntity,
     topScore,
@@ -342,7 +343,7 @@ function buildFootballWeekendDraft(angleId, ctx) {
   } = ctx;
 
   const safeOtherLeagues = Array.isArray(otherLeagues) ? otherLeagues : [];
-  const seedBasis = String((typeof dateStr !== "undefined" ? dateStr : "") || dataRefPhrase || "");
+  const seedBasis = String(dateStr || dataRefPhrase || "");
   const dateSeed = seedBasis
     .split("")
     .reduce((acc, ch) => (acc * 31 + ch.charCodeAt(0)) >>> 0, Number(angleId) || 1);
@@ -407,7 +408,6 @@ function buildFootballWeekendDraft(angleId, ctx) {
       };
   }
 }
-
 function buildFootballDraft(selection, metrics, dateStr, repoRoot) {
   const angleId = String(selection.selected_angle_id || "01").padStart(2, "0");
   const topEntity = metrics.top_primary_entity || "Brighton Hove";
@@ -661,6 +661,7 @@ function buildFootballDraft(selection, metrics, dateStr, repoRoot) {
     case "31":
     default: {
       const wk = buildFootballWeekendDraft(angleId, {
+        dateStr,
         dataRefPhrase,
         topEntity,
         topScore,
