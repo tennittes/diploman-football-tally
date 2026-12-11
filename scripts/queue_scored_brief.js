@@ -354,6 +354,27 @@ function generateFootballTelemetryCardPng(params) {
   return resvg.render().asPng();
 }
 
+function formatNextFixture(fx) {
+  if (!fx) return "";
+  if (typeof fx === "string") return fx.trim();
+  if (typeof fx === "object") {
+    if (fx.fixture) return String(fx.fixture).trim();
+    if (fx.match) return String(fx.match).trim();
+    const home = fx.home || fx.home_team || fx.homeTeam || "";
+    const away = fx.away || fx.away_team || fx.awayTeam || "";
+    if (home && away) return `${home} vs. ${away}`;
+  }
+  return "";
+}
+
+function getNextFixtureDate(lg) {
+  if (!lg) return "";
+  if (lg.next_fixture && typeof lg.next_fixture === "object" && lg.next_fixture.date) {
+    return String(lg.next_fixture.date).trim();
+  }
+  return String(lg.next_fixture_date || "").trim();
+}
+
 function buildSubdomainStandingsTableHtml(leagues, dateStr) {
   const list = Array.isArray(leagues) ? leagues : [];
   if (!list.length) return "";
@@ -367,8 +388,10 @@ function buildSubdomainStandingsTableHtml(leagues, dateStr) {
       const dftLeader = `${escapeXml(lg.dft_leader || "—")} (${Number(lg.dft_leader_pts ?? 0)} pts)`;
       const stdLeader = `${escapeXml(lg.std_leader || "—")} (${Number(lg.std_leader_pts ?? 0)} pts)`;
       const wpLeader = `${escapeXml(lg.top_weak_points_club || "—")} (${formatDelta(lg.top_weak_points ?? 0)} WP)`;
-      const nextFix = lg.next_fixture
-        ? `${escapeXml(lg.next_fixture)} (${escapeXml(lg.next_fixture_date || "TBD")})`
+      const fixtureLabel = formatNextFixture(lg.next_fixture);
+      const fixtureDate = getNextFixtureDate(lg) || "TBD";
+      const nextFix = fixtureLabel
+        ? `${escapeXml(fixtureLabel)} (${escapeXml(fixtureDate)})`
         : "Fixtures updating";
 
       return `
@@ -454,6 +477,8 @@ function buildFootballSubdomainDispatch(selection, metrics, dateStr, repoRoot) {
   const fixturesPageUrl = `${FOOTBALL_SUBDOMAIN_URL}/p/results-and-fixtures-diploman-football-tally.html`;
   const wpDelta = formatDelta(spotlightLeague.top_weak_points ?? 0);
   const lowWpDelta = formatDelta(spotlightLeague.lowest_weak_points ?? 0);
+  const spotFixtureLabel = formatNextFixture(spotlightLeague.next_fixture);
+  const spotFixtureDate = getNextFixtureDate(spotlightLeague) || "upcoming";
 
   const modeSelector = daySeed % 3;
   let title;
@@ -475,7 +500,7 @@ function buildFootballSubdomainDispatch(selection, metrics, dateStr, repoRoot) {
     focusTag = "Subdomain Telemetry • Matchday Slate & Standings";
     title = `Football Tally Today: ${spotName} Standings Split & Next Fixtures Around ${spotlightLeague.dft_leader}`;
     summary = `Today's Football Tally dispatch breaks down ${spotName} standings (${spotlightLeague.dft_leader} ${spotlightLeague.dft_leader_pts} DFT) and upcoming matchday fixtures on ${dataRefPhrase}.`;
-    leadNarrative = `Today's <a href="${FOOTBALL_SUBDOMAIN_URL}/">Football Tally</a> dispatch examines <a href="${spotPageUrl}">${spotName} (${spotCode})</a> ahead of ${spotlightLeague.next_fixture ? `${spotlightLeague.next_fixture} (${spotlightLeague.next_fixture_date || "upcoming"})` : "the next matchday cycle"}, comparing ${spotlightLeague.dft_leader}'s ${spotlightLeague.dft_leader_pts} two-half points against ${spotlightLeague.std_leader}'s ${spotlightLeague.std_leader_pts} standard full-time points as of ${dataRefPhrase}.`;
+    leadNarrative = `Today's <a href="${FOOTBALL_SUBDOMAIN_URL}/">Football Tally</a> dispatch examines <a href="${spotPageUrl}">${spotName} (${spotCode})</a> ahead of ${spotFixtureLabel ? `${spotFixtureLabel} (${spotFixtureDate})` : "the next matchday cycle"}, comparing ${spotlightLeague.dft_leader}'s ${spotlightLeague.dft_leader_pts} two-half points against ${spotlightLeague.std_leader}'s ${spotlightLeague.std_leader_pts} standard full-time points as of ${dataRefPhrase}.`;
   }
 
   const subP1 =
@@ -483,11 +508,11 @@ function buildFootballSubdomainDispatch(selection, metrics, dateStr, repoRoot) {
     `${spotlightLeague.dft_leader} sets the two-half benchmark at ${spotlightLeague.dft_leader_pts} DFT points, while ${spotlightLeague.std_leader} anchors the conventional full-time table with ${spotlightLeague.std_leader_pts} STD points. ` +
     `Measuring the gap between single-half surges and full-time outcomes, ${spotlightLeague.top_weak_points_club} carries a ${wpDelta} Weak Points differential, whereas ${spotlightLeague.lowest_weak_points_club} posts ${lowWpDelta} WP.`;
 
-  const upcomingLeagues = allLeagues.filter((l) => l.next_fixture);
+  const upcomingLeagues = allLeagues.filter((l) => formatNextFixture(l.next_fixture));
   const fixturesSummaryText = upcomingLeagues.length
     ? formatList(
         upcomingLeagues.slice(0, 6),
-        (l) => `${l.name}: ${l.next_fixture} (${l.next_fixture_date || "scheduled"})`
+        (l) => `${l.name}: ${formatNextFixture(l.next_fixture)} (${getNextFixtureDate(l) || "scheduled"})`
       )
     : "";
 
@@ -544,6 +569,89 @@ function buildFootballSubdomainDispatch(selection, metrics, dateStr, repoRoot) {
       target_url: FOOTBALL_SUBDOMAIN_URL
     }
   };
+}
+
+function buildFootballWeekendDraft(angleId, ctx) {
+  const {
+    dataRefPhrase,
+    topEntity,
+    topScore,
+    leagueName,
+    leagueCode,
+    runnerUp,
+    thirdClub,
+    tailClub,
+    secondTailClub,
+    stdLeader,
+    topWpClub,
+    lowestWpClub,
+    otherLeagues,
+    dftTop3,
+    dftBottom3,
+    wpTop3,
+    gapTop2,
+    gapTop3
+  } = ctx;
+
+  const secondLeague = otherLeagues[0] || null;
+  const wpVal = formatDelta(topWpClub?.weak_points ?? 0);
+  const lowWpVal = formatDelta(lowestWpClub?.weak_points ?? 0);
+
+  switch (angleId) {
+    case "26":
+      return {
+        focusTag: "Weekend Fixture Slate & Summit Stakes",
+        title: `Weekend ${leagueName} DFT Watch: ${topEntity} (${topScore} Pts) Leads ${runnerUp.club} Into Matchday`,
+        summary: `${topEntity} (${topScore} pts) carries a ${gapTop2}-point two-half lead over ${runnerUp.club} into the weekend ${leagueName} slate.`,
+        leadNarrative: `Entering the weekend fixture slate in the ${leagueName} (${leagueCode}) as of ${dataRefPhrase}, ${topEntity} sets the two-half benchmark at ${topScore} DFT points, staying ${gapTop2} points ahead of ${runnerUp.club} (${runnerUp.dft_pts} pts) while ${stdLeader.club} leads the standard table on ${stdLeader.std_pts} points.`,
+        chartRows: dftTop3.concat(dftBottom3.slice(0, 2))
+      };
+    case "27":
+      return {
+        focusTag: "Saturday Half-Split Momentum",
+        title: `Saturday Telemetry: ${topEntity} (${topScore} DFT) and ${stdLeader.club} (${stdLeader.std_pts} STD) Pace ${leagueName}`,
+        summary: `Saturday standings check shows ${topEntity} leading ${leagueName} DFT (${topScore} pts) while ${stdLeader.club} anchors STD (${stdLeader.std_pts} pts).`,
+        leadNarrative: `Saturday standings telemetry in the ${leagueName} (${leagueCode}) on ${dataRefPhrase} highlights ${topEntity} at the summit of the two-half table (${topScore} DFT pts) ahead of ${runnerUp.club} (${runnerUp.dft_pts} pts), contrasting with ${stdLeader.club}'s ${stdLeader.std_pts}-point full-time pace.`,
+        chartRows: dftTop3.concat(dftBottom3.slice(0, 2))
+      };
+    case "28":
+      return {
+        focusTag: "Weekend Weak Points & Conversion Audit",
+        title: `Weekend Conversion Audit: ${topWpClub.club} (${wpVal} WP) vs. ${lowestWpClub.club} (${lowWpVal} WP) in ${leagueName}`,
+        summary: `${topWpClub.club} posts ${wpVal} WP while ${lowestWpClub.club} logs ${lowWpVal} WP in the ${leagueName} standings as of ${dataRefPhrase}.`,
+        leadNarrative: `Weekend half-conversion auditing in the ${leagueName} (${leagueCode}) on ${dataRefPhrase} contrasts ${topWpClub.club}'s ${wpVal} Weak Points differential against ${lowestWpClub.club}'s ${lowWpVal} WP margin, while ${topEntity} leads pure two-half scoring on ${topScore} DFT points.`,
+        chartRows: wpTop3.length ? wpTop3.concat(dftTop3.slice(0, 2)) : dftTop3
+      };
+    case "29":
+      return {
+        focusTag: "Sunday Podium & Top-Three Compression",
+        title: `Sunday Podium Race: ${gapTop3} Points Separate ${topEntity}, ${runnerUp.club}, and ${thirdClub.club} in ${leagueName}`,
+        summary: `${topEntity} (${topScore} pts), ${runnerUp.club} (${runnerUp.dft_pts} pts), and ${thirdClub.club} (${thirdClub.dft_pts} pts) headline Sunday's ${leagueName} DFT race.`,
+        leadNarrative: `Sunday standings pressure leaves just ${gapTop3} points between ${topEntity} (${topScore} DFT pts), ${runnerUp.club} (${runnerUp.dft_pts} pts), and ${thirdClub.club} (${thirdClub.dft_pts} pts) in the ${leagueName} (${leagueCode}) as of ${dataRefPhrase}.`,
+        chartRows: dftTop3.concat(dftBottom3.slice(0, 2))
+      };
+    case "30":
+      return {
+        focusTag: "Cross-League Weekend Roundup",
+        title: secondLeague
+          ? `Weekend Multi-League Roundup: ${topEntity} (${leagueCode}) and ${secondLeague.dft_leader} (${secondLeague.code}) Lead DFT`
+          : `Weekend Roundup: ${topEntity} (${topScore} Pts) Anchors ${leagueName} Two-Half Standings`,
+        summary: `${topEntity} (${topScore} pts) leads ${leagueName} two-half scoring across the weekend multi-league telemetry update on ${dataRefPhrase}.`,
+        leadNarrative: secondLeague
+          ? `Across tracked domestic leagues in the weekend roundup on ${dataRefPhrase}, ${topEntity} paces the ${leagueName} (${leagueCode}) with ${topScore} DFT points alongside ${secondLeague.name} leader ${secondLeague.dft_leader} (${secondLeague.dft_leader_pts} DFT pts).`
+          : `Closing out the weekend fixtures in the ${leagueName} (${leagueCode}) on ${dataRefPhrase}, ${topEntity} holds first place on ${topScore} DFT points ahead of ${runnerUp.club} (${runnerUp.dft_pts} pts).`,
+        chartRows: dftTop3.concat(dftBottom3.slice(0, 2))
+      };
+    case "31":
+    default:
+      return {
+        focusTag: "End-of-Month & Matchday Cycle Synthesis",
+        title: `Cycle Synthesis: ${topEntity} (${topScore} DFT) and ${tailClub.club} (${tailClub.dft_pts} DFT) Frame ${leagueName} Split`,
+        summary: `${topEntity} (${topScore} pts) leads while ${tailClub.club} (${tailClub.dft_pts} pts) and ${secondTailClub.club} trail in ${leagueName} DFT standings.`,
+        leadNarrative: `Full-cycle standings synthesis in the ${leagueName} (${leagueCode}) on ${dataRefPhrase} frames the division between summit leader ${topEntity} (${topScore} DFT pts) and lower-tier strugglers ${tailClub.club} (${tailClub.dft_pts} pts) and ${secondTailClub.club} (${secondTailClub.dft_pts} pts).`,
+        chartRows: dftTop3.concat(dftBottom3.slice(0, 2))
+      };
+  }
 }
 
 function buildFootballDraft(selection, metrics, dateStr, repoRoot) {
