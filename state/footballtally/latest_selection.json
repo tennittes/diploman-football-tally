@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0.0",
   "run_date_utc": "2026-12-12",
-  "effective_data_date": "2026-12-11",
+  "effective_data_date": "2026-12-12",
   "cadence_mode": "matchday_active",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
@@ -14,10 +14,10 @@
   "lede_rule": "Sentence 1 reports the leader's DFT milestone; Sentence 2 names the nearest challengers.",
   "weak_points_context": {
     "has_divergence": true,
-    "top_club": "Porto",
-    "max_weak_points": 19,
-    "lowest_club": "Estoril Praia",
-    "min_weak_points": 1
+    "top_club": "Dortmund",
+    "max_weak_points": 17,
+    "lowest_club": "M'gladbach",
+    "min_weak_points": 2
   },
   "excluded_recent_ids": [
     "05",
