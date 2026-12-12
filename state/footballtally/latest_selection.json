@@ -1,26 +1,25 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-11",
-  "effective_data_date": "2026-12-09",
-  "cadence_mode": "friday_rollover_synthesis",
+  "run_date_utc": "2026-12-12",
+  "effective_data_date": "2026-12-11",
+  "cadence_mode": "matchday_active",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
-  "is_friday_rollover": true,
-  "selected_angle_id": "27",
-  "angle_name": "lower_tier_vulnerability_audit",
-  "family": "weekend_and_quiet_cycle_synthesis",
-  "opening_class": "entity_first",
-  "headline_skeleton": "Deep Lens: Lower-Tier Two-Half Audit Around [TailClub] ([TailScore] DFT) in [League]",
-  "lede_rule": "Sentence 1 shifts focus to trailing clubs in the held dataset; Sentence 2 contrasts them against the top-tier DFT benchmark.",
+  "is_friday_rollover": false,
+  "selected_angle_id": "19",
+  "angle_name": "",
+  "family": "execution_momentum",
+  "opening_class": "milestone_first",
+  "headline_skeleton": "[Entity] Reaches [Score] DFT Points to Lead [League] Two-Half Standings",
+  "lede_rule": "Sentence 1 reports the leader's DFT milestone; Sentence 2 names the nearest challengers.",
   "weak_points_context": {
     "has_divergence": true,
-    "top_club": "Real Madrid",
+    "top_club": "Porto",
     "max_weak_points": 19,
-    "lowest_club": "Málaga",
-    "min_weak_points": -1
+    "lowest_club": "Estoril Praia",
+    "min_weak_points": 1
   },
   "excluded_recent_ids": [
-    "10",
     "05",
     "04",
     "02",
@@ -31,10 +30,10 @@
     "31",
     "29",
     "16",
-    "26"
+    "26",
+    "27"
   ],
   "excluded_recent_families": [
-    "execution_momentum",
     "weekend_and_quiet_cycle_synthesis"
   ]
 }
