@@ -1,32 +1,5 @@
 [
   {
-    "id": 564782,
-    "week": 16,
-    "home": "Levante",
-    "away": "Alavés",
-    "utcDate": "2026-12-12T13:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 564784,
-    "week": 16,
-    "home": "Villarreal",
-    "away": "Rayo Vallecano",
-    "utcDate": "2026-12-12T15:15:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 564779,
-    "week": 16,
-    "home": "Málaga",
-    "away": "Barça",
-    "utcDate": "2026-12-12T17:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 564785,
     "week": 16,
     "home": "Real Betis",

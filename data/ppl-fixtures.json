@@ -9,24 +9,6 @@
     "venue": ""
   },
   {
-    "id": 567380,
-    "week": 14,
-    "home": "Estoril Praia",
-    "away": "Santa Clara",
-    "utcDate": "2026-12-12T15:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 567374,
-    "week": 14,
-    "home": "Marítimo",
-    "away": "Rio Ave",
-    "utcDate": "2026-12-12T18:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 567376,
     "week": 14,
     "home": "Gil Vicente",

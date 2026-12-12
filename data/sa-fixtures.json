@@ -1,23 +1,5 @@
 [
   {
-    "id": 558494,
-    "week": 15,
-    "home": "Cagliari",
-    "away": "Venezia FC",
-    "utcDate": "2026-12-12T14:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 558492,
-    "week": 15,
-    "home": "Lecce",
-    "away": "Sassuolo",
-    "utcDate": "2026-12-12T17:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 558490,
     "week": 15,
     "home": "Como 1907",

@@ -1,50 +1,5 @@
 [
   {
-    "id": 565884,
-    "week": 13,
-    "home": "SC Paderborn",
-    "away": "Elversberg",
-    "utcDate": "2026-12-12T14:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 565886,
-    "week": 13,
-    "home": "Stuttgart",
-    "away": "Union Berlin",
-    "utcDate": "2026-12-12T14:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 565887,
-    "week": 13,
-    "home": "Dortmund",
-    "away": "Augsburg",
-    "utcDate": "2026-12-12T14:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 565890,
-    "week": 13,
-    "home": "1. FC Köln",
-    "away": "RB Leipzig",
-    "utcDate": "2026-12-12T14:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 565892,
-    "week": 13,
-    "home": "M'gladbach",
-    "away": "Frankfurt",
-    "utcDate": "2026-12-12T17:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 565889,
     "week": 13,
     "home": "Mainz",
