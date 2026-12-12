@@ -23,40 +23,45 @@ const LEAGUE_PAGE_PATHS = {
   BSA: "/p/brasileirao-diploman-football-tally.html"
 };
 
-// WAT (UTC+1) target windows:
-// footballtally:   06:00–08:00 WAT => 05:00–07:00 UTC (default publish_after: 06:00 UTC)
-// policingintel:   12:00–14:00 WAT => 11:00–13:00 UTC (default publish_after: 12:00 UTC)
-// governancescore: 16:00–18:00 WAT => 15:00–17:00 UTC (default publish_after: 16:00 UTC)
+// Strict publication priority order (WAT = UTC+1):
+// Subdomains (Slots 1–3):
+//   1. footballtally:   06:00 WAT => 05:00 UTC (window 05:00-05:59 UTC)
+//   2. policingintel:   07:00 WAT => 06:00 UTC (window 06:00-06:59 UTC)
+//   3. governancescore: 08:00 WAT => 07:00 UTC (window 07:00-07:59 UTC)
+// Main Domain — www.diplomantimes.com (Slots 4–6):
+//   4. footballtally:   09:00 WAT => 08:00 UTC (window 08:00-08:59 UTC)
+//   5. policingintel:   10:00 WAT => 09:00 UTC (window 09:00-09:59 UTC)
+//   6. governancescore: 11:00 WAT => 10:00 UTC (window 10:00-10:59 UTC)
 const VERTICAL_SCHEDULE_CONFIG = {
   footballtally: {
     prefix: "scored-ftb",
     subdomainPrefix: "sub-ftb",
-    publishAfterTimeUtc: "06:00:00.000Z",
-    subdomainPublishAfterTimeUtc: "08:30:00.000Z",
-    windowUtc: "05:00-07:00 UTC",
-    windowWat: "06:00-08:00 WAT",
-    subdomainWindowUtc: "08:00-10:00 UTC",
-    subdomainWindowWat: "09:00-11:00 WAT"
+    publishAfterTimeUtc: "08:00:00.000Z",
+    subdomainPublishAfterTimeUtc: "05:00:00.000Z",
+    windowUtc: "08:00-08:59 UTC",
+    windowWat: "09:00-09:59 WAT",
+    subdomainWindowUtc: "05:00-05:59 UTC",
+    subdomainWindowWat: "06:00-06:59 WAT"
   },
   policingintel: {
     prefix: "scored-pol",
     subdomainPrefix: "sub-pol",
-    publishAfterTimeUtc: "12:00:00.000Z",
-    subdomainPublishAfterTimeUtc: "14:30:00.000Z",
-    windowUtc: "11:00-13:00 UTC",
-    windowWat: "12:00-14:00 WAT",
-    subdomainWindowUtc: "14:00-16:00 UTC",
-    subdomainWindowWat: "15:00-17:00 WAT"
+    publishAfterTimeUtc: "09:00:00.000Z",
+    subdomainPublishAfterTimeUtc: "06:00:00.000Z",
+    windowUtc: "09:00-09:59 UTC",
+    windowWat: "10:00-10:59 WAT",
+    subdomainWindowUtc: "06:00-06:59 UTC",
+    subdomainWindowWat: "07:00-07:59 WAT"
   },
   governancescore: {
     prefix: "scored-gov",
     subdomainPrefix: "sub-gov",
-    publishAfterTimeUtc: "16:00:00.000Z",
-    subdomainPublishAfterTimeUtc: "18:30:00.000Z",
-    windowUtc: "15:00-17:00 UTC",
-    windowWat: "16:00-18:00 WAT",
-    subdomainWindowUtc: "18:00-20:00 UTC",
-    subdomainWindowWat: "19:00-21:00 WAT"
+    publishAfterTimeUtc: "10:00:00.000Z",
+    subdomainPublishAfterTimeUtc: "07:00:00.000Z",
+    windowUtc: "10:00-10:59 UTC",
+    windowWat: "11:00-11:59 WAT",
+    subdomainWindowUtc: "07:00-07:59 UTC",
+    subdomainWindowWat: "08:00-08:59 WAT"
   }
 };
 
@@ -127,12 +132,12 @@ function getVerticalSchedule(vertical) {
     VERTICAL_SCHEDULE_CONFIG[key] || {
       prefix: `scored-${key || "ftb"}`,
       subdomainPrefix: `sub-${key || "ftb"}`,
-      publishAfterTimeUtc: "06:00:00.000Z",
-      subdomainPublishAfterTimeUtc: "08:30:00.000Z",
-      windowUtc: "05:00-07:00 UTC",
-      windowWat: "06:00-08:00 WAT",
-      subdomainWindowUtc: "08:00-10:00 UTC",
-      subdomainWindowWat: "09:00-11:00 WAT"
+      publishAfterTimeUtc: "08:00:00.000Z",
+      subdomainPublishAfterTimeUtc: "05:00:00.000Z",
+      windowUtc: "08:00-08:59 UTC",
+      windowWat: "09:00-09:59 WAT",
+      subdomainWindowUtc: "05:00-05:59 UTC",
+      subdomainWindowWat: "06:00-06:59 WAT"
     }
   );
 }
