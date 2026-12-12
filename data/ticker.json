@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T18:40:41.391Z",
+  "updated_at": "2026-12-12T19:56:26.420Z",
   "leagues": {
     "pl": [
       {
@@ -34,6 +34,17 @@
         "h1_away": 2,
         "h2_home": 0,
         "h2_away": 0
+      },
+      {
+        "home": "Man City",
+        "away": "Chelsea",
+        "home_score": 3,
+        "away_score": 3,
+        "week": 15,
+        "h1_home": 0,
+        "h1_away": 1,
+        "h2_home": 3,
+        "h2_away": 2
       }
     ],
     "pd": [
@@ -69,6 +80,17 @@
         "week": 15,
         "h1_home": 0,
         "h1_away": 0,
+        "h2_home": 0,
+        "h2_away": 0
+      },
+      {
+        "home": "Lecce",
+        "away": "Sassuolo",
+        "home_score": 0,
+        "away_score": 1,
+        "week": 15,
+        "h1_home": 0,
+        "h1_away": 1,
         "h2_home": 0,
         "h2_away": 0
       }
@@ -117,6 +139,17 @@
         "h1_away": 1,
         "h2_home": 1,
         "h2_away": 0
+      },
+      {
+        "home": "M'gladbach",
+        "away": "Frankfurt",
+        "home_score": 2,
+        "away_score": 2,
+        "week": 13,
+        "h1_home": 1,
+        "h1_away": 1,
+        "h2_home": 1,
+        "h2_away": 1
       }
     ],
     "fl1": [
@@ -143,20 +176,20 @@
         "h1_away": 0,
         "h2_home": 0,
         "h2_away": 0
+      },
+      {
+        "home": "Heerenveen",
+        "away": "Go Ahead",
+        "home_score": 3,
+        "away_score": 0,
+        "week": 16,
+        "h1_home": 0,
+        "h1_away": 0,
+        "h2_home": 3,
+        "h2_away": 0
       }
     ],
     "ppl": [
-      {
-        "home": "Acad. Viseu",
-        "away": "Arouca",
-        "home_score": 1,
-        "away_score": 1,
-        "week": 14,
-        "h1_home": 0,
-        "h1_away": 1,
-        "h2_home": 1,
-        "h2_away": 0
-      },
       {
         "home": "Estoril Praia",
         "away": "Santa Clara",
