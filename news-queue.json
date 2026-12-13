@@ -11,8 +11,8 @@
       "publish_after_utc": "2026-12-12T08:00:00.000Z",
       "publish_window_utc": "08:00-08:59 UTC",
       "publish_window_wat": "09:00-09:59 WAT",
-      "prepared_at_utc": "2026-12-12T19:09:05.216Z",
-      "queued_at_utc": "2026-12-12T19:09:05.216Z",
+      "prepared_at_utc": "2026-12-13T10:25:45.692Z",
+      "queued_at_utc": "2026-12-13T10:25:45.692Z",
       "target_url": "https://www.diplomantimes.com",
       "vertical": "footballtally",
       "league_code": "BL1",
@@ -38,6 +38,11 @@
       ],
       "featured_image": {
         "src": "",
+        "league_code": "BL1",
+        "club": "RB Leipzig",
+        "club_slug": "rb-leipzig",
+        "angle_id": "19",
+        "slot_type": "main",
         "alt": "Bundesliga — RB Leipzig Football Tally Telemetry",
         "aria_label": "Bundesliga RB Leipzig Diploman Football Tally",
         "target_url": "https://footballtally.diplomantimes.com"
@@ -47,7 +52,7 @@
         "In Bundesliga (BL1) as of 2026-12-12 (latest match baseline 2026-12-12), the Diploman Football Tally podium stands at 1. RB Leipzig (18 DFT, 22 STD, 4 WP), 2. Leverkusen (16 DFT, 25 STD, 9 WP), and 3. Bayern (15 DFT, 26 STD, 11 WP). By contrast, the conventional Standard table is led by Dortmund (30 STD vs. 13 DFT), creating a 17-point Weak Points divergence.",
         "On the Weak Points watch list—which measures how far a club's conventional Standard points exceed its underlying DFT merit—the highest readings in Bundesliga belong to Dortmund (17 WP; 30 STD vs. 13 DFT), Bayern (11 WP; 26 STD vs. 15 DFT), and Freiburg (11 WP; 24 STD vs. 13 DFT), while M'gladbach posts the lowest drift at 2 Weak Point.",
         "At the lower end of the Bundesliga DFT table sit M'gladbach (3 DFT, 5 STD), Schalke (4 DFT, 7 STD), and Union Berlin (4 DFT, 7 STD). Next on the Bundesliga schedule (192 remaining fixtures) are Mainz vs. Freiburg (2026-12-13 14:30 UTC), Hoffenheim vs. Bayern (2026-12-13 16:30 UTC), and Bremen vs. Leverkusen (2026-12-13 18:30 UTC).",
-        "Across all 8 tracked leagues on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>, current leaders stand at BSA: Flamengo (53 DFT / Flamengo 82 STD), PD: Barça (35 DFT / Barça 45 STD), DED: PSV (31 DFT / PSV 35 STD), SA: Roma (26 DFT / Lazio 36 STD), PPL: SL Benfica (24 DFT / Porto 37 STD), FL1: PSG (20 DFT / PSG 35 STD), PL: Brentford (19 DFT / Arsenal 31 STD), and BL1: RB Leipzig (18 DFT / Dortmund 30 STD). Full DFT vs. Standard tables and live matchweek telemetry are updated continuously on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>."
+        "Across all 8 tracked leagues on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>, current leaders stand at BSA: Flamengo (53 DFT / Flamengo 82 STD), PD: Barça (38 DFT / Barça 48 STD), DED: PSV (31 DFT / PSV 35 STD), SA: Roma (26 DFT / Lazio 36 STD), PPL: SL Benfica (24 DFT / Porto 37 STD), FL1: PSG (20 DFT / PSG 35 STD), PL: Brentford (19 DFT / Arsenal 31 STD), and BL1: RB Leipzig (18 DFT / Dortmund 30 STD). Full DFT vs. Standard tables and live matchweek telemetry are updated continuously on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>."
       ]
     },
     {
