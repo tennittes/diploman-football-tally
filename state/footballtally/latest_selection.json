@@ -1,23 +1,23 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-12",
-  "effective_data_date": "2026-12-12",
-  "cadence_mode": "matchday_active",
+  "run_date_utc": "2026-12-11",
+  "effective_data_date": "2026-12-11",
+  "cadence_mode": "midweek_matchday_active",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
-  "is_friday_rollover": false,
-  "selected_angle_id": "19",
+  "is_friday_rollover": true,
+  "selected_angle_id": "21",
   "angle_name": "",
-  "family": "execution_momentum",
-  "opening_class": "milestone_first",
-  "headline_skeleton": "[Entity] Reaches [Score] DFT Points to Lead [League] Two-Half Standings",
-  "lede_rule": "Sentence 1 reports the leader's DFT milestone; Sentence 2 names the nearest challengers.",
+  "family": "baseline_deviations",
+  "opening_class": "streak_first",
+  "headline_skeleton": "[Entity] Two-Half Trajectory Outpaces [League] Field at [Score] DFT Points",
+  "lede_rule": "Sentence 1 states the cumulative two-half trajectory and points; Sentence 2 notes the lead over the runner-up.",
   "weak_points_context": {
     "has_divergence": true,
-    "top_club": "Dortmund",
-    "max_weak_points": 17,
-    "lowest_club": "M'gladbach",
-    "min_weak_points": 2
+    "top_club": "Lazio",
+    "max_weak_points": 18,
+    "lowest_club": "Monza",
+    "min_weak_points": 0
   },
   "excluded_recent_ids": [
     "05",
@@ -31,9 +31,10 @@
     "29",
     "16",
     "26",
-    "27"
+    "19"
   ],
   "excluded_recent_families": [
-    "weekend_and_quiet_cycle_synthesis"
+    "weekend_and_quiet_cycle_synthesis",
+    "execution_momentum"
   ]
 }

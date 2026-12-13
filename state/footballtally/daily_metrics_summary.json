@@ -1,64 +1,73 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-12",
-  "effective_data_date": "2026-12-12",
-  "latest_match_date_utc": "2026-12-12",
-  "latest_matchday_date": "2026-12-12",
+  "run_date_utc": "2026-12-11",
+  "effective_data_date": "2026-12-11",
+  "latest_match_date_utc": "2026-12-13",
+  "latest_matchday_date": "2026-12-13",
   "hasNewMatchOutcomes": true,
   "has_new_matches": true,
-  "newMatchesCountOnDate": 26,
+  "newMatchesCountOnDate": 5,
   "isQuietWeekdayRotation": false,
   "is_quiet_weekday_rotation": false,
   "vertical": "footballtally",
   "tracked_league_count": 8,
-  "active_league_code": "BL1",
-  "active_league_name": "Bundesliga",
+  "active_league_code": "SA",
+  "active_league_name": "Serie A",
   "next_fixture_date_utc": "2026-12-13",
-  "upcoming_fixture_count": 192,
+  "upcoming_fixture_count": 234,
   "next_fixture": {
-    "id": 565889,
-    "week": 13,
-    "home": "Mainz",
-    "away": "Freiburg",
-    "utcDate": "2026-12-13T14:30:00Z",
+    "id": 558493,
+    "week": 15,
+    "home": "Parma",
+    "away": "Fiorentina",
+    "utcDate": "2026-12-13T17:00:00Z",
     "status": "TIMED",
     "venue": ""
   },
   "next_fixtures": [
     {
-      "id": 565889,
-      "week": 13,
-      "home": "Mainz",
-      "away": "Freiburg",
-      "utcDate": "2026-12-13T14:30:00Z",
+      "id": 558493,
+      "week": 15,
+      "home": "Parma",
+      "away": "Fiorentina",
+      "utcDate": "2026-12-13T17:00:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 565891,
-      "week": 13,
-      "home": "Hoffenheim",
-      "away": "Bayern",
-      "utcDate": "2026-12-13T16:30:00Z",
+      "id": 558489,
+      "week": 15,
+      "home": "Napoli",
+      "away": "Milan",
+      "utcDate": "2026-12-13T19:45:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 565885,
-      "week": 13,
-      "home": "Bremen",
-      "away": "Leverkusen",
-      "utcDate": "2026-12-13T18:30:00Z",
+      "id": 558497,
+      "week": 15,
+      "home": "Atalanta",
+      "away": "Genoa",
+      "utcDate": "2026-12-14T17:30:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 558496,
+      "week": 15,
+      "home": "Juventus",
+      "away": "Monza",
+      "utcDate": "2026-12-14T19:45:00Z",
       "status": "TIMED",
       "venue": ""
     }
   ],
-  "top_primary_entity": "RB Leipzig",
-  "top_primary_score": 18,
-  "top_weak_points_club": "Dortmund",
-  "maxWeakPoints": 17,
-  "lowest_weak_points_club": "M'gladbach",
-  "minWeakPoints": 2,
+  "top_primary_entity": "Roma",
+  "top_primary_score": 26,
+  "top_weak_points_club": "Lazio",
+  "maxWeakPoints": 18,
+  "lowest_weak_points_club": "Monza",
+  "minWeakPoints": 0,
   "hasWeakPointsDivergence": true,
   "maxPositiveDelta": 3,
   "maxNegativeDelta": 0,
@@ -73,7 +82,7 @@
   "maxZoneClusterCount": 3,
   "hasCorridorOrDerbyDriver": false,
   "isTopMarginTight": false,
-  "hasBottomTierDrag": true,
+  "hasBottomTierDrag": false,
   "hasTierCrossover": true,
   "hasFiscalOrFundingTrigger": false,
   "hasLeadershipOrTacticalShift": false,
@@ -86,139 +95,139 @@
   "active_league_standings": {
     "dft_top3": [
       {
-        "club": "RB Leipzig",
-        "code": "RB ",
-        "dft_pts": 18,
-        "std_pts": 22,
-        "weak_points": 4
+        "club": "Roma",
+        "code": "ROM",
+        "dft_pts": 26,
+        "std_pts": 33,
+        "weak_points": 7
       },
       {
-        "club": "Leverkusen",
-        "code": "LEV",
-        "dft_pts": 16,
-        "std_pts": 25,
-        "weak_points": 9
+        "club": "Lazio",
+        "code": "LAZ",
+        "dft_pts": 21,
+        "std_pts": 39,
+        "weak_points": 18
       },
       {
-        "club": "Bayern",
-        "code": "BAY",
-        "dft_pts": 15,
-        "std_pts": 26,
-        "weak_points": 11
+        "club": "Como 1907",
+        "code": "COM",
+        "dft_pts": 19,
+        "std_pts": 32,
+        "weak_points": 13
       }
     ],
     "dft_bottom3": [
       {
-        "club": "M'gladbach",
-        "code": "M'G",
-        "dft_pts": 3,
-        "std_pts": 5,
-        "weak_points": 2
+        "club": "Venezia FC",
+        "code": "VEN",
+        "dft_pts": 4,
+        "std_pts": 11,
+        "weak_points": 7
       },
       {
-        "club": "Schalke",
-        "code": "SCH",
-        "dft_pts": 4,
-        "std_pts": 7,
+        "club": "Parma",
+        "code": "PAR",
+        "dft_pts": 5,
+        "std_pts": 8,
         "weak_points": 3
       },
       {
-        "club": "Union Berlin",
-        "code": "UNI",
-        "dft_pts": 4,
-        "std_pts": 7,
-        "weak_points": 3
+        "club": "Udinese",
+        "code": "UDI",
+        "dft_pts": 5,
+        "std_pts": 9,
+        "weak_points": 4
       }
     ],
     "std_top3": [
       {
-        "club": "Dortmund",
-        "code": "DOR",
-        "dft_pts": 13,
-        "std_pts": 30,
-        "weak_points": 17
+        "club": "Lazio",
+        "code": "LAZ",
+        "dft_pts": 21,
+        "std_pts": 39,
+        "weak_points": 18
       },
       {
-        "club": "Bayern",
-        "code": "BAY",
-        "dft_pts": 15,
-        "std_pts": 26,
-        "weak_points": 11
-      },
-      {
-        "club": "Leverkusen",
-        "code": "LEV",
+        "club": "Inter",
+        "code": "INT",
         "dft_pts": 16,
-        "std_pts": 25,
-        "weak_points": 9
+        "std_pts": 34,
+        "weak_points": 18
+      },
+      {
+        "club": "Roma",
+        "code": "ROM",
+        "dft_pts": 26,
+        "std_pts": 33,
+        "weak_points": 7
       }
     ],
     "std_bottom3": [
       {
-        "club": "M'gladbach",
-        "code": "M'G",
-        "dft_pts": 3,
-        "std_pts": 5,
-        "weak_points": 2
-      },
-      {
-        "club": "Schalke",
-        "code": "SCH",
-        "dft_pts": 4,
-        "std_pts": 7,
+        "club": "Parma",
+        "code": "PAR",
+        "dft_pts": 5,
+        "std_pts": 8,
         "weak_points": 3
       },
       {
-        "club": "Union Berlin",
-        "code": "UNI",
+        "club": "Udinese",
+        "code": "UDI",
+        "dft_pts": 5,
+        "std_pts": 9,
+        "weak_points": 4
+      },
+      {
+        "club": "Venezia FC",
+        "code": "VEN",
         "dft_pts": 4,
-        "std_pts": 7,
-        "weak_points": 3
+        "std_pts": 11,
+        "weak_points": 7
       }
     ],
     "weak_points_top3": [
       {
-        "club": "Dortmund",
-        "code": "DOR",
-        "dft_pts": 13,
-        "std_pts": 30,
-        "weak_points": 17
+        "club": "Lazio",
+        "code": "LAZ",
+        "dft_pts": 21,
+        "std_pts": 39,
+        "weak_points": 18
       },
       {
-        "club": "Bayern",
-        "code": "BAY",
-        "dft_pts": 15,
-        "std_pts": 26,
-        "weak_points": 11
+        "club": "Inter",
+        "code": "INT",
+        "dft_pts": 16,
+        "std_pts": 34,
+        "weak_points": 18
       },
       {
-        "club": "Freiburg",
-        "code": "FRE",
-        "dft_pts": 13,
-        "std_pts": 24,
-        "weak_points": 11
+        "club": "Milan",
+        "code": "MIL",
+        "dft_pts": 18,
+        "std_pts": 33,
+        "weak_points": 15
       }
     ],
     "weak_points_bottom3": [
       {
-        "club": "M'gladbach",
-        "code": "M'G",
-        "dft_pts": 3,
-        "std_pts": 5,
+        "club": "Monza",
+        "code": "MON",
+        "dft_pts": 13,
+        "std_pts": 13,
+        "weak_points": 0
+      },
+      {
+        "club": "Fiorentina",
+        "code": "FIO",
+        "dft_pts": 10,
+        "std_pts": 12,
         "weak_points": 2
       },
       {
-        "club": "Union Berlin",
-        "code": "UNI",
-        "dft_pts": 4,
-        "std_pts": 7,
-        "weak_points": 3
-      },
-      {
-        "club": "Schalke",
-        "code": "SCH",
-        "dft_pts": 4,
-        "std_pts": 7,
+        "club": "Parma",
+        "code": "PAR",
+        "dft_pts": 5,
+        "std_pts": 8,
         "weak_points": 3
       }
     ]
@@ -227,15 +236,15 @@
     {
       "code": "BL1",
       "name": "Bundesliga",
-      "latest_match_date": "2026-12-12",
+      "latest_match_date": "2026-12-13",
       "next_fixture_date": "2026-12-13",
-      "upcoming_fixture_count": 192,
+      "upcoming_fixture_count": 190,
       "next_fixture": {
-        "id": 565889,
+        "id": 565885,
         "week": 13,
-        "home": "Mainz",
-        "away": "Freiburg",
-        "utcDate": "2026-12-13T14:30:00Z",
+        "home": "Bremen",
+        "away": "Leverkusen",
+        "utcDate": "2026-12-13T18:30:00Z",
         "status": "TIMED",
         "venue": ""
       },
@@ -245,8 +254,8 @@
       "std_leader_pts": 30,
       "top_weak_points_club": "Dortmund",
       "top_weak_points": 17,
-      "lowest_weak_points_club": "M'gladbach",
-      "lowest_weak_points": 2
+      "lowest_weak_points_club": "Union Berlin",
+      "lowest_weak_points": 3
     },
     {
       "code": "BSA",
@@ -267,39 +276,39 @@
     {
       "code": "DED",
       "name": "Eredivisie",
-      "latest_match_date": "2026-12-12",
+      "latest_match_date": "2026-12-13",
       "next_fixture_date": "2026-12-13",
-      "upcoming_fixture_count": 168,
+      "upcoming_fixture_count": 164,
       "next_fixture": {
-        "id": 558805,
+        "id": 558801,
         "week": 16,
-        "home": "PSV",
-        "away": "Telstar",
-        "utcDate": "2026-12-13T11:15:00Z",
+        "home": "Ajax",
+        "away": "Cambuur",
+        "utcDate": "2026-12-13T19:00:00Z",
         "status": "TIMED",
         "venue": ""
       },
       "dft_leader": "PSV",
-      "dft_leader_pts": 31,
+      "dft_leader_pts": 34,
       "std_leader": "PSV",
-      "std_leader_pts": 35,
+      "std_leader_pts": 38,
       "top_weak_points_club": "Heerenveen",
       "top_weak_points": 15,
       "lowest_weak_points_club": "Den Haag",
-      "lowest_weak_points": 2
+      "lowest_weak_points": 3
     },
     {
       "code": "FL1",
       "name": "Ligue 1",
-      "latest_match_date": "2026-12-12",
+      "latest_match_date": "2026-12-13",
       "next_fixture_date": "2026-12-13",
-      "upcoming_fixture_count": 183,
+      "upcoming_fixture_count": 181,
       "next_fixture": {
-        "id": 559601,
+        "id": 559594,
         "week": 14,
-        "home": "Lorient",
-        "away": "Lille",
-        "utcDate": "2026-12-13T14:00:00Z",
+        "home": "Olympique Lyon",
+        "away": "Marseille",
+        "utcDate": "2026-12-13T19:45:00Z",
         "status": "TIMED",
         "venue": ""
       },
@@ -315,15 +324,15 @@
     {
       "code": "PD",
       "name": "La Liga",
-      "latest_match_date": "2026-12-12",
+      "latest_match_date": "2026-12-13",
       "next_fixture_date": "2026-12-13",
-      "upcoming_fixture_count": 223,
+      "upcoming_fixture_count": 221,
       "next_fixture": {
-        "id": 564787,
+        "id": 564786,
         "week": 16,
-        "home": "Atleti",
-        "away": "Valencia",
-        "utcDate": "2026-12-13T13:00:00Z",
+        "home": "Real Sociedad",
+        "away": "Getafe",
+        "utcDate": "2026-12-13T17:30:00Z",
         "status": "TIMED",
         "venue": ""
       },
@@ -339,24 +348,24 @@
     {
       "code": "PL",
       "name": "Premier League",
-      "latest_match_date": "2026-12-12",
+      "latest_match_date": "2026-12-13",
       "next_fixture_date": "2026-12-13",
-      "upcoming_fixture_count": 236,
+      "upcoming_fixture_count": 232,
       "next_fixture": {
-        "id": 560682,
+        "id": 560683,
         "week": 15,
-        "home": "Sunderland",
-        "away": "Nottingham",
-        "utcDate": "2026-12-13T14:00:00Z",
+        "home": "Crystal Palace",
+        "away": "Man United",
+        "utcDate": "2026-12-13T19:00:00Z",
         "status": "TIMED",
         "venue": ""
       },
       "dft_leader": "Brentford",
       "dft_leader_pts": 19,
       "std_leader": "Arsenal",
-      "std_leader_pts": 31,
+      "std_leader_pts": 34,
       "top_weak_points_club": "Arsenal",
-      "top_weak_points": 15,
+      "top_weak_points": 17,
       "lowest_weak_points_club": "Crystal Palace",
       "lowest_weak_points": 3
     },
@@ -365,13 +374,13 @@
       "name": "Primeira Liga",
       "latest_match_date": "2026-12-12",
       "next_fixture_date": "2026-12-13",
-      "upcoming_fixture_count": 186,
+      "upcoming_fixture_count": 184,
       "next_fixture": {
-        "id": 567377,
+        "id": 567378,
         "week": 14,
-        "home": "Casa Pia",
-        "away": "CD Nacional",
-        "utcDate": "2026-12-13T15:30:00Z",
+        "home": "Vitória SC",
+        "away": "Alverca",
+        "utcDate": "2026-12-13T18:00:00Z",
         "status": "TIMED",
         "venue": ""
       },
@@ -387,23 +396,23 @@
     {
       "code": "SA",
       "name": "Serie A",
-      "latest_match_date": "2026-12-12",
+      "latest_match_date": "2026-12-13",
       "next_fixture_date": "2026-12-13",
-      "upcoming_fixture_count": 236,
+      "upcoming_fixture_count": 234,
       "next_fixture": {
-        "id": 558498,
+        "id": 558493,
         "week": 15,
-        "home": "Lazio",
-        "away": "Roma",
-        "utcDate": "2026-12-13T11:30:00Z",
+        "home": "Parma",
+        "away": "Fiorentina",
+        "utcDate": "2026-12-13T17:00:00Z",
         "status": "TIMED",
         "venue": ""
       },
       "dft_leader": "Roma",
       "dft_leader_pts": 26,
       "std_leader": "Lazio",
-      "std_leader_pts": 36,
-      "top_weak_points_club": "Inter",
+      "std_leader_pts": 39,
+      "top_weak_points_club": "Lazio",
       "top_weak_points": 18,
       "lowest_weak_points_club": "Monza",
       "lowest_weak_points": 0
