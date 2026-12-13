@@ -1,45 +1,54 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-12",
-  "effective_data_date": "2026-12-12",
+  "run_date_utc": "2026-12-13",
+  "effective_data_date": "2026-12-13",
   "latest_match_date_utc": "2026-12-13",
   "latest_matchday_date": "2026-12-13",
   "hasNewMatchOutcomes": true,
   "has_new_matches": true,
-  "newMatchesCountOnDate": 27,
+  "newMatchesCountOnDate": 11,
   "isQuietWeekdayRotation": false,
   "is_quiet_weekday_rotation": false,
   "vertical": "footballtally",
   "tracked_league_count": 8,
-  "active_league_code": "BL1",
-  "active_league_name": "Bundesliga",
+  "active_league_code": "PL",
+  "active_league_name": "Premier League",
   "next_fixture_date_utc": "2026-12-13",
-  "upcoming_fixture_count": 190,
+  "upcoming_fixture_count": 232,
   "next_fixture": {
-    "id": 565885,
-    "week": 13,
-    "home": "Bremen",
-    "away": "Leverkusen",
-    "utcDate": "2026-12-13T18:30:00Z",
+    "id": 560683,
+    "week": 15,
+    "home": "Crystal Palace",
+    "away": "Man United",
+    "utcDate": "2026-12-13T19:00:00Z",
     "status": "TIMED",
     "venue": ""
   },
   "next_fixtures": [
     {
-      "id": 565885,
-      "week": 13,
-      "home": "Bremen",
-      "away": "Leverkusen",
-      "utcDate": "2026-12-13T18:30:00Z",
+      "id": 560683,
+      "week": 15,
+      "home": "Crystal Palace",
+      "away": "Man United",
+      "utcDate": "2026-12-13T19:00:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 560684,
+      "week": 15,
+      "home": "Hull City",
+      "away": "Tottenham",
+      "utcDate": "2026-12-14T20:00:00Z",
       "status": "TIMED",
       "venue": ""
     }
   ],
-  "top_primary_entity": "RB Leipzig",
-  "top_primary_score": 18,
-  "top_weak_points_club": "Dortmund",
+  "top_primary_entity": "Brentford",
+  "top_primary_score": 19,
+  "top_weak_points_club": "Arsenal",
   "maxWeakPoints": 17,
-  "lowest_weak_points_club": "Union Berlin",
+  "lowest_weak_points_club": "Crystal Palace",
   "minWeakPoints": 3,
   "hasWeakPointsDivergence": true,
   "maxPositiveDelta": 3,
@@ -54,7 +63,7 @@
   "hasDualTopTier": false,
   "maxZoneClusterCount": 3,
   "hasCorridorOrDerbyDriver": false,
-  "isTopMarginTight": true,
+  "isTopMarginTight": false,
   "hasBottomTierDrag": true,
   "hasTierCrossover": true,
   "hasFiscalOrFundingTrigger": false,
@@ -68,140 +77,140 @@
   "active_league_standings": {
     "dft_top3": [
       {
-        "club": "RB Leipzig",
-        "code": "RB ",
-        "dft_pts": 18,
-        "std_pts": 22,
-        "weak_points": 4
+        "club": "Brentford",
+        "code": "BRE",
+        "dft_pts": 19,
+        "std_pts": 25,
+        "weak_points": 6
       },
       {
-        "club": "Freiburg",
-        "code": "FRE",
+        "club": "Arsenal",
+        "code": "ARS",
+        "dft_pts": 17,
+        "std_pts": 34,
+        "weak_points": 17
+      },
+      {
+        "club": "Brighton Hove",
+        "code": "BRI",
         "dft_pts": 16,
         "std_pts": 27,
         "weak_points": 11
-      },
-      {
-        "club": "Leverkusen",
-        "code": "LEV",
-        "dft_pts": 16,
-        "std_pts": 25,
-        "weak_points": 9
       }
     ],
     "dft_bottom3": [
       {
-        "club": "M'gladbach",
-        "code": "M'G",
+        "club": "Man United",
+        "code": "MAN",
         "dft_pts": 3,
-        "std_pts": 6,
-        "weak_points": 3
+        "std_pts": 11,
+        "weak_points": 8
       },
       {
-        "club": "Union Berlin",
-        "code": "UNI",
+        "club": "Sunderland",
+        "code": "SUN",
+        "dft_pts": 3,
+        "std_pts": 13,
+        "weak_points": 10
+      },
+      {
+        "club": "Nottingham",
+        "code": "NOT",
         "dft_pts": 4,
-        "std_pts": 7,
-        "weak_points": 3
-      },
-      {
-        "club": "Schalke",
-        "code": "SCH",
-        "dft_pts": 5,
-        "std_pts": 10,
-        "weak_points": 5
+        "std_pts": 15,
+        "weak_points": 11
       }
     ],
     "std_top3": [
       {
-        "club": "Dortmund",
-        "code": "DOR",
-        "dft_pts": 13,
-        "std_pts": 30,
+        "club": "Arsenal",
+        "code": "ARS",
+        "dft_pts": 17,
+        "std_pts": 34,
         "weak_points": 17
       },
       {
-        "club": "Freiburg",
-        "code": "FRE",
-        "dft_pts": 16,
-        "std_pts": 27,
-        "weak_points": 11
+        "club": "Man City",
+        "code": "MAN",
+        "dft_pts": 15,
+        "std_pts": 28,
+        "weak_points": 13
       },
       {
-        "club": "Bayern",
-        "code": "BAY",
-        "dft_pts": 15,
-        "std_pts": 26,
+        "club": "Brighton Hove",
+        "code": "BRI",
+        "dft_pts": 16,
+        "std_pts": 27,
         "weak_points": 11
       }
     ],
     "std_bottom3": [
       {
-        "club": "M'gladbach",
-        "code": "M'G",
-        "dft_pts": 3,
-        "std_pts": 6,
-        "weak_points": 3
-      },
-      {
-        "club": "Union Berlin",
-        "code": "UNI",
-        "dft_pts": 4,
-        "std_pts": 7,
-        "weak_points": 3
-      },
-      {
-        "club": "Schalke",
-        "code": "SCH",
+        "club": "Crystal Palace",
+        "code": "CRY",
         "dft_pts": 5,
-        "std_pts": 10,
-        "weak_points": 5
+        "std_pts": 8,
+        "weak_points": 3
+      },
+      {
+        "club": "Man United",
+        "code": "MAN",
+        "dft_pts": 3,
+        "std_pts": 11,
+        "weak_points": 8
+      },
+      {
+        "club": "Ipswich Town",
+        "code": "IPS",
+        "dft_pts": 5,
+        "std_pts": 12,
+        "weak_points": 7
       }
     ],
     "weak_points_top3": [
       {
-        "club": "Dortmund",
-        "code": "DOR",
-        "dft_pts": 13,
-        "std_pts": 30,
+        "club": "Arsenal",
+        "code": "ARS",
+        "dft_pts": 17,
+        "std_pts": 34,
         "weak_points": 17
       },
       {
-        "club": "Frankfurt",
-        "code": "FRA",
-        "dft_pts": 8,
-        "std_pts": 20,
-        "weak_points": 12
+        "club": "Man City",
+        "code": "MAN",
+        "dft_pts": 15,
+        "std_pts": 28,
+        "weak_points": 13
       },
       {
-        "club": "Freiburg",
-        "code": "FRE",
-        "dft_pts": 16,
-        "std_pts": 27,
-        "weak_points": 11
+        "club": "Liverpool",
+        "code": "LIV",
+        "dft_pts": 13,
+        "std_pts": 26,
+        "weak_points": 13
       }
     ],
     "weak_points_bottom3": [
       {
-        "club": "Union Berlin",
-        "code": "UNI",
-        "dft_pts": 4,
-        "std_pts": 7,
+        "club": "Crystal Palace",
+        "code": "CRY",
+        "dft_pts": 5,
+        "std_pts": 8,
         "weak_points": 3
       },
       {
-        "club": "M'gladbach",
-        "code": "M'G",
-        "dft_pts": 3,
-        "std_pts": 6,
-        "weak_points": 3
+        "club": "Tottenham",
+        "code": "TOT",
+        "dft_pts": 15,
+        "std_pts": 20,
+        "weak_points": 5
       },
       {
-        "club": "RB Leipzig",
-        "code": "RB ",
-        "dft_pts": 18,
-        "std_pts": 22,
-        "weak_points": 4
+        "club": "Coventry City",
+        "code": "COV",
+        "dft_pts": 10,
+        "std_pts": 15,
+        "weak_points": 5
       }
     ]
   },

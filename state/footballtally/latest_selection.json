@@ -1,26 +1,25 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-12",
-  "effective_data_date": "2026-12-12",
+  "run_date_utc": "2026-12-13",
+  "effective_data_date": "2026-12-13",
   "cadence_mode": "matchday_active",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
   "is_friday_rollover": false,
-  "selected_angle_id": "11",
+  "selected_angle_id": "25",
   "angle_name": "",
-  "family": "cross_league_telemetry",
-  "opening_class": "entity_first",
-  "headline_skeleton": "[League] ([Entity]) and [SecondLeague] ([SecondLeader]) Lead DFT Standings",
-  "lede_rule": "Sentence 1 names the leading DFT sides across tracked leagues; Sentence 2 compares their point totals.",
+  "family": "execution_momentum",
+  "opening_class": "metric_first",
+  "headline_skeleton": "Cumulative Two-Half Index: [Entity] Sets [League] Pace on [Score] DFT Points",
+  "lede_rule": "Sentence 1 states the cumulative DFT pace and Weak Points context; Sentence 2 compares against the runner-up.",
   "weak_points_context": {
     "has_divergence": true,
-    "top_club": "Dortmund",
+    "top_club": "Arsenal",
     "max_weak_points": 17,
-    "lowest_club": "Union Berlin",
+    "lowest_club": "Crystal Palace",
     "min_weak_points": 3
   },
   "excluded_recent_ids": [
-    "05",
     "04",
     "02",
     "03",
@@ -31,10 +30,11 @@
     "29",
     "16",
     "26",
-    "21"
+    "21",
+    "11"
   ],
   "excluded_recent_families": [
-    "weekend_and_quiet_cycle_synthesis",
-    "baseline_deviations"
+    "baseline_deviations",
+    "cross_league_telemetry"
   ]
 }
