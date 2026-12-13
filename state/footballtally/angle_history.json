@@ -156,16 +156,6 @@
       "opening_class": "contrast_first"
     },
     {
-      "run_date_utc": "2026-12-12",
-      "effective_data_date": "2026-12-12",
-      "cadence_mode": "matchday_active",
-      "vertical": "footballtally",
-      "angle_id": "19",
-      "angle_name": "",
-      "family": "execution_momentum",
-      "opening_class": "milestone_first"
-    },
-    {
       "run_date_utc": "2026-12-11",
       "effective_data_date": "2026-12-11",
       "cadence_mode": "midweek_matchday_active",
@@ -174,6 +164,16 @@
       "angle_name": "",
       "family": "baseline_deviations",
       "opening_class": "streak_first"
+    },
+    {
+      "run_date_utc": "2026-12-12",
+      "effective_data_date": "2026-12-12",
+      "cadence_mode": "matchday_active",
+      "vertical": "footballtally",
+      "angle_id": "11",
+      "angle_name": "",
+      "family": "cross_league_telemetry",
+      "opening_class": "entity_first"
     }
   ]
 }
