@@ -1,23 +1,5 @@
 [
   {
-    "id": 565889,
-    "week": 13,
-    "home": "Mainz",
-    "away": "Freiburg",
-    "utcDate": "2026-12-13T14:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 565891,
-    "week": 13,
-    "home": "Hoffenheim",
-    "away": "Bayern",
-    "utcDate": "2026-12-13T16:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 565885,
     "week": 13,
     "home": "Bremen",

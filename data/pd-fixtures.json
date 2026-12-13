@@ -1,23 +1,5 @@
 [
   {
-    "id": 564787,
-    "week": 16,
-    "home": "Atleti",
-    "away": "Valencia",
-    "utcDate": "2026-12-13T13:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 564781,
-    "week": 16,
-    "home": "Deportivo",
-    "away": "Athletic",
-    "utcDate": "2026-12-13T15:15:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 564786,
     "week": 16,
     "home": "Real Sociedad",
