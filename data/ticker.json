@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:56:26.420Z",
+  "updated_at": "2026-12-13T16:52:12.864Z",
   "leagues": {
     "pl": [
       {
@@ -45,6 +45,39 @@
         "h1_away": 1,
         "h2_home": 3,
         "h2_away": 2
+      },
+      {
+        "home": "Sunderland",
+        "away": "Nottingham",
+        "home_score": 2,
+        "away_score": 2,
+        "week": 15,
+        "h1_home": 1,
+        "h1_away": 1,
+        "h2_home": 1,
+        "h2_away": 1
+      },
+      {
+        "home": "Brighton Hove",
+        "away": "Everton",
+        "home_score": 2,
+        "away_score": 1,
+        "week": 15,
+        "h1_home": 1,
+        "h1_away": 0,
+        "h2_home": 1,
+        "h2_away": 1
+      },
+      {
+        "home": "Arsenal",
+        "away": "Bournemouth",
+        "home_score": 4,
+        "away_score": 1,
+        "week": 15,
+        "h1_home": 1,
+        "h1_away": 1,
+        "h2_home": 3,
+        "h2_away": 0
       }
     ],
     "pd": [
@@ -73,6 +106,17 @@
     ],
     "sa": [
       {
+        "home": "Udinese",
+        "away": "Frosinone",
+        "home_score": 2,
+        "away_score": 3,
+        "week": 15,
+        "h1_home": 1,
+        "h1_away": 2,
+        "h2_home": 1,
+        "h2_away": 1
+      },
+      {
         "home": "Cagliari",
         "away": "Venezia FC",
         "home_score": 0,
@@ -93,9 +137,53 @@
         "h1_away": 1,
         "h2_home": 0,
         "h2_away": 0
+      },
+      {
+        "home": "Como 1907",
+        "away": "Bologna",
+        "home_score": 2,
+        "away_score": 1,
+        "week": 15,
+        "h1_home": 0,
+        "h1_away": 1,
+        "h2_home": 2,
+        "h2_away": 0
+      },
+      {
+        "home": "Lazio",
+        "away": "Roma",
+        "home_score": 2,
+        "away_score": 1,
+        "week": 15,
+        "h1_home": 1,
+        "h1_away": 1,
+        "h2_home": 1,
+        "h2_away": 0
+      },
+      {
+        "home": "Inter",
+        "away": "Torino",
+        "home_score": 3,
+        "away_score": 3,
+        "week": 15,
+        "h1_home": 1,
+        "h1_away": 2,
+        "h2_home": 2,
+        "h2_away": 1
       }
     ],
     "bl1": [
+      {
+        "home": "HSV",
+        "away": "Schalke",
+        "home_score": 1,
+        "away_score": 3,
+        "week": 13,
+        "h1_home": 0,
+        "h1_away": 3,
+        "h2_home": 1,
+        "h2_away": 0
+      },
       {
         "home": "SC Paderborn",
         "away": "Elversberg",
@@ -150,9 +238,31 @@
         "h1_away": 1,
         "h2_home": 1,
         "h2_away": 1
+      },
+      {
+        "home": "Mainz",
+        "away": "Freiburg",
+        "home_score": 1,
+        "away_score": 4,
+        "week": 13,
+        "h1_home": 1,
+        "h1_away": 2,
+        "h2_home": 0,
+        "h2_away": 2
       }
     ],
     "fl1": [
+      {
+        "home": "Auxerre",
+        "away": "Toulouse",
+        "home_score": 1,
+        "away_score": 1,
+        "week": 14,
+        "h1_home": 0,
+        "h1_away": 0,
+        "h2_home": 1,
+        "h2_away": 1
+      },
       {
         "home": "PSG",
         "away": "Paris FC",
@@ -162,6 +272,50 @@
         "h1_home": 2,
         "h1_away": 0,
         "h2_home": 0,
+        "h2_away": 0
+      },
+      {
+        "home": "Nice",
+        "away": "RC Lens",
+        "home_score": 1,
+        "away_score": 2,
+        "week": 14,
+        "h1_home": 0,
+        "h1_away": 1,
+        "h2_home": 1,
+        "h2_away": 1
+      },
+      {
+        "home": "Angers SCO",
+        "away": "Strasbourg",
+        "home_score": 1,
+        "away_score": 0,
+        "week": 14,
+        "h1_home": 1,
+        "h1_away": 0,
+        "h2_home": 0,
+        "h2_away": 0
+      },
+      {
+        "home": "Brest",
+        "away": "Troyes",
+        "home_score": 0,
+        "away_score": 1,
+        "week": 14,
+        "h1_home": 0,
+        "h1_away": 0,
+        "h2_home": 0,
+        "h2_away": 1
+      },
+      {
+        "home": "Le Havre",
+        "away": "Le Mans",
+        "home_score": 2,
+        "away_score": 0,
+        "week": 14,
+        "h1_home": 1,
+        "h1_away": 0,
+        "h2_home": 1,
         "h2_away": 0
       }
     ],
@@ -187,9 +341,64 @@
         "h1_away": 0,
         "h2_home": 3,
         "h2_away": 0
+      },
+      {
+        "home": "Zwolle",
+        "away": "Excelsior",
+        "home_score": 0,
+        "away_score": 2,
+        "week": 16,
+        "h1_home": 0,
+        "h1_away": 2,
+        "h2_home": 0,
+        "h2_away": 0
+      },
+      {
+        "home": "PSV",
+        "away": "Telstar",
+        "home_score": 4,
+        "away_score": 1,
+        "week": 16,
+        "h1_home": 2,
+        "h1_away": 0,
+        "h2_home": 2,
+        "h2_away": 1
+      },
+      {
+        "home": "Groningen",
+        "away": "Feyenoord",
+        "home_score": 6,
+        "away_score": 5,
+        "week": 16,
+        "h1_home": 3,
+        "h1_away": 2,
+        "h2_home": 3,
+        "h2_away": 3
+      },
+      {
+        "home": "Willem II",
+        "away": "Den Haag",
+        "home_score": 0,
+        "away_score": 0,
+        "week": 16,
+        "h1_home": 0,
+        "h1_away": 0,
+        "h2_home": 0,
+        "h2_away": 0
       }
     ],
     "ppl": [
+      {
+        "home": "Acad. Viseu",
+        "away": "Arouca",
+        "home_score": 1,
+        "away_score": 1,
+        "week": 14,
+        "h1_home": 0,
+        "h1_away": 1,
+        "h2_home": 1,
+        "h2_away": 0
+      },
       {
         "home": "Estoril Praia",
         "away": "Santa Clara",
@@ -200,6 +409,28 @@
         "h1_away": 0,
         "h2_home": 1,
         "h2_away": 0
+      },
+      {
+        "home": "Marítimo",
+        "away": "Rio Ave",
+        "home_score": 1,
+        "away_score": 2,
+        "week": 14,
+        "h1_home": 0,
+        "h1_away": 1,
+        "h2_home": 1,
+        "h2_away": 1
+      },
+      {
+        "home": "Gil Vicente",
+        "away": "Sporting CP",
+        "home_score": 0,
+        "away_score": 4,
+        "week": 14,
+        "h1_home": 0,
+        "h1_away": 0,
+        "h2_home": 0,
+        "h2_away": 4
       }
     ],
     "bsa": [
