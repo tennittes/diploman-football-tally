@@ -1,41 +1,5 @@
 [
   {
-    "id": 559595,
-    "week": 14,
-    "home": "Nice",
-    "away": "RC Lens",
-    "utcDate": "2026-12-12T19:45:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 559597,
-    "week": 14,
-    "home": "Angers SCO",
-    "away": "Strasbourg",
-    "utcDate": "2026-12-12T19:45:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 559598,
-    "week": 14,
-    "home": "Brest",
-    "away": "Troyes",
-    "utcDate": "2026-12-12T19:45:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 559599,
-    "week": 14,
-    "home": "Le Havre",
-    "away": "Le Mans",
-    "utcDate": "2026-12-12T19:45:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 559601,
     "week": 14,
     "home": "Lorient",
