@@ -84,6 +84,115 @@ function saveJson(filePath, data) {
   fs.writeFileSync(filePath, JSON.stringify(data, null, 2) + "\n", "utf8");
 }
 
+function slugifyEntity(value) {
+  return String(value || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "") || "default";
+}
+
+function resolveFootballFeaturedImage({
+  selection = {},
+  metrics = {},
+  leagueCode,
+  leagueName,
+  club,
+  angleId,
+  dateStr,
+  targetUrl,
+  slotType = "main"
+}) {
+  const cleanCode = String(leagueCode || "PL").trim().toUpperCase();
+  const codeLower = cleanCode.toLowerCase();
+  const cleanClub = String(club || "").trim();
+  const clubSlug = slugifyEntity(cleanClub);
+  const cleanAngle = String(angleId || "01").padStart(2, "0");
+  const cleanDate = String(dateStr || "").trim().slice(0, 10);
+
+  const clubImageMap = {
+    ...(metrics.club_images && typeof metrics.club_images === "object" ? metrics.club_images : {}),
+    ...(selection.club_images && typeof selection.club_images === "object" ? selection.club_images : {})
+  };
+  const leagueImageMap = {
+    ...(metrics.league_images && typeof metrics.league_images === "object" ? metrics.league_images : {}),
+    ...(selection.league_images && typeof selection.league_images === "object" ? selection.league_images : {})
+  };
+
+  // 1. Prefer explicit club-level or league-level image mappings if present
+  const mappedClubSrc =
+    clubImageMap[cleanClub] ||
+    clubImageMap[clubSlug] ||
+    clubImageMap[`${codeLower}:${clubSlug}`] ||
+    "";
+  const mappedLeagueSrc =
+    leagueImageMap[cleanCode] ||
+    leagueImageMap[codeLower] ||
+    "";
+
+  const rawSelectionSrc = String(selection.featured_image_src || "").trim();
+  const templateSrc = String(
+    selection.featured_image_template || metrics.featured_image_template || ""
+  ).trim();
+
+  let resolvedSrc = "";
+
+  if (mappedClubSrc) {
+    resolvedSrc = String(mappedClubSrc).trim();
+  } else if (templateSrc) {
+    resolvedSrc = templateSrc
+      .replace(/\{league_code\}/gi, codeLower)
+      .replace(/\{league\}/gi, codeLower)
+      .replace(/\{club_slug\}/gi, clubSlug)
+      .replace(/\{club\}/gi, clubSlug)
+      .replace(/\{angle\}/gi, cleanAngle)
+      .replace(/\{date\}/gi, cleanDate)
+      .replace(/\{slot\}/gi, slotType);
+  } else if (rawSelectionSrc) {
+    // Support placeholder tokens inside selection.featured_image_src directly
+    if (/\{(league|league_code|club|club_slug|angle|date|slot)\}/i.test(rawSelectionSrc)) {
+      resolvedSrc = rawSelectionSrc
+        .replace(/\{league_code\}/gi, codeLower)
+        .replace(/\{league\}/gi, codeLower)
+        .replace(/\{club_slug\}/gi, clubSlug)
+        .replace(/\{club\}/gi, clubSlug)
+        .replace(/\{angle\}/gi, cleanAngle)
+        .replace(/\{date\}/gi, cleanDate)
+        .replace(/\{slot\}/gi, slotType);
+    } else {
+      // Rewrite generic daily filenames (e.g., .../2026-12-13.png or .../featured.png) into context-scoped filenames
+      // AND attach deterministic context query params so each league/club/angle renders its own image variant.
+      const [basePart, queryPart = ""] = rawSelectionSrc.split("?");
+      const rewrittenBase = basePart.replace(
+        /\/(featured|daily|latest|\d{4}-\d{2}-\d{2})(\.[a-z0-9]+)$/i,
+        `/${cleanDate}-${codeLower}-${clubSlug}-${slotType}$2`
+      );
+      const params = new URLSearchParams(queryPart);
+      params.set("league", codeLower);
+      params.set("club", clubSlug);
+      params.set("angle", cleanAngle);
+      params.set("slot", slotType);
+      if (cleanDate) params.set("d", cleanDate);
+      resolvedSrc = `${rewrittenBase}?${params.toString()}`;
+    }
+  } else if (mappedLeagueSrc) {
+    resolvedSrc = String(mappedLeagueSrc).trim();
+  }
+
+  return {
+    src: resolvedSrc,
+    league_code: cleanCode,
+    club: cleanClub,
+    club_slug: clubSlug,
+    angle_id: cleanAngle,
+    slot_type: slotType,
+    alt: `${leagueName} — ${cleanClub} Football Tally Telemetry`,
+    aria_label: `${leagueName} ${cleanClub} Diploman Football Tally`,
+    target_url: targetUrl || FOOTBALL_SUBDOMAIN_URL
+  };
+}
+
 function formatDelta(val) {
   const n = Number(val ?? 0);
   if (!Number.isFinite(n)) return "0";
@@ -515,6 +624,8 @@ function buildFootballSubdomainDispatch(selection, metrics, dateStr) {
   let summary;
   let leadNarrative;
   let featuredClub;
+  let featuredLeagueCode = ctx.activeCode;
+  let featuredLeagueName = ctx.activeName;
 
   if (ctx.isWeekend && !ctx.hasNewOutcomes) {
     featuredClub = dft1Name;
@@ -534,6 +645,8 @@ function buildFootballSubdomainDispatch(selection, metrics, dateStr) {
     leadNarrative = `Auditing table inflation across all ${ctx.leagues.length} competitions on ${dateStr}, <a href="${FOOTBALL_TABLES_URL}">League Tables Telemetry</a> flags ${wp1Name} at ${wp1Pts} Weak Points (${std1Pts} STD vs. ${std1Dft} DFT) in ${ctx.activeName}, contrasting with low-drift ${wpLowName} (${wpLowPts} WP) while ${ctx.splitLeagues.length} of ${ctx.leagues.length} leagues display split DFT and STD leaders.`;
   } else {
     featuredClub = ctx.topGlobalDftLeague.dft_leader || dft1Name;
+    featuredLeagueCode = String(ctx.topGlobalDftLeague.code || ctx.activeCode).toUpperCase();
+    featuredLeagueName = ctx.topGlobalDftLeague.name || ctx.activeName;
     title = `8-League Football Tally Snapshot: ${ctx.topGlobalDftLeague.dft_leader} (${formatInt(ctx.topGlobalDftLeague.dft_leader_pts)} DFT Pts) & ${ctx.activeName} Slate`;
     summary = `Cross-league snapshot pairs global DFT pace-setter ${ctx.topGlobalDftLeague.dft_leader} (${formatInt(ctx.topGlobalDftLeague.dft_leader_pts)} pts) with ${ctx.activeName} leader ${dft1Name} (${dft1Pts} DFT pts).`;
     leadNarrative = `Synthesizing standings across ${ctx.leagues.length} domestic leagues on ${dateStr}, <a href="${FOOTBALL_SUBDOMAIN_URL}/">Diploman Football Tally</a> records ${ctx.topGlobalDftLeague.dft_leader} (${ctx.topGlobalDftLeague.name}, ${formatInt(ctx.topGlobalDftLeague.dft_leader_pts)} DFT pts) as the highest-scoring DFT pace-setter, while active spotlight ${ctx.activeName} features ${dft1Name} (${dft1Pts} DFT) ahead of ${ctx.upcomingCount} scheduled fixtures on the <a href="${FOOTBALL_FIXTURES_URL}">Matchday Fixtures Hub</a>.`;
@@ -563,8 +676,8 @@ function buildFootballSubdomainDispatch(selection, metrics, dateStr) {
     `Every result is recalculated automatically into DFT Points, Standard Points, and Weak Points in the 8-league matrix below.`;
 
   return {
-    leagueCode: ctx.activeCode,
-    leagueName: ctx.activeName,
+    leagueCode: featuredLeagueCode,
+    leagueName: featuredLeagueName,
     club: featuredClub,
     effectiveDataDate: ctx.effectiveDataDate,
     title,
@@ -575,16 +688,21 @@ function buildFootballSubdomainDispatch(selection, metrics, dateStr) {
     labels: [
       "Football Tally",
       "Diploman Football Tally",
-      ctx.activeName,
+      featuredLeagueName,
       featuredClub,
       "8-League Telemetry"
     ],
-    featuredImage: {
-      src: String(selection.featured_image_src || "").trim(),
-      alt: `${ctx.activeName} — ${featuredClub} Football Tally Telemetry`,
-      aria_label: `${ctx.activeName} ${featuredClub} Diploman Football Tally`,
-      target_url: FOOTBALL_SUBDOMAIN_URL
-    }
+    featuredImage: resolveFootballFeaturedImage({
+      selection,
+      metrics,
+      leagueCode: featuredLeagueCode,
+      leagueName: featuredLeagueName,
+      club: featuredClub,
+      angleId: ctx.angleId,
+      dateStr,
+      targetUrl: FOOTBALL_SUBDOMAIN_URL,
+      slotType: "subdomain"
+    })
   };
 }
 
@@ -616,13 +734,20 @@ function buildFootballDraft(selection, metrics, dateStr) {
   const dftMargin12 = Math.max(0, Number(ctx.dft1.dft_pts ?? 0) - Number(ctx.dft2.dft_pts ?? 0));
   const dftMargin13 = Math.max(0, Number(ctx.dft1.dft_pts ?? 0) - Number(ctx.dft3.dft_pts ?? 0));
   const maxPos = formatDelta(metrics.maxPositiveDelta ?? 3);
-  const maxNeg = formatDelta(metrics.maxNegativeDelta ?? 0);
 
   const firstFx = ctx.nextFixtures[0];
   const secondFx = ctx.nextFixtures[1] || firstFx;
   const firstFxLabel = firstFx
     ? `${firstFx.home} vs. ${firstFx.away} (${formatKickoffUtc(firstFx.utcDate)})`
     : `${ctx.activeName} next round`;
+
+  const isGlobalTopAngle = ctx.angleId === "28";
+  const featuredLeagueCode = isGlobalTopAngle
+    ? String(ctx.topGlobalDftLeague.code || ctx.activeCode).toUpperCase()
+    : ctx.activeCode;
+  const featuredLeagueName = isGlobalTopAngle
+    ? ctx.topGlobalDftLeague.name || ctx.activeName
+    : ctx.activeName;
 
   const featuredClub =
     ["03", "06", "08", "14", "18", "20", "30"].includes(ctx.angleId)
@@ -635,7 +760,7 @@ function buildFootballDraft(selection, metrics, dateStr) {
       ? dft3Name
       : ["27"].includes(ctx.angleId)
       ? ctx.dftBot1.club || wpLowName
-      : ["28"].includes(ctx.angleId)
+      : isGlobalTopAngle
       ? ctx.topGlobalDftLeague.dft_leader || dft1Name
       : dft1Name;
 
@@ -889,8 +1014,8 @@ function buildFootballDraft(selection, metrics, dateStr) {
     `Full DFT vs. Standard tables and live matchweek telemetry are updated continuously on <a href="${FOOTBALL_SUBDOMAIN_URL}/">Diploman Football Tally</a>.`;
 
   return {
-    leagueCode: ctx.activeCode,
-    leagueName: ctx.activeName,
+    leagueCode: featuredLeagueCode,
+    leagueName: featuredLeagueName,
     club: featuredClub,
     effectiveDataDate: ctx.effectiveDataDate,
     title,
@@ -901,16 +1026,21 @@ function buildFootballDraft(selection, metrics, dateStr) {
       "News Report",
       "Diploman Times",
       verticalTag,
-      ctx.activeName,
+      featuredLeagueName,
       featuredClub,
       `Angle ${ctx.angleId}`
     ],
-    featuredImage: {
-      src: String(selection.featured_image_src || "").trim(),
-      alt: `${ctx.activeName} — ${featuredClub} Football Tally Telemetry`,
-      aria_label: `${ctx.activeName} ${featuredClub} Diploman Football Tally`,
-      target_url: FOOTBALL_SUBDOMAIN_URL
-    }
+    featuredImage: resolveFootballFeaturedImage({
+      selection,
+      metrics,
+      leagueCode: featuredLeagueCode,
+      leagueName: featuredLeagueName,
+      club: featuredClub,
+      angleId: ctx.angleId,
+      dateStr,
+      targetUrl: FOOTBALL_SUBDOMAIN_URL,
+      slotType: "main"
+    })
   };
 }
 
@@ -1160,5 +1290,6 @@ module.exports = {
   buildSocialExcerpt,
   resolveScheduleFields,
   promoteDueScheduledItems,
-  extractFootballContext
+  extractFootballContext,
+  resolveFootballFeaturedImage
 };
