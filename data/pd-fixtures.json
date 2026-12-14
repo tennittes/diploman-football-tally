@@ -1,23 +1,5 @@
 [
   {
-    "id": 564786,
-    "week": 16,
-    "home": "Real Sociedad",
-    "away": "Getafe",
-    "utcDate": "2026-12-13T17:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 564780,
-    "week": 16,
-    "home": "Real Madrid",
-    "away": "Osasuna",
-    "utcDate": "2026-12-13T20:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 564778,
     "week": 16,
     "home": "Espanyol",

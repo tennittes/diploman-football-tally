@@ -1,23 +1,5 @@
 [
   {
-    "id": 558493,
-    "week": 15,
-    "home": "Parma",
-    "away": "Fiorentina",
-    "utcDate": "2026-12-13T17:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 558489,
-    "week": 15,
-    "home": "Napoli",
-    "away": "Milan",
-    "utcDate": "2026-12-13T19:45:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 558497,
     "week": 15,
     "home": "Atalanta",
