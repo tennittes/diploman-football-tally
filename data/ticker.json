@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T19:21:41.800Z",
+  "updated_at": "2026-12-14T15:11:30.961Z",
   "leagues": {
     "pl": [
       {
@@ -89,6 +89,17 @@
         "h1_away": 2,
         "h2_home": 0,
         "h2_away": 4
+      },
+      {
+        "home": "Crystal Palace",
+        "away": "Man United",
+        "home_score": 2,
+        "away_score": 1,
+        "week": 15,
+        "h1_home": 1,
+        "h1_away": 0,
+        "h2_home": 1,
+        "h2_away": 1
       }
     ],
     "pd": [
@@ -192,6 +203,17 @@
         "h1_away": 0,
         "h2_home": 0,
         "h2_away": 0
+      },
+      {
+        "home": "Napoli",
+        "away": "Milan",
+        "home_score": 1,
+        "away_score": 1,
+        "week": 15,
+        "h1_home": 0,
+        "h1_away": 0,
+        "h2_home": 1,
+        "h2_away": 1
       }
     ],
     "bl1": [
@@ -282,6 +304,17 @@
         "h1_away": 1,
         "h2_home": 2,
         "h2_away": 0
+      },
+      {
+        "home": "Bremen",
+        "away": "Leverkusen",
+        "home_score": 0,
+        "away_score": 3,
+        "week": 13,
+        "h1_home": 0,
+        "h1_away": 1,
+        "h2_home": 0,
+        "h2_away": 2
       }
     ],
     "fl1": [
@@ -372,6 +405,17 @@
         "h1_away": 1,
         "h2_home": 2,
         "h2_away": 1
+      },
+      {
+        "home": "Olympique Lyon",
+        "away": "Marseille",
+        "home_score": 1,
+        "away_score": 2,
+        "week": 14,
+        "h1_home": 1,
+        "h1_away": 2,
+        "h2_home": 0,
+        "h2_away": 0
       }
     ],
     "ded": [
@@ -407,6 +451,61 @@
         "h1_away": 2,
         "h2_home": 0,
         "h2_away": 0
+      },
+      {
+        "home": "PSV",
+        "away": "Telstar",
+        "home_score": 4,
+        "away_score": 1,
+        "week": 16,
+        "h1_home": 2,
+        "h1_away": 0,
+        "h2_home": 2,
+        "h2_away": 1
+      },
+      {
+        "home": "Groningen",
+        "away": "Feyenoord",
+        "home_score": 6,
+        "away_score": 5,
+        "week": 16,
+        "h1_home": 3,
+        "h1_away": 2,
+        "h2_home": 3,
+        "h2_away": 3
+      },
+      {
+        "home": "Willem II",
+        "away": "Den Haag",
+        "home_score": 0,
+        "away_score": 0,
+        "week": 16,
+        "h1_home": 0,
+        "h1_away": 0,
+        "h2_home": 0,
+        "h2_away": 0
+      },
+      {
+        "home": "AZ",
+        "away": "NEC",
+        "home_score": 0,
+        "away_score": 1,
+        "week": 16,
+        "h1_home": 0,
+        "h1_away": 1,
+        "h2_home": 0,
+        "h2_away": 0
+      },
+      {
+        "home": "Ajax",
+        "away": "Cambuur",
+        "home_score": 2,
+        "away_score": 1,
+        "week": 16,
+        "h1_home": 1,
+        "h1_away": 0,
+        "h2_home": 1,
+        "h2_away": 1
       }
     ],
     "ppl": [
@@ -474,6 +573,28 @@
         "h1_home": 2,
         "h1_away": 1,
         "h2_home": 0,
+        "h2_away": 1
+      },
+      {
+        "home": "Vitória SC",
+        "away": "Alverca",
+        "home_score": 2,
+        "away_score": 1,
+        "week": 14,
+        "h1_home": 2,
+        "h1_away": 0,
+        "h2_home": 0,
+        "h2_away": 1
+      },
+      {
+        "home": "Porto",
+        "away": "Amadora",
+        "home_score": 3,
+        "away_score": 2,
+        "week": 14,
+        "h1_home": 1,
+        "h1_away": 1,
+        "h2_home": 2,
         "h2_away": 1
       }
     ],
