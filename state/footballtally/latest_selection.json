@@ -1,26 +1,25 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-13",
+  "run_date_utc": "2026-12-14",
   "effective_data_date": "2026-12-13",
   "cadence_mode": "matchday_active",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
   "is_friday_rollover": false,
-  "selected_angle_id": "25",
+  "selected_angle_id": "14",
   "angle_name": "",
-  "family": "execution_momentum",
-  "opening_class": "metric_first",
-  "headline_skeleton": "Cumulative Two-Half Index: [Entity] Sets [League] Pace on [Score] DFT Points",
-  "lede_rule": "Sentence 1 states the cumulative DFT pace and Weak Points context; Sentence 2 compares against the runner-up.",
+  "family": "tier_shifts",
+  "opening_class": "tail_first",
+  "headline_skeleton": "[TailClub] and [SecondTailClub] Anchor Bottom of [League] DFT Table",
+  "lede_rule": "Sentence 1 highlights lower-table point deficits; Sentence 2 contrasts the frontrunner at the top.",
   "weak_points_context": {
     "has_divergence": true,
-    "top_club": "Arsenal",
-    "max_weak_points": 17,
-    "lowest_club": "Crystal Palace",
+    "top_club": "Heerenveen",
+    "max_weak_points": 15,
+    "lowest_club": "Den Haag",
     "min_weak_points": 3
   },
   "excluded_recent_ids": [
-    "04",
     "02",
     "03",
     "23",
@@ -31,10 +30,11 @@
     "16",
     "26",
     "21",
-    "11"
+    "11",
+    "25"
   ],
   "excluded_recent_families": [
-    "baseline_deviations",
-    "cross_league_telemetry"
+    "cross_league_telemetry",
+    "execution_momentum"
   ]
 }

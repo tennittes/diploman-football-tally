@@ -1,54 +1,117 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-13",
+  "run_date_utc": "2026-12-14",
   "effective_data_date": "2026-12-13",
   "latest_match_date_utc": "2026-12-13",
   "latest_matchday_date": "2026-12-13",
-  "hasNewMatchOutcomes": true,
-  "has_new_matches": true,
-  "newMatchesCountOnDate": 11,
-  "isQuietWeekdayRotation": false,
-  "is_quiet_weekday_rotation": false,
+  "hasNewMatchOutcomes": false,
+  "has_new_matches": false,
+  "newMatchesCountOnDate": 0,
+  "isQuietWeekdayRotation": true,
+  "is_quiet_weekday_rotation": true,
   "vertical": "footballtally",
   "tracked_league_count": 8,
-  "active_league_code": "PL",
-  "active_league_name": "Premier League",
-  "next_fixture_date_utc": "2026-12-13",
-  "upcoming_fixture_count": 232,
+  "active_league_code": "DED",
+  "active_league_name": "Eredivisie",
+  "next_fixture_date_utc": "2026-12-18",
+  "upcoming_fixture_count": 163,
   "next_fixture": {
-    "id": 560683,
-    "week": 15,
-    "home": "Crystal Palace",
-    "away": "Man United",
-    "utcDate": "2026-12-13T19:00:00Z",
+    "id": 558794,
+    "week": 17,
+    "home": "Telstar",
+    "away": "Willem II",
+    "utcDate": "2026-12-18T19:00:00Z",
     "status": "TIMED",
     "venue": ""
   },
   "next_fixtures": [
     {
-      "id": 560683,
-      "week": 15,
-      "home": "Crystal Palace",
-      "away": "Man United",
-      "utcDate": "2026-12-13T19:00:00Z",
+      "id": 558794,
+      "week": 17,
+      "home": "Telstar",
+      "away": "Willem II",
+      "utcDate": "2026-12-18T19:00:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 560684,
-      "week": 15,
-      "home": "Hull City",
-      "away": "Tottenham",
-      "utcDate": "2026-12-14T20:00:00Z",
+      "id": 558800,
+      "week": 17,
+      "home": "Excelsior",
+      "away": "AZ",
+      "utcDate": "2026-12-19T15:30:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 558793,
+      "week": 17,
+      "home": "Sittard",
+      "away": "Sparta",
+      "utcDate": "2026-12-19T17:45:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 558799,
+      "week": 17,
+      "home": "Utrecht",
+      "away": "Heerenveen",
+      "utcDate": "2026-12-19T20:00:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 558798,
+      "week": 17,
+      "home": "NEC",
+      "away": "Den Haag",
+      "utcDate": "2026-12-20T11:15:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 558792,
+      "week": 17,
+      "home": "Cambuur",
+      "away": "Groningen",
+      "utcDate": "2026-12-20T13:30:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 558797,
+      "week": 17,
+      "home": "Feyenoord",
+      "away": "Twente",
+      "utcDate": "2026-12-20T13:30:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 558796,
+      "week": 17,
+      "home": "Go Ahead",
+      "away": "Ajax",
+      "utcDate": "2026-12-20T15:45:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 558795,
+      "week": 17,
+      "home": "PSV",
+      "away": "Zwolle",
+      "utcDate": "2026-12-20T19:00:00Z",
       "status": "TIMED",
       "venue": ""
     }
   ],
-  "top_primary_entity": "Brentford",
-  "top_primary_score": 19,
-  "top_weak_points_club": "Arsenal",
-  "maxWeakPoints": 17,
-  "lowest_weak_points_club": "Crystal Palace",
+  "top_primary_entity": "PSV",
+  "top_primary_score": 34,
+  "top_weak_points_club": "Heerenveen",
+  "maxWeakPoints": 15,
+  "lowest_weak_points_club": "Den Haag",
   "minWeakPoints": 3,
   "hasWeakPointsDivergence": true,
   "maxPositiveDelta": 3,
@@ -56,11 +119,11 @@
   "flatTopWatchCount": 0,
   "hasPostSpikeReversion": false,
   "creepStreakDays": 2,
-  "hasPrimarySecondarySplit": true,
-  "hasInverseDivergence": true,
+  "hasPrimarySecondarySplit": false,
+  "hasInverseDivergence": false,
   "hasThroughputGap": false,
   "hasStabilityLead": false,
-  "hasDualTopTier": false,
+  "hasDualTopTier": true,
   "maxZoneClusterCount": 3,
   "hasCorridorOrDerbyDriver": false,
   "isTopMarginTight": false,
@@ -77,140 +140,140 @@
   "active_league_standings": {
     "dft_top3": [
       {
-        "club": "Brentford",
-        "code": "BRE",
-        "dft_pts": 19,
-        "std_pts": 25,
-        "weak_points": 6
+        "club": "PSV",
+        "code": "PSV",
+        "dft_pts": 34,
+        "std_pts": 38,
+        "weak_points": 4
       },
       {
-        "club": "Arsenal",
-        "code": "ARS",
-        "dft_pts": 17,
-        "std_pts": 34,
-        "weak_points": 17
+        "club": "Ajax",
+        "code": "AJA",
+        "dft_pts": 22,
+        "std_pts": 35,
+        "weak_points": 13
       },
       {
-        "club": "Brighton Hove",
-        "code": "BRI",
-        "dft_pts": 16,
-        "std_pts": 27,
-        "weak_points": 11
+        "club": "Heerenveen",
+        "code": "HEE",
+        "dft_pts": 18,
+        "std_pts": 33,
+        "weak_points": 15
       }
     ],
     "dft_bottom3": [
       {
-        "club": "Man United",
-        "code": "MAN",
+        "club": "Willem II",
+        "code": "WIL",
         "dft_pts": 3,
-        "std_pts": 11,
-        "weak_points": 8
+        "std_pts": 8,
+        "weak_points": 5
       },
       {
-        "club": "Sunderland",
-        "code": "SUN",
-        "dft_pts": 3,
-        "std_pts": 13,
-        "weak_points": 10
-      },
-      {
-        "club": "Nottingham",
-        "code": "NOT",
+        "club": "Telstar",
+        "code": "TEL",
         "dft_pts": 4,
-        "std_pts": 15,
-        "weak_points": 11
+        "std_pts": 11,
+        "weak_points": 7
+      },
+      {
+        "club": "Den Haag",
+        "code": "DEN",
+        "dft_pts": 7,
+        "std_pts": 10,
+        "weak_points": 3
       }
     ],
     "std_top3": [
       {
-        "club": "Arsenal",
-        "code": "ARS",
-        "dft_pts": 17,
-        "std_pts": 34,
-        "weak_points": 17
+        "club": "PSV",
+        "code": "PSV",
+        "dft_pts": 34,
+        "std_pts": 38,
+        "weak_points": 4
       },
       {
-        "club": "Man City",
-        "code": "MAN",
-        "dft_pts": 15,
-        "std_pts": 28,
+        "club": "Ajax",
+        "code": "AJA",
+        "dft_pts": 22,
+        "std_pts": 35,
         "weak_points": 13
       },
       {
-        "club": "Brighton Hove",
-        "code": "BRI",
-        "dft_pts": 16,
-        "std_pts": 27,
-        "weak_points": 11
+        "club": "Heerenveen",
+        "code": "HEE",
+        "dft_pts": 18,
+        "std_pts": 33,
+        "weak_points": 15
       }
     ],
     "std_bottom3": [
       {
-        "club": "Crystal Palace",
-        "code": "CRY",
-        "dft_pts": 5,
+        "club": "Willem II",
+        "code": "WIL",
+        "dft_pts": 3,
         "std_pts": 8,
+        "weak_points": 5
+      },
+      {
+        "club": "Den Haag",
+        "code": "DEN",
+        "dft_pts": 7,
+        "std_pts": 10,
         "weak_points": 3
       },
       {
-        "club": "Man United",
-        "code": "MAN",
-        "dft_pts": 3,
+        "club": "Telstar",
+        "code": "TEL",
+        "dft_pts": 4,
         "std_pts": 11,
-        "weak_points": 8
-      },
-      {
-        "club": "Ipswich Town",
-        "code": "IPS",
-        "dft_pts": 5,
-        "std_pts": 12,
         "weak_points": 7
       }
     ],
     "weak_points_top3": [
       {
-        "club": "Arsenal",
-        "code": "ARS",
-        "dft_pts": 17,
-        "std_pts": 34,
-        "weak_points": 17
+        "club": "Heerenveen",
+        "code": "HEE",
+        "dft_pts": 18,
+        "std_pts": 33,
+        "weak_points": 15
       },
       {
-        "club": "Man City",
-        "code": "MAN",
+        "club": "Twente",
+        "code": "TWE",
         "dft_pts": 15,
-        "std_pts": 28,
-        "weak_points": 13
+        "std_pts": 30,
+        "weak_points": 15
       },
       {
-        "club": "Liverpool",
-        "code": "LIV",
-        "dft_pts": 13,
-        "std_pts": 26,
-        "weak_points": 13
+        "club": "Sittard",
+        "code": "SIT",
+        "dft_pts": 9,
+        "std_pts": 24,
+        "weak_points": 15
       }
     ],
     "weak_points_bottom3": [
       {
-        "club": "Crystal Palace",
-        "code": "CRY",
-        "dft_pts": 5,
-        "std_pts": 8,
+        "club": "Den Haag",
+        "code": "DEN",
+        "dft_pts": 7,
+        "std_pts": 10,
         "weak_points": 3
       },
       {
-        "club": "Tottenham",
-        "code": "TOT",
-        "dft_pts": 15,
-        "std_pts": 20,
-        "weak_points": 5
+        "club": "PSV",
+        "code": "PSV",
+        "dft_pts": 34,
+        "std_pts": 38,
+        "weak_points": 4
       },
       {
-        "club": "Coventry City",
-        "code": "COV",
-        "dft_pts": 10,
-        "std_pts": 15,
-        "weak_points": 5
+        "club": "Cambuur",
+        "code": "CAM",
+        "dft_pts": 15,
+        "std_pts": 19,
+        "weak_points": 4
       }
     ]
   },
@@ -219,19 +282,19 @@
       "code": "BL1",
       "name": "Bundesliga",
       "latest_match_date": "2026-12-13",
-      "next_fixture_date": "2026-12-13",
-      "upcoming_fixture_count": 190,
+      "next_fixture_date": "2026-12-18",
+      "upcoming_fixture_count": 189,
       "next_fixture": {
-        "id": 565885,
-        "week": 13,
-        "home": "Bremen",
-        "away": "Leverkusen",
-        "utcDate": "2026-12-13T18:30:00Z",
+        "id": 565894,
+        "week": 14,
+        "home": "Bayern",
+        "away": "Bremen",
+        "utcDate": "2026-12-18T19:30:00Z",
         "status": "TIMED",
         "venue": ""
       },
-      "dft_leader": "RB Leipzig",
-      "dft_leader_pts": 18,
+      "dft_leader": "Leverkusen",
+      "dft_leader_pts": 19,
       "std_leader": "Dortmund",
       "std_leader_pts": 30,
       "top_weak_points_club": "Dortmund",
@@ -259,14 +322,14 @@
       "code": "DED",
       "name": "Eredivisie",
       "latest_match_date": "2026-12-13",
-      "next_fixture_date": "2026-12-13",
-      "upcoming_fixture_count": 164,
+      "next_fixture_date": "2026-12-18",
+      "upcoming_fixture_count": 163,
       "next_fixture": {
-        "id": 558801,
-        "week": 16,
-        "home": "Ajax",
-        "away": "Cambuur",
-        "utcDate": "2026-12-13T19:00:00Z",
+        "id": 558794,
+        "week": 17,
+        "home": "Telstar",
+        "away": "Willem II",
+        "utcDate": "2026-12-18T19:00:00Z",
         "status": "TIMED",
         "venue": ""
       },
@@ -283,14 +346,14 @@
       "code": "FL1",
       "name": "Ligue 1",
       "latest_match_date": "2026-12-13",
-      "next_fixture_date": "2026-12-13",
-      "upcoming_fixture_count": 181,
+      "next_fixture_date": "2027-01-02",
+      "upcoming_fixture_count": 180,
       "next_fixture": {
-        "id": 559594,
-        "week": 14,
-        "home": "Olympique Lyon",
+        "id": 559587,
+        "week": 15,
+        "home": "Brest",
         "away": "Marseille",
-        "utcDate": "2026-12-13T19:45:00Z",
+        "utcDate": "2027-01-02T16:00:00Z",
         "status": "TIMED",
         "venue": ""
       },
@@ -307,14 +370,14 @@
       "code": "PD",
       "name": "La Liga",
       "latest_match_date": "2026-12-13",
-      "next_fixture_date": "2026-12-13",
-      "upcoming_fixture_count": 221,
+      "next_fixture_date": "2026-12-14",
+      "upcoming_fixture_count": 219,
       "next_fixture": {
-        "id": 564786,
+        "id": 564778,
         "week": 16,
-        "home": "Real Sociedad",
-        "away": "Getafe",
-        "utcDate": "2026-12-13T17:30:00Z",
+        "home": "Espanyol",
+        "away": "Celta",
+        "utcDate": "2026-12-14T20:00:00Z",
         "status": "TIMED",
         "venue": ""
       },
@@ -331,14 +394,14 @@
       "code": "PL",
       "name": "Premier League",
       "latest_match_date": "2026-12-13",
-      "next_fixture_date": "2026-12-13",
-      "upcoming_fixture_count": 232,
+      "next_fixture_date": "2026-12-14",
+      "upcoming_fixture_count": 231,
       "next_fixture": {
-        "id": 560683,
+        "id": 560684,
         "week": 15,
-        "home": "Crystal Palace",
-        "away": "Man United",
-        "utcDate": "2026-12-13T19:00:00Z",
+        "home": "Hull City",
+        "away": "Tottenham",
+        "utcDate": "2026-12-14T20:00:00Z",
         "status": "TIMED",
         "venue": ""
       },
@@ -348,30 +411,30 @@
       "std_leader_pts": 34,
       "top_weak_points_club": "Arsenal",
       "top_weak_points": 17,
-      "lowest_weak_points_club": "Crystal Palace",
-      "lowest_weak_points": 3
+      "lowest_weak_points_club": "Tottenham",
+      "lowest_weak_points": 5
     },
     {
       "code": "PPL",
       "name": "Primeira Liga",
-      "latest_match_date": "2026-12-12",
-      "next_fixture_date": "2026-12-13",
-      "upcoming_fixture_count": 184,
+      "latest_match_date": "2026-12-13",
+      "next_fixture_date": "2026-12-14",
+      "upcoming_fixture_count": 182,
       "next_fixture": {
-        "id": 567378,
+        "id": 567381,
         "week": 14,
-        "home": "Vitória SC",
-        "away": "Alverca",
-        "utcDate": "2026-12-13T18:00:00Z",
+        "home": "SL Benfica",
+        "away": "Braga",
+        "utcDate": "2026-12-14T20:15:00Z",
         "status": "TIMED",
         "venue": ""
       },
       "dft_leader": "SL Benfica",
       "dft_leader_pts": 24,
       "std_leader": "Porto",
-      "std_leader_pts": 37,
+      "std_leader_pts": 40,
       "top_weak_points_club": "Porto",
-      "top_weak_points": 19,
+      "top_weak_points": 21,
       "lowest_weak_points_club": "Estoril Praia",
       "lowest_weak_points": 1
     },
@@ -379,14 +442,14 @@
       "code": "SA",
       "name": "Serie A",
       "latest_match_date": "2026-12-13",
-      "next_fixture_date": "2026-12-13",
-      "upcoming_fixture_count": 234,
+      "next_fixture_date": "2026-12-14",
+      "upcoming_fixture_count": 232,
       "next_fixture": {
-        "id": 558493,
+        "id": 558497,
         "week": 15,
-        "home": "Parma",
-        "away": "Fiorentina",
-        "utcDate": "2026-12-13T17:00:00Z",
+        "home": "Atalanta",
+        "away": "Genoa",
+        "utcDate": "2026-12-14T17:30:00Z",
         "status": "TIMED",
         "venue": ""
       },
