@@ -62,7 +62,7 @@
       "effective_data_date": "2026-12-13",
       "cadence_mode": "matchday_active",
       "status": "published",
-      "published": ture,
+      "published": true,
       "publish_after_utc": "2026-12-13T08:00:00.000Z",
       "publish_window_utc": "08:00-08:59 UTC",
       "publish_window_wat": "09:00-09:59 WAT",
