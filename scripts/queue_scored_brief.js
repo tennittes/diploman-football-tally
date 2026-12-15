@@ -479,13 +479,13 @@ function buildFootballSubdomainTableHtml(ctx, dateStr) {
 
       return `
         <tr style="background: ${bg}; border-bottom: 1px solid #e2e8f0;">
-          <td style="padding: 9px 11px; font-size: 12.5px; color: #0369a1; font-weight: 700;">${code}${isActive ? " ★" : ""}</td>
-          <td style="padding: 9px 11px; font-size: 13px; color: #0f172a; font-weight: 700;">${name}</td>
-          <td style="padding: 9px 11px; font-size: 12.5px; color: #047857; font-weight: 700;">${dftStr}</td>
-          <td style="padding: 9px 11px; font-size: 12.5px; color: #1e293b;">${stdStr}</td>
-          <td style="padding: 9px 11px; font-size: 12.5px; color: #b45309; font-weight: 600;">${wpHighStr}</td>
-          <td style="padding: 9px 11px; font-size: 12px; color: #475569;">${wpLowStr}</td>
-          <td style="padding: 9px 11px; font-size: 12px; color: #334155;">${nextFixStr}</td>
+          <td style="padding: 8px 10px; font-size: 12.5px; color: #0369a1; font-weight: 700; white-space: nowrap;">${code}${isActive ? " ★" : ""}</td>
+          <td style="padding: 8px 10px; font-size: 13px; color: #0f172a; font-weight: 700; white-space: nowrap; position: sticky; left: 0; z-index: 2; background: ${bg}; box-shadow: 2px 0 4px rgba(15,23,42,0.06);">${name}</td>
+          <td style="padding: 8px 10px; font-size: 12.5px; color: #047857; font-weight: 700; white-space: nowrap;">${dftStr}</td>
+          <td style="padding: 8px 10px; font-size: 12.5px; color: #1e293b; white-space: nowrap;">${stdStr}</td>
+          <td style="padding: 8px 10px; font-size: 12.5px; color: #b45309; font-weight: 600; white-space: nowrap;">${wpHighStr}</td>
+          <td style="padding: 8px 10px; font-size: 12px; color: #475569; white-space: nowrap;">${wpLowStr}</td>
+          <td style="padding: 8px 10px; font-size: 12px; color: #334155; white-space: nowrap;">${nextFixStr}</td>
         </tr>`;
     })
     .join("");
@@ -505,11 +505,11 @@ function buildFootballSubdomainTableHtml(ctx, dateStr) {
       const wpColor = wpVal >= 12 ? "#b45309" : wpVal <= 3 ? "#047857" : "#334155";
       return `
         <tr style="background: ${bg}; border-bottom: 1px solid #e2e8f0;">
-          <td style="padding: 8px 11px; font-size: 12px; color: #475569; font-weight: 700;">${escapeXml(row.tier)}</td>
-          <td style="padding: 8px 11px; font-size: 13px; color: #0f172a; font-weight: 700;">${escapeXml(row.club || "—")} (${escapeXml(String(row.code || "").trim())})</td>
-          <td style="padding: 8px 11px; font-size: 13px; color: #047857; font-weight: 700;">${formatInt(row.dft_pts)} pts</td>
-          <td style="padding: 8px 11px; font-size: 13px; color: #1e293b; font-weight: 600;">${formatInt(row.std_pts)} pts</td>
-          <td style="padding: 8px 11px; font-size: 12.5px; color: ${wpColor}; font-weight: 700;">${formatInt(row.weak_points)} WP</td>
+          <td style="padding: 8px 10px; font-size: 12px; color: #475569; font-weight: 700; white-space: nowrap;">${escapeXml(row.tier)}</td>
+          <td style="padding: 8px 10px; font-size: 13px; color: #0f172a; font-weight: 700; white-space: nowrap; position: sticky; left: 0; z-index: 2; background: ${bg}; box-shadow: 2px 0 4px rgba(15,23,42,0.06);">${escapeXml(row.club || "—")} (${escapeXml(String(row.code || "").trim())})</td>
+          <td style="padding: 8px 10px; font-size: 13px; color: #047857; font-weight: 700; white-space: nowrap;">${formatInt(row.dft_pts)} pts</td>
+          <td style="padding: 8px 10px; font-size: 13px; color: #1e293b; font-weight: 600; white-space: nowrap;">${formatInt(row.std_pts)} pts</td>
+          <td style="padding: 8px 10px; font-size: 12.5px; color: ${wpColor}; font-weight: 700; white-space: nowrap;">${formatInt(row.weak_points)} WP</td>
         </tr>`;
     })
     .join("");
@@ -520,77 +520,83 @@ function buildFootballSubdomainTableHtml(ctx, dateStr) {
       const bg = idx % 2 === 0 ? "#ffffff" : "#f8fafc";
       return `
         <tr style="background: ${bg}; border-bottom: 1px solid #e2e8f0;">
-          <td style="padding: 8px 11px; font-size: 12px; color: #0369a1; font-weight: 700;">MW ${escapeXml(fx.week || "—")}</td>
-          <td style="padding: 8px 11px; font-size: 13px; color: #0f172a; font-weight: 700;">${escapeXml(fx.home || "—")} vs. ${escapeXml(fx.away || "—")}</td>
-          <td style="padding: 8px 11px; font-size: 12.5px; color: #334155;">${escapeXml(formatKickoffUtc(fx.utcDate))}</td>
-          <td style="padding: 8px 11px; font-size: 12px; color: #475569;">${escapeXml(fx.status || "TIMED")}</td>
+          <td style="padding: 8px 10px; font-size: 12px; color: #0369a1; font-weight: 700; white-space: nowrap;">MW ${escapeXml(fx.week || "—")}</td>
+          <td style="padding: 8px 10px; font-size: 13px; color: #0f172a; font-weight: 700; white-space: nowrap; position: sticky; left: 0; z-index: 2; background: ${bg}; box-shadow: 2px 0 4px rgba(15,23,42,0.06);">${escapeXml(fx.home || "—")} vs. ${escapeXml(fx.away || "—")}</td>
+          <td style="padding: 8px 10px; font-size: 12.5px; color: #334155; white-space: nowrap;">${escapeXml(formatKickoffUtc(fx.utcDate))}</td>
+          <td style="padding: 8px 10px; font-size: 12px; color: #475569; white-space: nowrap;">${escapeXml(fx.status || "TIMED")}</td>
         </tr>`;
     })
     .join("");
 
   return `
-    <div style="margin: 20px 0 24px; overflow-x: auto; border: 1px solid #cbd5e1; border-radius: 8px; background: #ffffff;">
-      <div style="background: #091326; color: #ffffff; padding: 12px 14px; font-size: 13px; font-weight: 700; letter-spacing: 0.4px;">
+    <div style="margin: 20px 0 24px; border: 1px solid #cbd5e1; border-radius: 8px; overflow: hidden; background: #ffffff;">
+      <div style="background: #091326; color: #ffffff; padding: 11px 14px; font-size: 13px; font-weight: 700; letter-spacing: 0.4px; line-height: 1.35;">
         DIPLOMAN FOOTBALL TALLY: 8-LEAGUE TELEMETRY & ACTIVE SPOTLIGHT (${escapeXml(ctx.activeName)} [${escapeXml(ctx.activeCode)}] | ${escapeXml(dateStr)} UTC)
       </div>
-      <table style="width: 100%; border-collapse: collapse; text-align: left; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
-        <thead>
-          <tr style="background: #f1f5f9; border-bottom: 2px solid #cbd5e1; color: #1e293b; font-size: 11.5px; text-transform: uppercase;">
-            <th style="padding: 10px 11px;">Code</th>
-            <th style="padding: 10px 11px;">Competition</th>
-            <th style="padding: 10px 11px;">DFT Leader</th>
-            <th style="padding: 10px 11px;">STD Leader</th>
-            <th style="padding: 10px 11px;">Highest Weak Pts</th>
-            <th style="padding: 10px 11px;">Lowest Weak Pts</th>
-            <th style="padding: 10px 11px;">Next Scheduled Fixture</th>
-          </tr>
-        </thead>
-        <tbody>
-          ${leagueRowsHtml}
-        </tbody>
-      </table>
+      <div style="width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;">
+        <table style="width: 100%; border-collapse: collapse; text-align: left; line-height: 1.35; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+          <thead>
+            <tr style="background: #f1f5f9; border-bottom: 2px solid #cbd5e1; color: #1e293b; font-size: 11.5px; text-transform: uppercase;">
+              <th style="padding: 9px 10px; white-space: nowrap;">Code</th>
+              <th style="padding: 9px 10px; white-space: nowrap; position: sticky; left: 0; z-index: 3; background: #f1f5f9; box-shadow: 2px 0 4px rgba(15,23,42,0.06);">Competition</th>
+              <th style="padding: 9px 10px; white-space: nowrap;">DFT Leader</th>
+              <th style="padding: 9px 10px; white-space: nowrap;">STD Leader</th>
+              <th style="padding: 9px 10px; white-space: nowrap;">Highest Weak Pts</th>
+              <th style="padding: 9px 10px; white-space: nowrap;">Lowest Weak Pts</th>
+              <th style="padding: 9px 10px; white-space: nowrap;">Next Scheduled Fixture</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${leagueRowsHtml}
+          </tbody>
+        </table>
+      </div>
       ${
         activeStandingsHtml
-          ? `<div style="background: #1e293b; color: #f8fafc; padding: 9px 14px; font-size: 12px; font-weight: 700; letter-spacing: 0.3px;">
+          ? `<div style="background: #1e293b; color: #f8fafc; padding: 9px 14px; font-size: 12px; font-weight: 700; letter-spacing: 0.3px; line-height: 1.35; border-top: 1px solid #cbd5e1;">
               ACTIVE LEAGUE SPOTLIGHT: ${escapeXml(ctx.activeName.toUpperCase())} (${escapeXml(ctx.activeCode)}) — DFT PTS vs. STD PTS & WEAK POINTS
             </div>
-            <table style="width: 100%; border-collapse: collapse; text-align: left; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
-              <thead>
-                <tr style="background: #f8fafc; border-bottom: 1px solid #cbd5e1; color: #334155; font-size: 11px; text-transform: uppercase;">
-                  <th style="padding: 8px 11px;">Tier</th>
-                  <th style="padding: 8px 11px;">Club</th>
-                  <th style="padding: 8px 11px;">DFT Pts</th>
-                  <th style="padding: 8px 11px;">STD Pts</th>
-                  <th style="padding: 8px 11px;">Weak Points</th>
-                </tr>
-              </thead>
-              <tbody>
-                ${activeStandingsHtml}
-              </tbody>
-            </table>`
+            <div style="width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;">
+              <table style="width: 100%; border-collapse: collapse; text-align: left; line-height: 1.35; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+                <thead>
+                  <tr style="background: #f8fafc; border-bottom: 1px solid #cbd5e1; color: #334155; font-size: 11px; text-transform: uppercase;">
+                    <th style="padding: 8px 10px; white-space: nowrap;">Tier</th>
+                    <th style="padding: 8px 10px; white-space: nowrap; position: sticky; left: 0; z-index: 3; background: #f8fafc; box-shadow: 2px 0 4px rgba(15,23,42,0.06);">Club</th>
+                    <th style="padding: 8px 10px; white-space: nowrap;">DFT Pts</th>
+                    <th style="padding: 8px 10px; white-space: nowrap;">STD Pts</th>
+                    <th style="padding: 8px 10px; white-space: nowrap;">Weak Points</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${activeStandingsHtml}
+                </tbody>
+              </table>
+            </div>`
           : ""
       }
       ${
         fixturesHtml
-          ? `<div style="background: #0f172a; color: #f8fafc; padding: 9px 14px; font-size: 12px; font-weight: 700; letter-spacing: 0.3px;">
+          ? `<div style="background: #0f172a; color: #f8fafc; padding: 9px 14px; font-size: 12px; font-weight: 700; letter-spacing: 0.3px; line-height: 1.35; border-top: 1px solid #cbd5e1;">
               UPCOMING ${escapeXml(ctx.activeName.toUpperCase())} FIXTURE SLATE (${ctx.upcomingCount} REMAINING SEASON MATCHES)
             </div>
-            <table style="width: 100%; border-collapse: collapse; text-align: left; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
-              <thead>
-                <tr style="background: #f8fafc; border-bottom: 1px solid #cbd5e1; color: #334155; font-size: 11px; text-transform: uppercase;">
-                  <th style="padding: 8px 11px;">Round</th>
-                  <th style="padding: 8px 11px;">Matchup</th>
-                  <th style="padding: 8px 11px;">Kickoff (UTC)</th>
-                  <th style="padding: 8px 11px;">Status</th>
-                </tr>
-              </thead>
-              <tbody>
-                ${fixturesHtml}
-              </tbody>
-            </table>`
+            <div style="width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;">
+              <table style="width: 100%; border-collapse: collapse; text-align: left; line-height: 1.35; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+                <thead>
+                  <tr style="background: #f8fafc; border-bottom: 1px solid #cbd5e1; color: #334155; font-size: 11px; text-transform: uppercase;">
+                    <th style="padding: 8px 10px; white-space: nowrap;">Round</th>
+                    <th style="padding: 8px 10px; white-space: nowrap; position: sticky; left: 0; z-index: 3; background: #f8fafc; box-shadow: 2px 0 4px rgba(15,23,42,0.06);">Matchup</th>
+                    <th style="padding: 8px 10px; white-space: nowrap;">Kickoff (UTC)</th>
+                    <th style="padding: 8px 10px; white-space: nowrap;">Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${fixturesHtml}
+                </tbody>
+              </table>
+            </div>`
           : ""
       }
-      <div style="padding: 10px 14px; background: #f8fafc; border-top: 1px solid #e2e8f0; font-size: 12px; color: #475569;">
+      <div style="padding: 10px 14px; background: #f8fafc; border-top: 1px solid #e2e8f0; font-size: 12px; line-height: 1.4; color: #475569;">
         Compare full DFT vs. Standard tables on the <a href="${FOOTBALL_TABLES_URL}" style="color: #1d4ed8; font-weight: 600;">League Tables Telemetry Hub</a> or monitor live kickoffs on the <a href="${FOOTBALL_FIXTURES_URL}" style="color: #1d4ed8; font-weight: 600;">Matchday Fixtures Hub</a>.
       </div>
     </div>
