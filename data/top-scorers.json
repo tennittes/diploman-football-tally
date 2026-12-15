@@ -8,60 +8,12 @@
     "assists": 3
   },
   {
-    "player": "Pedro",
-    "club": "CR Flamengo",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 21,
-    "assists": 7
-  },
-  {
-    "player": "Kevin Viveros",
-    "club": "CA Paranaense",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 21,
-    "assists": 3
-  },
-  {
-    "player": "Gabriel Barbosa",
-    "club": "Santos FC",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 16,
-    "assists": 5
-  },
-  {
-    "player": "Vangelis Pavlidis",
-    "club": "Sport Lisboa e Benfica",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
-    "goals": 16,
-    "assists": 4
-  },
-  {
-    "player": "Kaio Jorge",
-    "club": "Cruzeiro EC",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 16,
-    "assists": 3
-  },
-  {
     "player": "Kylian Mbappé",
     "club": "Real Madrid CF",
     "league": "La Liga",
     "leagueShort": "PD",
     "goals": 15,
     "assists": 3
-  },
-  {
-    "player": "Samuel Lino",
-    "club": "CR Flamengo",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 14,
-    "assists": 9
   },
   {
     "player": "Donyell Malen",
@@ -96,22 +48,6 @@
     "assists": 11
   },
   {
-    "player": "Carlos Renê",
-    "club": "EC Vitória",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 12,
-    "assists": 3
-  },
-  {
-    "player": "Jonathan Calleri",
-    "club": "São Paulo FC",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 12,
-    "assists": 2
-  },
-  {
     "player": "Gustavo Varela",
     "club": "AC Monza",
     "league": "Serie A",
@@ -120,36 +56,20 @@
     "assists": 1
   },
   {
-    "player": "Matheus Pereira",
-    "club": "Cruzeiro EC",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 11,
-    "assists": 7
-  },
-  {
-    "player": "Carlos Vinícius",
-    "club": "Grêmio FBPA",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 11,
-    "assists": 2
-  },
-  {
-    "player": "Luciano Juba",
-    "club": "EC Bahia",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 11,
-    "assists": 2
-  },
-  {
     "player": "Fermín López",
     "club": "FC Barcelona",
     "league": "La Liga",
     "leagueShort": "PD",
     "goals": 10,
     "assists": 6
+  },
+  {
+    "player": "Nikola Krstović",
+    "club": "Atalanta BC",
+    "league": "Serie A",
+    "leagueShort": "SA",
+    "goals": 10,
+    "assists": 2
   },
   {
     "player": "Ante Budimir",
@@ -168,36 +88,12 @@
     "assists": 3
   },
   {
-    "player": "Nikola Krstović",
-    "club": "Atalanta BC",
-    "league": "Serie A",
-    "leagueShort": "SA",
-    "goals": 9,
-    "assists": 2
-  },
-  {
     "player": "Nicolas Jackson",
     "club": "Aston Villa FC",
     "league": "Premier League",
     "leagueShort": "PL",
     "goals": 9,
     "assists": 1
-  },
-  {
-    "player": "Luis Suárez",
-    "club": "Sporting Clube de Portugal",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
-    "goals": 9,
-    "assists": 1
-  },
-  {
-    "player": "Gianluca Prestianni",
-    "club": "Sport Lisboa e Benfica",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
-    "goals": 8,
-    "assists": 4
   },
   {
     "player": "Alejandro Grimaldo",
@@ -208,6 +104,14 @@
     "assists": 2
   },
   {
+    "player": "Roberto Fernández",
+    "club": "RCD Espanyol de Barcelona",
+    "league": "La Liga",
+    "leagueShort": "PD",
+    "goals": 8,
+    "assists": 1
+  },
+  {
     "player": "Francesco Esposito",
     "club": "FC Internazionale Milano",
     "league": "Serie A",
@@ -216,26 +120,10 @@
     "assists": 1
   },
   {
-    "player": "Roberto Fernández",
-    "club": "RCD Espanyol de Barcelona",
-    "league": "La Liga",
-    "leagueShort": "PD",
-    "goals": 8,
-    "assists": 0
-  },
-  {
     "player": "Antonio Raimondo",
     "club": "Frosinone Calcio",
     "league": "Serie A",
     "leagueShort": "SA",
-    "goals": 8,
-    "assists": 0
-  },
-  {
-    "player": "Georgios Koutsias",
-    "club": "FC Famalicão",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
     "goals": 8,
     "assists": 0
   },
@@ -256,12 +144,12 @@
     "assists": 4
   },
   {
-    "player": "Gabriel Veiga",
-    "club": "FC Porto",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
+    "player": "Oliver McBurnie",
+    "club": "Hull City AFC",
+    "league": "Premier League",
+    "leagueShort": "PL",
     "goals": 7,
-    "assists": 4
+    "assists": 3
   },
   {
     "player": "Lautaro Martínez",
@@ -296,14 +184,6 @@
     "assists": 2
   },
   {
-    "player": "Borja Sainz",
-    "club": "FC Porto",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
-    "goals": 7,
-    "assists": 2
-  },
-  {
     "player": "Anastasios Douvikas",
     "club": "Como 1907",
     "league": "Serie A",
@@ -318,22 +198,6 @@
     "leagueShort": "PL",
     "goals": 7,
     "assists": 0
-  },
-  {
-    "player": "Barbero",
-    "club": "FC Arouca",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
-    "goals": 7,
-    "assists": 0
-  },
-  {
-    "player": "Evanilson",
-    "club": "AFC Bournemouth",
-    "league": "Premier League",
-    "leagueShort": "PL",
-    "goals": 6,
-    "assists": 5
   },
   {
     "player": "Morgan Rogers",
@@ -374,29 +238,5 @@
     "leagueShort": "SA",
     "goals": 6,
     "assists": 0
-  },
-  {
-    "player": "Dawda Camara",
-    "club": "FC Alverca",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
-    "goals": 6,
-    "assists": 0
-  },
-  {
-    "player": "Rodrigo Zalazar",
-    "club": "Sporting Clube de Portugal",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
-    "goals": 5,
-    "assists": 1
-  },
-  {
-    "player": "Leandro Antonetti",
-    "club": "CF Estrela da Amadora",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
-    "goals": 5,
-    "assists": 1
   }
 ]
