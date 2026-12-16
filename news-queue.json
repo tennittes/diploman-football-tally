@@ -11,8 +11,8 @@
       "publish_after_utc": "2026-12-16T08:00:00.000Z",
       "publish_window_utc": "08:00-08:59 UTC",
       "publish_window_wat": "09:00-09:59 WAT",
-      "prepared_at_utc": "2026-12-16T04:51:19.931Z",
-      "queued_at_utc": "2026-12-16T04:51:19.931Z",
+      "prepared_at_utc": "2026-12-16T06:48:16.834Z",
+      "queued_at_utc": "2026-12-16T06:48:16.834Z",
       "target_url": "https://www.diplomantimes.com",
       "vertical": "footballtally",
       "league_code": "PPL",
@@ -39,10 +39,62 @@
       "featured_image": {
         "src": "",
         "league_code": "PPL",
+        "league_name": "Primeira Liga",
         "club": "Amadora",
         "club_slug": "amadora",
         "angle_id": "27",
         "slot_type": "main",
+        "chart_mode": "active_league",
+        "chart_bars": [
+          {
+            "label": "SL Benfica (25 pts)",
+            "club": "SL Benfica",
+            "league_code": "PPL",
+            "dft_pts": 25,
+            "std_pts": 37,
+            "weak_points": 12
+          },
+          {
+            "label": "Porto (19 pts)",
+            "club": "Porto",
+            "league_code": "PPL",
+            "dft_pts": 19,
+            "std_pts": 40,
+            "weak_points": 21
+          },
+          {
+            "label": "Sporting CP (16 pts)",
+            "club": "Sporting CP",
+            "league_code": "PPL",
+            "dft_pts": 16,
+            "std_pts": 30,
+            "weak_points": 14
+          },
+          {
+            "label": "Amadora (4 pts)",
+            "club": "Amadora",
+            "league_code": "PPL",
+            "dft_pts": 4,
+            "std_pts": 14,
+            "weak_points": 10
+          },
+          {
+            "label": "Estoril Praia (5 pts)",
+            "club": "Estoril Praia",
+            "league_code": "PPL",
+            "dft_pts": 5,
+            "std_pts": 6,
+            "weak_points": 1
+          },
+          {
+            "label": "Marítimo (5 pts)",
+            "club": "Marítimo",
+            "league_code": "PPL",
+            "dft_pts": 5,
+            "std_pts": 8,
+            "weak_points": 3
+          }
+        ],
         "alt": "Primeira Liga — Amadora Football Tally Telemetry",
         "aria_label": "Primeira Liga Amadora Diploman Football Tally",
         "target_url": "https://footballtally.diplomantimes.com"
