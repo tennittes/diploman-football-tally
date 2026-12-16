@@ -55,6 +55,31 @@ const VERTICAL_PRIORITY_ORDER = {
   governancescore: 3
 };
 
+const UTC_WEEKDAY_NAMES = [
+  "Sunday",
+  "Monday",
+  "Tuesday",
+  "Wednesday",
+  "Thursday",
+  "Friday",
+  "Saturday"
+];
+
+const UTC_MONTH_SHORT = [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov",
+  "Dec"
+];
+
 const LEAGUE_CONFEDERATION = {
   PL: "UEFA",
   PD: "UEFA",
@@ -237,6 +262,21 @@ function getUtcDow(dateStr) {
   return Number.isNaN(d.getTime()) ? 1 : d.getUTCDay(); // 0=Sun, ..., 6=Sat
 }
 
+function getUtcWeekdayName(dateStr) {
+  return UTC_WEEKDAY_NAMES[getUtcDow(dateStr)] || "Wednesday";
+}
+
+function formatHumanDateWithWeekday(dateStr) {
+  const clean = String(dateStr || "").slice(0, 10);
+  const d = new Date(`${clean}T00:00:00Z`);
+  if (Number.isNaN(d.getTime())) return clean;
+  const dayName = UTC_WEEKDAY_NAMES[d.getUTCDay()];
+  const monthName = UTC_MONTH_SHORT[d.getUTCMonth()];
+  const dayNum = d.getUTCDate();
+  const year = d.getUTCFullYear();
+  return `${dayName} ${monthName} ${dayNum}, ${year}`;
+}
+
 function formatKickoffUtc(utcIso) {
   const raw = String(utcIso || "").trim();
   if (!raw) return "TBD";
@@ -367,6 +407,8 @@ function sortAndDedupeQueueChronologically(items) {
 
 function extractFootballContext(selection, metrics, runDate) {
   const dow = getUtcDow(runDate);
+  const dayName = getUtcWeekdayName(runDate);
+  const humanDateWithDay = formatHumanDateWithWeekday(runDate);
   const isWeekend = dow === 0 || dow === 6;
   const angleId = String(selection.selected_angle_id || "01").padStart(2, "0");
 
@@ -504,6 +546,8 @@ function extractFootballContext(selection, metrics, runDate) {
 
   return {
     dow,
+    dayName,
+    humanDateWithDay,
     isWeekend,
     isSaturday: dow === 6,
     isSunday: dow === 0,
@@ -728,7 +772,7 @@ function buildFootballSubdomainDispatch(selection, metrics, dateStr) {
 
   if (ctx.isWeekend && !ctx.hasNewOutcomes) {
     featuredClub = dft1Name;
-    const dayTag = ctx.isSaturday ? "Saturday" : "Sunday";
+    const dayTag = ctx.dayName;
     title = `${dayTag} Football Tally Matrix (${ctx.activeName}): ${dft1Name} (${dft1Pts} DFT Pts) vs. ${std1Name} (${std1Pts} STD Pts)`;
     summary = `${dayTag} pre-kickoff telemetry across 8 competitions spotlights ${ctx.activeName}, where ${dft1Name} leads DFT (${dft1Pts} pts) while ${std1Name} tops STD (${std1Pts} pts, ${wp1Pts} WP) ahead of ${firstFxText}.`;
     leadNarrative = `Entering ${dayTag}'s matchday window on ${dateStr} (data baseline ${ctx.effectiveDataDate}), <a href="${FOOTBALL_SUBDOMAIN_URL}/">Diploman Football Tally</a> spotlights ${ctx.activeName} (${ctx.activeCode}), where ${dft1Name} commands the Diploman Football Tally table at ${dft1Pts} DFT points (${dft1Std} STD) while ${std1Name} holds the conventional summit on ${std1Pts} STD points (${std1Dft} DFT) ahead of ${firstFxText}.`;
@@ -816,6 +860,9 @@ function buildFootballSubdomainDispatch(selection, metrics, dateStr) {
 function buildFootballDraft(selection, metrics, dateStr) {
   const ctx = extractFootballContext(selection, metrics, dateStr);
   const verticalTag = "Football Tally";
+  const dayLabel = ctx.dayName;
+  const humanDateLabel = ctx.humanDateWithDay;
+  const windowLabel = ctx.isWeekend ? "weekend" : "midweek";
 
   const dft1 = ctx.dft1;
   const dft1Name = dft1.club || "SL Benfica";
@@ -1030,40 +1077,41 @@ function buildFootballDraft(selection, metrics, dateStr) {
       break;
     }
     case "26": {
-      title = `Saturday Matchday Preview (${ctx.activeName}): ${dft1Name} (${dft1Pts} DFT) & ${std1Name} (${std1Pts} STD) Headline MW${firstFx?.week || ""} Slate`;
-      summary = `Saturday preview spotlights ${ctx.activeName} leader ${dft1Name} (${dft1Pts} DFT) and ${firstFxLabel} across 8 tracked leagues.`;
-      leadNarrative = `Opening Saturday's matchday slate on ${dateStr} (standings baseline ${ctx.effectiveDataDate}), ${ctx.activeName} features DFT leader ${dft1Name} (${dft1Pts} pts) and STD leader ${std1Name} (${std1Pts} pts) as round action begins with ${firstFxLabel}${secondFx && secondFx.id !== firstFx?.id ? ` and ${secondFx.home} vs. ${secondFx.away} (${formatKickoffUtc(secondFx.utcDate)})` : ""}.`;
+      title = `${dayLabel} Matchday Preview (${ctx.activeName}): ${dft1Name} (${dft1Pts} DFT) & ${std1Name} (${std1Pts} STD) Headline MW${firstFx?.week || ""} Slate`;
+      summary = `${dayLabel} preview spotlights ${ctx.activeName} leader ${dft1Name} (${dft1Pts} DFT) and ${firstFxLabel} across 8 tracked leagues.`;
+      leadNarrative = `Opening ${dayLabel}'s matchday slate on ${humanDateLabel} (standings baseline ${ctx.effectiveDataDate}), ${ctx.activeName} features DFT leader ${dft1Name} (${dft1Pts} pts) and STD leader ${std1Name} (${std1Pts} pts) as round action begins with ${firstFxLabel}${secondFx && secondFx.id !== firstFx?.id ? ` and ${secondFx.home} vs. ${secondFx.away} (${formatKickoffUtc(secondFx.utcDate)})` : ""}.`;
       break;
     }
     case "27": {
-      title = `Saturday Table Extremes (${ctx.activeName}): ${dft1Name} (${dft1Pts} DFT) vs. Relegation-Zone ${dftBot1.club} (${formatInt(dftBot1.dft_pts)} DFT)`;
-      summary = `Saturday telemetry contrasts ${ctx.activeName} leader ${dft1Name} (${dft1Pts} DFT) with bottom-three ${dftBot1.club} (${formatInt(dftBot1.dft_pts)} DFT).`;
-      leadNarrative = `Mapping full table polarization in ${ctx.activeName} on Saturday ${dateStr}, frontrunner ${dft1Name} (${dft1Pts} DFT, ${dft1Std} STD) sits ${Math.max(0, Number(dft1.dft_pts ?? 0) - Number(dftBot1.dft_pts ?? 0))} DFT points clear of bottom-placed ${dftBot1.club} (${formatInt(dftBot1.dft_pts)} DFT), ${dftBot2.club} (${formatInt(dftBot2.dft_pts)} DFT), and ${dftBot3.club} (${formatInt(dftBot3.dft_pts)} DFT).`;
+      title = `${dayLabel} Table Extremes (${ctx.activeName}): ${dft1Name} (${dft1Pts} DFT) vs. Relegation-Zone ${dftBot1.club} (${formatInt(dftBot1.dft_pts)} DFT)`;
+      summary = `${dayLabel} telemetry contrasts ${ctx.activeName} leader ${dft1Name} (${dft1Pts} DFT) with bottom-three ${dftBot1.club} (${formatInt(dftBot1.dft_pts)} DFT).`;
+      leadNarrative = `Mapping full table polarization in ${ctx.activeName} on ${humanDateLabel}, frontrunner ${dft1Name} (${dft1Pts} DFT, ${dft1Std} STD) sits ${Math.max(0, Number(dft1.dft_pts ?? 0) - Number(dftBot1.dft_pts ?? 0))} DFT points clear of bottom-placed ${dftBot1.club} (${formatInt(dftBot1.dft_pts)} DFT), ${dftBot2.club} (${formatInt(dftBot2.dft_pts)} DFT), and ${dftBot3.club} (${formatInt(dftBot3.dft_pts)} DFT).`;
       break;
     }
     case "28": {
-      title = `Saturday 8-League Dashboard: ${ctx.topGlobalDftLeague.dft_leader} (${formatInt(ctx.topGlobalDftLeague.dft_leader_pts)} DFT) & ${ctx.activeName} Kick Off Weekend`;
-      summary = `Saturday cross-league check pairs ${ctx.topGlobalDftLeague.name} leader ${ctx.topGlobalDftLeague.dft_leader} (${formatInt(ctx.topGlobalDftLeague.dft_leader_pts)} DFT) with ${ctx.activeName} (${dft1Name}, ${dft1Pts} DFT).`;
-      leadNarrative = `Tracking all ${ctx.leagues.length} competitions on Saturday ${dateStr}, ${ctx.topGlobalDftLeague.dft_leader} (${ctx.topGlobalDftLeague.name}, ${formatInt(ctx.topGlobalDftLeague.dft_leader_pts)} DFT pts) sets the multi-league high mark while ${ctx.activeName} spotlights ${dft1Name} (${dft1Pts} DFT) ahead of ${ctx.upcomingCount} scheduled fixtures.`;
+      const closingTag = ctx.isWeekend ? "Kick Off Weekend" : "Anchor Midweek Slate";
+      title = `${dayLabel} 8-League Dashboard: ${ctx.topGlobalDftLeague.dft_leader} (${formatInt(ctx.topGlobalDftLeague.dft_leader_pts)} DFT) & ${ctx.activeName} ${closingTag}`;
+      summary = `${dayLabel} cross-league check pairs ${ctx.topGlobalDftLeague.name} leader ${ctx.topGlobalDftLeague.dft_leader} (${formatInt(ctx.topGlobalDftLeague.dft_leader_pts)} DFT) with ${ctx.activeName} (${dft1Name}, ${dft1Pts} DFT).`;
+      leadNarrative = `Tracking all ${ctx.leagues.length} competitions on ${humanDateLabel}, ${ctx.topGlobalDftLeague.dft_leader} (${ctx.topGlobalDftLeague.name}, ${formatInt(ctx.topGlobalDftLeague.dft_leader_pts)} DFT pts) sets the multi-league high mark while ${ctx.activeName} spotlights ${dft1Name} (${dft1Pts} DFT) ahead of ${ctx.upcomingCount} scheduled fixtures.`;
       break;
     }
     case "29": {
-      title = `Sunday Matchday Telemetry (${ctx.activeName}): ${dft1Name} (${dft1Pts} DFT) & ${std1Name} (${std1Pts} STD) Anchor Weekend Table`;
-      summary = `Sunday telemetry tracks ${ctx.activeName} leaders ${dft1Name} (${dft1Pts} DFT) and ${std1Name} (${std1Pts} STD) across weekend fixtures.`;
-      leadNarrative = `Continuing weekend matchday coverage on Sunday ${dateStr}, ${ctx.activeName} remains led on Diploman Football Tally points by ${dft1Name} (${dft1Pts} DFT, ${dft1Std} STD) while ${std1Name} holds the Standard table summit on ${std1Pts} points ahead of ${firstFxLabel}.`;
+      title = `${dayLabel} Matchday Telemetry (${ctx.activeName}): ${dft1Name} (${dft1Pts} DFT) & ${std1Name} (${std1Pts} STD) Anchor ${ctx.isWeekend ? "Weekend" : "Midweek"} Table`;
+      summary = `${dayLabel} telemetry tracks ${ctx.activeName} leaders ${dft1Name} (${dft1Pts} DFT) and ${std1Name} (${std1Pts} STD) across ${windowLabel} fixtures.`;
+      leadNarrative = `Continuing ${windowLabel} matchday coverage on ${humanDateLabel}, ${ctx.activeName} remains led on Diploman Football Tally points by ${dft1Name} (${dft1Pts} DFT, ${dft1Std} STD) while ${std1Name} holds the Standard table summit on ${std1Pts} points ahead of ${firstFxLabel}.`;
       break;
     }
     case "30": {
-      title = `Sunday Weak Points & Divergence Audit (${ctx.activeName}): ${wp1Name} (${wp1Pts} WP) vs. ${wpLowName} (${wpLowPts} WP)`;
-      summary = `Sunday Weak Points audit in ${ctx.activeName} contrasts ${wp1Name} (${wp1Pts} WP) with ${wpLowName} (${wpLowPts} WP).`;
-      leadNarrative = `Reviewing table divergence across ${ctx.activeName} on Sunday ${dateStr}, ${wp1Name} carries ${wp1Pts} Weak Points (${std1Pts} STD vs. ${std1Dft} DFT) while ${wpLowName} maintains minimal variance at ${wpLowPts} Weak Point.`;
+      title = `${dayLabel} Weak Points & Divergence Audit (${ctx.activeName}): ${wp1Name} (${wp1Pts} WP) vs. ${wpLowName} (${wpLowPts} WP)`;
+      summary = `${dayLabel} Weak Points audit in ${ctx.activeName} contrasts ${wp1Name} (${wp1Pts} WP) with ${wpLowName} (${wpLowPts} WP).`;
+      leadNarrative = `Reviewing table divergence across ${ctx.activeName} on ${humanDateLabel}, ${wp1Name} carries ${wp1Pts} Weak Points (${std1Pts} STD vs. ${std1Dft} DFT) while ${wpLowName} maintains minimal variance at ${wpLowPts} Weak Point.`;
       break;
     }
     case "31":
     default: {
-      title = `Sunday Pre-Monday Football Benchmark (${ctx.activeName}): ${dft1Name} (${dft1Pts} DFT) & 8-League Standings`;
-      summary = `Sunday benchmark summarizes ${ctx.activeName} (${dft1Name} ${dft1Pts} DFT) and all ${ctx.leagues.length} tracked leagues ahead of Monday's wrap-up.`;
-      leadNarrative = `Establishing baseline thresholds ahead of Monday's round wrap-up, Sunday ${dateStr} telemetry places ${dft1Name} atop ${ctx.activeName} on ${dft1Pts} DFT points (${dftMargin12} pts ahead of ${dft2Name}) across ${ctx.leagues.length} monitored competitions.`;
+      title = `${dayLabel} Pre-Monday Football Benchmark (${ctx.activeName}): ${dft1Name} (${dft1Pts} DFT) & 8-League Standings`;
+      summary = `${dayLabel} benchmark summarizes ${ctx.activeName} (${dft1Name} ${dft1Pts} DFT) and all ${ctx.leagues.length} tracked leagues ahead of Monday's wrap-up.`;
+      leadNarrative = `Establishing baseline thresholds ahead of Monday's round wrap-up, ${humanDateLabel} telemetry places ${dft1Name} atop ${ctx.activeName} on ${dft1Pts} DFT points (${dftMargin12} pts ahead of ${dft2Name}) across ${ctx.leagues.length} monitored competitions.`;
       break;
     }
   }
