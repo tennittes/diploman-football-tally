@@ -1,23 +1,23 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-15",
+  "run_date_utc": "2026-12-16",
   "effective_data_date": "2026-12-14",
   "cadence_mode": "midweek_synthesis",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
   "is_friday_rollover": false,
-  "selected_angle_id": "28",
-  "angle_name": "zonal_and_cross_league_benchmark",
+  "selected_angle_id": "27",
+  "angle_name": "lower_tier_vulnerability_audit",
   "family": "weekend_and_quiet_cycle_synthesis",
-  "opening_class": "cluster_first",
-  "headline_skeleton": "Cross-League Lens: [League] ([Entity]) vs. [SecondLeague] ([SecondLeader])",
-  "lede_rule": "Sentence 1 compares cross-league DFT leaders using structural totals; Sentence 2 names top clubs and exact figures.",
+  "opening_class": "entity_first",
+  "headline_skeleton": "Deep Lens: Lower-Tier Two-Half Audit Around [TailClub] ([TailScore] DFT) in [League]",
+  "lede_rule": "Sentence 1 shifts focus to trailing clubs in the held dataset; Sentence 2 contrasts them against the top-tier DFT benchmark.",
   "weak_points_context": {
     "has_divergence": true,
-    "top_club": "Real Madrid",
-    "max_weak_points": 19,
-    "lowest_club": "Málaga",
-    "min_weak_points": -1
+    "top_club": "Porto",
+    "max_weak_points": 21,
+    "lowest_club": "Estoril Praia",
+    "min_weak_points": 1
   },
   "excluded_recent_ids": [
     "23",
@@ -30,11 +30,11 @@
     "21",
     "11",
     "25",
-    "27",
-    "03"
+    "03",
+    "28"
   ],
   "excluded_recent_families": [
-    "weekend_and_quiet_cycle_synthesis",
-    "baseline_deviations"
+    "baseline_deviations",
+    "weekend_and_quiet_cycle_synthesis"
   ]
 }
