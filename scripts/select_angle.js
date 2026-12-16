@@ -3,6 +3,20 @@ const fs = require("fs");
 const path = require("path");
 const { resolveContractPath } = require("./validate_inputs");
 
+const UTC_DAY_NAMES = [
+  "Sunday",
+  "Monday",
+  "Tuesday",
+  "Wednesday",
+  "Thursday",
+  "Friday",
+  "Saturday"
+];
+
+const SATURDAY_ONLY_IDS = new Set(["26", "27", "28"]);
+const SUNDAY_ONLY_IDS = new Set(["29", "30", "31"]);
+const WEEKEND_ONLY_IDS = new Set(["26", "27", "28", "29", "30", "31"]);
+
 function loadJson(filePath, fallback) {
   if (!fs.existsSync(filePath)) return fallback;
   return JSON.parse(fs.readFileSync(filePath, "utf8"));
@@ -16,6 +30,11 @@ function saveJson(filePath, data) {
 function getUtcDayOfWeek(dateStr) {
   const d = new Date(`${String(dateStr || "").slice(0, 10)}T00:00:00Z`);
   return Number.isNaN(d.getTime()) ? null : d.getUTCDay(); // 0=Sun, 1=Mon, 2=Tue, 3=Wed, 4=Thu, 5=Fri, 6=Sat
+}
+
+function getUtcDayName(dateStr) {
+  const dow = getUtcDayOfWeek(dateStr);
+  return dow === null ? "Wednesday" : UTC_DAY_NAMES[dow];
 }
 
 function isMondayUtc(dateStr) {
@@ -37,6 +56,22 @@ function isSaturdayUtc(dateStr) {
 
 function isSundayUtc(dateStr) {
   return getUtcDayOfWeek(dateStr) === 0;
+}
+
+function alignDayLabelText(text, dateStr) {
+  if (!text) return text;
+  const dow = getUtcDayOfWeek(dateStr);
+  if (dow === null) return text;
+  const dayName = UTC_DAY_NAMES[dow];
+  const isWeekend = dow === 0 || dow === 6;
+  let out = String(text).replace(
+    /\b(Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday)\b/g,
+    dayName
+  );
+  if (!isWeekend) {
+    out = out.replace(/\bKick Off Weekend\b/gi, "Anchor Midweek Slate");
+  }
+  return out;
 }
 
 function resolveAnglesFilePath(explicitPath) {
@@ -162,10 +197,16 @@ function selectDailyAngle({ vertical, runDateUtc, anglesPath, metricsPath, histo
   const lastOpeningClass = lastEntry ? lastEntry.opening_class : null;
 
   const eligibleForVertical = allAngles.filter((a) => {
+    const idStr = String(a.id).padStart(2, "0");
     const hasSyntax = a.syntax && typeof a.syntax === "object" && Boolean(a.syntax[activeVertical]);
     const hasVerticalArray = Array.isArray(a.verticals) && a.verticals.includes(activeVertical);
     if (!hasSyntax && !hasVerticalArray) return false;
-    if (!isFootball && String(a.id) === "23" && !isFriday) return false;
+
+    // Strictly gate Saturday-only (26-28) and Sunday-only (29-31) angles to their exact UTC days
+    if (SATURDAY_ONLY_IDS.has(idStr) && !isSaturday) return false;
+    if (SUNDAY_ONLY_IDS.has(idStr) && !isSunday) return false;
+
+    if (!isFootball && idStr === "23" && !isFriday) return false;
     return true;
   });
 
@@ -178,15 +219,44 @@ function selectDailyAngle({ vertical, runDateUtc, anglesPath, metricsPath, histo
 
   if (isFootball) {
     // Football Tally Cadence:
-    // - Sat, Sun, Mon: Primary match direct analysis days
+    // - Sat & Sun: Weekend matchday synthesis / preview angles (26-28 on Sat, 29-31 on Sun) or direct match angles when live scores land
+    // - Mon: Primary weekend-wrap direct match analysis
     // - Tue–Fri WITH new match outcomes: Direct match analysis (e.g., Champions League / midweek fixtures)
-    // - Tue–Fri WITHOUT new match outcomes: Midweek synthesis with strict anti-repetition
-    const isPrimaryWeekendMatchWindow = isSaturday || isSunday || isMonday;
-
-    if (isPrimaryWeekendMatchWindow || (isMidweekTueToFri && hasNewMatches)) {
-      cadenceMode = isPrimaryWeekendMatchWindow ? "matchday_active" : "midweek_matchday_active";
+    // - Tue–Fri WITHOUT new match outcomes: Midweek synthesis using weekday-safe angles (01-25, never 26-31)
+    if (isSaturday || isSunday) {
+      cadenceMode = isSaturday ? "saturday_matchday" : "sunday_matchday";
+      const dayWeekendIds = isSaturday ? SATURDAY_ONLY_IDS : SUNDAY_ONLY_IDS;
+      const weekendDayPool = eligibleForVertical.filter((a) =>
+        dayWeekendIds.has(String(a.id).padStart(2, "0"))
+      );
       const directPool = eligibleForVertical.filter(
-        (a) => a.family !== "weekend_and_quiet_cycle_synthesis" && String(a.id) !== "23"
+        (a) =>
+          !WEEKEND_ONLY_IDS.has(String(a.id).padStart(2, "0")) &&
+          a.family !== "weekend_and_quiet_cycle_synthesis" &&
+          String(a.id).padStart(2, "0") !== "23"
+      );
+      const primaryPool = !hasNewMatches && weekendDayPool.length > 0
+        ? weekendDayPool
+        : directPool.length > 0
+        ? directPool
+        : eligibleForVertical;
+
+      chosen = selectFromPool(primaryPool, {
+        recentIds,
+        recentFamilies,
+        lastAngleId,
+        lastOpeningClass,
+        metrics,
+        seedStr: `${runDateUtc}:${activeVertical}:${cadenceMode}`,
+        priorEntries
+      });
+    } else if (isMonday || (isMidweekTueToFri && hasNewMatches)) {
+      cadenceMode = isMonday ? "matchday_active" : "midweek_matchday_active";
+      const directPool = eligibleForVertical.filter(
+        (a) =>
+          !WEEKEND_ONLY_IDS.has(String(a.id).padStart(2, "0")) &&
+          a.family !== "weekend_and_quiet_cycle_synthesis" &&
+          String(a.id).padStart(2, "0") !== "23"
       );
       const searchPool = directPool.length > 0 ? directPool : eligibleForVertical;
 
@@ -200,56 +270,34 @@ function selectDailyAngle({ vertical, runDateUtc, anglesPath, metricsPath, histo
         priorEntries
       });
     } else {
-      // Quiet Tue–Fri synthesis window (no new midweek matches)
+      // Quiet Tue–Fri synthesis window (no new midweek matches; strictly excludes Sat/Sun angles 26-31)
       cadenceMode = isFriday ? "friday_rollover_synthesis" : "midweek_synthesis";
-      const synthesisIds = new Set(["23", "26", "27", "28", "29", "30", "31"]);
-      const synthesisPool = eligibleForVertical.filter(
-        (a) => a.family === "weekend_and_quiet_cycle_synthesis" || synthesisIds.has(String(a.id))
+      const weekdaySafePool = eligibleForVertical.filter(
+        (a) => !WEEKEND_ONLY_IDS.has(String(a.id).padStart(2, "0"))
       );
+      const searchPool = weekdaySafePool.length > 0 ? weekdaySafePool : eligibleForVertical;
 
-      // Prefer non-recent synthesis angles first; if exhausted, rotate across unused cross-slate angles
-      let freshSynthesis = synthesisPool.filter(
-        (a) =>
-          !recentIds.has(a.id) &&
-          String(a.id) !== String(lastAngleId) &&
-          (!lastOpeningClass || a.opening_class !== lastOpeningClass) &&
-          evaluateCondition(a.condition, metrics)
-      );
-      if (freshSynthesis.length === 0) {
-        freshSynthesis = synthesisPool.filter(
-          (a) => !recentIds.has(a.id) && String(a.id) !== String(lastAngleId)
-        );
-      }
-
-      if (freshSynthesis.length > 0) {
-        chosen = pickDeterministic(freshSynthesis, `${runDateUtc}:${activeVertical}:${cadenceMode}`);
-      } else {
-        const nonSynthesisPool = eligibleForVertical.filter(
-          (a) => !synthesisIds.has(String(a.id)) && a.family !== "weekend_and_quiet_cycle_synthesis"
-        );
-        const fallbackPool = nonSynthesisPool.length > 0 ? nonSynthesisPool : eligibleForVertical;
-        chosen = selectFromPool(fallbackPool, {
-          recentIds,
-          recentFamilies,
-          lastAngleId,
-          lastOpeningClass,
-          metrics,
-          seedStr: `${runDateUtc}:${activeVertical}:${cadenceMode}`,
-          priorEntries
-        });
-      }
+      chosen = selectFromPool(searchPool, {
+        recentIds,
+        recentFamilies,
+        lastAngleId,
+        lastOpeningClass,
+        metrics,
+        seedStr: `${runDateUtc}:${activeVertical}:${cadenceMode}`,
+        priorEntries
+      });
     }
   } else {
     // Non-football verticals (Governance Score / Policing Intel): weekend synthesis + Friday rollover
     if (isFriday) {
       cadenceMode = "friday_rollover";
-      chosen = eligibleForVertical.find((a) => String(a.id) === "23") || null;
+      chosen = eligibleForVertical.find((a) => String(a.id).padStart(2, "0") === "23") || null;
     } else if (isSaturday || isSunday) {
       cadenceMode = isSaturday ? "saturday_deep_dive" : "sunday_synthesis";
       const targetRole = isSaturday ? "saturday_deep_dive" : "sunday_synthesis";
-      const preferredIds = isSaturday ? ["26", "27", "28"] : ["29", "30", "31"];
+      const preferredIds = isSaturday ? SATURDAY_ONLY_IDS : SUNDAY_ONLY_IDS;
       const pool = eligibleForVertical.filter(
-        (a) => a.role === targetRole || preferredIds.includes(String(a.id))
+        (a) => a.role === targetRole || preferredIds.has(String(a.id).padStart(2, "0"))
       );
 
       if (pool.length > 0) {
@@ -271,7 +319,9 @@ function selectDailyAngle({ vertical, runDateUtc, anglesPath, metricsPath, histo
 
     if (!chosen) {
       const activePool = eligibleForVertical.filter(
-        (a) => a.family !== "weekend_and_quiet_cycle_synthesis"
+        (a) =>
+          !WEEKEND_ONLY_IDS.has(String(a.id).padStart(2, "0")) &&
+          a.family !== "weekend_and_quiet_cycle_synthesis"
       );
       const searchPool = activePool.length > 0 ? activePool : eligibleForVertical;
       chosen = selectFromPool(searchPool, {
@@ -286,19 +336,22 @@ function selectDailyAngle({ vertical, runDateUtc, anglesPath, metricsPath, histo
     }
   }
 
-  const resolvedSkeleton =
+  const rawSkeleton =
     (chosen.syntax && chosen.syntax[activeVertical]) || chosen.headline_skeleton || "";
+  const resolvedSkeleton = alignDayLabelText(rawSkeleton, runDateUtc);
+  const resolvedAngleName = alignDayLabelText(chosen.name || "", runDateUtc);
 
   const selection = {
     schema_version: "2.0.0",
     run_date_utc: runDateUtc,
+    run_day_utc: getUtcDayName(runDateUtc),
     effective_data_date: effectiveDataDate,
     cadence_mode: cadenceMode,
     vertical: activeVertical,
     domain: contract.domain || "https://www.diplomantimes.com/",
     is_friday_rollover: isFriday,
     selected_angle_id: chosen.id,
-    angle_name: chosen.name || "",
+    angle_name: resolvedAngleName,
     family: chosen.family || "general",
     opening_class: chosen.opening_class || "entity_first",
     headline_skeleton: resolvedSkeleton,
@@ -321,7 +374,7 @@ function selectDailyAngle({ vertical, runDateUtc, anglesPath, metricsPath, histo
       cadence_mode: cadenceMode,
       vertical: activeVertical,
       angle_id: chosen.id,
-      angle_name: chosen.name || "",
+      angle_name: resolvedAngleName,
       family: chosen.family || "general",
       opening_class: chosen.opening_class || "entity_first"
     })
