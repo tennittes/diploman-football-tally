@@ -62,6 +62,14 @@ function isCompletedMatch(m) {
   return true;
 }
 
+function isCompletedMatchOnOrBefore(m, cutoffDateUtc) {
+  if (!isCompletedMatch(m)) return false;
+  const cutoff = String(cutoffDateUtc || "").trim().slice(0, 10);
+  if (!cutoff) return true;
+  const matchIso = m.utcDate ? String(m.utcDate).trim().slice(0, 10) : "";
+  return !matchIso || matchIso <= cutoff;
+}
+
 function resolveHalfScores(m, hs, as) {
   const htHome = hasVal(m.ht_home) ? toNum(m.ht_home, 0) : hasVal(m.halftime_home) ? toNum(m.halftime_home, 0) : null;
   const htAway = hasVal(m.ht_away) ? toNum(m.ht_away, 0) : hasVal(m.halftime_away) ? toNum(m.halftime_away, 0) : null;
@@ -111,7 +119,7 @@ function normalizeUpcomingFixtures(rawFixtures, runDateUtc) {
     }));
 }
 
-function computeLeagueStandingsFromMatches(matches) {
+function computeLeagueStandingsFromMatches(matches, cutoffDateUtc = "") {
   const clubStats = new Map();
 
   const ensureClub = (club) => {
@@ -128,7 +136,7 @@ function computeLeagueStandingsFromMatches(matches) {
   };
 
   for (const m of matches) {
-    if (!isCompletedMatch(m)) continue;
+    if (!isCompletedMatchOnOrBefore(m, cutoffDateUtc)) continue;
 
     const home = m.home || "Home";
     const away = m.away || "Away";
@@ -202,6 +210,7 @@ function selectMostActiveLeague(leagueSummaries, runDateUtc = "", hasNewMatchOut
   const idx = getDaySeedIndex(runDateUtc, leagueSummaries.length);
   return leagueSummaries[idx];
 }
+
 function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
   const leagueSummaries = [];
   let latestMatchIso = null;
@@ -212,7 +221,9 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
     const fixtureFile = path.join(dataDir, lg.fixturesFile);
     const rawMatches = loadJson(matchFile, []);
     const rawFixtures = loadJson(fixtureFile, []);
-    const matches = Array.isArray(rawMatches) ? rawMatches.filter(isCompletedMatch) : [];
+    const matches = Array.isArray(rawMatches)
+      ? rawMatches.filter((m) => isCompletedMatchOnOrBefore(m, runDateUtc))
+      : [];
     const upcomingFixtures = normalizeUpcomingFixtures(rawFixtures, runDateUtc);
 
     let leagueLatestUtc = "";
@@ -241,7 +252,7 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
       }
     }
 
-    const clubs = computeLeagueStandingsFromMatches(matches);
+    const clubs = computeLeagueStandingsFromMatches(matches, runDateUtc);
     const byDft = clubs.slice().sort((a, b) => b.dft_pts - a.dft_pts || b.std_pts - a.std_pts);
     const byStd = clubs.slice().sort((a, b) => b.std_pts - a.std_pts || b.dft_pts - a.dft_pts);
     const byWpDesc = clubs.slice().sort((a, b) => b.weak_points - a.weak_points || b.std_pts - a.std_pts);
