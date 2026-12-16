@@ -716,10 +716,11 @@ function buildFootballDraft(selection, metrics, dateStr) {
   const ctx = extractFootballContext(selection, metrics, dateStr);
   const verticalTag = "Football Tally";
 
-  const dft1Name = ctx.dft1.club || "SL Benfica";
-  const dft1Pts = formatInt(ctx.dft1.dft_pts);
-  const dft1Std = formatInt(ctx.dft1.std_pts);
-  const dft1Wp = formatInt(ctx.dft1.weak_points);
+  const dft1 = ctx.dft1;
+  const dft1Name = dft1.club || "SL Benfica";
+  const dft1Pts = formatInt(dft1.dft_pts);
+  const dft1Std = formatInt(dft1.std_pts);
+  const dft1Wp = formatInt(dft1.weak_points);
 
   const dft2Name = ctx.dft2.club || "Porto";
   const dft2Pts = formatInt(ctx.dft2.dft_pts);
@@ -741,8 +742,8 @@ function buildFootballDraft(selection, metrics, dateStr) {
   const dftBot2 = ctx.dftBot2 || dftBot1;
   const dftBot3 = ctx.dftBot3 || dftBot2;
 
-  const dftMargin12 = Math.max(0, Number(ctx.dft1.dft_pts ?? 0) - Number(ctx.dft2.dft_pts ?? 0));
-  const dftMargin13 = Math.max(0, Number(ctx.dft1.dft_pts ?? 0) - Number(ctx.dft3.dft_pts ?? 0));
+  const dftMargin12 = Math.max(0, Number(dft1.dft_pts ?? 0) - Number(ctx.dft2.dft_pts ?? 0));
+  const dftMargin13 = Math.max(0, Number(dft1.dft_pts ?? 0) - Number(ctx.dft3.dft_pts ?? 0));
   const maxPos = formatDelta(metrics.maxPositiveDelta ?? 3);
 
   const firstFx = ctx.nextFixtures[0];
