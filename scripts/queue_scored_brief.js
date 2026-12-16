@@ -737,6 +737,10 @@ function buildFootballDraft(selection, metrics, dateStr) {
   const wpLowName = ctx.wpLow1.club || "Estoril Praia";
   const wpLowPts = formatInt(ctx.wpLow1.weak_points);
 
+  const dftBot1 = ctx.dftBot1 || ctx.wpLow1;
+  const dftBot2 = ctx.dftBot2 || dftBot1;
+  const dftBot3 = ctx.dftBot3 || dftBot2;
+
   const dftMargin12 = Math.max(0, Number(ctx.dft1.dft_pts ?? 0) - Number(ctx.dft2.dft_pts ?? 0));
   const dftMargin13 = Math.max(0, Number(ctx.dft1.dft_pts ?? 0) - Number(ctx.dft3.dft_pts ?? 0));
   const maxPos = formatDelta(metrics.maxPositiveDelta ?? 3);
@@ -765,7 +769,7 @@ function buildFootballDraft(selection, metrics, dateStr) {
       : ["05"].includes(ctx.angleId)
       ? dft3Name
       : ["27"].includes(ctx.angleId)
-      ? ctx.dftBot1.club || wpLowName
+      ? dftBot1.club || wpLowName
       : isGlobalTopAngle
       ? ctx.topGlobalDftLeague.dft_leader || dft1Name
       : dft1Name;
@@ -782,9 +786,9 @@ function buildFootballDraft(selection, metrics, dateStr) {
       break;
     }
     case "02": {
-      title = `${ctx.dftBot1.club} Trails ${ctx.activeName} Floor at ${formatInt(ctx.dftBot1.dft_pts)} DFT Pts as ${dft1Name} Sets Pace`;
-      summary = `${ctx.dftBot1.club} sits bottom of ${ctx.activeName} on ${formatInt(ctx.dftBot1.dft_pts)} DFT points behind leader ${dft1Name} (${dft1Pts}).`;
-      leadNarrative = `${ctx.dftBot1.club} anchors the foot of the ${ctx.activeName} DFT table on ${formatInt(ctx.dftBot1.dft_pts)} points (${formatInt(ctx.dftBot1.std_pts)} STD) as of ${dateStr}, contrasting sharply with frontrunner ${dft1Name} (${dft1Pts} DFT points).`;
+      title = `${dftBot1.club} Trails ${ctx.activeName} Floor at ${formatInt(dftBot1.dft_pts)} DFT Pts as ${dft1Name} Sets Pace`;
+      summary = `${dftBot1.club} sits bottom of ${ctx.activeName} on ${formatInt(dftBot1.dft_pts)} DFT points behind leader ${dft1Name} (${dft1Pts}).`;
+      leadNarrative = `${dftBot1.club} anchors the foot of the ${ctx.activeName} DFT table on ${formatInt(dftBot1.dft_pts)} points (${formatInt(dftBot1.std_pts)} STD) as of ${dateStr}, contrasting sharply with frontrunner ${dft1Name} (${dft1Pts} DFT points).`;
       break;
     }
     case "03": {
