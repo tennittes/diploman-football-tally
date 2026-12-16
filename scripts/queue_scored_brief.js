@@ -49,6 +49,12 @@ const VERTICAL_SCHEDULE_CONFIG = {
   }
 };
 
+const VERTICAL_PRIORITY_ORDER = {
+  footballtally: 1,
+  policingintel: 2,
+  governancescore: 3
+};
+
 const LEAGUE_CONFEDERATION = {
   PL: "UEFA",
   PD: "UEFA",
@@ -311,6 +317,51 @@ function promoteDueScheduledItems(items, nowIso = new Date().toISOString(), isSu
       };
     }
     return item;
+  });
+}
+
+function sortAndDedupeQueueChronologically(items) {
+  const list = Array.isArray(items) ? items : [];
+  const deduped = new Map();
+
+  for (const item of list) {
+    if (!item || typeof item !== "object") continue;
+    const v = String(item.vertical || "unknown").toLowerCase();
+    const d = normalizeUtcDate(item.run_date_utc, "");
+    const key = d ? `${v}|${d}` : String(item.id || Math.random());
+
+    const existing = deduped.get(key);
+    if (!existing) {
+      deduped.set(key, item);
+      continue;
+    }
+
+    if (item.published === true && existing.published !== true) {
+      deduped.set(key, item);
+    } else if (existing.published === true && item.published !== true) {
+      // keep existing published item
+    } else {
+      const itemTs = String(item.prepared_at_utc || item.queued_at_utc || "");
+      const existTs = String(existing.prepared_at_utc || existing.queued_at_utc || "");
+      if (itemTs >= existTs) {
+        deduped.set(key, item);
+      }
+    }
+  }
+
+  return Array.from(deduped.values()).sort((a, b) => {
+    const da = normalizeUtcDate(a.run_date_utc, "9999-12-31");
+    const db = normalizeUtcDate(b.run_date_utc, "9999-12-31");
+    if (da !== db) return da.localeCompare(db);
+
+    const va = String(a.vertical || "").toLowerCase();
+    const vb = String(b.vertical || "").toLowerCase();
+    const pa = VERTICAL_PRIORITY_ORDER[va] ?? 99;
+    const pb = VERTICAL_PRIORITY_ORDER[vb] ?? 99;
+    if (pa !== pb) return pa - pb;
+    if (va !== vb) return va.localeCompare(vb);
+
+    return String(a.id || "").localeCompare(String(b.id || ""));
   });
 }
 
@@ -1140,11 +1191,13 @@ function queueScoredBrief({ vertical = "footballtally", selectionPath, metricsPa
   const existingList = promoteDueScheduledItems(rawList, nowIso, false);
 
   const writeQueue = (reports) => {
+    const sortedReports = sortAndDedupeQueueChronologically(reports);
     if (existingQueue && typeof existingQueue === "object" && !Array.isArray(existingQueue)) {
-      saveJson(queuePath, { ...existingQueue, newsReports: reports });
+      saveJson(queuePath, { ...existingQueue, updated_at_utc: nowIso, newsReports: sortedReports });
     } else {
-      saveJson(queuePath, { newsReports: reports });
+      saveJson(queuePath, { updated_at_utc: nowIso, newsReports: sortedReports });
     }
+    return sortedReports;
   };
 
   // --- 1. Queue Subdomain Dispatch (footballtally.diplomantimes.com) ---
@@ -1169,11 +1222,13 @@ function queueScoredBrief({ vertical = "footballtally", selectionPath, metricsPa
   );
 
   const writeSubdomainQueue = (reports) => {
+    const sortedReports = sortAndDedupeQueueChronologically(reports);
     if (existingSubdomainQueue && typeof existingSubdomainQueue === "object" && !Array.isArray(existingSubdomainQueue)) {
-      saveJson(resolvedSubdomainQueuePath, { ...existingSubdomainQueue, newsReports: reports });
+      saveJson(resolvedSubdomainQueuePath, { ...existingSubdomainQueue, updated_at_utc: nowIso, newsReports: sortedReports });
     } else {
-      saveJson(resolvedSubdomainQueuePath, { newsReports: reports });
+      saveJson(resolvedSubdomainQueuePath, { updated_at_utc: nowIso, newsReports: sortedReports });
     }
+    return sortedReports;
   };
 
   let subdomainEntry = null;
@@ -1351,6 +1406,7 @@ module.exports = {
   buildSocialExcerpt,
   resolveScheduleFields,
   promoteDueScheduledItems,
+  sortAndDedupeQueueChronologically,
   extractFootballContext,
   resolveFootballFeaturedImage
 };
