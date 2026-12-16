@@ -1,3 +1,111 @@
 {
-  "newsReports": [  ]
+  "newsReports": [
+    {
+      "type": "scored_brief",
+      "id": "scored-ftb-2026-12-14",
+      "run_date_utc": "2026-12-14",
+      "effective_data_date": "2026-12-14",
+      "cadence_mode": "matchday_active",
+      "status": "queued",
+      "published": false,
+      "publish_after_utc": "2026-12-14T08:00:00.000Z",
+      "publish_window_utc": "08:00-08:59 UTC",
+      "publish_window_wat": "09:00-09:59 WAT",
+      "prepared_at_utc": "2026-12-16T06:54:05.388Z",
+      "queued_at_utc": "2026-12-16T06:54:05.388Z",
+      "target_url": "https://www.diplomantimes.com",
+      "vertical": "footballtally",
+      "league_code": "PPL",
+      "league_name": "Primeira Liga",
+      "club": "Porto",
+      "source_domain": "https://footballtally.diplomantimes.com/",
+      "angle_id": "03",
+      "angle_name": "",
+      "angle_family": "baseline_deviations",
+      "opening_class": "streak_first",
+      "headline_skeleton": "Multi-Day Climb Lifts [Entity] Into Primary Spotlight",
+      "lede_rule": "Sentence 1 highlights sustained momentum; Sentence 2 contextualizes the current standing.",
+      "title": "Weak Points Pressure Holds at 21 WP for Porto and 14 WP for Sporting CP in Primeira Liga",
+      "summary": "Porto (21 WP) and Sporting CP (14 WP) top Weak Points drift in Primeira Liga.",
+      "social_excerpt": "Weak Points Pressure Holds at 21 WP for Porto and 14 WP for Sporting CP in Primeira Liga\n\nPorto (21 WP) and Sporting CP (14 WP) top Weak Points drift in Primeira Liga.\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
+      "labels": [
+        "News Report",
+        "Diploman Times",
+        "Football Tally",
+        "Primeira Liga",
+        "Porto",
+        "Angle 03"
+      ],
+      "featured_image": {
+        "src": "",
+        "league_code": "PPL",
+        "league_name": "Primeira Liga",
+        "club": "Porto",
+        "club_slug": "porto",
+        "angle_id": "03",
+        "slot_type": "main",
+        "chart_mode": "active_league",
+        "chart_bars": [
+          {
+            "label": "SL Benfica (25 pts)",
+            "club": "SL Benfica",
+            "league_code": "PPL",
+            "dft_pts": 25,
+            "std_pts": 37,
+            "weak_points": 12
+          },
+          {
+            "label": "Porto (19 pts)",
+            "club": "Porto",
+            "league_code": "PPL",
+            "dft_pts": 19,
+            "std_pts": 40,
+            "weak_points": 21
+          },
+          {
+            "label": "Sporting CP (16 pts)",
+            "club": "Sporting CP",
+            "league_code": "PPL",
+            "dft_pts": 16,
+            "std_pts": 30,
+            "weak_points": 14
+          },
+          {
+            "label": "Amadora (4 pts)",
+            "club": "Amadora",
+            "league_code": "PPL",
+            "dft_pts": 4,
+            "std_pts": 14,
+            "weak_points": 10
+          },
+          {
+            "label": "Estoril Praia (5 pts)",
+            "club": "Estoril Praia",
+            "league_code": "PPL",
+            "dft_pts": 5,
+            "std_pts": 6,
+            "weak_points": 1
+          },
+          {
+            "label": "Marítimo (5 pts)",
+            "club": "Marítimo",
+            "league_code": "PPL",
+            "dft_pts": 5,
+            "std_pts": 8,
+            "weak_points": 3
+          }
+        ],
+        "alt": "Primeira Liga — Porto Football Tally Telemetry",
+        "aria_label": "Primeira Liga Porto Diploman Football Tally",
+        "target_url": "https://footballtally.diplomantimes.com"
+      },
+      "lead_narrative": "Elevated Weak Points exposure persists in Primeira Liga on 2026-12-14, with Porto carrying 21 Weak Points (40 STD vs. 19 DFT) ahead of Sporting CP (14 WP), while SL Benfica leads the DFT table at 25 points.",
+      "story_body": [
+        "In Primeira Liga (PPL) as of 2026-12-14 (latest match baseline 2026-12-14), the Diploman Football Tally podium stands at 1. SL Benfica (25 DFT, 37 STD, 12 WP), 2. Porto (19 DFT, 40 STD, 21 WP), and 3. Sporting CP (16 DFT, 30 STD, 14 WP). By contrast, the conventional Standard table is led by Porto (40 STD vs. 19 DFT), creating a 21-point Weak Points divergence.",
+        "On the Weak Points watch list—which measures how far a club's conventional Standard points exceed its underlying DFT merit—the highest readings in Primeira Liga belong to Porto (21 WP; 40 STD vs. 19 DFT), Sporting CP (14 WP; 30 STD vs. 16 DFT), and SL Benfica (12 WP; 37 STD vs. 25 DFT), while Estoril Praia posts the lowest drift at 1 Weak Point.",
+        "At the lower end of the Primeira Liga DFT table sit Amadora (4 DFT, 14 STD), Estoril Praia (5 DFT, 6 STD), and Marítimo (5 DFT, 8 STD). Next on the Primeira Liga schedule (181 remaining fixtures) are Alverca vs. Gil Vicente (2026-12-19 18:00 UTC), Arouca vs. Casa Pia (2026-12-19 20:30 UTC), CD Nacional vs. Moreirense (2026-12-20 15:30 UTC), and Amadora vs. Marítimo (2026-12-20 18:00 UTC).",
+        "Across all 8 tracked leagues on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>, current leaders stand at BSA: Flamengo (53 DFT / Flamengo 82 STD), PD: Barça (38 DFT / Barça 48 STD), DED: PSV (34 DFT / PSV 38 STD), SA: Roma (26 DFT / Lazio 39 STD), PPL: SL Benfica (25 DFT / Porto 40 STD), FL1: PSG (20 DFT / PSG 35 STD), BL1: Leverkusen (19 DFT / Dortmund 30 STD), and PL: Brentford (19 DFT / Arsenal 34 STD). Full DFT vs. Standard tables and live matchweek telemetry are updated continuously on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>."
+      ]
+    }
+  ]
 }
