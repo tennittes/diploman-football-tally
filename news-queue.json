@@ -320,7 +320,114 @@
         "At the lower end of the Primeira Liga DFT table sit Amadora (4 DFT, 14 STD), Estoril Praia (5 DFT, 6 STD), and Marítimo (5 DFT, 8 STD). Next on the Primeira Liga schedule (181 remaining fixtures) are Alverca vs. Gil Vicente (2026-12-19 18:00 UTC), Arouca vs. Casa Pia (2026-12-19 20:30 UTC), CD Nacional vs. Moreirense (2026-12-20 15:30 UTC), and Amadora vs. Marítimo (2026-12-20 18:00 UTC).",
         "Across all 8 tracked leagues on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>, current leaders stand at BSA: Flamengo (53 DFT / Flamengo 82 STD), PD: Barça (38 DFT / Barça 48 STD), DED: PSV (34 DFT / PSV 38 STD), SA: Roma (26 DFT / Lazio 39 STD), PPL: SL Benfica (25 DFT / Porto 40 STD), FL1: PSG (20 DFT / PSG 35 STD), BL1: Leverkusen (19 DFT / Dortmund 30 STD), and PL: Brentford (19 DFT / Arsenal 34 STD). Full DFT vs. Standard tables and live matchweek telemetry are updated continuously on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>."
       ]
+    },
+    {
+      "type": "scored_brief",
+      "id": "scored-ftb-2026-12-17",
+      "run_date_utc": "2026-12-17",
+      "effective_data_date": "2026-12-14",
+      "cadence_mode": "midweek_synthesis",
+      "status": "queued",
+      "published": false,
+      "publish_after_utc": "2026-12-17T08:00:00.000Z",
+      "publish_window_utc": "08:00-08:59 UTC",
+      "publish_window_wat": "09:00-09:59 WAT",
+      "prepared_at_utc": "2026-12-17T00:32:48.538Z",
+      "queued_at_utc": "2026-12-17T00:32:48.538Z",
+      "target_url": "https://www.diplomantimes.com",
+      "vertical": "footballtally",
+      "league_code": "BL1",
+      "league_name": "Bundesliga",
+      "club": "Dortmund",
+      "source_domain": "https://footballtally.diplomantimes.com/",
+      "angle_id": "08",
+      "angle_name": "",
+      "angle_family": "execution_momentum",
+      "opening_class": "milestone_first",
+      "headline_skeleton": "Clean Execution Propels [Entity] Through Latest Slate",
+      "lede_rule": "Sentence 1 notes the strong execution mark; Sentence 2 connects it to current standings.",
+      "title": "Leverkusen (19 DFT) Sets Efficiency Benchmark as Dortmund Accumulates 17 Weak Points",
+      "summary": "Leverkusen leads Bundesliga at 19 DFT points while Dortmund carries 17 Weak Points.",
+      "social_excerpt": "Leverkusen (19 DFT) Sets Efficiency Benchmark as Dortmund Accumulates 17 Weak Points\n\nLeverkusen leads Bundesliga at 19 DFT points while Dortmund carries 17 Weak Points.\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
+      "labels": [
+        "News Report",
+        "Diploman Times",
+        "Football Tally",
+        "Bundesliga",
+        "Dortmund",
+        "Angle 08"
+      ],
+      "featured_image": {
+        "src": "",
+        "league_code": "BL1",
+        "league_name": "Bundesliga",
+        "club": "Dortmund",
+        "club_slug": "dortmund",
+        "angle_id": "08",
+        "slot_type": "main",
+        "chart_mode": "active_league",
+        "chart_bars": [
+          {
+            "label": "Leverkusen (19 pts)",
+            "club": "Leverkusen",
+            "league_code": "BL1",
+            "dft_pts": 19,
+            "std_pts": 28,
+            "weak_points": 9
+          },
+          {
+            "label": "RB Leipzig (18 pts)",
+            "club": "RB Leipzig",
+            "league_code": "BL1",
+            "dft_pts": 18,
+            "std_pts": 22,
+            "weak_points": 4
+          },
+          {
+            "label": "Freiburg (16 pts)",
+            "club": "Freiburg",
+            "league_code": "BL1",
+            "dft_pts": 16,
+            "std_pts": 27,
+            "weak_points": 11
+          },
+          {
+            "label": "Dortmund (13 pts)",
+            "club": "Dortmund",
+            "league_code": "BL1",
+            "dft_pts": 13,
+            "std_pts": 30,
+            "weak_points": 17
+          },
+          {
+            "label": "Frankfurt (8 pts)",
+            "club": "Frankfurt",
+            "league_code": "BL1",
+            "dft_pts": 8,
+            "std_pts": 20,
+            "weak_points": 12
+          },
+          {
+            "label": "M'gladbach (3 pts)",
+            "club": "M'gladbach",
+            "league_code": "BL1",
+            "dft_pts": 3,
+            "std_pts": 6,
+            "weak_points": 3
+          }
+        ],
+        "alt": "Bundesliga — Dortmund Football Tally Telemetry",
+        "aria_label": "Bundesliga Dortmund Diploman Football Tally",
+        "target_url": "https://footballtally.diplomantimes.com"
+      },
+      "lead_narrative": "Superior conversion efficiency keeps Leverkusen atop Bundesliga at 19 DFT points (9 WP) on 2026-12-17, while Dortmund accumulates 17 Weak Points across 30 Standard points.",
+      "story_body": [
+        "In Bundesliga (BL1) as of 2026-12-17 (latest match baseline 2026-12-14), the Diploman Football Tally podium stands at 1. Leverkusen (19 DFT, 28 STD, 9 WP), 2. RB Leipzig (18 DFT, 22 STD, 4 WP), and 3. Freiburg (16 DFT, 27 STD, 11 WP). By contrast, the conventional Standard table is led by Dortmund (30 STD vs. 13 DFT), creating a 17-point Weak Points divergence.",
+        "On the Weak Points watch list—which measures how far a club's conventional Standard points exceed its underlying DFT merit—the highest readings in Bundesliga belong to Dortmund (17 WP; 30 STD vs. 13 DFT), Frankfurt (12 WP; 20 STD vs. 8 DFT), and Freiburg (11 WP; 27 STD vs. 16 DFT), while Union Berlin posts the lowest drift at 3 Weak Point.",
+        "At the lower end of the Bundesliga DFT table sit M'gladbach (3 DFT, 6 STD), Union Berlin (4 DFT, 7 STD), and Schalke (5 DFT, 10 STD). Next on the Bundesliga schedule (189 remaining fixtures) are Bayern vs. Bremen (2026-12-18 19:30 UTC), Elversberg vs. HSV (2026-12-19 14:30 UTC), Leverkusen vs. Frankfurt (2026-12-19 14:30 UTC), and Mainz vs. 1. FC Köln (2026-12-19 14:30 UTC).",
+        "Across all 8 tracked leagues on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>, current leaders stand at BSA: Flamengo (53 DFT / Flamengo 82 STD), PD: Barça (38 DFT / Barça 48 STD), DED: PSV (34 DFT / PSV 38 STD), SA: Roma (26 DFT / Lazio 39 STD), PPL: SL Benfica (25 DFT / Porto 40 STD), FL1: PSG (20 DFT / PSG 35 STD), BL1: Leverkusen (19 DFT / Dortmund 30 STD), and PL: Brentford (19 DFT / Arsenal 34 STD). Full DFT vs. Standard tables and live matchweek telemetry are updated continuously on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>."
+      ]
     }
   ],
-  "updated_at_utc": "2026-12-16T14:59:08.588Z"
+  "updated_at_utc": "2026-12-17T00:32:48.538Z"
 }

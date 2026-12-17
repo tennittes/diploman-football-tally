@@ -214,6 +214,16 @@
       "angle_name": "lower_tier_vulnerability_audit",
       "family": "weekend_and_quiet_cycle_synthesis",
       "opening_class": "entity_first"
+    },
+    {
+      "run_date_utc": "2026-12-17",
+      "effective_data_date": "2026-12-14",
+      "cadence_mode": "midweek_synthesis",
+      "vertical": "footballtally",
+      "angle_id": "08",
+      "angle_name": "",
+      "family": "execution_momentum",
+      "opening_class": "milestone_first"
     }
   ]
 }
