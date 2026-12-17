@@ -4,8 +4,8 @@ const path = require("path");
 
 const DIPLOMAN_TIMES_URL = "https://www.diplomantimes.com";
 const FOOTBALL_SUBDOMAIN_URL = "https://footballtally.diplomantimes.com";
-const FOOTBALL_TABLES_URL = "https://footballtally.diplomantimes.com/p/league-tables-telemetry.html";
-const FOOTBALL_FIXTURES_URL = "https://footballtally.diplomantimes.com/p/matchday-fixtures-hub.html";
+const FOOTBALL_TABLES_URL = "https://footballtally.diplomantimes.com/p/multi-league-standings-and-analytics.html";
+const FOOTBALL_FIXTURES_URL = "https://footballtally.diplomantimes.com/p/results-and-fixtures-diploman-football.html";
 
 // Strict publication priority order (WAT = UTC+1):
 // Subdomains (Slots 1–3):
