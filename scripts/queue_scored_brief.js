@@ -738,13 +738,24 @@ function buildFootballSubdomainTableHtml(ctx, dateStr) {
   `.trim();
 }
 
-function buildFootballSubdomainDispatch(selection, metrics, dateStr) {
+function buildFootballSubdomainDispatch(selection, metrics, dateStr, previousSubEntry = null) {
   const ctx = extractFootballContext(selection, metrics, dateStr);
   const daySeed = String(dateStr || "")
     .split("")
     .reduce((acc, ch) => (acc * 31 + ch.charCodeAt(0)) >>> 0, Number(ctx.angleId) || 7);
 
-  const modeSelector = daySeed % 3;
+  let modeSelector = daySeed % 3;
+
+  // Prevent back-to-back 8-LEAGUE cross-league index runs on consecutive days
+  const prevLeagueCode = String(previousSubEntry?.league_code || "").toUpperCase();
+  const prevTitle = String(previousSubEntry?.title || "");
+  if (
+    modeSelector === 2 &&
+    (prevLeagueCode === "8-LEAGUE" || prevTitle.includes("8-League"))
+  ) {
+    modeSelector = daySeed % 2; // rotates cleanly to 0 (active league ledger) or 1 (weak points watch)
+  }
+
   const dft1Name = ctx.dft1.club || "SL Benfica";
   const dft1Pts = formatInt(ctx.dft1.dft_pts);
   const dft1Std = formatInt(ctx.dft1.std_pts);
@@ -787,7 +798,7 @@ function buildFootballSubdomainDispatch(selection, metrics, dateStr) {
     summary = `Weak Points audit in ${ctx.activeName} contrasts ${wp1Name} (${wp1Pts} WP) with ${wpLowName} (${wpLowPts} WP) across 8 tracked leagues.`;
     leadNarrative = `Auditing table inflation across all ${ctx.leagues.length} competitions on ${dateStr}, <a href="${FOOTBALL_TABLES_URL}">League Tables Telemetry</a> flags ${wp1Name} at ${wp1Pts} Weak Points (${std1Pts} STD vs. ${std1Dft} DFT) in ${ctx.activeName}, contrasting with low-drift ${wpLowName} (${wpLowPts} WP) while ${ctx.splitLeagues.length} of ${ctx.leagues.length} leagues display split DFT and STD leaders.`;
   } else {
-    // Keep badge & chart aligned to the 8-league cross-competition index, without weekend "Slate" phrasing
+    // Open with dynamic active league/club + explicit "DFT Pts" units to prevent Blogger slug collisions
     const topGlobalClub = ctx.topGlobalDftLeague.dft_leader || dft1Name;
     const topGlobalPts = formatInt(ctx.topGlobalDftLeague.dft_leader_pts);
     const topGlobalLeague = ctx.topGlobalDftLeague.name || ctx.activeName;
@@ -796,9 +807,9 @@ function buildFootballSubdomainDispatch(selection, metrics, dateStr) {
     featuredLeagueName = "8-League Telemetry";
     chartMode = "cross_league";
     chartBars = ctx.crossLeagueBars;
-    title = `8-League Football Tally Index: ${topGlobalClub} (${topGlobalPts} DFT Pts) & ${ctx.activeName} Leader ${dft1Name} (${dft1Pts})`;
-    summary = `Cross-league index pairs global DFT pace-setter ${topGlobalClub} (${topGlobalLeague}, ${topGlobalPts} pts) with ${ctx.activeName} leader ${dft1Name} (${dft1Pts} DFT pts).`;
-    leadNarrative = `Synthesizing standings across ${ctx.leagues.length} domestic leagues on ${dateStr}, <a href="${FOOTBALL_SUBDOMAIN_URL}/">Diploman Football Tally</a> records ${topGlobalClub} (${topGlobalLeague}, ${topGlobalPts} DFT pts) as the highest-scoring DFT pace-setter, while active spotlight ${ctx.activeName} features ${dft1Name} (${dft1Pts} DFT) ahead of ${ctx.upcomingCount} scheduled fixtures on the <a href="${FOOTBALL_FIXTURES_URL}">Matchday Fixtures Hub</a>.`;
+    title = `${ctx.activeName} Leader ${dft1Name} (${dft1Pts} DFT Pts) & ${topGlobalClub} (${topGlobalPts} DFT Pts) — 8-League Index`;
+    summary = `${ctx.activeName} leader ${dft1Name} (${dft1Pts} DFT pts) joins global pace-setter ${topGlobalClub} (${topGlobalLeague}, ${topGlobalPts} DFT pts) across 8 tracked competitions.`;
+    leadNarrative = `Synthesizing standings across ${ctx.leagues.length} domestic leagues on ${dateStr}, <a href="${FOOTBALL_SUBDOMAIN_URL}/">Diploman Football Tally</a> spotlights active leader ${dft1Name} (${ctx.activeName}, ${dft1Pts} DFT pts) alongside global DFT pace-setter ${topGlobalClub} (${topGlobalLeague}, ${topGlobalPts} DFT pts) ahead of ${ctx.upcomingCount} scheduled fixtures on the <a href="${FOOTBALL_FIXTURES_URL}">Matchday Fixtures Hub</a>.`;
   }
 
   const splitSummary = ctx.splitLeagues.length
@@ -1283,10 +1294,23 @@ function queueScoredBrief({ vertical = "footballtally", selectionPath, metricsPa
   if (subAlreadyPublished) {
     writeSubdomainQueue(existingSubList);
   } else {
+    const previousSubEntry =
+      existingSubList
+        .filter(
+          (item) =>
+            item &&
+            String(item.vertical || "").toLowerCase() === activeVertical &&
+            normalizeUtcDate(item.run_date_utc, "") < runDate
+        )
+        .sort((a, b) =>
+          String(b.run_date_utc || "").localeCompare(String(a.run_date_utc || ""))
+        )[0] || null;
+
     const subDraft = buildFootballSubdomainDispatch(
       { ...selection, run_date_utc: runDate },
       metrics,
-      runDate
+      runDate,
+      previousSubEntry
     );
     const subScheduleMeta = resolveScheduleFields(runDate, activeVertical, nowIso, true);
     const subSocialExcerpt = buildSocialExcerpt({
