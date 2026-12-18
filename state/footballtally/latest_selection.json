@@ -1,27 +1,26 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-17",
-  "run_day_utc": "Thursday",
+  "run_date_utc": "2026-12-18",
+  "run_day_utc": "Friday",
   "effective_data_date": "2026-12-14",
-  "cadence_mode": "midweek_synthesis",
+  "cadence_mode": "friday_rollover_synthesis",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
-  "is_friday_rollover": false,
-  "selected_angle_id": "08",
+  "is_friday_rollover": true,
+  "selected_angle_id": "05",
   "angle_name": "",
-  "family": "execution_momentum",
-  "opening_class": "milestone_first",
-  "headline_skeleton": "Clean Execution Propels [Entity] Through Latest Slate",
-  "lede_rule": "Sentence 1 notes the strong execution mark; Sentence 2 connects it to current standings.",
+  "family": "tier_shifts",
+  "opening_class": "spread_first",
+  "headline_skeleton": "Gap Widens Across Top Tier as [Entity] Sets Pace",
+  "lede_rule": "Sentence 1 captures the top-tier spread; Sentence 2 identifies the key movers.",
   "weak_points_context": {
     "has_divergence": true,
-    "top_club": "Dortmund",
-    "max_weak_points": 17,
-    "lowest_club": "Union Berlin",
+    "top_club": "Heerenveen",
+    "max_weak_points": 15,
+    "lowest_club": "Den Haag",
     "min_weak_points": 3
   },
   "excluded_recent_ids": [
-    "15",
     "30",
     "31",
     "29",
@@ -32,9 +31,11 @@
     "25",
     "03",
     "28",
-    "27"
+    "27",
+    "08"
   ],
   "excluded_recent_families": [
-    "weekend_and_quiet_cycle_synthesis"
+    "weekend_and_quiet_cycle_synthesis",
+    "execution_momentum"
   ]
 }

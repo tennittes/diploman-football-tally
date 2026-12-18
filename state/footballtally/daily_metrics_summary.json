@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-17",
+  "run_date_utc": "2026-12-18",
   "effective_data_date": "2026-12-14",
   "latest_match_date_utc": "2026-12-14",
   "latest_matchday_date": "2026-12-14",
@@ -11,107 +11,107 @@
   "is_quiet_weekday_rotation": true,
   "vertical": "footballtally",
   "tracked_league_count": 8,
-  "active_league_code": "BL1",
-  "active_league_name": "Bundesliga",
+  "active_league_code": "DED",
+  "active_league_name": "Eredivisie",
   "next_fixture_date_utc": "2026-12-18",
-  "upcoming_fixture_count": 189,
+  "upcoming_fixture_count": 163,
   "next_fixture": {
-    "id": 565894,
-    "week": 14,
-    "home": "Bayern",
-    "away": "Bremen",
-    "utcDate": "2026-12-18T19:30:00Z",
+    "id": 558794,
+    "week": 17,
+    "home": "Telstar",
+    "away": "Willem II",
+    "utcDate": "2026-12-18T19:00:00Z",
     "status": "TIMED",
     "venue": ""
   },
   "next_fixtures": [
     {
-      "id": 565894,
-      "week": 14,
-      "home": "Bayern",
-      "away": "Bremen",
-      "utcDate": "2026-12-18T19:30:00Z",
+      "id": 558794,
+      "week": 17,
+      "home": "Telstar",
+      "away": "Willem II",
+      "utcDate": "2026-12-18T19:00:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 565895,
-      "week": 14,
-      "home": "Elversberg",
-      "away": "HSV",
-      "utcDate": "2026-12-19T14:30:00Z",
+      "id": 558800,
+      "week": 17,
+      "home": "Excelsior",
+      "away": "AZ",
+      "utcDate": "2026-12-19T15:30:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 565896,
-      "week": 14,
-      "home": "Leverkusen",
-      "away": "Frankfurt",
-      "utcDate": "2026-12-19T14:30:00Z",
+      "id": 558793,
+      "week": 17,
+      "home": "Sittard",
+      "away": "Sparta",
+      "utcDate": "2026-12-19T17:45:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 565899,
-      "week": 14,
-      "home": "Mainz",
-      "away": "1. FC Köln",
-      "utcDate": "2026-12-19T14:30:00Z",
+      "id": 558799,
+      "week": 17,
+      "home": "Utrecht",
+      "away": "Heerenveen",
+      "utcDate": "2026-12-19T20:00:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 565901,
-      "week": 14,
-      "home": "Augsburg",
-      "away": "SC Paderborn",
-      "utcDate": "2026-12-19T14:30:00Z",
+      "id": 558798,
+      "week": 17,
+      "home": "NEC",
+      "away": "Den Haag",
+      "utcDate": "2026-12-20T11:15:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 565898,
-      "week": 14,
-      "home": "RB Leipzig",
-      "away": "Dortmund",
-      "utcDate": "2026-12-19T17:30:00Z",
+      "id": 558792,
+      "week": 17,
+      "home": "Cambuur",
+      "away": "Groningen",
+      "utcDate": "2026-12-20T13:30:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 565897,
-      "week": 14,
-      "home": "Freiburg",
-      "away": "Stuttgart",
-      "utcDate": "2026-12-20T14:30:00Z",
+      "id": 558797,
+      "week": 17,
+      "home": "Feyenoord",
+      "away": "Twente",
+      "utcDate": "2026-12-20T13:30:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 565900,
-      "week": 14,
-      "home": "Union Berlin",
-      "away": "Hoffenheim",
-      "utcDate": "2026-12-20T16:30:00Z",
+      "id": 558796,
+      "week": 17,
+      "home": "Go Ahead",
+      "away": "Ajax",
+      "utcDate": "2026-12-20T15:45:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 565893,
-      "week": 14,
-      "home": "Schalke",
-      "away": "M'gladbach",
-      "utcDate": "2026-12-20T18:30:00Z",
+      "id": 558795,
+      "week": 17,
+      "home": "PSV",
+      "away": "Zwolle",
+      "utcDate": "2026-12-20T19:00:00Z",
       "status": "TIMED",
       "venue": ""
     }
   ],
-  "top_primary_entity": "Leverkusen",
-  "top_primary_score": 19,
-  "top_weak_points_club": "Dortmund",
-  "maxWeakPoints": 17,
-  "lowest_weak_points_club": "Union Berlin",
+  "top_primary_entity": "PSV",
+  "top_primary_score": 34,
+  "top_weak_points_club": "Heerenveen",
+  "maxWeakPoints": 15,
+  "lowest_weak_points_club": "Den Haag",
   "minWeakPoints": 3,
   "hasWeakPointsDivergence": true,
   "maxPositiveDelta": 3,
@@ -119,11 +119,11 @@
   "flatTopWatchCount": 0,
   "hasPostSpikeReversion": false,
   "creepStreakDays": 2,
-  "hasPrimarySecondarySplit": true,
-  "hasInverseDivergence": true,
+  "hasPrimarySecondarySplit": false,
+  "hasInverseDivergence": false,
   "hasThroughputGap": false,
   "hasStabilityLead": false,
-  "hasDualTopTier": false,
+  "hasDualTopTier": true,
   "maxZoneClusterCount": 3,
   "hasCorridorOrDerbyDriver": false,
   "isTopMarginTight": false,
@@ -140,139 +140,139 @@
   "active_league_standings": {
     "dft_top3": [
       {
-        "club": "Leverkusen",
-        "code": "LEV",
-        "dft_pts": 19,
-        "std_pts": 28,
-        "weak_points": 9
-      },
-      {
-        "club": "RB Leipzig",
-        "code": "RB ",
-        "dft_pts": 18,
-        "std_pts": 22,
+        "club": "PSV",
+        "code": "PSV",
+        "dft_pts": 34,
+        "std_pts": 38,
         "weak_points": 4
       },
       {
-        "club": "Freiburg",
-        "code": "FRE",
-        "dft_pts": 16,
-        "std_pts": 27,
-        "weak_points": 11
+        "club": "Ajax",
+        "code": "AJA",
+        "dft_pts": 22,
+        "std_pts": 35,
+        "weak_points": 13
+      },
+      {
+        "club": "Heerenveen",
+        "code": "HEE",
+        "dft_pts": 18,
+        "std_pts": 33,
+        "weak_points": 15
       }
     ],
     "dft_bottom3": [
       {
-        "club": "M'gladbach",
-        "code": "M'G",
+        "club": "Willem II",
+        "code": "WIL",
         "dft_pts": 3,
-        "std_pts": 6,
-        "weak_points": 3
-      },
-      {
-        "club": "Union Berlin",
-        "code": "UNI",
-        "dft_pts": 4,
-        "std_pts": 7,
-        "weak_points": 3
-      },
-      {
-        "club": "Schalke",
-        "code": "SCH",
-        "dft_pts": 5,
-        "std_pts": 10,
+        "std_pts": 8,
         "weak_points": 5
+      },
+      {
+        "club": "Telstar",
+        "code": "TEL",
+        "dft_pts": 4,
+        "std_pts": 11,
+        "weak_points": 7
+      },
+      {
+        "club": "Den Haag",
+        "code": "DEN",
+        "dft_pts": 7,
+        "std_pts": 10,
+        "weak_points": 3
       }
     ],
     "std_top3": [
       {
-        "club": "Dortmund",
-        "code": "DOR",
-        "dft_pts": 13,
-        "std_pts": 30,
-        "weak_points": 17
+        "club": "PSV",
+        "code": "PSV",
+        "dft_pts": 34,
+        "std_pts": 38,
+        "weak_points": 4
       },
       {
-        "club": "Leverkusen",
-        "code": "LEV",
-        "dft_pts": 19,
-        "std_pts": 28,
-        "weak_points": 9
+        "club": "Ajax",
+        "code": "AJA",
+        "dft_pts": 22,
+        "std_pts": 35,
+        "weak_points": 13
       },
       {
-        "club": "Freiburg",
-        "code": "FRE",
-        "dft_pts": 16,
-        "std_pts": 27,
-        "weak_points": 11
+        "club": "Heerenveen",
+        "code": "HEE",
+        "dft_pts": 18,
+        "std_pts": 33,
+        "weak_points": 15
       }
     ],
     "std_bottom3": [
       {
-        "club": "M'gladbach",
-        "code": "M'G",
+        "club": "Willem II",
+        "code": "WIL",
         "dft_pts": 3,
-        "std_pts": 6,
-        "weak_points": 3
-      },
-      {
-        "club": "Union Berlin",
-        "code": "UNI",
-        "dft_pts": 4,
-        "std_pts": 7,
-        "weak_points": 3
-      },
-      {
-        "club": "Schalke",
-        "code": "SCH",
-        "dft_pts": 5,
-        "std_pts": 10,
+        "std_pts": 8,
         "weak_points": 5
+      },
+      {
+        "club": "Den Haag",
+        "code": "DEN",
+        "dft_pts": 7,
+        "std_pts": 10,
+        "weak_points": 3
+      },
+      {
+        "club": "Telstar",
+        "code": "TEL",
+        "dft_pts": 4,
+        "std_pts": 11,
+        "weak_points": 7
       }
     ],
     "weak_points_top3": [
       {
-        "club": "Dortmund",
-        "code": "DOR",
-        "dft_pts": 13,
+        "club": "Heerenveen",
+        "code": "HEE",
+        "dft_pts": 18,
+        "std_pts": 33,
+        "weak_points": 15
+      },
+      {
+        "club": "Twente",
+        "code": "TWE",
+        "dft_pts": 15,
         "std_pts": 30,
-        "weak_points": 17
+        "weak_points": 15
       },
       {
-        "club": "Frankfurt",
-        "code": "FRA",
-        "dft_pts": 8,
-        "std_pts": 20,
-        "weak_points": 12
-      },
-      {
-        "club": "Freiburg",
-        "code": "FRE",
-        "dft_pts": 16,
-        "std_pts": 27,
-        "weak_points": 11
+        "club": "Sittard",
+        "code": "SIT",
+        "dft_pts": 9,
+        "std_pts": 24,
+        "weak_points": 15
       }
     ],
     "weak_points_bottom3": [
       {
-        "club": "Union Berlin",
-        "code": "UNI",
-        "dft_pts": 4,
-        "std_pts": 7,
+        "club": "Den Haag",
+        "code": "DEN",
+        "dft_pts": 7,
+        "std_pts": 10,
         "weak_points": 3
       },
       {
-        "club": "M'gladbach",
-        "code": "M'G",
-        "dft_pts": 3,
-        "std_pts": 6,
-        "weak_points": 3
+        "club": "PSV",
+        "code": "PSV",
+        "dft_pts": 34,
+        "std_pts": 38,
+        "weak_points": 4
       },
       {
-        "club": "RB Leipzig",
-        "code": "RB ",
-        "dft_pts": 18,
-        "std_pts": 22,
+        "club": "Cambuur",
+        "code": "CAM",
+        "dft_pts": 15,
+        "std_pts": 19,
         "weak_points": 4
       }
     ]

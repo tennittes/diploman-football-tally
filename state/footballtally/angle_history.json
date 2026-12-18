@@ -224,6 +224,16 @@
       "angle_name": "",
       "family": "execution_momentum",
       "opening_class": "milestone_first"
+    },
+    {
+      "run_date_utc": "2026-12-18",
+      "effective_data_date": "2026-12-14",
+      "cadence_mode": "friday_rollover_synthesis",
+      "vertical": "footballtally",
+      "angle_id": "05",
+      "angle_name": "",
+      "family": "tier_shifts",
+      "opening_class": "spread_first"
     }
   ]
 }
