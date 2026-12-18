@@ -439,13 +439,13 @@
       "publish_after_utc": "2026-12-18T08:00:00.000Z",
       "publish_window_utc": "08:00-08:59 UTC",
       "publish_window_wat": "09:00-09:59 WAT",
-      "prepared_at_utc": "2026-12-18T10:13:09.865Z",
-      "queued_at_utc": "2026-12-18T10:13:09.865Z",
+      "prepared_at_utc": "2026-12-18T11:20:09.763Z",
+      "queued_at_utc": "2026-12-18T11:20:09.763Z",
       "target_url": "https://www.diplomantimes.com",
       "vertical": "footballtally",
-      "league_code": "DED",
-      "league_name": "Eredivisie",
-      "club": "Heerenveen",
+      "league_code": "8-LEAGUE",
+      "league_name": "8-League Telemetry",
+      "club": "Flamengo",
       "source_domain": "https://footballtally.diplomantimes.com/",
       "angle_id": "05",
       "angle_name": "",
@@ -453,88 +453,86 @@
       "opening_class": "spread_first",
       "headline_skeleton": "Gap Widens Across Top Tier as [Entity] Sets Pace",
       "lede_rule": "Sentence 1 captures the top-tier spread; Sentence 2 identifies the key movers.",
-      "title": "Heerenveen Anchors Eredivisie DFT Podium at 18 Pts Behind PSV and Ajax",
-      "summary": "Heerenveen holds third place in Eredivisie at 18 DFT points (33 STD).",
-      "social_excerpt": "Heerenveen Anchors Eredivisie DFT Podium at 18 Pts Behind PSV and Ajax\n\nHeerenveen holds third place in Eredivisie at 18 DFT points (33 STD).\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
+      "title": "8-League Macro Telemetry (2026-12-18): 29.3 Avg DFT Leader Pts Across 4 Split Tables",
+      "summary": "Collective standings across 8 domestic competitions average 29.3 DFT leader points (43.3 STD) on 2026-12-18, with 4 of 8 leagues split between DFT and STD leaders.",
+      "social_excerpt": "8-League Macro Telemetry (2026-12-18): 29.3 Avg DFT Leader Pts Across 4 Split Tables\n\nCollective standings across 8 domestic competitions average 29.3 DFT leader points (43.3 STD) on 2026-12-18, with 4 of 8 leagues split between DFT and STD leaders.\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
       "labels": [
         "News Report",
         "Diploman Times",
         "Football Tally",
-        "Eredivisie",
-        "Heerenveen",
+        "8-League Macro",
         "Angle 05"
       ],
       "featured_image": {
         "src": "",
-        "league_code": "DED",
-        "league_name": "Eredivisie",
-        "club": "Heerenveen",
-        "club_slug": "heerenveen",
+        "league_code": "8-LEAGUE",
+        "league_name": "8-League Telemetry",
+        "club": "Flamengo",
+        "club_slug": "flamengo",
         "angle_id": "05",
         "slot_type": "main",
-        "chart_mode": "active_league",
+        "chart_mode": "cross_league",
         "chart_bars": [
+          {
+            "label": "Flamengo (53 pts)",
+            "club": "Flamengo",
+            "league_code": "BSA",
+            "dft_pts": 53,
+            "std_pts": 82,
+            "weak_points": 43
+          },
+          {
+            "label": "Barça (38 pts)",
+            "club": "Barça",
+            "league_code": "PD",
+            "dft_pts": 38,
+            "std_pts": 48,
+            "weak_points": 19
+          },
           {
             "label": "PSV (34 pts)",
             "club": "PSV",
             "league_code": "DED",
             "dft_pts": 34,
             "std_pts": 38,
-            "weak_points": 4
+            "weak_points": 15
           },
           {
-            "label": "Ajax (22 pts)",
-            "club": "Ajax",
-            "league_code": "DED",
-            "dft_pts": 22,
+            "label": "Roma (26 pts)",
+            "club": "Roma",
+            "league_code": "SA",
+            "dft_pts": 26,
+            "std_pts": 39,
+            "weak_points": 18
+          },
+          {
+            "label": "SL Benfica (25 pts)",
+            "club": "SL Benfica",
+            "league_code": "PPL",
+            "dft_pts": 25,
+            "std_pts": 40,
+            "weak_points": 21
+          },
+          {
+            "label": "PSG (20 pts)",
+            "club": "PSG",
+            "league_code": "FL1",
+            "dft_pts": 20,
             "std_pts": 35,
-            "weak_points": 13
-          },
-          {
-            "label": "Heerenveen (18 pts)",
-            "club": "Heerenveen",
-            "league_code": "DED",
-            "dft_pts": 18,
-            "std_pts": 33,
             "weak_points": 15
-          },
-          {
-            "label": "Twente (15 pts)",
-            "club": "Twente",
-            "league_code": "DED",
-            "dft_pts": 15,
-            "std_pts": 30,
-            "weak_points": 15
-          },
-          {
-            "label": "Sittard (9 pts)",
-            "club": "Sittard",
-            "league_code": "DED",
-            "dft_pts": 9,
-            "std_pts": 24,
-            "weak_points": 15
-          },
-          {
-            "label": "Willem II (3 pts)",
-            "club": "Willem II",
-            "league_code": "DED",
-            "dft_pts": 3,
-            "std_pts": 8,
-            "weak_points": 5
           }
         ],
-        "alt": "Eredivisie — Heerenveen Football Tally Telemetry",
-        "aria_label": "Eredivisie Heerenveen Diploman Football Tally",
+        "alt": "8-League Telemetry — Flamengo Football Tally Telemetry",
+        "aria_label": "8-League Telemetry Flamengo Diploman Football Tally",
         "target_url": "https://footballtally.diplomantimes.com"
       },
-      "lead_narrative": "Consistent underlying output keeps Heerenveen inside the Eredivisie DFT top three at 18 points (33 STD, 15 WP) on 2026-12-18, behind PSV (34 DFT) and Ajax (22 DFT).",
+      "lead_narrative": "Aggregating standings across all 8 tracked domestic leagues on 2026-12-18 (latest match baseline 2026-12-14), mean leader output stands at 29.3 DFT points versus 43.3 Standard points, with 4 of 8 competitions carrying split table leaders and 4 fully aligned.",
       "story_body": [
-        "In Eredivisie (DED) as of 2026-12-18 (latest match baseline 2026-12-14), the Diploman Football Tally podium stands at 1. PSV (34 DFT, 38 STD, 4 WP), 2. Ajax (22 DFT, 35 STD, 13 WP), and 3. Heerenveen (18 DFT, 33 STD, 15 WP). PSV holds first place across both the DFT and Standard standings.",
-        "On the Weak Points watch list—which measures how far a club's conventional Standard points exceed its underlying DFT merit—the highest readings in Eredivisie belong to Heerenveen (15 WP; 33 STD vs. 18 DFT), Twente (15 WP; 30 STD vs. 15 DFT), and Sittard (15 WP; 24 STD vs. 9 DFT), while Den Haag posts the lowest drift at 3 Weak Point.",
-        "At the lower end of the Eredivisie DFT table sit Willem II (3 DFT, 8 STD), Telstar (4 DFT, 11 STD), and Den Haag (7 DFT, 10 STD). Next on the Eredivisie schedule (163 remaining fixtures) are Telstar vs. Willem II (2026-12-18 19:00 UTC), Excelsior vs. AZ (2026-12-19 15:30 UTC), Sittard vs. Sparta (2026-12-19 17:45 UTC), and Utrecht vs. Heerenveen (2026-12-19 20:00 UTC).",
-        "Across all 8 tracked leagues on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>, current leaders stand at BSA: Flamengo (53 DFT / Flamengo 82 STD), PD: Barça (38 DFT / Barça 48 STD), DED: PSV (34 DFT / PSV 38 STD), SA: Roma (26 DFT / Lazio 39 STD), PPL: SL Benfica (25 DFT / Porto 40 STD), FL1: PSG (20 DFT / PSG 35 STD), BL1: Leverkusen (19 DFT / Dortmund 30 STD), and PL: Brentford (19 DFT / Arsenal 34 STD). Full DFT vs. Standard tables and live matchweek telemetry are updated continuously on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>."
+        "By confederation on 2026-12-18, macro averages break down across UEFA (7 leagues: 25.9 avg leader DFT, 17.4 avg peak WP, 4/7 split); CONMEBOL (1 league: 53.0 avg leader DFT, 43.0 avg peak WP, 0/1 split). Across individual competitions, leader benchmarks currently rank BSA (53 DFT / 82 STD), PD (38 DFT / 48 STD), DED (34 DFT / 38 STD), SA (26 DFT / 39 STD), PPL (25 DFT / 40 STD), FL1 (20 DFT / 35 STD), BL1 (19 DFT / 30 STD), and PL (19 DFT / 34 STD).",
+        "Table-inflation telemetry across all 8 competitions shows average peak Weak Points of 20.6 WP, stretching from Ligue 1 (15 WP) to Campeonato Brasileiro Serie A (43 WP) across 1391 remaining season fixtures.",
+        "Within the active Eredivisie spotlight, individual club anchors include PSV (34 DFT pts), PSV (38 STD pts), and Weak Points watch leader Heerenveen (15 WP). Inspect the full club-by-club DFT vs. Standard tables and matchday fixtures on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>."
       ]
     }
   ],
-  "updated_at_utc": "2026-12-18T10:13:09.865Z"
+  "updated_at_utc": "2026-12-18T11:20:09.763Z"
 }
