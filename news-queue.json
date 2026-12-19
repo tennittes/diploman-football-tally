@@ -544,36 +544,32 @@
       "publish_after_utc": "2026-12-19T08:00:00.000Z",
       "publish_window_utc": "08:00-08:59 UTC",
       "publish_window_wat": "09:00-09:59 WAT",
-      "prepared_at_utc": "2026-12-19T01:17:30.001Z",
-      "queued_at_utc": "2026-12-19T01:17:30.001Z",
+      "prepared_at_utc": "2026-12-19T02:31:17.727Z",
+      "queued_at_utc": "2026-12-19T02:31:17.727Z",
       "target_url": "https://www.diplomantimes.com",
+      "target_portal": "main",
       "vertical": "footballtally",
-      "league_code": "8-LEAGUE",
-      "league_name": "8-League Telemetry",
-      "club": "Flamengo",
+      "league_code": "PPL+BSA",
+      "league_name": "Primeira Liga & Campeonato Brasileiro Serie A",
+      "club": "SL Benfica",
       "source_domain": "https://footballtally.diplomantimes.com/",
       "angle_id": "26",
-      "angle_name": "structural_asymmetry_deep_dive",
-      "angle_family": "weekend_and_quiet_cycle_synthesis",
-      "opening_class": "contrast_first",
-      "headline_skeleton": "Deep Lens: How [Entity] ([Score] DFT) and [TopWpClub] ([WpDelta] WP) Split [League]",
-      "lede_rule": "Sentence 1 examines structural divergence between DFT leaders and Weak Points leaders without repeating Friday's headline; Sentence 2 cites exact comparative readings.",
-      "title": "Saturday 8-League Macro Audit: 4 of 8 Tables Split DFT vs. STD (29.3 Avg Leader DFT)",
-      "summary": "Weekend pre-kickoff synthesis across 8 tracked competitions shows 4 split leaders and 4 aligned summits, averaging 29.3 DFT points per leader ahead of 940 remaining fixtures.",
-      "social_excerpt": "Saturday 8-League Macro Audit: 4 of 8 Tables Split DFT vs. STD (29.3 Avg Leader DFT)\n\nWeekend pre-kickoff synthesis across 8 tracked competitions shows 4 split leaders and 4 aligned summits, averaging 29.3 DFT points per leader ahead of 940 remaining fixtures.\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
+      "title": "Saturday Full-Table & Match Outcomes (Primeira Liga & Campeonato Brasileiro Serie A)",
+      "summary": "Full standings summary and 0 recorded match outcomes across Primeira Liga & Campeonato Brasileiro Serie A on 2026-12-19.",
+      "social_excerpt": "Saturday Full-Table & Match Outcomes (Primeira Liga & Campeonato Brasileiro Serie A)\n\nFull standings summary and 0 recorded match outcomes across Primeira Liga & Campeonato Brasileiro Serie A on 2026-12-19.\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
       "labels": [
         "News Report",
         "Diploman Times",
         "Football Tally",
-        "8-League Macro",
-        "Angle 26"
+        "PPL",
+        "BSA"
       ],
       "featured_image": {
         "src": "",
-        "league_code": "8-LEAGUE",
-        "league_name": "8-League Telemetry",
-        "club": "Flamengo",
-        "club_slug": "flamengo",
+        "league_code": "PPL",
+        "league_name": "Primeira Liga & Campeonato Brasileiro Serie A",
+        "club": "SL Benfica",
+        "club_slug": "sl-benfica",
         "angle_id": "26",
         "slot_type": "main",
         "chart_mode": "cross_league",
@@ -627,17 +623,16 @@
             "weak_points": 15
           }
         ],
-        "alt": "8-League Telemetry — Flamengo Football Tally Telemetry",
-        "aria_label": "8-League Telemetry Flamengo Diploman Football Tally",
-        "target_url": "https://footballtally.diplomantimes.com"
+        "alt": "Primeira Liga & Campeonato Brasileiro Serie A — SL Benfica Football Tally Telemetry",
+        "aria_label": "Primeira Liga & Campeonato Brasileiro Serie A SL Benfica Diploman Football Tally",
+        "target_url": "https://www.diplomantimes.com"
       },
-      "lead_narrative": "Opening Saturday's weekend cycle on Saturday Dec 19, 2026 (baseline 2026-12-18), collective telemetry across all 8 tracked leagues shows 4 competitions with split Diploman Football Tally and Standard leaders against 4 aligned tables, averaging 29.3 DFT leader points versus 43.6 STD leader points.",
+      "lead_narrative": "Covering Primeira Liga & Campeonato Brasileiro Serie A on Saturday Dec 19, 2026 (2026-12-19 UTC), this brief summarizes full-table standings and all recent match outcomes rather than toppers alone.",
       "story_body": [
-        "By confederation on 2026-12-19, macro averages break down across UEFA (7 leagues: 25.9 avg leader DFT, 17.4 avg peak WP, 4/7 split); CONMEBOL (1 league: 53.0 avg leader DFT, 43.0 avg peak WP, 0/1 split). Across individual competitions, leader benchmarks currently rank BSA (53 DFT / 82 STD), PD (38 DFT / 48 STD), DED (34 DFT / 38 STD), SA (26 DFT / 42 STD), PPL (25 DFT / 40 STD), FL1 (20 DFT / 35 STD), BL1 (19 DFT / 30 STD), and PL (19 DFT / 34 STD).",
-        "Table-inflation telemetry across all 8 competitions shows average peak Weak Points of 20.6 WP, stretching from Ligue 1 (15 WP) to Campeonato Brasileiro Serie A (43 WP) across 940 remaining season fixtures.",
-        "Within the active La Liga spotlight, individual club anchors include Barça (38 DFT pts), Barça (48 STD pts), and Weak Points watch leader Real Madrid (19 WP). Inspect the full club-by-club DFT vs. Standard tables and matchday fixtures on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>."
+        "Primeira Liga: DFT leader SL Benfica (25 DFT), STD leader Porto (40 STD), WP range 1–21. Outcomes: no new match outcomes logged in this window. Campeonato Brasileiro Serie A: DFT leader Flamengo (53 DFT), STD leader Flamengo (82 STD), WP range 13–43. Outcomes: no new match outcomes logged in this window.",
+        "Full club-by-club tables and live telemetry remain available on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>."
       ]
     }
   ],
-  "updated_at_utc": "2026-12-19T01:17:30.001Z"
+  "updated_at_utc": "2026-12-19T02:31:17.727Z"
 }
