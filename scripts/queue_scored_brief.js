@@ -161,13 +161,12 @@ function formatNum(val, decimals = 1) {
 
 function escapeXml(str) {
   return String(str ?? "")
-    .replace(/&/g, "&")
-    .replace(/</g, "<")
-    .replace(/>/g, ">")
-    .replace(/"/g, """)
-    .replace(/'/g, "'");
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
 }
-
 function getVerticalSchedule(vertical) {
   const key = String(vertical || "footballtally").toLowerCase();
   return VERTICAL_SCHEDULE_CONFIG[key] || {
