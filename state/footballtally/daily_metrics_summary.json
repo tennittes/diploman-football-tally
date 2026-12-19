@@ -123,29 +123,29 @@
   "lowest_weak_points_club": "Málaga",
   "minWeakPoints": -1,
   "hasWeakPointsDivergence": true,
-  "maxPositiveDelta": 3,
+  "maxPositiveDelta": 30,
   "maxNegativeDelta": 0,
-  "flatTopWatchCount": 0,
+  "flatTopWatchCount": 8,
   "hasPostSpikeReversion": false,
-  "creepStreakDays": 2,
+  "creepStreakDays": 0,
   "hasPrimarySecondarySplit": false,
   "hasInverseDivergence": false,
   "hasThroughputGap": false,
   "hasStabilityLead": false,
   "hasDualTopTier": true,
-  "maxZoneClusterCount": 3,
+  "maxZoneClusterCount": 1,
   "hasCorridorOrDerbyDriver": false,
   "isTopMarginTight": false,
   "hasBottomTierDrag": false,
-  "hasTierCrossover": true,
+  "hasTierCrossover": false,
   "hasFiscalOrFundingTrigger": false,
   "hasLeadershipOrTacticalShift": false,
   "hasAccountabilityOrDisciplineEvent": false,
-  "hasExecutionOrSweepMilestone": true,
+  "hasExecutionOrSweepMilestone": false,
   "hasFrictionOrLateShock": false,
   "hasFiveDayCrossover": false,
   "hasMidweekShift": false,
-  "leaderStreakRuns": 1,
+  "leaderStreakRuns": 0,
   "active_league_standings": {
     "dft_top3": [
       {
@@ -290,7 +290,11 @@
     {
       "code": "BL1",
       "name": "Bundesliga",
+      "completed_match_count": 118,
+      "latest_match_utc": "2026-12-18T19:30:00Z",
       "latest_match_date": "2026-12-18",
+      "has_half_telemetry": true,
+      "half_telemetry_coverage": 1,
       "next_fixture_date": "2026-12-19",
       "upcoming_fixture_count": 188,
       "next_fixture": {
@@ -314,7 +318,11 @@
     {
       "code": "BSA",
       "name": "Campeonato Brasileiro Serie A",
+      "completed_match_count": 380,
+      "latest_match_utc": "2026-12-03T00:30:00Z",
       "latest_match_date": "2026-12-03",
+      "has_half_telemetry": true,
+      "half_telemetry_coverage": 1,
       "next_fixture_date": null,
       "upcoming_fixture_count": 0,
       "next_fixture": null,
@@ -330,7 +338,11 @@
     {
       "code": "DED",
       "name": "Eredivisie",
+      "completed_match_count": 143,
+      "latest_match_utc": "2026-12-18T19:00:00Z",
       "latest_match_date": "2026-12-18",
+      "has_half_telemetry": true,
+      "half_telemetry_coverage": 1,
       "next_fixture_date": "2026-12-19",
       "upcoming_fixture_count": 162,
       "next_fixture": {
@@ -354,7 +366,11 @@
     {
       "code": "FL1",
       "name": "Ligue 1",
+      "completed_match_count": 126,
+      "latest_match_utc": "2026-12-13T19:45:00Z",
       "latest_match_date": "2026-12-13",
+      "has_half_telemetry": true,
+      "half_telemetry_coverage": 1,
       "next_fixture_date": "2027-01-02",
       "upcoming_fixture_count": 180,
       "next_fixture": {
@@ -378,7 +394,11 @@
     {
       "code": "PD",
       "name": "La Liga",
+      "completed_match_count": 162,
+      "latest_match_utc": "2026-12-14T20:00:00Z",
       "latest_match_date": "2026-12-14",
+      "has_half_telemetry": true,
+      "half_telemetry_coverage": 1,
       "next_fixture_date": "2026-12-19",
       "upcoming_fixture_count": 218,
       "next_fixture": {
@@ -402,7 +422,11 @@
     {
       "code": "PL",
       "name": "Premier League",
+      "completed_match_count": 150,
+      "latest_match_utc": "2026-12-14T20:00:00Z",
       "latest_match_date": "2026-12-14",
+      "has_half_telemetry": true,
+      "half_telemetry_coverage": 1,
       "next_fixture_date": "2026-12-19",
       "upcoming_fixture_count": 230,
       "next_fixture": {
@@ -426,7 +450,11 @@
     {
       "code": "PPL",
       "name": "Primeira Liga",
+      "completed_match_count": 125,
+      "latest_match_utc": "2026-12-14T20:15:00Z",
       "latest_match_date": "2026-12-14",
+      "has_half_telemetry": true,
+      "half_telemetry_coverage": 1,
       "next_fixture_date": "2026-12-19",
       "upcoming_fixture_count": 181,
       "next_fixture": {
@@ -450,7 +478,11 @@
     {
       "code": "SA",
       "name": "Serie A",
+      "completed_match_count": 152,
+      "latest_match_utc": "2026-12-18T19:45:00Z",
       "latest_match_date": "2026-12-18",
+      "has_half_telemetry": true,
+      "half_telemetry_coverage": 1,
       "next_fixture_date": "2026-12-19",
       "upcoming_fixture_count": 228,
       "next_fixture": {
