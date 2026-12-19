@@ -70,19 +70,44 @@ function isCompletedMatchOnOrBefore(m, cutoffDateUtc) {
   return !matchIso || matchIso <= cutoff;
 }
 
+function normalizeMatchResultRecord(m, leagueCode, topClubsSet = new Set()) {
+  const fullUtc = m && m.utcDate ? String(m.utcDate).trim() : "";
+  const dateUtc = fullUtc.slice(0, 10);
+  const home = String(m.home || m.home_team || "Home").trim();
+  const away = String(m.away || m.away_team || "Away").trim();
+  const homeScore = toNum(m.home_score, 0);
+  const awayScore = toNum(m.away_score, 0);
+  const hLower = home.toLowerCase();
+  const aLower = away.toLowerCase();
+
+  return {
+    league_code: String(leagueCode || "").toUpperCase(),
+    date_utc: dateUtc,
+    utcDate: fullUtc || dateUtc,
+    home,
+    away,
+    home_score: homeScore,
+    away_score: awayScore,
+    week: m.week ?? m.matchday ?? null,
+    deciding_for_top: Boolean(
+      m.deciding_for_top ?? m.moved_leader ?? (topClubsSet.has(hLower) || topClubsSet.has(aLower))
+    )
+  };
+}
+
 function resolveHalfScores(m, hs, as) {
   const htHome = hasVal(m.ht_home) ? toNum(m.ht_home, 0) : hasVal(m.halftime_home) ? toNum(m.halftime_home, 0) : null;
   const htAway = hasVal(m.ht_away) ? toNum(m.ht_away, 0) : hasVal(m.halftime_away) ? toNum(m.halftime_away, 0) : null;
 
-  let h1h = hasVal(m.h1_home) ? toNum(m.h1_home, 0) : htHome;
-  let h1a = hasVal(m.h1_away) ? toNum(m.h1_away, 0) : htAway;
+  const h1h = hasVal(m.h1_home) ? toNum(m.h1_home, 0) : htHome;
+  const h1a = hasVal(m.h1_away) ? toNum(m.h1_away, 0) : htAway;
 
-  let h2h = hasVal(m.h2_home)
+  const h2h = hasVal(m.h2_home)
     ? toNum(m.h2_home, 0)
     : h1h !== null
     ? Math.max(0, hs - h1h)
     : 0;
-  let h2a = hasVal(m.h2_away)
+  const h2a = hasVal(m.h2_away)
     ? toNum(m.h2_away, 0)
     : h1a !== null
     ? Math.max(0, as - h1a)
@@ -211,8 +236,9 @@ function selectMostActiveLeague(leagueSummaries, runDateUtc = "", hasNewMatchOut
   return leagueSummaries[idx];
 }
 
-function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
+function extractFootballSummary({ runDateUtc, dataDir, outputPath, recentLimitPerLeague = 10 }) {
   const leagueSummaries = [];
+  const allRecentResults = [];
   let latestMatchIso = null;
   let newMatchesCountOnDate = 0;
 
@@ -263,6 +289,21 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
     const topWp = byWpDesc[0] || { club: "Leader", weak_points: 0 };
     const lowestWp = byWpAsc[0] || { club: "Leader", weak_points: 0 };
 
+    const topClubsSet = new Set(
+      [topDft.club, topStd.club]
+        .map((c) => String(c || "").trim().toLowerCase())
+        .filter(Boolean)
+    );
+
+    const sortedCompleted = matches
+      .slice()
+      .sort((a, b) => String(b.utcDate || "").localeCompare(String(a.utcDate || "")));
+    const recentResults = sortedCompleted
+      .slice(0, recentLimitPerLeague)
+      .map((m) => normalizeMatchResultRecord(m, lg.code, topClubsSet));
+    const lastMatch = recentResults[0] || null;
+    allRecentResults.push(...recentResults);
+
     const nextWeek = upcomingFixtures.length > 0 ? upcomingFixtures[0].week : null;
     const nextSlate =
       nextWeek !== null
@@ -278,6 +319,8 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
       latest_match_utc: leagueLatestUtc,
       latest_match_date: leagueLatestDate,
       latest_date_match_count: leagueLatestDate ? dateCounts.get(leagueLatestDate) || 0 : 0,
+      last_match: lastMatch,
+      recent_results: recentResults,
       next_fixture_date: upcomingFixtures.length > 0 ? upcomingFixtures[0].utcDate.slice(0, 10) : null,
       next_fixture: upcomingFixtures[0] || null,
       next_fixtures: nextSlate,
@@ -328,7 +371,7 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
   const effectiveDataDate = hasNewMatchOutcomes ? runDateUtc : resolvedMatchdayDate;
 
   const summary = {
-    schema_version: "2.0.0",
+    schema_version: "2.1.0",
     run_date_utc: runDateUtc,
     effective_data_date: effectiveDataDate,
     latest_match_date_utc: resolvedMatchdayDate,
@@ -346,6 +389,7 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
     upcoming_fixture_count: active.upcoming_fixture_count,
     next_fixture: active.next_fixture,
     next_fixtures: active.next_fixtures,
+    recent_results: allRecentResults,
     top_primary_entity: active.dft_leader,
     top_primary_score: active.dft_leader_pts,
     top_weak_points_club: active.top_weak_points_club,
@@ -392,6 +436,8 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
       code: l.code,
       name: l.name,
       latest_match_date: l.latest_match_date,
+      last_match: l.last_match,
+      recent_results: l.recent_results,
       next_fixture_date: l.next_fixture_date,
       upcoming_fixture_count: l.upcoming_fixture_count,
       next_fixture: l.next_fixture,
@@ -421,8 +467,14 @@ if (require.main === module) {
     const runDateUtc = getArg("--date", new Date().toISOString().slice(0, 10));
     const dataDir = getArg("--data-dir", "data");
     const outputPath = getArg("--out", path.join("state", "footballtally", "daily_metrics_summary.json"));
+    const recentLimitPerLeague = Math.max(1, toNum(getArg("--recent-limit", 10), 10));
 
-    const summary = extractFootballSummary({ runDateUtc, dataDir, outputPath });
+    const summary = extractFootballSummary({
+      runDateUtc,
+      dataDir,
+      outputPath,
+      recentLimitPerLeague
+    });
 
     console.log(
       JSON.stringify(
@@ -437,6 +489,7 @@ if (require.main === module) {
           active_league_code: summary.active_league_code,
           next_fixture_date_utc: summary.next_fixture_date_utc,
           upcoming_fixture_count: summary.upcoming_fixture_count,
+          recent_results_count: summary.recent_results.length,
           top_primary_entity: summary.top_primary_entity,
           top_primary_score: summary.top_primary_score,
           top_weak_points_club: summary.top_weak_points_club,
