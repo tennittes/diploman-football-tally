@@ -1,14 +1,5 @@
 [
   {
-    "id": 565894,
-    "week": 14,
-    "home": "Bayern",
-    "away": "Bremen",
-    "utcDate": "2026-12-18T19:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 565895,
     "week": 14,
     "home": "Elversberg",
@@ -405,21 +396,21 @@
     "venue": ""
   },
   {
-    "id": 565938,
-    "week": 19,
-    "home": "Elversberg",
-    "away": "M'gladbach",
-    "utcDate": "2027-01-30T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
     "id": 565939,
     "week": 19,
     "home": "Augsburg",
     "away": "Frankfurt",
-    "utcDate": "2027-01-30T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-01-29T19:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 565938,
+    "week": 19,
+    "home": "Elversberg",
+    "away": "M'gladbach",
+    "utcDate": "2027-01-30T14:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -427,8 +418,8 @@
     "week": 19,
     "home": "Mainz",
     "away": "HSV",
-    "utcDate": "2027-01-30T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-01-30T14:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -436,26 +427,8 @@
     "week": 19,
     "home": "RB Leipzig",
     "away": "Bremen",
-    "utcDate": "2027-01-30T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 565942,
-    "week": 19,
-    "home": "1. FC Köln",
-    "away": "Stuttgart",
-    "utcDate": "2027-01-30T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 565943,
-    "week": 19,
-    "home": "Union Berlin",
-    "away": "Leverkusen",
-    "utcDate": "2027-01-30T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-01-30T14:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -463,17 +436,8 @@
     "week": 19,
     "home": "Freiburg",
     "away": "SC Paderborn",
-    "utcDate": "2027-01-30T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 565945,
-    "week": 19,
-    "home": "Dortmund",
-    "away": "Hoffenheim",
-    "utcDate": "2027-01-30T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-01-30T14:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -481,53 +445,35 @@
     "week": 19,
     "home": "Bayern",
     "away": "Schalke",
-    "utcDate": "2027-01-30T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-01-30T17:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
-    "id": 565947,
-    "week": 20,
-    "home": "Frankfurt",
-    "away": "Mainz",
-    "utcDate": "2027-02-06T00:00:00Z",
-    "status": "SCHEDULED",
+    "id": 565943,
+    "week": 19,
+    "home": "Union Berlin",
+    "away": "Leverkusen",
+    "utcDate": "2027-01-31T14:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
-    "id": 565948,
-    "week": 20,
-    "home": "M'gladbach",
-    "away": "Freiburg",
-    "utcDate": "2027-02-06T00:00:00Z",
-    "status": "SCHEDULED",
+    "id": 565945,
+    "week": 19,
+    "home": "Dortmund",
+    "away": "Hoffenheim",
+    "utcDate": "2027-01-31T16:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
-    "id": 565949,
-    "week": 20,
-    "home": "Schalke",
-    "away": "Union Berlin",
-    "utcDate": "2027-02-06T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 565950,
-    "week": 20,
-    "home": "HSV",
-    "away": "RB Leipzig",
-    "utcDate": "2027-02-06T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 565951,
-    "week": 20,
-    "home": "Leverkusen",
-    "away": "Augsburg",
-    "utcDate": "2027-02-06T00:00:00Z",
-    "status": "SCHEDULED",
+    "id": 565942,
+    "week": 19,
+    "home": "1. FC Köln",
+    "away": "Stuttgart",
+    "utcDate": "2027-01-31T18:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -535,8 +481,44 @@
     "week": 20,
     "home": "Bremen",
     "away": "1. FC Köln",
-    "utcDate": "2027-02-06T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-02-05T19:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 565947,
+    "week": 20,
+    "home": "Frankfurt",
+    "away": "Mainz",
+    "utcDate": "2027-02-06T14:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 565948,
+    "week": 20,
+    "home": "M'gladbach",
+    "away": "Freiburg",
+    "utcDate": "2027-02-06T14:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 565949,
+    "week": 20,
+    "home": "Schalke",
+    "away": "Union Berlin",
+    "utcDate": "2027-02-06T14:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 565951,
+    "week": 20,
+    "home": "Leverkusen",
+    "away": "Augsburg",
+    "utcDate": "2027-02-06T14:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -544,8 +526,17 @@
     "week": 20,
     "home": "Stuttgart",
     "away": "Hoffenheim",
-    "utcDate": "2027-02-06T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-02-06T14:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 565950,
+    "week": 20,
+    "home": "HSV",
+    "away": "RB Leipzig",
+    "utcDate": "2027-02-06T17:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -553,8 +544,8 @@
     "week": 20,
     "home": "Bayern",
     "away": "Elversberg",
-    "utcDate": "2027-02-06T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-02-07T14:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -562,35 +553,8 @@
     "week": 20,
     "home": "SC Paderborn",
     "away": "Dortmund",
-    "utcDate": "2027-02-06T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 565956,
-    "week": 21,
-    "home": "1. FC Köln",
-    "away": "HSV",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 565957,
-    "week": 21,
-    "home": "Mainz",
-    "away": "M'gladbach",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 565958,
-    "week": 21,
-    "home": "Union Berlin",
-    "away": "Bayern",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-02-07T16:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -598,8 +562,26 @@
     "week": 21,
     "home": "Elversberg",
     "away": "Schalke",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-02-12T19:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 565957,
+    "week": 21,
+    "home": "Mainz",
+    "away": "M'gladbach",
+    "utcDate": "2027-02-13T14:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 565958,
+    "week": 21,
+    "home": "Union Berlin",
+    "away": "Bayern",
+    "utcDate": "2027-02-13T14:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -607,8 +589,8 @@
     "week": 21,
     "home": "Dortmund",
     "away": "Stuttgart",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-02-13T14:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -616,26 +598,8 @@
     "week": 21,
     "home": "Hoffenheim",
     "away": "SC Paderborn",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 565962,
-    "week": 21,
-    "home": "Freiburg",
-    "away": "Frankfurt",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 565963,
-    "week": 21,
-    "home": "Augsburg",
-    "away": "Bremen",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-02-13T14:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -643,8 +607,35 @@
     "week": 21,
     "home": "RB Leipzig",
     "away": "Leverkusen",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-02-13T14:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 565956,
+    "week": 21,
+    "home": "1. FC Köln",
+    "away": "HSV",
+    "utcDate": "2027-02-13T17:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 565963,
+    "week": 21,
+    "home": "Augsburg",
+    "away": "Bremen",
+    "utcDate": "2027-02-14T14:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 565962,
+    "week": 21,
+    "home": "Freiburg",
+    "away": "Frankfurt",
+    "utcDate": "2027-02-14T16:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -652,8 +643,8 @@
     "week": 22,
     "home": "Schalke",
     "away": "Freiburg",
-    "utcDate": "2027-02-20T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-02-19T19:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -661,17 +652,8 @@
     "week": 22,
     "home": "Stuttgart",
     "away": "SC Paderborn",
-    "utcDate": "2027-02-20T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 565967,
-    "week": 22,
-    "home": "M'gladbach",
-    "away": "1. FC Köln",
-    "utcDate": "2027-02-20T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-02-20T14:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -679,35 +661,8 @@
     "week": 22,
     "home": "Bremen",
     "away": "Dortmund",
-    "utcDate": "2027-02-20T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 565969,
-    "week": 22,
-    "home": "HSV",
-    "away": "Hoffenheim",
-    "utcDate": "2027-02-20T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 565970,
-    "week": 22,
-    "home": "Leverkusen",
-    "away": "Mainz",
-    "utcDate": "2027-02-20T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 565971,
-    "week": 22,
-    "home": "Frankfurt",
-    "away": "RB Leipzig",
-    "utcDate": "2027-02-20T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-02-20T14:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -715,8 +670,8 @@
     "week": 22,
     "home": "Bayern",
     "away": "Augsburg",
-    "utcDate": "2027-02-20T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-02-20T14:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -724,8 +679,44 @@
     "week": 22,
     "home": "Elversberg",
     "away": "Union Berlin",
-    "utcDate": "2027-02-20T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-02-20T14:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 565971,
+    "week": 22,
+    "home": "Frankfurt",
+    "away": "RB Leipzig",
+    "utcDate": "2027-02-20T17:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 565967,
+    "week": 22,
+    "home": "M'gladbach",
+    "away": "1. FC Köln",
+    "utcDate": "2027-02-21T14:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 565969,
+    "week": 22,
+    "home": "HSV",
+    "away": "Hoffenheim",
+    "utcDate": "2027-02-21T16:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 565970,
+    "week": 22,
+    "home": "Leverkusen",
+    "away": "Mainz",
+    "utcDate": "2027-02-21T18:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {

@@ -1,23 +1,5 @@
 [
   {
-    "id": 558482,
-    "week": 16,
-    "home": "Frosinone",
-    "away": "Lazio",
-    "utcDate": "2026-12-18T17:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 558486,
-    "week": 16,
-    "home": "Lecce",
-    "away": "Inter",
-    "utcDate": "2026-12-18T19:45:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 558480,
     "week": 16,
     "home": "Sassuolo",
