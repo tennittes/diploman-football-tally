@@ -161,12 +161,13 @@ function formatNum(val, decimals = 1) {
 
 function escapeXml(str) {
   return String(str ?? "")
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&#39;");
+    .replace(/&/g, "&")
+    .replace(/</g, "<")
+    .replace(/>/g, ">")
+    .replace(/"/g, """)
+    .replace(/'/g, "'");
 }
+
 function getVerticalSchedule(vertical) {
   const key = String(vertical || "footballtally").toLowerCase();
   return VERTICAL_SCHEDULE_CONFIG[key] || {
@@ -552,18 +553,23 @@ function extractFootballContext(selection, metrics, runDate) {
       ? lg.table
       : [];
 
+    const topWp = Number(lg.top_weak_points ?? 0);
+    const lowWp = Number(lg.lowest_weak_points ?? 0);
+
     return {
       code,
       name,
+      confederation: LEAGUE_CONFEDERATION[code] || "UEFA",
       isOffCycle: rotation.offCycleLeagues.some((o) => String(o.code || "").toUpperCase() === code),
       dftLeader,
       dftLeaderPts: Number(lg.dft_leader_pts ?? 0),
       stdLeader,
       stdLeaderPts: Number(lg.std_leader_pts ?? 0),
       topWpClub: lg.top_weak_points_club || stdLeader,
-      topWp: Number(lg.top_weak_points ?? 0),
+      topWp,
       lowWpClub: lg.lowest_weak_points_club || dftLeader,
-      lowWp: Number(lg.lowest_weak_points ?? 0),
+      lowWp,
+      wpSpread: topWp - lowWp,
       topMatch,
       dayMatches,
       tableRows
@@ -586,10 +592,16 @@ function extractFootballContext(selection, metrics, runDate) {
   const primaryBlock = leagueBlocks[0] || {
     code: "PL",
     name: "Premier League",
+    confederation: "UEFA",
     dftLeader: "Leader",
     dftLeaderPts: 0,
     stdLeader: "Leader",
     stdLeaderPts: 0,
+    topWpClub: "Leader",
+    topWp: 0,
+    lowWpClub: "Leader",
+    lowWp: 0,
+    wpSpread: 0,
     topMatch: null,
     dayMatches: [],
     tableRows: []
@@ -614,6 +626,48 @@ function extractFootballContext(selection, metrics, runDate) {
   };
 }
 
+function describeMetricTension(block) {
+  const hasSplit =
+    String(block.dftLeader || "").trim().toLowerCase() !==
+    String(block.stdLeader || "").trim().toLowerCase();
+
+  const leaderClause = hasSplit
+    ? `a half-by-half vs. full-time divergence—${block.dftLeader} holds DFT on ${formatInt(block.dftLeaderPts)} while ${block.stdLeader} commands STD on ${formatInt(block.stdLeaderPts)}`
+    : `summit alignment, with ${block.dftLeader} pacing ${formatInt(block.dftLeaderPts)} DFT against ${formatInt(block.stdLeaderPts)} STD`;
+
+  const wpClause =
+    block.topWp > 0 || block.wpSpread >= 6
+      ? `Weak Points (WP) reveal wide structural variance (peaking at ${formatInt(block.topWp)} for ${block.topWpClub}, a ${formatInt(block.wpSpread)}-point spread over ${block.lowWpClub} at ${formatInt(block.lowWp)}), pointing to uneven half-control beneath the headline table`
+      : `WP spreads stay compressed (${formatInt(block.lowWp)}–${formatInt(block.topWp)}), indicating steadier bilateral control`;
+
+  return `${leaderClause}; ${wpClause}`;
+}
+
+function buildAnalystNote(block) {
+  const hasSplit =
+    String(block.dftLeader || "").trim().toLowerCase() !==
+    String(block.stdLeader || "").trim().toLowerCase();
+  if (hasSplit && block.wpSpread >= 10) return "Split summit + high WP drag";
+  if (hasSplit) return "DFT/STD leadership divergence";
+  if (block.wpSpread >= 10) return "Aligned top, high WP variance";
+  return "Balanced half-control telemetry";
+}
+
+function summarizeConcludedSlate(block, isConcludedWeekRecap) {
+  const completed = (block.dayMatches || []).filter((m) => isCompletedMatch(m));
+  const anchor = formatMatchOutcome(block.topMatch, block.name);
+  if (!completed.length) {
+    return isConcludedWeekRecap
+      ? `anchored by the ${anchor} from the concluded cycle`
+      : `anchored by ${anchor}`;
+  }
+  const decisiveCount = completed.filter((m) => m.deciding_for_top).length;
+  const latestDate = completed[0].date_utc;
+  return decisiveCount > 0
+    ? `across ${completed.length} completed fixtures through ${latestDate} (${decisiveCount} directly shaping top-tier positioning), led by ${anchor}`
+    : `across ${completed.length} completed fixtures through ${latestDate}, punctuated by ${anchor}`;
+}
+
 function buildFootballSubdomainTableHtml(ctx, dateStr) {
   const rowsHtml = ctx.leagueBlocks
     .map((b, idx) => {
@@ -625,13 +679,14 @@ function buildFootballSubdomainTableHtml(ctx, dateStr) {
           <td style="padding: 8px 10px; font-size: 13px; color: #0f172a; font-weight: 700;">${escapeXml(b.name)}</td>
           <td style="padding: 8px 10px; font-size: 12.5px; color: #047857; font-weight: 700;">${escapeXml(b.dftLeader)} (${formatInt(b.dftLeaderPts)} DFT)</td>
           <td style="padding: 8px 10px; font-size: 12.5px; color: #1e293b;">${escapeXml(b.stdLeader)} (${formatInt(b.stdLeaderPts)} STD)</td>
+          <td style="padding: 8px 10px; font-size: 12px; color: #475569;">${escapeXml(buildAnalystNote(b))} · WP ${formatInt(b.lowWp)}–${formatInt(b.topWp)}</td>
           <td style="padding: 8px 10px; font-size: 12px; color: #334155;">${escapeXml(formatMatchOutcome(b.topMatch, b.name))}</td>
         </tr>`;
     })
     .join("");
 
   const headerLabel = ctx.isConcludedWeekRecap
-    ? `CONCLUDED MATCH-WEEK TOPPERS & RESULTS (${escapeXml(ctx.dayName)} Report | ${escapeXml(dateStr)} UTC)`
+    ? `CONCLUDED MATCH-WEEK TELEMETRY & TOPPERS (${escapeXml(ctx.dayName)} Report | ${escapeXml(dateStr)} UTC)`
     : `FOOTBALL TALLY TOPPERS & DECIDING OUTCOMES (${escapeXml(ctx.dayName)} | ${escapeXml(dateStr)} UTC)`;
 
   return `
@@ -647,7 +702,8 @@ function buildFootballSubdomainTableHtml(ctx, dateStr) {
               <th style="padding: 9px 10px;">League</th>
               <th style="padding: 9px 10px;">DFT Topper</th>
               <th style="padding: 9px 10px;">STD Topper</th>
-              <th style="padding: 9px 10px;">Most Recent Concluded Result</th>
+              <th style="padding: 9px 10px;">Telemetry Note</th>
+              <th style="padding: 9px 10px;">Key Concluded Result</th>
             </tr>
           </thead>
           <tbody>${rowsHtml}</tbody>
@@ -660,7 +716,7 @@ function buildFootballSubdomainTableHtml(ctx, dateStr) {
   `.trim();
 }
 
-/* SUBDOMAIN: Top table teams + most recent concluded match outcome */
+/* SUBDOMAIN: Analytical DFT/STD/WP telemetry around table toppers + key concluded result */
 function buildFootballSubdomainDispatch(selection, metrics, dateStr) {
   const ctx = extractFootballContext(selection, metrics, dateStr);
   const blocks = ctx.leagueBlocks;
@@ -674,30 +730,39 @@ function buildFootballSubdomainDispatch(selection, metrics, dateStr) {
       ? `Sunday Toppers (Saturday Matches): ${headlineItems.join(" · ")}`
       : ctx.dow === 1
       ? `Monday Toppers (Sunday Matches): ${headlineItems.join(" · ")}`
-      : `${ctx.dayName} Concluded Match-Week Recap: ${headlineItems.join(" · ")}`;
+      : `${ctx.dayName} Concluded Match-Week Telemetry: ${headlineItems.join(" · ")}`;
 
-  const outcomeLines = blocks.map((b) => {
-    const label = b.isOffCycle ? `${b.name} [Off-Cycle Top Change]` : b.name;
-    return `${label} is topped by ${b.dftLeader} (${formatInt(b.dftLeaderPts)} DFT, STD leader ${b.stdLeader} on ${formatInt(b.stdLeaderPts)} STD), following ${formatMatchOutcome(b.topMatch, b.name)}.`;
+  const analyticalNotes = blocks.map((b) => {
+    const tag = b.isOffCycle ? " [Off-Cycle Top Change]" : "";
+    return `${b.name}${tag} exhibits ${describeMetricTension(b)}, ${summarizeConcludedSlate(b, ctx.isConcludedWeekRecap)}.`;
   });
 
-  const summary = outcomeLines.join(" ");
+  const summary = ctx.isConcludedWeekRecap
+    ? `Concluded match-week telemetry (${dateStr} UTC): ${analyticalNotes.join(" ")}`
+    : analyticalNotes.join(" ");
+
   const leadNarrative = ctx.isConcludedWeekRecap
-    ? `Published on ${ctx.humanDateWithDay} (${dateStr} UTC) as a retrospective recap of the current/concluded match week, <a href="${FOOTBALL_SUBDOMAIN_URL}/">Diploman Football Tally</a> reports standings leaders from completed fixtures: ` +
+    ? `Published on ${ctx.humanDateWithDay} (${dateStr} UTC) as a retrospective recap of the concluded match week, <a href="${FOOTBALL_SUBDOMAIN_URL}/">Diploman Football Tally</a> reads standings leaders through half-by-half control (DFT), full-time points (STD), and Weak Points (WP) variance: ` +
       blocks
-        .map((b) => `<strong>${escapeXml(b.name)}</strong> (${escapeXml(b.dftLeader)}, ${formatInt(b.dftLeaderPts)} DFT; ${escapeXml(formatMatchOutcome(b.topMatch, b.name))})`)
+        .map(
+          (b) =>
+            `<strong>${escapeXml(b.name)}</strong> (${escapeXml(b.dftLeader)} ${formatInt(b.dftLeaderPts)} DFT vs. ${escapeXml(b.stdLeader)} ${formatInt(b.stdLeaderPts)} STD; WP ${formatInt(b.lowWp)}–${formatInt(b.topWp)})`
+        )
         .join("; ") +
       `.`
-    : `On ${ctx.humanDateWithDay} (${dateStr} UTC), <a href="${FOOTBALL_SUBDOMAIN_URL}/">Diploman Football Tally</a> highlights the table toppers and deciding results: ` +
+    : `On ${ctx.humanDateWithDay} (${dateStr} UTC), <a href="${FOOTBALL_SUBDOMAIN_URL}/">Diploman Football Tally</a> pairs table toppers with DFT, STD, and WP telemetry: ` +
       blocks
-        .map((b) => `<strong>${escapeXml(b.name)}</strong> (${escapeXml(b.dftLeader)}, ${formatInt(b.dftLeaderPts)} DFT via ${escapeXml(formatMatchOutcome(b.topMatch, b.name))})`)
+        .map(
+          (b) =>
+            `<strong>${escapeXml(b.name)}</strong> (${escapeXml(b.dftLeader)} ${formatInt(b.dftLeaderPts)} DFT; ${escapeXml(formatMatchOutcome(b.topMatch, b.name))})`
+        )
         .join("; ") +
       `.`;
 
-  const p1 = `Post-match standings recap: ${outcomeLines.join(" ")}`;
+  const p1 = `Analytical telemetry: ${analyticalNotes.join(" ")}`;
   const p2 = ctx.isConcludedWeekRecap
-    ? `Review full multi-league tables on the <a href="${FOOTBALL_TABLES_URL}">League Tables Telemetry Hub</a> or concluded match-week records on the <a href="${FOOTBALL_FIXTURES_URL}">Matchday Fixtures Hub</a>.`
-    : `Review full multi-league tables on the <a href="${FOOTBALL_TABLES_URL}">League Tables Telemetry Hub</a> or matchday results on the <a href="${FOOTBALL_FIXTURES_URL}">Matchday Fixtures Hub</a>.`;
+    ? `Inspect complete multi-league standings on the <a href="${FOOTBALL_TABLES_URL}">League Tables Telemetry Hub</a> or review concluded match-week records on the <a href="${FOOTBALL_FIXTURES_URL}">Matchday Fixtures Hub</a>.`
+    : `Inspect complete multi-league standings on the <a href="${FOOTBALL_TABLES_URL}">League Tables Telemetry Hub</a> or matchday outcomes on the <a href="${FOOTBALL_FIXTURES_URL}">Matchday Fixtures Hub</a>.`;
 
   return {
     leagueCode: blocks.length === 1 ? primary.code : blocks.map((b) => b.code).join("+"),
@@ -726,7 +791,7 @@ function buildFootballSubdomainDispatch(selection, metrics, dateStr) {
   };
 }
 
-/* MAIN DOMAIN: Full-table summary + concluded match outcomes for those same leagues */
+/* MAIN DOMAIN: Editorial intelligence brief weaving DFT, STD, WP & confederation context */
 function buildFootballDraft(selection, metrics, dateStr) {
   const ctx = extractFootballContext(selection, metrics, dateStr);
   const blocks = ctx.leagueBlocks;
@@ -734,35 +799,48 @@ function buildFootballDraft(selection, metrics, dateStr) {
 
   const leagueNames = blocks.map((b) => b.name).join(" & ");
   const totalOutcomes = blocks.reduce((sum, b) => sum + b.dayMatches.length, 0);
+  const splitLeaguesCount = blocks.filter(
+    (b) => String(b.dftLeader || "").toLowerCase() !== String(b.stdLeader || "").toLowerCase()
+  ).length;
+  const maxWpBlock = blocks.reduce(
+    (best, b) => (!best || b.topWp > best.topWp ? b : best),
+    null
+  );
 
   const title =
     ctx.dow === 0
       ? `Sunday Full-Table & Results Brief (${leagueNames}): Saturday Match Outcomes`
       : ctx.dow === 1
       ? `Monday Full-Table & Results Brief (${leagueNames}): Sunday Match Outcomes`
-      : `${ctx.dayName} Concluded Match-Week Brief (${leagueNames}): Standings & Results`;
+      : `${ctx.dayName} Concluded Match-Week Brief (${leagueNames}): DFT, STD & WP Readout`;
 
   const summary = ctx.isConcludedWeekRecap
-    ? `Retrospective standings and ${totalOutcomes} completed match results from the concluded match week across ${leagueNames} (reported ${dateStr} UTC).`
-    : `Full standings summary and ${totalOutcomes} recorded match outcomes across ${leagueNames} on ${dateStr}.`;
+    ? `Editorial recap of the concluded match week across ${leagueNames} (${totalOutcomes} completed fixtures on file; ${splitLeaguesCount} DFT/STD summit splits; peak WP ${formatInt(maxWpBlock ? maxWpBlock.topWp : 0)} at ${maxWpBlock ? maxWpBlock.topWpClub : "Leader"}, reported ${dateStr} UTC).`
+    : `Full standings analysis and ${totalOutcomes} recorded match outcomes across ${leagueNames} on ${dateStr}.`;
 
   const leadNarrative = ctx.isConcludedWeekRecap
-    ? `Reported on ${ctx.humanDateWithDay} (${dateStr} UTC), this brief covers ${leagueNames} strictly from concluded match-week results and full-table standings, with no live or scheduled fixture expectations for the reporting day.`
-    : `Covering ${leagueNames} on ${ctx.humanDateWithDay} (${dateStr} UTC), this brief summarizes full-table standings and all recent match outcomes rather than toppers alone.`;
+    ? `Reported on ${ctx.humanDateWithDay} (${dateStr} UTC), this brief evaluates ${leagueNames} strictly on concluded match-week results—weighing half-by-half DFT control against full-time STD points and Weak Points (WP) drag, with no reporting-day match expectations.`
+    : `Covering ${leagueNames} on ${ctx.humanDateWithDay} (${dateStr} UTC), this brief synthesizes full-table standings, DFT/STD/WP dynamics, and recent outcomes.`;
 
-  const tableSummaries = blocks.map((b) => {
-    const rowCount = b.tableRows.length;
-    const tableNote = rowCount
-      ? `${rowCount} clubs tracked (${b.tableRows.map((r) => `${r.club} ${formatInt(r.dft_pts)}`).slice(0, 6).join(", ")}${rowCount > 6 ? ", …" : ""})`
-      : `DFT leader ${b.dftLeader} (${formatInt(b.dftLeaderPts)} DFT), STD leader ${b.stdLeader} (${formatInt(b.stdLeaderPts)} STD), WP range ${formatInt(b.lowWp)}–${formatInt(b.topWp)}`;
-    const outcomesText = b.dayMatches.length
-      ? b.dayMatches.map((m) => formatMatchOutcome(m, b.name)).join("; ")
-      : `anchored by ${formatMatchOutcome(b.topMatch, b.name)}`;
-    return `${b.name}${b.isOffCycle ? " [Off-Cycle Top Change]" : ""}: ${tableNote}. Completed results: ${outcomesText}.`;
+  const confNote = ctx.confStats.length
+    ? `Across tracked confederations, ${ctx.confStats
+        .map(
+          (c) =>
+            `${c.confederation} averages ${formatNum(c.meanDftLeaderPts)} DFT vs. ${formatNum(c.meanStdLeaderPts)} STD (${c.splitCount}/${c.leagueCount} splits, mean top WP ${formatNum(c.meanTopWp)})`
+        )
+        .join("; ")}.`
+    : "";
+
+  const editorialBlocks = blocks.map((b) => {
+    const tag = b.isOffCycle ? " [Off-Cycle Top Change]" : "";
+    const depthNote = b.tableRows.length
+      ? `${b.tableRows.length} clubs indexed`
+      : `WP range ${formatInt(b.lowWp)}–${formatInt(b.topWp)}`;
+    return `${b.name}${tag} (${depthNote}) reflects ${describeMetricTension(b)}, ${summarizeConcludedSlate(b, ctx.isConcludedWeekRecap)}.`;
   });
 
-  const p1 = tableSummaries.join(" ");
-  const p2 = `Full club-by-club tables and concluded match telemetry remain available on <a href="${FOOTBALL_SUBDOMAIN_URL}/">Diploman Football Tally</a>.`;
+  const p1 = `${editorialBlocks.join(" ")} ${confNote}`.trim();
+  const p2 = `Complete club-by-club tables and concluded match telemetry remain available on <a href="${FOOTBALL_SUBDOMAIN_URL}/">Diploman Football Tally</a>.`;
 
   return {
     leagueCode: blocks.length === 1 ? primary.code : blocks.map((b) => b.code).join("+"),
