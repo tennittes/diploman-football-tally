@@ -4,8 +4,8 @@
     "week": 15,
     "home": "Den Haag",
     "away": "Excelsior",
-    "utcDate": "2026-12-06T00:00:00Z",
-    "status": "POSTPONED",
+    "utcDate": "2027-02-05T20:00:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -15,24 +15,6 @@
     "away": "Sparta",
     "utcDate": "2027-02-06T00:00:00Z",
     "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 558800,
-    "week": 17,
-    "home": "Excelsior",
-    "away": "AZ",
-    "utcDate": "2026-12-19T15:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 558793,
-    "week": 17,
-    "home": "Sittard",
-    "away": "Sparta",
-    "utcDate": "2026-12-19T17:45:00Z",
-    "status": "TIMED",
     "venue": ""
   },
   {
@@ -171,15 +153,6 @@
     "venue": ""
   },
   {
-    "id": 558778,
-    "week": 19,
-    "home": "Heerenveen",
-    "away": "Sparta",
-    "utcDate": "2027-01-15T19:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 558776,
     "week": 19,
     "home": "Telstar",
@@ -194,6 +167,15 @@
     "home": "Excelsior",
     "away": "Feyenoord",
     "utcDate": "2027-01-16T17:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 558778,
+    "week": 19,
+    "home": "Heerenveen",
+    "away": "Sparta",
+    "utcDate": "2027-01-16T19:00:00Z",
     "status": "TIMED",
     "venue": ""
   },

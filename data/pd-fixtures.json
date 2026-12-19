@@ -1,32 +1,5 @@
 [
   {
-    "id": 564797,
-    "week": 17,
-    "home": "Sevilla FC",
-    "away": "Santander",
-    "utcDate": "2026-12-19T13:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 564791,
-    "week": 17,
-    "home": "Valencia",
-    "away": "Espanyol",
-    "utcDate": "2026-12-19T15:15:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 564792,
-    "week": 17,
-    "home": "Osasuna",
-    "away": "Villarreal",
-    "utcDate": "2026-12-19T17:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 564793,
     "week": 17,
     "home": "Barça",
