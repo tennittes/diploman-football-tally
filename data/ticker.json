@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:42:19.372Z",
+  "updated_at": "2026-12-19T01:15:36.762Z",
   "leagues": {
     "pl": [
       {
@@ -251,103 +251,15 @@
     ],
     "bl1": [
       {
-        "home": "HSV",
-        "away": "Schalke",
-        "home_score": 1,
-        "away_score": 3,
-        "week": 13,
-        "h1_home": 0,
-        "h1_away": 3,
-        "h2_home": 1,
-        "h2_away": 0
-      },
-      {
-        "home": "SC Paderborn",
-        "away": "Elversberg",
-        "home_score": 1,
-        "away_score": 4,
-        "week": 13,
-        "h1_home": 0,
-        "h1_away": 2,
-        "h2_home": 1,
-        "h2_away": 2
-      },
-      {
-        "home": "Stuttgart",
-        "away": "Union Berlin",
+        "home": "Bayern",
+        "away": "Bremen",
         "home_score": 2,
-        "away_score": 1,
-        "week": 13,
+        "away_score": 0,
+        "week": 14,
         "h1_home": 1,
         "h1_away": 0,
         "h2_home": 1,
-        "h2_away": 1
-      },
-      {
-        "home": "Dortmund",
-        "away": "Augsburg",
-        "home_score": 4,
-        "away_score": 2,
-        "week": 13,
-        "h1_home": 4,
-        "h1_away": 0,
-        "h2_home": 0,
-        "h2_away": 2
-      },
-      {
-        "home": "1. FC Köln",
-        "away": "RB Leipzig",
-        "home_score": 4,
-        "away_score": 1,
-        "week": 13,
-        "h1_home": 3,
-        "h1_away": 1,
-        "h2_home": 1,
         "h2_away": 0
-      },
-      {
-        "home": "M'gladbach",
-        "away": "Frankfurt",
-        "home_score": 2,
-        "away_score": 2,
-        "week": 13,
-        "h1_home": 1,
-        "h1_away": 1,
-        "h2_home": 1,
-        "h2_away": 1
-      },
-      {
-        "home": "Mainz",
-        "away": "Freiburg",
-        "home_score": 1,
-        "away_score": 4,
-        "week": 13,
-        "h1_home": 1,
-        "h1_away": 2,
-        "h2_home": 0,
-        "h2_away": 2
-      },
-      {
-        "home": "Hoffenheim",
-        "away": "Bayern",
-        "home_score": 3,
-        "away_score": 1,
-        "week": 13,
-        "h1_home": 1,
-        "h1_away": 1,
-        "h2_home": 2,
-        "h2_away": 0
-      },
-      {
-        "home": "Bremen",
-        "away": "Leverkusen",
-        "home_score": 0,
-        "away_score": 3,
-        "week": 13,
-        "h1_home": 0,
-        "h1_away": 1,
-        "h2_home": 0,
-        "h2_away": 2
       }
     ],
     "fl1": [
@@ -453,92 +365,15 @@
     ],
     "ded": [
       {
-        "home": "Utrecht",
-        "away": "Sittard",
-        "home_score": 1,
+        "home": "Telstar",
+        "away": "Willem II",
+        "home_score": 2,
         "away_score": 0,
-        "week": 16,
-        "h1_home": 1,
-        "h1_away": 0,
-        "h2_home": 0,
-        "h2_away": 0
-      },
-      {
-        "home": "Heerenveen",
-        "away": "Go Ahead",
-        "home_score": 3,
-        "away_score": 0,
-        "week": 16,
-        "h1_home": 0,
-        "h1_away": 0,
-        "h2_home": 3,
-        "h2_away": 0
-      },
-      {
-        "home": "Zwolle",
-        "away": "Excelsior",
-        "home_score": 0,
-        "away_score": 2,
-        "week": 16,
-        "h1_home": 0,
-        "h1_away": 2,
-        "h2_home": 0,
-        "h2_away": 0
-      },
-      {
-        "home": "PSV",
-        "away": "Telstar",
-        "home_score": 4,
-        "away_score": 1,
-        "week": 16,
+        "week": 17,
         "h1_home": 2,
         "h1_away": 0,
-        "h2_home": 2,
-        "h2_away": 1
-      },
-      {
-        "home": "Groningen",
-        "away": "Feyenoord",
-        "home_score": 6,
-        "away_score": 5,
-        "week": 16,
-        "h1_home": 3,
-        "h1_away": 2,
-        "h2_home": 3,
-        "h2_away": 3
-      },
-      {
-        "home": "Willem II",
-        "away": "Den Haag",
-        "home_score": 0,
-        "away_score": 0,
-        "week": 16,
-        "h1_home": 0,
-        "h1_away": 0,
         "h2_home": 0,
         "h2_away": 0
-      },
-      {
-        "home": "AZ",
-        "away": "NEC",
-        "home_score": 0,
-        "away_score": 1,
-        "week": 16,
-        "h1_home": 0,
-        "h1_away": 1,
-        "h2_home": 0,
-        "h2_away": 0
-      },
-      {
-        "home": "Ajax",
-        "away": "Cambuur",
-        "home_score": 2,
-        "away_score": 1,
-        "week": 16,
-        "h1_home": 1,
-        "h1_away": 0,
-        "h2_home": 1,
-        "h2_away": 1
       }
     ],
     "ppl": [
