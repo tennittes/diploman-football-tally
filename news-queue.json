@@ -544,30 +544,36 @@
       "publish_after_utc": "2026-12-19T08:00:00.000Z",
       "publish_window_utc": "08:00-08:59 UTC",
       "publish_window_wat": "09:00-09:59 WAT",
-      "prepared_at_utc": "2026-12-19T02:31:17.727Z",
-      "queued_at_utc": "2026-12-19T02:31:17.727Z",
+      "prepared_at_utc": "2026-12-19T03:09:54.688Z",
+      "queued_at_utc": "2026-12-19T03:09:54.688Z",
       "target_url": "https://www.diplomantimes.com",
       "target_portal": "main",
       "vertical": "footballtally",
-      "league_code": "PPL+BSA",
-      "league_name": "Primeira Liga & Campeonato Brasileiro Serie A",
+      "league_code": "PPL+BSA+BL1+DED+FL1+PD+PL+SA",
+      "league_name": "Primeira Liga & Campeonato Brasileiro Serie A & Bundesliga & Eredivisie & Ligue 1 & La Liga & Premier League & Serie A",
       "club": "SL Benfica",
       "source_domain": "https://footballtally.diplomantimes.com/",
       "angle_id": "26",
-      "title": "Saturday Full-Table & Match Outcomes (Primeira Liga & Campeonato Brasileiro Serie A)",
-      "summary": "Full standings summary and 0 recorded match outcomes across Primeira Liga & Campeonato Brasileiro Serie A on 2026-12-19.",
-      "social_excerpt": "Saturday Full-Table & Match Outcomes (Primeira Liga & Campeonato Brasileiro Serie A)\n\nFull standings summary and 0 recorded match outcomes across Primeira Liga & Campeonato Brasileiro Serie A on 2026-12-19.\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
+      "title": "Saturday Concluded Match-Week Brief (Primeira Liga & Campeonato Brasileiro Serie A & Bundesliga & Eredivisie & Ligue 1 & La Liga & Premier League & Serie A): Standings & Results",
+      "summary": "Retrospective standings and 80 completed match results from the concluded match week across Primeira Liga & Campeonato Brasileiro Serie A & Bundesliga & Eredivisie & Ligue 1 & La Liga & Premier League & Serie A (reported 2026-12-19 UTC).",
+      "social_excerpt": "Saturday Concluded Match-Week Brief (Primeira Liga & Campeonato Brasileiro Serie A & Bundesliga & Eredivisie & Ligue 1 & La Liga & Premier League & Serie A): Standings & Results\n\nRetrospective standings and 80 completed match results from the concluded match week across Primeira Liga & Campeonato Brasileiro Serie A & Bundesliga & Eredivisie & Ligue 1 & La Liga & Premier League & Serie A (reported 2026-12-19 UTC).\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
       "labels": [
         "News Report",
         "Diploman Times",
         "Football Tally",
         "PPL",
-        "BSA"
+        "BSA",
+        "BL1",
+        "DED",
+        "FL1",
+        "PD",
+        "PL",
+        "SA"
       ],
       "featured_image": {
         "src": "",
         "league_code": "PPL",
-        "league_name": "Primeira Liga & Campeonato Brasileiro Serie A",
+        "league_name": "Primeira Liga & Campeonato Brasileiro Serie A & Bundesliga & Eredivisie & Ligue 1 & La Liga & Premier League & Serie A",
         "club": "SL Benfica",
         "club_slug": "sl-benfica",
         "angle_id": "26",
@@ -623,16 +629,16 @@
             "weak_points": 15
           }
         ],
-        "alt": "Primeira Liga & Campeonato Brasileiro Serie A — SL Benfica Football Tally Telemetry",
-        "aria_label": "Primeira Liga & Campeonato Brasileiro Serie A SL Benfica Diploman Football Tally",
+        "alt": "Primeira Liga & Campeonato Brasileiro Serie A & Bundesliga & Eredivisie & Ligue 1 & La Liga & Premier League & Serie A — SL Benfica Football Tally Telemetry",
+        "aria_label": "Primeira Liga & Campeonato Brasileiro Serie A & Bundesliga & Eredivisie & Ligue 1 & La Liga & Premier League & Serie A SL Benfica Diploman Football Tally",
         "target_url": "https://www.diplomantimes.com"
       },
-      "lead_narrative": "Covering Primeira Liga & Campeonato Brasileiro Serie A on Saturday Dec 19, 2026 (2026-12-19 UTC), this brief summarizes full-table standings and all recent match outcomes rather than toppers alone.",
+      "lead_narrative": "Reported on Saturday Dec 19, 2026 (2026-12-19 UTC), this brief covers Primeira Liga & Campeonato Brasileiro Serie A & Bundesliga & Eredivisie & Ligue 1 & La Liga & Premier League & Serie A strictly from concluded match-week results and full-table standings, with no live or scheduled fixture expectations for the reporting day.",
       "story_body": [
-        "Primeira Liga: DFT leader SL Benfica (25 DFT), STD leader Porto (40 STD), WP range 1–21. Outcomes: no new match outcomes logged in this window. Campeonato Brasileiro Serie A: DFT leader Flamengo (53 DFT), STD leader Flamengo (82 STD), WP range 13–43. Outcomes: no new match outcomes logged in this window.",
-        "Full club-by-club tables and live telemetry remain available on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>."
+        "Primeira Liga: DFT leader SL Benfica (25 DFT), STD leader Porto (40 STD), WP range 1–21. Completed results: SL Benfica 3-2 Braga (MW14) on 2026-12-14; Porto 3-2 Amadora (MW14) on 2026-12-13; Vitória SC 2-1 Alverca (MW14) on 2026-12-13; Casa Pia 0-1 CD Nacional (MW14) on 2026-12-13; Moreirense 2-2 Famalicão (MW14) on 2026-12-13; Gil Vicente 0-4 Sporting CP (MW14) on 2026-12-12; Marítimo 1-2 Rio Ave (MW14) on 2026-12-12; Estoril Praia 2-0 Santa Clara (MW14) on 2026-12-12; Acad. Viseu 1-1 Arouca (MW14) on 2026-12-11; Alverca 4-2 Moreirense (MW13) on 2026-12-07. Campeonato Brasileiro Serie A: DFT leader Flamengo (53 DFT), STD leader Flamengo (82 STD), WP range 13–43. Completed results: Paranaense 1-1 São Paulo (MW38) on 2026-12-03; Bahia 2-1 Mineiro (MW38) on 2026-12-03; Bragantino 2-1 Fluminense (MW38) on 2026-12-03; Cruzeiro 3-2 Internacional (MW38) on 2026-12-03; Flamengo 0-0 Chapecoense (MW38) on 2026-12-03; Grêmio 1-0 Mirassol (MW38) on 2026-12-03; Palmeiras 1-1 Coritiba (MW38) on 2026-12-03; Clube do Remo 0-3 Corinthians (MW38) on 2026-12-03; Santos 4-0 Botafogo (MW38) on 2026-12-03; Vasco da Gama 3-0 Vitória (MW38) on 2026-12-03. Bundesliga [Off-Cycle Top Change]: DFT leader Leverkusen (19 DFT), STD leader Dortmund (30 STD), WP range 3–17. Completed results: Bayern 2-0 Bremen (MW14) on 2026-12-18; Bremen 0-3 Leverkusen (MW13) on 2026-12-13; Hoffenheim 3-1 Bayern (MW13) on 2026-12-13; Mainz 1-4 Freiburg (MW13) on 2026-12-13; M'gladbach 2-2 Frankfurt (MW13) on 2026-12-12; SC Paderborn 1-4 Elversberg (MW13) on 2026-12-12; Stuttgart 2-1 Union Berlin (MW13) on 2026-12-12; Dortmund 4-2 Augsburg (MW13) on 2026-12-12; 1. FC Köln 4-1 RB Leipzig (MW13) on 2026-12-12; HSV 1-3 Schalke (MW13) on 2026-12-11. Eredivisie [Off-Cycle Top Change]: DFT leader PSV (34 DFT), STD leader PSV (38 STD), WP range 3–15. Completed results: Telstar 2-0 Willem II (MW17) on 2026-12-18; Ajax 2-1 Cambuur (MW16) on 2026-12-13; AZ 0-1 NEC (MW16) on 2026-12-13; Groningen 6-5 Feyenoord (MW16) on 2026-12-13; Willem II 0-0 Den Haag (MW16) on 2026-12-13; PSV 4-1 Telstar (MW16) on 2026-12-13; Zwolle 0-2 Excelsior (MW16) on 2026-12-12; Heerenveen 3-0 Go Ahead (MW16) on 2026-12-12; Utrecht 1-0 Sittard (MW16) on 2026-12-12; Ajax 4-0 Utrecht (MW15) on 2026-12-06. Ligue 1 [Off-Cycle Top Change]: DFT leader PSG (20 DFT), STD leader PSG (35 STD), WP range 2–15. Completed results: Olympique Lyon 1-2 Marseille (MW14) on 2026-12-13; Stade Rennais 4-2 Monaco (MW14) on 2026-12-13; Lorient 2-0 Lille (MW14) on 2026-12-13; Nice 1-2 RC Lens (MW14) on 2026-12-12; Angers SCO 1-0 Strasbourg (MW14) on 2026-12-12; Brest 0-1 Troyes (MW14) on 2026-12-12; Le Havre 2-0 Le Mans (MW14) on 2026-12-12; PSG 2-0 Paris FC (MW14) on 2026-12-12; Auxerre 1-1 Toulouse (MW14) on 2026-12-11; Marseille 1-0 Nice (MW13) on 2026-12-06. La Liga [Off-Cycle Top Change]: DFT leader Barça (38 DFT), STD leader Barça (48 STD), WP range -1–19. Completed results: Espanyol 1-1 Celta (MW16) on 2026-12-14; Real Madrid 5-0 Osasuna (MW16) on 2026-12-13; Real Sociedad 2-0 Getafe (MW16) on 2026-12-13; Deportivo 1-1 Athletic (MW16) on 2026-12-13; Atleti 2-2 Valencia (MW16) on 2026-12-13; Real Betis 1-1 Santander (MW16) on 2026-12-12; Málaga 0-6 Barça (MW16) on 2026-12-12; Villarreal 2-0 Rayo Vallecano (MW16) on 2026-12-12; Levante 3-3 Alavés (MW16) on 2026-12-12; Elche 0-0 Sevilla FC (MW16) on 2026-12-11. Premier League [Off-Cycle Top Change]: DFT leader Brentford (19 DFT), STD leader Arsenal (34 STD), WP range 5–17. Completed results: Hull City 2-0 Tottenham (MW15) on 2026-12-14; Crystal Palace 2-1 Man United (MW15) on 2026-12-13; Coventry City 0-6 Aston Villa (MW15) on 2026-12-13; Sunderland 2-2 Nottingham (MW15) on 2026-12-13; Brighton Hove 2-1 Everton (MW15) on 2026-12-13; Arsenal 4-1 Bournemouth (MW15) on 2026-12-13; Man City 3-3 Chelsea (MW15) on 2026-12-12; Ipswich Town 0-3 Newcastle (MW15) on 2026-12-12; Liverpool 0-0 Leeds United (MW15) on 2026-12-12; Fulham 0-2 Brentford (MW15) on 2026-12-12. Serie A [Off-Cycle Top Change]: DFT leader Roma (26 DFT), STD leader Lazio (42 STD), WP range 2–18. Completed results: Lecce 1-5 Inter (MW16) on 2026-12-18; Frosinone 2-6 Lazio (MW16) on 2026-12-18; Juventus 1-2 Monza (MW15) on 2026-12-14; Atalanta 3-0 Genoa (MW15) on 2026-12-14; Napoli 1-1 Milan (MW15) on 2026-12-13; Parma 1-0 Fiorentina (MW15) on 2026-12-13; Inter 3-3 Torino (MW15) on 2026-12-13; Lazio 2-1 Roma (MW15) on 2026-12-13; Como 1907 2-1 Bologna (MW15) on 2026-12-12; Lecce 0-1 Sassuolo (MW15) on 2026-12-12.",
+        "Full club-by-club tables and concluded match telemetry remain available on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>."
       ]
     }
   ],
-  "updated_at_utc": "2026-12-19T02:31:17.727Z"
+  "updated_at_utc": "2026-12-19T03:09:54.688Z"
 }
