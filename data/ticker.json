@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:15:36.762Z",
+  "updated_at": "2026-12-19T10:13:51.533Z",
   "leagues": {
     "pl": [
       {
@@ -139,127 +139,127 @@
     ],
     "sa": [
       {
-        "home": "Udinese",
-        "away": "Frosinone",
+        "home": "Frosinone",
+        "away": "Lazio",
         "home_score": 2,
-        "away_score": 3,
-        "week": 15,
-        "h1_home": 1,
-        "h1_away": 2,
-        "h2_home": 1,
-        "h2_away": 1
-      },
-      {
-        "home": "Cagliari",
-        "away": "Venezia FC",
-        "home_score": 0,
-        "away_score": 0,
-        "week": 15,
+        "away_score": 6,
+        "week": 16,
         "h1_home": 0,
-        "h1_away": 0,
-        "h2_home": 0,
-        "h2_away": 0
+        "h1_away": 2,
+        "h2_home": 2,
+        "h2_away": 4
       },
       {
         "home": "Lecce",
-        "away": "Sassuolo",
-        "home_score": 0,
-        "away_score": 1,
-        "week": 15,
+        "away": "Inter",
+        "home_score": 1,
+        "away_score": 5,
+        "week": 16,
         "h1_home": 0,
-        "h1_away": 1,
-        "h2_home": 0,
-        "h2_away": 0
-      },
-      {
-        "home": "Como 1907",
-        "away": "Bologna",
-        "home_score": 2,
-        "away_score": 1,
-        "week": 15,
-        "h1_home": 0,
-        "h1_away": 1,
-        "h2_home": 2,
-        "h2_away": 0
-      },
-      {
-        "home": "Lazio",
-        "away": "Roma",
-        "home_score": 2,
-        "away_score": 1,
-        "week": 15,
-        "h1_home": 1,
-        "h1_away": 1,
+        "h1_away": 3,
         "h2_home": 1,
-        "h2_away": 0
-      },
-      {
-        "home": "Inter",
-        "away": "Torino",
-        "home_score": 3,
-        "away_score": 3,
-        "week": 15,
-        "h1_home": 1,
-        "h1_away": 2,
-        "h2_home": 2,
-        "h2_away": 1
-      },
-      {
-        "home": "Parma",
-        "away": "Fiorentina",
-        "home_score": 1,
-        "away_score": 0,
-        "week": 15,
-        "h1_home": 1,
-        "h1_away": 0,
-        "h2_home": 0,
-        "h2_away": 0
-      },
-      {
-        "home": "Napoli",
-        "away": "Milan",
-        "home_score": 1,
-        "away_score": 1,
-        "week": 15,
-        "h1_home": 0,
-        "h1_away": 0,
-        "h2_home": 1,
-        "h2_away": 1
-      },
-      {
-        "home": "Atalanta",
-        "away": "Genoa",
-        "home_score": 3,
-        "away_score": 0,
-        "week": 15,
-        "h1_home": 1,
-        "h1_away": 0,
-        "h2_home": 2,
-        "h2_away": 0
-      },
-      {
-        "home": "Juventus",
-        "away": "Monza",
-        "home_score": 1,
-        "away_score": 2,
-        "week": 15,
-        "h1_home": 1,
-        "h1_away": 0,
-        "h2_home": 0,
         "h2_away": 2
       }
     ],
     "bl1": [
       {
-        "home": "Bayern",
-        "away": "Bremen",
+        "home": "HSV",
+        "away": "Schalke",
+        "home_score": 1,
+        "away_score": 3,
+        "week": 13,
+        "h1_home": 0,
+        "h1_away": 3,
+        "h2_home": 1,
+        "h2_away": 0
+      },
+      {
+        "home": "SC Paderborn",
+        "away": "Elversberg",
+        "home_score": 1,
+        "away_score": 4,
+        "week": 13,
+        "h1_home": 0,
+        "h1_away": 2,
+        "h2_home": 1,
+        "h2_away": 2
+      },
+      {
+        "home": "Stuttgart",
+        "away": "Union Berlin",
         "home_score": 2,
-        "away_score": 0,
-        "week": 14,
+        "away_score": 1,
+        "week": 13,
         "h1_home": 1,
         "h1_away": 0,
         "h2_home": 1,
+        "h2_away": 1
+      },
+      {
+        "home": "Dortmund",
+        "away": "Augsburg",
+        "home_score": 4,
+        "away_score": 2,
+        "week": 13,
+        "h1_home": 4,
+        "h1_away": 0,
+        "h2_home": 0,
+        "h2_away": 2
+      },
+      {
+        "home": "1. FC Köln",
+        "away": "RB Leipzig",
+        "home_score": 4,
+        "away_score": 1,
+        "week": 13,
+        "h1_home": 3,
+        "h1_away": 1,
+        "h2_home": 1,
         "h2_away": 0
+      },
+      {
+        "home": "M'gladbach",
+        "away": "Frankfurt",
+        "home_score": 2,
+        "away_score": 2,
+        "week": 13,
+        "h1_home": 1,
+        "h1_away": 1,
+        "h2_home": 1,
+        "h2_away": 1
+      },
+      {
+        "home": "Mainz",
+        "away": "Freiburg",
+        "home_score": 1,
+        "away_score": 4,
+        "week": 13,
+        "h1_home": 1,
+        "h1_away": 2,
+        "h2_home": 0,
+        "h2_away": 2
+      },
+      {
+        "home": "Hoffenheim",
+        "away": "Bayern",
+        "home_score": 3,
+        "away_score": 1,
+        "week": 13,
+        "h1_home": 1,
+        "h1_away": 1,
+        "h2_home": 2,
+        "h2_away": 0
+      },
+      {
+        "home": "Bremen",
+        "away": "Leverkusen",
+        "home_score": 0,
+        "away_score": 3,
+        "week": 13,
+        "h1_home": 0,
+        "h1_away": 1,
+        "h2_home": 0,
+        "h2_away": 2
       }
     ],
     "fl1": [
