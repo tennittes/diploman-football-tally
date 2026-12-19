@@ -234,6 +234,16 @@
       "angle_name": "",
       "family": "tier_shifts",
       "opening_class": "spread_first"
+    },
+    {
+      "run_date_utc": "2026-12-19",
+      "effective_data_date": "2026-12-18",
+      "cadence_mode": "saturday_matchday",
+      "vertical": "footballtally",
+      "angle_id": "26",
+      "angle_name": "structural_asymmetry_deep_dive",
+      "family": "weekend_and_quiet_cycle_synthesis",
+      "opening_class": "contrast_first"
     }
   ]
 }
