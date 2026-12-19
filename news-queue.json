@@ -544,8 +544,8 @@
       "publish_after_utc": "2026-12-19T08:00:00.000Z",
       "publish_window_utc": "08:00-08:59 UTC",
       "publish_window_wat": "09:00-09:59 WAT",
-      "prepared_at_utc": "2026-12-19T03:33:18.139Z",
-      "queued_at_utc": "2026-12-19T03:33:18.139Z",
+      "prepared_at_utc": "2026-12-19T03:36:56.253Z",
+      "queued_at_utc": "2026-12-19T03:36:56.253Z",
       "target_url": "https://www.diplomantimes.com",
       "vertical": "footballtally",
       "league_code": "8-LEAGUE",
@@ -639,5 +639,5 @@
       ]
     }
   ],
-  "updated_at_utc": "2026-12-19T03:33:18.139Z"
+  "updated_at_utc": "2026-12-19T03:36:56.253Z"
 }
