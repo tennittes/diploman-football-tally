@@ -178,11 +178,11 @@ function formatList(items, formatter, conjunction = "and") {
 
 function escapeXml(str) {
   return String(str ?? "")
-    .replace(/&/g, "&")
-    .replace(/</g, "<")
-    .replace(/>/g, ">")
-    .replace(/"/g, """)
-    .replace(/'/g, "'");
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
 }
 
 function getVerticalSchedule(vertical) {
@@ -631,7 +631,7 @@ function buildFootballSubdomainTableHtml(ctx, dateStr) {
   return `
     <div style="margin: 20px 0 24px; border: 1px solid #cbd5e1; border-radius: 8px; overflow: hidden; background: #ffffff;">
       <div style="background: #091326; color: #ffffff; padding: 11px 14px; font-size: 13px; font-weight: 700;">
-        FOOTBALL TALLY TOPPERS & DECIDING OUTCOMES (${escapeXml(ctx.dayName)} | ${escapeXml(dateStr)} UTC)
+        FOOTBALL TALLY TOPPERS &amp; DECIDING OUTCOMES (${escapeXml(ctx.dayName)} | ${escapeXml(dateStr)} UTC)
       </div>
       <div style="width: 100%; overflow-x: auto;">
         <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 12.5px;">
@@ -767,7 +767,7 @@ function buildFootballDraft(selection, metrics, dateStr) {
       club: primary.dftLeader,
       angleId: ctx.angleId,
       dateStr,
-      targetUrl: FOOTBALL_SUBDOMAIN_URL,
+      targetUrl: DIPLOMAN_TIMES_URL,
       slotType: "main",
       chartMode: "cross_league",
       chartBars: ctx.crossLeagueBars
@@ -842,6 +842,7 @@ function queueScoredBrief({ vertical = "footballtally", selectionPath, metricsPa
       prepared_at_utc: subScheduleMeta.prepared_at_utc,
       queued_at_utc: subScheduleMeta.queued_at_utc,
       target_url: FOOTBALL_SUBDOMAIN_URL,
+      target_portal: "subdomain",
       vertical: activeVertical,
       league_code: subDraft.leagueCode,
       league_name: subDraft.leagueName,
@@ -911,6 +912,7 @@ function queueScoredBrief({ vertical = "footballtally", selectionPath, metricsPa
     prepared_at_utc: scheduleMeta.prepared_at_utc,
     queued_at_utc: scheduleMeta.queued_at_utc,
     target_url: DIPLOMAN_TIMES_URL,
+    target_portal: "main",
     vertical: activeVertical,
     league_code: draft.leagueCode,
     league_name: draft.leagueName,
