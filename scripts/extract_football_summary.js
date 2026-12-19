@@ -71,28 +71,38 @@ function isCompletedMatchOnOrBefore(m, cutoffDateUtc) {
 }
 
 function resolveHalfScores(m, hs, as) {
-  const htHome = hasVal(m.ht_home) ? toNum(m.ht_home, 0) : hasVal(m.halftime_home) ? toNum(m.halftime_home, 0) : null;
-  const htAway = hasVal(m.ht_away) ? toNum(m.ht_away, 0) : hasVal(m.halftime_away) ? toNum(m.halftime_away, 0) : null;
+  const htHome = hasVal(m.ht_home)
+    ? toNum(m.ht_home, 0)
+    : hasVal(m.halftime_home)
+    ? toNum(m.halftime_home, 0)
+    : null;
+  const htAway = hasVal(m.ht_away)
+    ? toNum(m.ht_away, 0)
+    : hasVal(m.halftime_away)
+    ? toNum(m.halftime_away, 0)
+    : null;
 
-  let h1h = hasVal(m.h1_home) ? toNum(m.h1_home, 0) : htHome;
-  let h1a = hasVal(m.h1_away) ? toNum(m.h1_away, 0) : htAway;
+  const h1h = hasVal(m.h1_home) ? toNum(m.h1_home, 0) : htHome;
+  const h1a = hasVal(m.h1_away) ? toNum(m.h1_away, 0) : htAway;
 
-  let h2h = hasVal(m.h2_home)
-    ? toNum(m.h2_home, 0)
-    : h1h !== null
-    ? Math.max(0, hs - h1h)
-    : 0;
-  let h2a = hasVal(m.h2_away)
-    ? toNum(m.h2_away, 0)
-    : h1a !== null
-    ? Math.max(0, as - h1a)
-    : 0;
+  const hasFirstHalf = h1h !== null && h1a !== null;
+  const hasSecondHalf = hasVal(m.h2_home) && hasVal(m.h2_away);
+
+  if (!hasFirstHalf && !hasSecondHalf) {
+    return { h1h: null, h1a: null, h2h: null, h2a: null, hasHalves: false };
+  }
+
+  const resolvedH1H = hasFirstHalf ? h1h : Math.max(0, hs - toNum(m.h2_home, 0));
+  const resolvedH1A = hasFirstHalf ? h1a : Math.max(0, as - toNum(m.h2_away, 0));
+  const resolvedH2H = hasSecondHalf ? toNum(m.h2_home, 0) : Math.max(0, hs - resolvedH1H);
+  const resolvedH2A = hasSecondHalf ? toNum(m.h2_away, 0) : Math.max(0, as - resolvedH1A);
 
   return {
-    h1h: h1h ?? 0,
-    h1a: h1a ?? 0,
-    h2h,
-    h2a
+    h1h: resolvedH1H,
+    h1a: resolvedH1A,
+    h2h: resolvedH2H,
+    h2a: resolvedH2A,
+    hasHalves: true
   };
 }
 
@@ -121,6 +131,8 @@ function normalizeUpcomingFixtures(rawFixtures, runDateUtc) {
 
 function computeLeagueStandingsFromMatches(matches, cutoffDateUtc = "") {
   const clubStats = new Map();
+  let matchesWithHalves = 0;
+  let completedMatches = 0;
 
   const ensureClub = (club) => {
     if (!clubStats.has(club)) {
@@ -137,6 +149,7 @@ function computeLeagueStandingsFromMatches(matches, cutoffDateUtc = "") {
 
   for (const m of matches) {
     if (!isCompletedMatchOnOrBefore(m, cutoffDateUtc)) continue;
+    completedMatches += 1;
 
     const home = m.home || "Home";
     const away = m.away || "Away";
@@ -145,7 +158,7 @@ function computeLeagueStandingsFromMatches(matches, cutoffDateUtc = "") {
 
     const hs = toNum(m.home_score, 0);
     const as = toNum(m.away_score, 0);
-    const { h1h, h1a, h2h, h2a } = resolveHalfScores(m, hs, as);
+    const { h1h, h1a, h2h, h2a, hasHalves } = resolveHalfScores(m, hs, as);
 
     // STD (3-1-0 full-time)
     if (hs > as) hStat.std_pts += 3;
@@ -155,33 +168,42 @@ function computeLeagueStandingsFromMatches(matches, cutoffDateUtc = "") {
       aStat.std_pts += 1;
     }
 
-    // DFT (1 pt per half won + 1 bonus pt for winning both halves)
-    let hWins = 0;
-    let aWins = 0;
-    if (h1h > h1a) {
-      hStat.dft_pts += 1;
-      hWins += 1;
-    } else if (h1a > h1h) {
-      aStat.dft_pts += 1;
-      aWins += 1;
-    }
+    // DFT (1 pt per half won + 1 bonus pt for winning both halves) only when half scores are present
+    if (hasHalves) {
+      matchesWithHalves += 1;
+      let hWins = 0;
+      let aWins = 0;
+      if (h1h > h1a) {
+        hStat.dft_pts += 1;
+        hWins += 1;
+      } else if (h1a > h1h) {
+        aStat.dft_pts += 1;
+        aWins += 1;
+      }
 
-    if (h2h > h2a) {
-      hStat.dft_pts += 1;
-      hWins += 1;
-    } else if (h2a > h2h) {
-      aStat.dft_pts += 1;
-      aWins += 1;
-    }
+      if (h2h > h2a) {
+        hStat.dft_pts += 1;
+        hWins += 1;
+      } else if (h2a > h2h) {
+        aStat.dft_pts += 1;
+        aWins += 1;
+      }
 
-    if (hWins === 2) hStat.dft_pts += 1;
-    if (aWins === 2) aStat.dft_pts += 1;
+      if (hWins === 2) hStat.dft_pts += 1;
+      if (aWins === 2) aStat.dft_pts += 1;
+    }
   }
 
-  return Array.from(clubStats.values()).map((c) => ({
+  const standings = Array.from(clubStats.values()).map((c) => ({
     ...c,
     weak_points: c.std_pts - c.dft_pts
   }));
+
+  return {
+    standings,
+    hasHalfTelemetry: completedMatches > 0 && matchesWithHalves === completedMatches,
+    halfTelemetryCoverage: completedMatches > 0 ? Number((matchesWithHalves / completedMatches).toFixed(3)) : 0
+  };
 }
 
 function getDaySeedIndex(dateStr, modulo) {
@@ -252,7 +274,10 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
       }
     }
 
-    const clubs = computeLeagueStandingsFromMatches(matches, runDateUtc);
+    const { standings: clubs, hasHalfTelemetry, halfTelemetryCoverage } = computeLeagueStandingsFromMatches(
+      matches,
+      runDateUtc
+    );
     const byDft = clubs.slice().sort((a, b) => b.dft_pts - a.dft_pts || b.std_pts - a.std_pts);
     const byStd = clubs.slice().sort((a, b) => b.std_pts - a.std_pts || b.dft_pts - a.dft_pts);
     const byWpDesc = clubs.slice().sort((a, b) => b.weak_points - a.weak_points || b.std_pts - a.std_pts);
@@ -278,6 +303,8 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
       latest_match_utc: leagueLatestUtc,
       latest_match_date: leagueLatestDate,
       latest_date_match_count: leagueLatestDate ? dateCounts.get(leagueLatestDate) || 0 : 0,
+      has_half_telemetry: hasHalfTelemetry,
+      half_telemetry_coverage: halfTelemetryCoverage,
       next_fixture_date: upcomingFixtures.length > 0 ? upcomingFixtures[0].utcDate.slice(0, 10) : null,
       next_fixture: upcomingFixtures[0] || null,
       next_fixtures: nextSlate,
@@ -327,6 +354,32 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
   const isQuietWeekdayRotation = isWeekdayDate(runDateUtc) && !hasNewMatchOutcomes;
   const effectiveDataDate = hasNewMatchOutcomes ? runDateUtc : resolvedMatchdayDate;
 
+  const dftTop = active.dft_top3[0]?.dft_pts ?? 0;
+  const dftSecond = active.dft_top3[1]?.dft_pts ?? 0;
+  const dftThird = active.dft_top3[2]?.dft_pts ?? 0;
+  const stdTop = active.std_top3[0]?.std_pts ?? 0;
+
+  const wpSpreads = leagueSummaries.map(
+    (l) => toNum(l.top_weak_points, 0) - toNum(l.lowest_weak_points, 0)
+  );
+  const maxPositiveDelta = wpSpreads.length ? Math.max(0, ...wpSpreads) : 0;
+  const maxNegativeDelta = 0;
+
+  const hasSplitLeader = active.dft_leader !== active.std_leader;
+  const hasTierCrossover =
+    hasSplitLeader ||
+    (active.dft_top3.length > 0 &&
+      active.std_top3.length > 0 &&
+      active.dft_top3[0].club !== active.std_top3[0].club);
+
+  const hasExecutionOrSweepMilestone =
+    hasNewMatchOutcomes && dftTop >= stdTop && dftTop - dftSecond >= 2;
+
+  const creepStreakDays = hasNewMatchOutcomes ? 1 : 0;
+  const leaderStreakRuns = hasNewMatchOutcomes ? 1 : 0;
+  const flatTopWatchCount = leagueSummaries.filter((l) => l.matches_on_run_date === 0).length;
+  const isTopMarginTight = active.dft_top3.length >= 3 && dftTop - dftThird <= 2;
+
   const summary = {
     schema_version: "2.0.0",
     run_date_utc: runDateUtc,
@@ -356,30 +409,29 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
       Math.abs(active.top_weak_points) >= 4 ||
       Math.abs(active.lowest_weak_points) >= 4 ||
       active.top_weak_points !== active.lowest_weak_points,
-    maxPositiveDelta: 3,
-    maxNegativeDelta: 0,
-    flatTopWatchCount: 0,
+    maxPositiveDelta,
+    maxNegativeDelta,
+    flatTopWatchCount,
     hasPostSpikeReversion: false,
-    creepStreakDays: 2,
-    hasPrimarySecondarySplit: active.dft_leader !== active.std_leader,
-    hasInverseDivergence: active.dft_leader !== active.std_leader,
+    creepStreakDays,
+    hasPrimarySecondarySplit: hasSplitLeader,
+    hasInverseDivergence: hasSplitLeader,
     hasThroughputGap: false,
     hasStabilityLead: false,
-    hasDualTopTier: active.dft_leader === active.std_leader,
-    maxZoneClusterCount: 3,
+    hasDualTopTier: !hasSplitLeader,
+    maxZoneClusterCount: isTopMarginTight ? 3 : 1,
     hasCorridorOrDerbyDriver: false,
-    isTopMarginTight:
-      active.dft_top3.length >= 3 && active.dft_top3[0].dft_pts - active.dft_top3[2].dft_pts <= 2,
+    isTopMarginTight,
     hasBottomTierDrag: active.dft_bottom3.length > 0 && active.dft_bottom3[0].dft_pts <= 3,
-    hasTierCrossover: true,
+    hasTierCrossover,
     hasFiscalOrFundingTrigger: false,
     hasLeadershipOrTacticalShift: false,
     hasAccountabilityOrDisciplineEvent: false,
-    hasExecutionOrSweepMilestone: true,
+    hasExecutionOrSweepMilestone,
     hasFrictionOrLateShock: false,
     hasFiveDayCrossover: false,
     hasMidweekShift: false,
-    leaderStreakRuns: 1,
+    leaderStreakRuns,
     active_league_standings: {
       dft_top3: active.dft_top3,
       dft_bottom3: active.dft_bottom3,
@@ -391,7 +443,11 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
     leagues: leagueSummaries.map((l) => ({
       code: l.code,
       name: l.name,
+      completed_match_count: l.completed_match_count,
+      latest_match_utc: l.latest_match_utc,
       latest_match_date: l.latest_match_date,
+      has_half_telemetry: l.has_half_telemetry,
+      half_telemetry_coverage: l.half_telemetry_coverage,
       next_fixture_date: l.next_fixture_date,
       upcoming_fixture_count: l.upcoming_fixture_count,
       next_fixture: l.next_fixture,
