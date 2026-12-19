@@ -544,38 +544,36 @@
       "publish_after_utc": "2026-12-19T08:00:00.000Z",
       "publish_window_utc": "08:00-08:59 UTC",
       "publish_window_wat": "09:00-09:59 WAT",
-      "prepared_at_utc": "2026-12-19T03:24:58.287Z",
-      "queued_at_utc": "2026-12-19T03:24:58.287Z",
+      "prepared_at_utc": "2026-12-19T03:33:18.139Z",
+      "queued_at_utc": "2026-12-19T03:33:18.139Z",
       "target_url": "https://www.diplomantimes.com",
-      "target_portal": "main",
       "vertical": "footballtally",
-      "league_code": "PPL+BSA+BL1+DED+FL1+PD+PL+SA",
-      "league_name": "Primeira Liga & Campeonato Brasileiro Serie A & Bundesliga & Eredivisie & Ligue 1 & La Liga & Premier League & Serie A",
-      "club": "SL Benfica",
+      "league_code": "8-LEAGUE",
+      "league_name": "8-League Telemetry",
+      "club": "Flamengo",
       "source_domain": "https://footballtally.diplomantimes.com/",
       "angle_id": "26",
-      "title": "Saturday Concluded Match-Week Brief (Primeira Liga & Campeonato Brasileiro Serie A & Bundesliga & Eredivisie & Ligue 1 & La Liga & Premier League & Serie A): DFT, STD & WP Readout",
-      "summary": "Editorial recap of the concluded match week across Primeira Liga & Campeonato Brasileiro Serie A & Bundesliga & Eredivisie & Ligue 1 & La Liga & Premier League & Serie A (80 completed fixtures on file; 4 DFT/STD summit splits; peak WP 43 at Cruzeiro, reported 2026-12-19 UTC).",
-      "social_excerpt": "Saturday Concluded Match-Week Brief (Primeira Liga & Campeonato Brasileiro Serie A & Bundesliga & Eredivisie & Ligue 1 & La Liga & Premier League & Serie A): DFT, STD & WP Readout\n\nEditorial recap of the concluded match week across Primeira Liga & Campeonato Brasileiro Serie A & Bundesliga & Eredivisie & Ligue 1 & La Liga & Premier League & Serie A (80 completed fixtures on file; 4 DFT/STD summit splits; peak WP 43 at Cruzeiro, reported 2026-12-19 UTC).\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
+      "angle_name": "structural_asymmetry_deep_dive",
+      "angle_family": "weekend_and_quiet_cycle_synthesis",
+      "opening_class": "contrast_first",
+      "headline_skeleton": "Deep Lens: How [Entity] ([Score] DFT) and [TopWpClub] ([WpDelta] WP) Split [League]",
+      "lede_rule": "Sentence 1 examines structural divergence between DFT leaders and Weak Points leaders without repeating Friday's headline; Sentence 2 cites exact comparative readings.",
+      "title": "Saturday 8-League Macro Audit: 4 of 8 Tables Split DFT vs. STD (29.3 Avg Leader DFT)",
+      "summary": "Weekend pre-kickoff synthesis across 8 tracked competitions shows 4 split leaders and 4 aligned summits, averaging 29.3 DFT points per leader ahead of 1387 remaining fixtures.",
+      "social_excerpt": "Saturday 8-League Macro Audit: 4 of 8 Tables Split DFT vs. STD (29.3 Avg Leader DFT)\n\nWeekend pre-kickoff synthesis across 8 tracked competitions shows 4 split leaders and 4 aligned summits, averaging 29.3 DFT points per leader ahead of 1387 remaining fixtures.\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
       "labels": [
         "News Report",
         "Diploman Times",
         "Football Tally",
-        "PPL",
-        "BSA",
-        "BL1",
-        "DED",
-        "FL1",
-        "PD",
-        "PL",
-        "SA"
+        "8-League Macro",
+        "Angle 26"
       ],
       "featured_image": {
         "src": "",
-        "league_code": "PPL",
-        "league_name": "Primeira Liga & Campeonato Brasileiro Serie A & Bundesliga & Eredivisie & Ligue 1 & La Liga & Premier League & Serie A",
-        "club": "SL Benfica",
-        "club_slug": "sl-benfica",
+        "league_code": "8-LEAGUE",
+        "league_name": "8-League Telemetry",
+        "club": "Flamengo",
+        "club_slug": "flamengo",
         "angle_id": "26",
         "slot_type": "main",
         "chart_mode": "cross_league",
@@ -629,16 +627,17 @@
             "weak_points": 15
           }
         ],
-        "alt": "Primeira Liga & Campeonato Brasileiro Serie A & Bundesliga & Eredivisie & Ligue 1 & La Liga & Premier League & Serie A — SL Benfica Football Tally Telemetry",
-        "aria_label": "Primeira Liga & Campeonato Brasileiro Serie A & Bundesliga & Eredivisie & Ligue 1 & La Liga & Premier League & Serie A SL Benfica Diploman Football Tally",
-        "target_url": "https://www.diplomantimes.com"
+        "alt": "8-League Telemetry — Flamengo Football Tally Telemetry",
+        "aria_label": "8-League Telemetry Flamengo Diploman Football Tally",
+        "target_url": "https://footballtally.diplomantimes.com"
       },
-      "lead_narrative": "Reported on Saturday Dec 19, 2026 (2026-12-19 UTC), this brief evaluates Primeira Liga & Campeonato Brasileiro Serie A & Bundesliga & Eredivisie & Ligue 1 & La Liga & Premier League & Serie A strictly on concluded match-week results—weighing half-by-half DFT control against full-time STD points and Weak Points (WP) drag, with no reporting-day match expectations.",
+      "lead_narrative": "Opening Saturday's weekend cycle on Saturday Dec 19, 2026 (baseline 2026-12-18), collective telemetry across all 8 tracked leagues shows 4 competitions with split Diploman Football Tally and Standard leaders against 4 aligned tables, averaging 29.3 DFT leader points versus 43.6 STD leader points.",
       "story_body": [
-        "Primeira Liga (WP range 1–21) reflects a half-by-half vs. full-time divergence—SL Benfica holds DFT on 25 while Porto commands STD on 40; Weak Points (WP) reveal wide structural variance (peaking at 21 for Porto, a 20-point spread over Estoril Praia at 1), pointing to uneven half-control beneath the headline table, across 10 completed fixtures through 2026-12-14 (2 directly shaping top-tier positioning), led by SL Benfica 3-2 Braga (MW14) on 2026-12-14. Campeonato Brasileiro Serie A (WP range 13–43) reflects summit alignment, with Flamengo pacing 53 DFT against 82 STD; Weak Points (WP) reveal wide structural variance (peaking at 43 for Cruzeiro, a 30-point spread over Internacional at 13), pointing to uneven half-control beneath the headline table, across 10 completed fixtures through 2026-12-03 (1 directly shaping top-tier positioning), led by Flamengo 0-0 Chapecoense (MW38) on 2026-12-03. Bundesliga [Off-Cycle Top Change] (WP range 3–17) reflects a half-by-half vs. full-time divergence—Leverkusen holds DFT on 19 while Dortmund commands STD on 30; Weak Points (WP) reveal wide structural variance (peaking at 17 for Dortmund, a 14-point spread over Union Berlin at 3), pointing to uneven half-control beneath the headline table, across 10 completed fixtures through 2026-12-18 (2 directly shaping top-tier positioning), led by Bremen 0-3 Leverkusen (MW13) on 2026-12-13. Eredivisie [Off-Cycle Top Change] (WP range 3–15) reflects summit alignment, with PSV pacing 34 DFT against 38 STD; Weak Points (WP) reveal wide structural variance (peaking at 15 for Heerenveen, a 12-point spread over Den Haag at 3), pointing to uneven half-control beneath the headline table, across 10 completed fixtures through 2026-12-18 (1 directly shaping top-tier positioning), led by PSV 4-1 Telstar (MW16) on 2026-12-13. Ligue 1 [Off-Cycle Top Change] (WP range 2–15) reflects summit alignment, with PSG pacing 20 DFT against 35 STD; Weak Points (WP) reveal wide structural variance (peaking at 15 for PSG, a 13-point spread over Strasbourg at 2), pointing to uneven half-control beneath the headline table, across 10 completed fixtures through 2026-12-13 (1 directly shaping top-tier positioning), led by PSG 2-0 Paris FC (MW14) on 2026-12-12. La Liga [Off-Cycle Top Change] (WP range -1–19) reflects summit alignment, with Barça pacing 38 DFT against 48 STD; Weak Points (WP) reveal wide structural variance (peaking at 19 for Real Madrid, a 20-point spread over Málaga at -1), pointing to uneven half-control beneath the headline table, across 10 completed fixtures through 2026-12-14 (1 directly shaping top-tier positioning), led by Málaga 0-6 Barça (MW16) on 2026-12-12. Premier League [Off-Cycle Top Change] (WP range 5–17) reflects a half-by-half vs. full-time divergence—Brentford holds DFT on 19 while Arsenal commands STD on 34; Weak Points (WP) reveal wide structural variance (peaking at 17 for Arsenal, a 12-point spread over Tottenham at 5), pointing to uneven half-control beneath the headline table, across 10 completed fixtures through 2026-12-14 (2 directly shaping top-tier positioning), led by Arsenal 4-1 Bournemouth (MW15) on 2026-12-13. Serie A [Off-Cycle Top Change] (WP range 2–18) reflects a half-by-half vs. full-time divergence—Roma holds DFT on 26 while Lazio commands STD on 42; Weak Points (WP) reveal wide structural variance (peaking at 18 for Lazio, a 16-point spread over Monza at 2), pointing to uneven half-control beneath the headline table, across 10 completed fixtures through 2026-12-18 (2 directly shaping top-tier positioning), led by Frosinone 2-6 Lazio (MW16) on 2026-12-18. Across tracked confederations, UEFA averages 25.9 DFT vs. 38.1 STD (4/7 splits, mean top WP 17.4); CONMEBOL averages 53.0 DFT vs. 82.0 STD (0/1 splits, mean top WP 43.0).",
-        "Complete club-by-club tables and concluded match telemetry remain available on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>."
+        "By confederation on 2026-12-19, macro averages break down across UEFA (7 leagues: 25.9 avg leader DFT, 17.4 avg peak WP, 4/7 split); CONMEBOL (1 league: 53.0 avg leader DFT, 43.0 avg peak WP, 0/1 split). Across individual competitions, leader benchmarks currently rank BSA (53 DFT / 82 STD), PD (38 DFT / 48 STD), DED (34 DFT / 38 STD), SA (26 DFT / 42 STD), PPL (25 DFT / 40 STD), FL1 (20 DFT / 35 STD), BL1 (19 DFT / 30 STD), and PL (19 DFT / 34 STD).",
+        "Table-inflation telemetry across all 8 competitions shows average peak Weak Points of 20.6 WP, stretching from Ligue 1 (15 WP) to Campeonato Brasileiro Serie A (43 WP) across 1387 remaining season fixtures.",
+        "Within the active La Liga spotlight, individual club anchors include Barça (38 DFT pts), Barça (48 STD pts), and Weak Points watch leader Real Madrid (19 WP). Inspect the full club-by-club DFT vs. Standard tables and matchday fixtures on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>."
       ]
     }
   ],
-  "updated_at_utc": "2026-12-19T03:24:58.287Z"
+  "updated_at_utc": "2026-12-19T03:33:18.139Z"
 }
