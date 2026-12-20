@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:44:45.674Z",
+  "updated_at": "2026-12-20T08:02:22.316Z",
   "leagues": {
     "pl": [
       {
@@ -126,12 +126,78 @@
         "h1_away": 0,
         "h2_home": 0,
         "h2_away": 1
+      },
+      {
+        "home": "Roma",
+        "away": "Juventus",
+        "home_score": 0,
+        "away_score": 3,
+        "week": 16,
+        "h1_home": 0,
+        "h1_away": 2,
+        "h2_home": 0,
+        "h2_away": 1
       }
     ],
     "bl1": [
       {
         "home": "Bayern",
         "away": "Bremen",
+        "home_score": 2,
+        "away_score": 0,
+        "week": 14,
+        "h1_home": 1,
+        "h1_away": 0,
+        "h2_home": 1,
+        "h2_away": 0
+      },
+      {
+        "home": "Elversberg",
+        "away": "HSV",
+        "home_score": 1,
+        "away_score": 1,
+        "week": 14,
+        "h1_home": 0,
+        "h1_away": 0,
+        "h2_home": 1,
+        "h2_away": 1
+      },
+      {
+        "home": "Leverkusen",
+        "away": "Frankfurt",
+        "home_score": 4,
+        "away_score": 1,
+        "week": 14,
+        "h1_home": 1,
+        "h1_away": 0,
+        "h2_home": 3,
+        "h2_away": 1
+      },
+      {
+        "home": "Mainz",
+        "away": "1. FC Köln",
+        "home_score": 2,
+        "away_score": 2,
+        "week": 14,
+        "h1_home": 2,
+        "h1_away": 1,
+        "h2_home": 0,
+        "h2_away": 1
+      },
+      {
+        "home": "Augsburg",
+        "away": "SC Paderborn",
+        "home_score": 3,
+        "away_score": 2,
+        "week": 14,
+        "h1_home": 0,
+        "h1_away": 1,
+        "h2_home": 3,
+        "h2_away": 1
+      },
+      {
+        "home": "RB Leipzig",
+        "away": "Dortmund",
         "home_score": 2,
         "away_score": 0,
         "week": 14,
@@ -264,107 +330,52 @@
         "h1_away": 1,
         "h2_home": 0,
         "h2_away": 2
+      },
+      {
+        "home": "Sittard",
+        "away": "Sparta",
+        "home_score": 1,
+        "away_score": 2,
+        "week": 17,
+        "h1_home": 1,
+        "h1_away": 0,
+        "h2_home": 0,
+        "h2_away": 2
+      },
+      {
+        "home": "Utrecht",
+        "away": "Heerenveen",
+        "home_score": 0,
+        "away_score": 0,
+        "week": 17,
+        "h1_home": 0,
+        "h1_away": 0,
+        "h2_home": 0,
+        "h2_away": 0
       }
     ],
     "ppl": [
       {
-        "home": "Acad. Viseu",
-        "away": "Arouca",
-        "home_score": 1,
-        "away_score": 1,
-        "week": 14,
-        "h1_home": 0,
-        "h1_away": 1,
-        "h2_home": 1,
-        "h2_away": 0
-      },
-      {
-        "home": "Estoril Praia",
-        "away": "Santa Clara",
-        "home_score": 2,
-        "away_score": 0,
-        "week": 14,
-        "h1_home": 1,
-        "h1_away": 0,
-        "h2_home": 1,
-        "h2_away": 0
-      },
-      {
-        "home": "Marítimo",
-        "away": "Rio Ave",
-        "home_score": 1,
-        "away_score": 2,
-        "week": 14,
-        "h1_home": 0,
-        "h1_away": 1,
-        "h2_home": 1,
-        "h2_away": 1
-      },
-      {
-        "home": "Gil Vicente",
-        "away": "Sporting CP",
-        "home_score": 0,
-        "away_score": 4,
-        "week": 14,
-        "h1_home": 0,
-        "h1_away": 0,
-        "h2_home": 0,
-        "h2_away": 4
-      },
-      {
-        "home": "Casa Pia",
-        "away": "CD Nacional",
+        "home": "Alverca",
+        "away": "Gil Vicente",
         "home_score": 0,
         "away_score": 1,
-        "week": 14,
+        "week": 15,
         "h1_home": 0,
+        "h1_away": 0,
+        "h2_home": 0,
+        "h2_away": 1
+      },
+      {
+        "home": "Arouca",
+        "away": "Casa Pia",
+        "home_score": 1,
+        "away_score": 1,
+        "week": 15,
+        "h1_home": 1,
         "h1_away": 1,
         "h2_home": 0,
         "h2_away": 0
-      },
-      {
-        "home": "Moreirense",
-        "away": "Famalicão",
-        "home_score": 2,
-        "away_score": 2,
-        "week": 14,
-        "h1_home": 2,
-        "h1_away": 1,
-        "h2_home": 0,
-        "h2_away": 1
-      },
-      {
-        "home": "Vitória SC",
-        "away": "Alverca",
-        "home_score": 2,
-        "away_score": 1,
-        "week": 14,
-        "h1_home": 2,
-        "h1_away": 0,
-        "h2_home": 0,
-        "h2_away": 1
-      },
-      {
-        "home": "Porto",
-        "away": "Amadora",
-        "home_score": 3,
-        "away_score": 2,
-        "week": 14,
-        "h1_home": 1,
-        "h1_away": 1,
-        "h2_home": 2,
-        "h2_away": 1
-      },
-      {
-        "home": "SL Benfica",
-        "away": "Braga",
-        "home_score": 3,
-        "away_score": 2,
-        "week": 14,
-        "h1_home": 1,
-        "h1_away": 0,
-        "h2_home": 2,
-        "h2_away": 2
       }
     ],
     "bsa": [
