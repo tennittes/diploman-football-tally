@@ -244,6 +244,16 @@
       "angle_name": "structural_asymmetry_deep_dive",
       "family": "weekend_and_quiet_cycle_synthesis",
       "opening_class": "contrast_first"
+    },
+    {
+      "run_date_utc": "2026-12-20",
+      "effective_data_date": "2026-12-19",
+      "cadence_mode": "sunday_matchday",
+      "vertical": "footballtally",
+      "angle_id": "30",
+      "angle_name": "delivery_and_pressure_audit",
+      "family": "weekend_and_quiet_cycle_synthesis",
+      "opening_class": "process_first"
     }
   ]
 }
