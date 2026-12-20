@@ -80,14 +80,6 @@
     "assists": 3
   },
   {
-    "player": "Patrik Schick",
-    "club": "Bayer 04 Leverkusen",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
-    "goals": 14,
-    "assists": 2
-  },
-  {
     "player": "Yassir Zabiri",
     "club": "Real Racing Club de Santander",
     "league": "La Liga",
@@ -182,14 +174,6 @@
     "leagueShort": "BSA",
     "goals": 11,
     "assists": 2
-  },
-  {
-    "player": "Niclas Füllkrug",
-    "club": "SV Werder Bremen",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
-    "goals": 11,
-    "assists": 1
   },
   {
     "player": "Fermín López",
@@ -336,14 +320,6 @@
     "assists": 0
   },
   {
-    "player": "Phillip Tietz",
-    "club": "1. FSV Mainz 05",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
-    "goals": 9,
-    "assists": 0
-  },
-  {
     "player": "Gianluca Prestianni",
     "club": "Sport Lisboa e Benfica",
     "league": "Primeira Liga",
@@ -356,14 +332,6 @@
     "club": "Newcastle United FC",
     "league": "Premier League",
     "leagueShort": "PL",
-    "goals": 8,
-    "assists": 3
-  },
-  {
-    "player": "Christopher Nkunku",
-    "club": "RB Leipzig",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
     "goals": 8,
     "assists": 3
   },
@@ -384,36 +352,12 @@
     "assists": 2
   },
   {
-    "player": "Younes Ebnoutalib",
-    "club": "Eintracht Frankfurt",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
-    "goals": 8,
-    "assists": 2
-  },
-  {
     "player": "Georges Mikautadze",
     "club": "Villarreal CF",
     "league": "La Liga",
     "leagueShort": "PD",
     "goals": 8,
     "assists": 1
-  },
-  {
-    "player": "Igor Matanovic",
-    "club": "SC Freiburg",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
-    "goals": 8,
-    "assists": 1
-  },
-  {
-    "player": "Michael Gregoritsch",
-    "club": "FC Augsburg",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
-    "goals": 8,
-    "assists": 0
   },
   {
     "player": "Artem Stepanov",
@@ -456,14 +400,6 @@
     "assists": 5
   },
   {
-    "player": "Said El Mala",
-    "club": "1. FC Köln",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
-    "goals": 7,
-    "assists": 4
-  },
-  {
     "player": "Gabriel Veiga",
     "club": "FC Porto",
     "league": "Primeira Liga",
@@ -476,14 +412,6 @@
     "club": "Hull City AFC",
     "league": "Premier League",
     "leagueShort": "PL",
-    "goals": 7,
-    "assists": 3
-  },
-  {
-    "player": "Michael Olise",
-    "club": "FC Bayern München",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
     "goals": 7,
     "assists": 3
   },
@@ -532,14 +460,6 @@
     "club": "Liverpool FC",
     "league": "Premier League",
     "leagueShort": "PL",
-    "goals": 7,
-    "assists": 0
-  },
-  {
-    "player": "Felix Kalu Nmecha",
-    "club": "Borussia Dortmund",
-    "league": "Bundesliga",
-    "leagueShort": "BL1",
     "goals": 7,
     "assists": 0
   },
