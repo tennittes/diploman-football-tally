@@ -254,6 +254,16 @@
       "angle_name": "delivery_and_pressure_audit",
       "family": "weekend_and_quiet_cycle_synthesis",
       "opening_class": "process_first"
+    },
+    {
+      "run_date_utc": "2026-11-21",
+      "effective_data_date": "2026-11-21",
+      "cadence_mode": "saturday_matchday",
+      "vertical": "footballtally",
+      "angle_id": "10",
+      "angle_name": "",
+      "family": "execution_momentum",
+      "opening_class": "entity_first"
     }
   ]
 }

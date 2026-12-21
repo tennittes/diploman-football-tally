@@ -2,6 +2,111 @@
   "newsReports": [
     {
       "type": "scored_brief",
+      "id": "scored-ftb-2026-11-21",
+      "run_date_utc": "2026-11-21",
+      "effective_data_date": "2026-11-21",
+      "cadence_mode": "saturday_matchday",
+      "status": "queued",
+      "published": false,
+      "publish_after_utc": "2026-11-21T08:00:00.000Z",
+      "publish_window_utc": "08:00-08:59 UTC",
+      "publish_window_wat": "09:00-09:59 WAT",
+      "prepared_at_utc": "2026-12-21T10:46:53.294Z",
+      "queued_at_utc": "2026-12-21T10:46:53.294Z",
+      "target_url": "https://www.diplomantimes.com",
+      "vertical": "footballtally",
+      "league_code": "8-LEAGUE",
+      "league_name": "8-League Telemetry",
+      "club": "Flamengo",
+      "source_domain": "https://footballtally.diplomantimes.com/",
+      "angle_id": "10",
+      "angle_name": "",
+      "angle_family": "execution_momentum",
+      "opening_class": "entity_first",
+      "headline_skeleton": "[Entity] Maintains Lead Position After Latest Cycle",
+      "lede_rule": "Sentence 1 states the ongoing lead; Sentence 2 points to what comes next in the cycle.",
+      "title": "Saturday 8-League Macro Audit: 4 of 8 Tables Split DFT vs. STD (24.4 Avg Leader DFT)",
+      "summary": "Weekend pre-kickoff synthesis across 8 tracked competitions shows 4 split leaders and 4 aligned summits, averaging 24.4 DFT points per leader ahead of 1341 remaining fixtures.",
+      "social_excerpt": "Saturday 8-League Macro Audit: 4 of 8 Tables Split DFT vs. STD (24.4 Avg Leader DFT)\n\nWeekend pre-kickoff synthesis across 8 tracked competitions shows 4 split leaders and 4 aligned summits, averaging 24.4 DFT points per leader ahead of 1341 remaining fixtures.\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
+      "labels": [
+        "News Report",
+        "Diploman Times",
+        "Football Tally",
+        "8-League Macro",
+        "Angle 10"
+      ],
+      "featured_image": {
+        "src": "",
+        "league_code": "8-LEAGUE",
+        "league_name": "8-League Telemetry",
+        "club": "Flamengo",
+        "club_slug": "flamengo",
+        "angle_id": "10",
+        "slot_type": "main",
+        "chart_mode": "cross_league",
+        "chart_bars": [
+          {
+            "label": "Flamengo (53 pts)",
+            "club": "Flamengo",
+            "league_code": "BSA",
+            "dft_pts": 53,
+            "std_pts": 80,
+            "weak_points": 37
+          },
+          {
+            "label": "PSV (27 pts)",
+            "club": "PSV",
+            "league_code": "DED",
+            "dft_pts": 27,
+            "std_pts": 29,
+            "weak_points": 12
+          },
+          {
+            "label": "Barça (27 pts)",
+            "club": "Barça",
+            "league_code": "PD",
+            "dft_pts": 27,
+            "std_pts": 33,
+            "weak_points": 16
+          },
+          {
+            "label": "Roma (23 pts)",
+            "club": "Roma",
+            "league_code": "SA",
+            "dft_pts": 23,
+            "std_pts": 32,
+            "weak_points": 18
+          },
+          {
+            "label": "SL Benfica (18 pts)",
+            "club": "SL Benfica",
+            "league_code": "PPL",
+            "dft_pts": 18,
+            "std_pts": 33,
+            "weak_points": 16
+          },
+          {
+            "label": "RB Leipzig (17 pts)",
+            "club": "RB Leipzig",
+            "league_code": "BL1",
+            "dft_pts": 17,
+            "std_pts": 24,
+            "weak_points": 14
+          }
+        ],
+        "alt": "8-League Telemetry — Flamengo Football Tally Telemetry",
+        "aria_label": "8-League Telemetry Flamengo Diploman Football Tally",
+        "target_url": "https://footballtally.diplomantimes.com"
+      },
+      "lead_narrative": "Opening Saturday's weekend cycle on Saturday Nov 21, 2026 (baseline 2026-11-21), collective telemetry across all 8 tracked leagues shows 4 competitions with split Diploman Football Tally and Standard leaders against 4 aligned tables, averaging 24.4 DFT leader points versus 35.6 STD leader points.",
+      "story_body": [
+        "By confederation on 2026-11-21, macro averages break down across UEFA (7 leagues: 20.3 avg leader DFT, 14.4 avg peak WP, 4/7 split); CONMEBOL (1 league: 53.0 avg leader DFT, 37.0 avg peak WP, 0/1 split). Across individual competitions, leader benchmarks currently rank BSA (53 DFT / 80 STD), DED (27 DFT / 29 STD), PD (27 DFT / 33 STD), SA (23 DFT / 32 STD), PPL (18 DFT / 33 STD), BL1 (17 DFT / 24 STD), FL1 (15 DFT / 26 STD), and PL (15 DFT / 28 STD).",
+        "Table-inflation telemetry across all 8 competitions shows average peak Weak Points of 17.3 WP, stretching from Ligue 1 (11 WP) to Campeonato Brasileiro Serie A (37 WP) across 1341 remaining season fixtures.",
+        "Within the active Premier League spotlight, individual club anchors include Brighton Hove (15 DFT pts), Arsenal (28 STD pts), and Weak Points watch leader Arsenal (14 WP). Inspect the full club-by-club DFT vs. Standard tables and matchday fixtures on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>."
+      ]
+    },
+    {
+      "type": "scored_brief",
       "id": "scored-ftb-2026-12-14",
       "run_date_utc": "2026-12-14",
       "effective_data_date": "2026-12-14",
@@ -744,5 +849,5 @@
       ]
     }
   ],
-  "updated_at_utc": "2026-12-20T09:50:45.493Z"
+  "updated_at_utc": "2026-12-21T10:46:53.294Z"
 }
