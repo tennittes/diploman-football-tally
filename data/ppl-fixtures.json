@@ -9,33 +9,6 @@
     "venue": ""
   },
   {
-    "id": 567390,
-    "week": 15,
-    "home": "CD Nacional",
-    "away": "Moreirense",
-    "utcDate": "2026-12-20T15:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 567386,
-    "week": 15,
-    "home": "Amadora",
-    "away": "Marítimo",
-    "utcDate": "2026-12-20T18:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 567389,
-    "week": 15,
-    "home": "Santa Clara",
-    "away": "Vitória SC",
-    "utcDate": "2026-12-20T20:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 567383,
     "week": 15,
     "home": "Rio Ave",

@@ -1,50 +1,5 @@
 [
   {
-    "id": 564795,
-    "week": 17,
-    "home": "Rayo Vallecano",
-    "away": "Málaga",
-    "utcDate": "2026-12-20T13:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 564794,
-    "week": 17,
-    "home": "Celta",
-    "away": "Atleti",
-    "utcDate": "2026-12-20T15:15:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 564789,
-    "week": 17,
-    "home": "Getafe",
-    "away": "Levante",
-    "utcDate": "2026-12-20T17:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 564790,
-    "week": 17,
-    "home": "Alavés",
-    "away": "Elche",
-    "utcDate": "2026-12-20T17:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 564796,
-    "week": 17,
-    "home": "Deportivo",
-    "away": "Real Madrid",
-    "utcDate": "2026-12-20T20:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 564788,
     "week": 17,
     "home": "Athletic",

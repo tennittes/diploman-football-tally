@@ -1,50 +1,5 @@
 [
   {
-    "id": 558484,
-    "week": 16,
-    "home": "Fiorentina",
-    "away": "Bologna",
-    "utcDate": "2026-12-20T11:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 558487,
-    "week": 16,
-    "home": "Torino",
-    "away": "Cagliari",
-    "utcDate": "2026-12-20T14:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 558488,
-    "week": 16,
-    "home": "Venezia FC",
-    "away": "Monza",
-    "utcDate": "2026-12-20T14:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 558485,
-    "week": 16,
-    "home": "Genoa",
-    "away": "Udinese",
-    "utcDate": "2026-12-20T17:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 558483,
-    "week": 16,
-    "home": "Atalanta",
-    "away": "Napoli",
-    "utcDate": "2026-12-20T19:45:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 558473,
     "week": 17,
     "home": "Cagliari",

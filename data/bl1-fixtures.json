@@ -1,32 +1,5 @@
 [
   {
-    "id": 565897,
-    "week": 14,
-    "home": "Freiburg",
-    "away": "Stuttgart",
-    "utcDate": "2026-12-20T14:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 565900,
-    "week": 14,
-    "home": "Union Berlin",
-    "away": "Hoffenheim",
-    "utcDate": "2026-12-20T16:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 565893,
-    "week": 14,
-    "home": "Schalke",
-    "away": "M'gladbach",
-    "utcDate": "2026-12-20T18:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 565908,
     "week": 15,
     "home": "Dortmund",

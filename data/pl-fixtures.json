@@ -1,41 +1,5 @@
 [
   {
-    "id": 560693,
-    "week": 16,
-    "home": "Brighton Hove",
-    "away": "Ipswich Town",
-    "utcDate": "2026-12-20T14:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 560694,
-    "week": 16,
-    "home": "Nottingham",
-    "away": "Everton",
-    "utcDate": "2026-12-20T14:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 560697,
-    "week": 16,
-    "home": "Sunderland",
-    "away": "Crystal Palace",
-    "utcDate": "2026-12-20T14:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 560699,
-    "week": 16,
-    "home": "Arsenal",
-    "away": "Man United",
-    "utcDate": "2026-12-20T16:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 560701,
     "week": 16,
     "home": "Chelsea",

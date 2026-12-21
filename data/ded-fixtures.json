@@ -18,51 +18,6 @@
     "venue": ""
   },
   {
-    "id": 558798,
-    "week": 17,
-    "home": "NEC",
-    "away": "Den Haag",
-    "utcDate": "2026-12-20T11:15:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 558792,
-    "week": 17,
-    "home": "Cambuur",
-    "away": "Groningen",
-    "utcDate": "2026-12-20T13:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 558797,
-    "week": 17,
-    "home": "Feyenoord",
-    "away": "Twente",
-    "utcDate": "2026-12-20T13:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 558796,
-    "week": 17,
-    "home": "Go Ahead",
-    "away": "Ajax",
-    "utcDate": "2026-12-20T15:45:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 558795,
-    "week": 17,
-    "home": "PSV",
-    "away": "Zwolle",
-    "utcDate": "2026-12-20T19:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 558791,
     "week": 18,
     "home": "Twente",
