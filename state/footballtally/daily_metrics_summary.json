@@ -1,14 +1,14 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-11-21",
-  "effective_data_date": "2026-11-21",
-  "latest_match_date_utc": "2026-11-21",
-  "latest_matchday_date": "2026-11-21",
-  "hasNewMatchOutcomes": true,
-  "has_new_matches": true,
-  "newMatchesCountOnDate": 33,
-  "isQuietWeekdayRotation": false,
-  "is_quiet_weekday_rotation": false,
+  "run_date_utc": "2026-12-21",
+  "effective_data_date": "2026-12-20",
+  "latest_match_date_utc": "2026-12-20",
+  "latest_matchday_date": "2026-12-20",
+  "hasNewMatchOutcomes": false,
+  "has_new_matches": false,
+  "newMatchesCountOnDate": 0,
+  "isQuietWeekdayRotation": true,
+  "is_quiet_weekday_rotation": true,
   "vertical": "footballtally",
   "tracked_league_count": 8,
   "active_league_code": "PL",
@@ -36,17 +36,17 @@
     }
   ],
   "top_primary_entity": "Brighton Hove",
-  "top_primary_score": 15,
+  "top_primary_score": 19,
   "top_weak_points_club": "Arsenal",
-  "maxWeakPoints": 14,
-  "lowest_weak_points_club": "Crystal Palace",
-  "minWeakPoints": 3,
+  "maxWeakPoints": 19,
+  "lowest_weak_points_club": "Tottenham",
+  "minWeakPoints": 5,
   "hasWeakPointsDivergence": true,
-  "maxPositiveDelta": 25,
+  "maxPositiveDelta": 30,
   "maxNegativeDelta": 0,
-  "flatTopWatchCount": 1,
+  "flatTopWatchCount": 8,
   "hasPostSpikeReversion": false,
-  "creepStreakDays": 1,
+  "creepStreakDays": 0,
   "hasPrimarySecondarySplit": true,
   "hasInverseDivergence": true,
   "hasThroughputGap": false,
@@ -64,144 +64,144 @@
   "hasFrictionOrLateShock": false,
   "hasFiveDayCrossover": false,
   "hasMidweekShift": false,
-  "leaderStreakRuns": 1,
+  "leaderStreakRuns": 0,
   "active_league_standings": {
     "dft_top3": [
       {
         "club": "Brighton Hove",
         "code": "BRI",
-        "dft_pts": 15,
-        "std_pts": 22,
-        "weak_points": 7
+        "dft_pts": 19,
+        "std_pts": 30,
+        "weak_points": 11
+      },
+      {
+        "club": "Brentford",
+        "code": "BRE",
+        "dft_pts": 19,
+        "std_pts": 25,
+        "weak_points": 6
       },
       {
         "club": "Arsenal",
         "code": "ARS",
-        "dft_pts": 14,
-        "std_pts": 28,
-        "weak_points": 14
-      },
-      {
-        "club": "Bournemouth",
-        "code": "BOU",
-        "dft_pts": 14,
-        "std_pts": 18,
-        "weak_points": 4
+        "dft_pts": 18,
+        "std_pts": 37,
+        "weak_points": 19
       }
     ],
     "dft_bottom3": [
       {
         "club": "Man United",
         "code": "MAN",
-        "dft_pts": 2,
-        "std_pts": 8,
-        "weak_points": 6
+        "dft_pts": 3,
+        "std_pts": 11,
+        "weak_points": 8
       },
       {
         "club": "Sunderland",
         "code": "SUN",
-        "dft_pts": 2,
-        "std_pts": 9,
-        "weak_points": 7
+        "dft_pts": 4,
+        "std_pts": 14,
+        "weak_points": 10
       },
       {
-        "club": "Nottingham",
-        "code": "NOT",
-        "dft_pts": 3,
-        "std_pts": 9,
-        "weak_points": 6
+        "club": "Ipswich Town",
+        "code": "IPS",
+        "dft_pts": 5,
+        "std_pts": 12,
+        "weak_points": 7
       }
     ],
     "std_top3": [
       {
         "club": "Arsenal",
         "code": "ARS",
-        "dft_pts": 14,
-        "std_pts": 28,
-        "weak_points": 14
-      },
-      {
-        "club": "Brighton Hove",
-        "code": "BRI",
-        "dft_pts": 15,
-        "std_pts": 22,
-        "weak_points": 7
+        "dft_pts": 18,
+        "std_pts": 37,
+        "weak_points": 19
       },
       {
         "club": "Man City",
         "code": "MAN",
-        "dft_pts": 12,
-        "std_pts": 22,
-        "weak_points": 10
+        "dft_pts": 16,
+        "std_pts": 31,
+        "weak_points": 15
+      },
+      {
+        "club": "Brighton Hove",
+        "code": "BRI",
+        "dft_pts": 19,
+        "std_pts": 30,
+        "weak_points": 11
       }
     ],
     "std_bottom3": [
       {
-        "club": "Crystal Palace",
-        "code": "CRY",
-        "dft_pts": 4,
-        "std_pts": 7,
-        "weak_points": 3
-      },
-      {
         "club": "Man United",
         "code": "MAN",
-        "dft_pts": 2,
-        "std_pts": 8,
-        "weak_points": 6
+        "dft_pts": 3,
+        "std_pts": 11,
+        "weak_points": 8
       },
       {
-        "club": "Sunderland",
-        "code": "SUN",
-        "dft_pts": 2,
-        "std_pts": 9,
+        "club": "Ipswich Town",
+        "code": "IPS",
+        "dft_pts": 5,
+        "std_pts": 12,
         "weak_points": 7
+      },
+      {
+        "club": "Crystal Palace",
+        "code": "CRY",
+        "dft_pts": 7,
+        "std_pts": 12,
+        "weak_points": 5
       }
     ],
     "weak_points_top3": [
       {
         "club": "Arsenal",
         "code": "ARS",
-        "dft_pts": 14,
-        "std_pts": 28,
-        "weak_points": 14
+        "dft_pts": 18,
+        "std_pts": 37,
+        "weak_points": 19
       },
       {
         "club": "Man City",
         "code": "MAN",
-        "dft_pts": 12,
-        "std_pts": 22,
-        "weak_points": 10
+        "dft_pts": 16,
+        "std_pts": 31,
+        "weak_points": 15
       },
       {
-        "club": "Leeds United",
-        "code": "LEE",
-        "dft_pts": 7,
-        "std_pts": 17,
-        "weak_points": 10
+        "club": "Liverpool",
+        "code": "LIV",
+        "dft_pts": 14,
+        "std_pts": 29,
+        "weak_points": 15
       }
     ],
     "weak_points_bottom3": [
       {
+        "club": "Tottenham",
+        "code": "TOT",
+        "dft_pts": 15,
+        "std_pts": 20,
+        "weak_points": 5
+      },
+      {
+        "club": "Coventry City",
+        "code": "COV",
+        "dft_pts": 11,
+        "std_pts": 16,
+        "weak_points": 5
+      },
+      {
         "club": "Crystal Palace",
         "code": "CRY",
-        "dft_pts": 4,
-        "std_pts": 7,
-        "weak_points": 3
-      },
-      {
-        "club": "Bournemouth",
-        "code": "BOU",
-        "dft_pts": 14,
-        "std_pts": 18,
-        "weak_points": 4
-      },
-      {
-        "club": "Brentford",
-        "code": "BRE",
-        "dft_pts": 10,
-        "std_pts": 14,
-        "weak_points": 4
+        "dft_pts": 7,
+        "std_pts": 12,
+        "weak_points": 5
       }
     ]
   },
@@ -209,9 +209,9 @@
     {
       "code": "BL1",
       "name": "Bundesliga",
-      "completed_match_count": 88,
-      "latest_match_utc": "2026-11-21T17:30:00Z",
-      "latest_match_date": "2026-11-21",
+      "completed_match_count": 126,
+      "latest_match_utc": "2026-12-20T18:30:00Z",
+      "latest_match_date": "2026-12-20",
       "has_half_telemetry": true,
       "half_telemetry_coverage": 1,
       "next_fixture_date": "2027-01-08",
@@ -225,21 +225,21 @@
         "status": "TIMED",
         "venue": ""
       },
-      "dft_leader": "RB Leipzig",
-      "dft_leader_pts": 17,
-      "std_leader": "Dortmund",
-      "std_leader_pts": 24,
+      "dft_leader": "Leverkusen",
+      "dft_leader_pts": 22,
+      "std_leader": "Leverkusen",
+      "std_leader_pts": 31,
       "top_weak_points_club": "Dortmund",
-      "top_weak_points": 14,
-      "lowest_weak_points_club": "Augsburg",
-      "lowest_weak_points": 0
+      "top_weak_points": 17,
+      "lowest_weak_points_club": "Union Berlin",
+      "lowest_weak_points": 3
     },
     {
       "code": "BSA",
       "name": "Campeonato Brasileiro Serie A",
-      "completed_match_count": 352,
-      "latest_match_utc": "2026-11-21T20:30:00Z",
-      "latest_match_date": "2026-11-21",
+      "completed_match_count": 380,
+      "latest_match_utc": "2026-12-03T00:30:00Z",
+      "latest_match_date": "2026-12-03",
       "has_half_telemetry": true,
       "half_telemetry_coverage": 1,
       "next_fixture_date": null,
@@ -248,18 +248,18 @@
       "dft_leader": "Flamengo",
       "dft_leader_pts": 53,
       "std_leader": "Flamengo",
-      "std_leader_pts": 80,
+      "std_leader_pts": 82,
       "top_weak_points_club": "Cruzeiro",
-      "top_weak_points": 37,
+      "top_weak_points": 43,
       "lowest_weak_points_club": "Internacional",
-      "lowest_weak_points": 12
+      "lowest_weak_points": 13
     },
     {
       "code": "DED",
       "name": "Eredivisie",
-      "completed_match_count": 113,
-      "latest_match_utc": "2026-11-21T20:00:00Z",
-      "latest_match_date": "2026-11-21",
+      "completed_match_count": 151,
+      "latest_match_utc": "2026-12-20T19:00:00Z",
+      "latest_match_date": "2026-12-20",
       "has_half_telemetry": true,
       "half_telemetry_coverage": 1,
       "next_fixture_date": "2027-01-08",
@@ -274,20 +274,20 @@
         "venue": ""
       },
       "dft_leader": "PSV",
-      "dft_leader_pts": 27,
+      "dft_leader_pts": 35,
       "std_leader": "PSV",
-      "std_leader_pts": 29,
-      "top_weak_points_club": "Sittard",
-      "top_weak_points": 12,
-      "lowest_weak_points_club": "PSV",
-      "lowest_weak_points": 2
+      "std_leader_pts": 41,
+      "top_weak_points_club": "Twente",
+      "top_weak_points": 17,
+      "lowest_weak_points_club": "Den Haag",
+      "lowest_weak_points": 3
     },
     {
       "code": "FL1",
       "name": "Ligue 1",
-      "completed_match_count": 96,
-      "latest_match_utc": "2026-11-21T19:45:00Z",
-      "latest_match_date": "2026-11-21",
+      "completed_match_count": 126,
+      "latest_match_utc": "2026-12-13T19:45:00Z",
+      "latest_match_date": "2026-12-13",
       "has_half_telemetry": true,
       "half_telemetry_coverage": 1,
       "next_fixture_date": "2027-01-02",
@@ -302,20 +302,20 @@
         "venue": ""
       },
       "dft_leader": "PSG",
-      "dft_leader_pts": 15,
+      "dft_leader_pts": 20,
       "std_leader": "PSG",
-      "std_leader_pts": 26,
+      "std_leader_pts": 35,
       "top_weak_points_club": "PSG",
-      "top_weak_points": 11,
-      "lowest_weak_points_club": "Le Havre",
-      "lowest_weak_points": 1
+      "top_weak_points": 15,
+      "lowest_weak_points_club": "Strasbourg",
+      "lowest_weak_points": 2
     },
     {
       "code": "PD",
       "name": "La Liga",
-      "completed_match_count": 124,
-      "latest_match_utc": "2026-11-21T20:00:00Z",
-      "latest_match_date": "2026-11-21",
+      "completed_match_count": 171,
+      "latest_match_utc": "2026-12-20T20:00:00Z",
+      "latest_match_date": "2026-12-20",
       "has_half_telemetry": true,
       "half_telemetry_coverage": 1,
       "next_fixture_date": "2026-12-21",
@@ -330,20 +330,20 @@
         "venue": ""
       },
       "dft_leader": "Barça",
-      "dft_leader_pts": 27,
+      "dft_leader_pts": 41,
       "std_leader": "Barça",
-      "std_leader_pts": 33,
+      "std_leader_pts": 51,
       "top_weak_points_club": "Real Madrid",
-      "top_weak_points": 16,
+      "top_weak_points": 19,
       "lowest_weak_points_club": "Málaga",
-      "lowest_weak_points": 0
+      "lowest_weak_points": -1
     },
     {
       "code": "PL",
       "name": "Premier League",
-      "completed_match_count": 107,
-      "latest_match_utc": "2026-11-21T17:30:00Z",
-      "latest_match_date": "2026-11-21",
+      "completed_match_count": 159,
+      "latest_match_utc": "2026-12-20T16:30:00Z",
+      "latest_match_date": "2026-12-20",
       "has_half_telemetry": true,
       "half_telemetry_coverage": 1,
       "next_fixture_date": "2026-12-21",
@@ -358,20 +358,20 @@
         "venue": ""
       },
       "dft_leader": "Brighton Hove",
-      "dft_leader_pts": 15,
+      "dft_leader_pts": 19,
       "std_leader": "Arsenal",
-      "std_leader_pts": 28,
+      "std_leader_pts": 37,
       "top_weak_points_club": "Arsenal",
-      "top_weak_points": 14,
-      "lowest_weak_points_club": "Crystal Palace",
-      "lowest_weak_points": 3
+      "top_weak_points": 19,
+      "lowest_weak_points_club": "Tottenham",
+      "lowest_weak_points": 5
     },
     {
       "code": "PPL",
       "name": "Primeira Liga",
-      "completed_match_count": 98,
-      "latest_match_utc": "2026-11-08T20:30:00Z",
-      "latest_match_date": "2026-11-08",
+      "completed_match_count": 130,
+      "latest_match_utc": "2026-12-20T20:30:00Z",
+      "latest_match_date": "2026-12-20",
       "has_half_telemetry": true,
       "half_telemetry_coverage": 1,
       "next_fixture_date": "2026-12-21",
@@ -386,20 +386,20 @@
         "venue": ""
       },
       "dft_leader": "SL Benfica",
-      "dft_leader_pts": 18,
+      "dft_leader_pts": 25,
       "std_leader": "Porto",
-      "std_leader_pts": 33,
+      "std_leader_pts": 40,
       "top_weak_points_club": "Porto",
-      "top_weak_points": 16,
+      "top_weak_points": 21,
       "lowest_weak_points_club": "Estoril Praia",
-      "lowest_weak_points": 0
+      "lowest_weak_points": 1
     },
     {
       "code": "SA",
       "name": "Serie A",
-      "completed_match_count": 114,
-      "latest_match_utc": "2026-11-21T19:45:00Z",
-      "latest_match_date": "2026-11-21",
+      "completed_match_count": 160,
+      "latest_match_utc": "2026-12-20T19:45:00Z",
+      "latest_match_date": "2026-12-20",
       "has_half_telemetry": true,
       "half_telemetry_coverage": 1,
       "next_fixture_date": "2027-01-02",
@@ -414,13 +414,13 @@
         "venue": ""
       },
       "dft_leader": "Roma",
-      "dft_leader_pts": 23,
+      "dft_leader_pts": 26,
       "std_leader": "Lazio",
-      "std_leader_pts": 32,
-      "top_weak_points_club": "Inter",
+      "std_leader_pts": 42,
+      "top_weak_points_club": "Lazio",
       "top_weak_points": 18,
-      "lowest_weak_points_club": "Monza",
-      "lowest_weak_points": 0
+      "lowest_weak_points_club": "Fiorentina",
+      "lowest_weak_points": 1
     }
   ]
 }
