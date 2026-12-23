@@ -3,9 +3,6 @@ name: Daily 31-Angle Selection & Queue — Football Tally
 on:
   push:
     paths:
-      - "nov2026/master-data.json"
-      - "dec2026/master-data.json"
-      - "*/master-data.json"
       - "data/*-matches.json"
       - "data/*-fixtures.json"
   schedule:
@@ -40,9 +37,14 @@ jobs:
 
       - name: Install dependencies
         working-directory: ${{ github.workspace }}
-        run: npm install
+        run: |
+          if [ -f "package-lock.json" ]; then
+            npm ci
+          else
+            npm install
+          fi
 
-      - name: Resolve data source and UTC run date
+      - name: Resolve UTC run date
         id: run_meta
         run: |
           VERTICAL="footballtally"
@@ -53,23 +55,11 @@ jobs:
             RUN_DATE="$TODAY_UTC"
           fi
 
-          CURR_FOLDER=$(date -u -d "$RUN_DATE" +%b%Y | tr '[:upper:]' '[:lower:]')
-          MASTER_FILE="${CURR_FOLDER}/master-data.json"
-          if [ ! -f "$MASTER_FILE" ]; then
-            FOUND_MASTER=$(find . -maxdepth 2 -name "master-data.json" | sort | tail -n 1)
-            if [ -n "$FOUND_MASTER" ]; then
-              MASTER_FILE="${FOUND_MASTER#./}"
-            fi
-          fi
-
           echo "vertical=$VERTICAL" >> "$GITHUB_OUTPUT"
-          echo "explicit_date=$EXPLICIT_DATE" >> "$GITHUB_OUTPUT"
           echo "today_utc=$TODAY_UTC" >> "$GITHUB_OUTPUT"
           echo "run_date_utc=$RUN_DATE" >> "$GITHUB_OUTPUT"
-          echo "master_file=$MASTER_FILE" >> "$GITHUB_OUTPUT"
 
       - name: 1. Extract daily metrics summary
-        id: extract_meta
         working-directory: ${{ github.workspace }}
         run: |
           VERTICAL="${{ steps.run_meta.outputs.vertical }}"
@@ -87,31 +77,29 @@ jobs:
             --data-dir "data" \
             --out "$SUMMARY_PATH"
 
-          EFFECTIVE_DATE="${{ steps.run_meta.outputs.run_date_utc }}"
-          echo "effective_date=$EFFECTIVE_DATE" >> "$GITHUB_OUTPUT"
-
       - name: 2. Validate incoming daily metrics
         working-directory: ${{ github.workspace }}
         run: >
           node scripts/validate_inputs.js
           --vertical "${{ steps.run_meta.outputs.vertical }}"
-          --date "${{ steps.extract_meta.outputs.effective_date }}"
+          --date "${{ steps.run_meta.outputs.run_date_utc }}"
           --metrics "state/${{ steps.run_meta.outputs.vertical }}/daily_metrics_summary.json"
 
       - name: 3. Select daily headline angle (31-Angle Matrix)
         working-directory: ${{ github.workspace }}
         run: |
+          VERTICAL="${{ steps.run_meta.outputs.vertical }}"
           ANGLES_FILE="config/angles-31-master.json"
           if [ ! -f "$ANGLES_FILE" ]; then
             ANGLES_FILE="config/angles-25-master.json"
           fi
           node scripts/select_angle.js \
-            --vertical "${{ steps.run_meta.outputs.vertical }}" \
-            --date "${{ steps.extract_meta.outputs.effective_date }}" \
+            --vertical "$VERTICAL" \
+            --date "${{ steps.run_meta.outputs.run_date_utc }}" \
             --angles "$ANGLES_FILE" \
-            --metrics "state/${{ steps.run_meta.outputs.vertical }}/daily_metrics_summary.json" \
-            --history "state/${{ steps.run_meta.outputs.vertical }}/angle_history.json" \
-            --out "state/${{ steps.run_meta.outputs.vertical }}/latest_selection.json"
+            --metrics "state/${VERTICAL}/daily_metrics_summary.json" \
+            --history "state/${VERTICAL}/angle_history.json" \
+            --out "state/${VERTICAL}/latest_selection.json"
 
       - name: 4. Queue scored briefs for Diploman Times & Subdomain
         working-directory: ${{ github.workspace }}
@@ -127,7 +115,7 @@ jobs:
         working-directory: ${{ github.workspace }}
         run: |
           VERTICAL="${{ steps.run_meta.outputs.vertical }}"
-          RUN_DATE="${{ steps.extract_meta.outputs.effective_date }}"
+          RUN_DATE="${{ steps.run_meta.outputs.run_date_utc }}"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
