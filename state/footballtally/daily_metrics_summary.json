@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-22",
-  "effective_data_date": "2026-12-21",
-  "latest_match_date_utc": "2026-12-21",
-  "latest_matchday_date": "2026-12-21",
+  "run_date_utc": "2026-12-23",
+  "effective_data_date": "2026-12-22",
+  "latest_match_date_utc": "2026-12-22",
+  "latest_matchday_date": "2026-12-22",
   "hasNewMatchOutcomes": false,
   "has_new_matches": false,
   "newMatchesCountOnDate": 0,
@@ -11,133 +11,34 @@
   "is_quiet_weekday_rotation": true,
   "vertical": "footballtally",
   "tracked_league_count": 8,
-  "active_league_code": "SA",
-  "active_league_name": "Serie A",
-  "next_fixture_date_utc": "2027-01-02",
-  "upcoming_fixture_count": 220,
-  "next_fixture": {
-    "id": 558473,
-    "week": 17,
-    "home": "Cagliari",
-    "away": "Genoa",
-    "utcDate": "2027-01-02T11:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  "next_fixtures": [
-    {
-      "id": 558473,
-      "week": 17,
-      "home": "Cagliari",
-      "away": "Genoa",
-      "utcDate": "2027-01-02T11:30:00Z",
-      "status": "TIMED",
-      "venue": ""
-    },
-    {
-      "id": 558474,
-      "week": 17,
-      "home": "Torino",
-      "away": "Venezia FC",
-      "utcDate": "2027-01-02T14:00:00Z",
-      "status": "TIMED",
-      "venue": ""
-    },
-    {
-      "id": 558478,
-      "week": 17,
-      "home": "Fiorentina",
-      "away": "Lazio",
-      "utcDate": "2027-01-02T14:00:00Z",
-      "status": "TIMED",
-      "venue": ""
-    },
-    {
-      "id": 558471,
-      "week": 17,
-      "home": "Roma",
-      "away": "Frosinone",
-      "utcDate": "2027-01-02T17:00:00Z",
-      "status": "TIMED",
-      "venue": ""
-    },
-    {
-      "id": 558475,
-      "week": 17,
-      "home": "Monza",
-      "away": "Milan",
-      "utcDate": "2027-01-02T19:45:00Z",
-      "status": "TIMED",
-      "venue": ""
-    },
-    {
-      "id": 558476,
-      "week": 17,
-      "home": "Inter",
-      "away": "Sassuolo",
-      "utcDate": "2027-01-03T11:30:00Z",
-      "status": "TIMED",
-      "venue": ""
-    },
-    {
-      "id": 558469,
-      "week": 17,
-      "home": "Udinese",
-      "away": "Atalanta",
-      "utcDate": "2027-01-03T14:00:00Z",
-      "status": "TIMED",
-      "venue": ""
-    },
-    {
-      "id": 558470,
-      "week": 17,
-      "home": "Como 1907",
-      "away": "Lecce",
-      "utcDate": "2027-01-03T14:00:00Z",
-      "status": "TIMED",
-      "venue": ""
-    },
-    {
-      "id": 558472,
-      "week": 17,
-      "home": "Parma",
-      "away": "Napoli",
-      "utcDate": "2027-01-03T17:00:00Z",
-      "status": "TIMED",
-      "venue": ""
-    },
-    {
-      "id": 558477,
-      "week": 17,
-      "home": "Bologna",
-      "away": "Juventus",
-      "utcDate": "2027-01-03T19:45:00Z",
-      "status": "TIMED",
-      "venue": ""
-    }
-  ],
-  "top_primary_entity": "Roma",
-  "top_primary_score": 26,
-  "top_weak_points_club": "Lazio",
-  "maxWeakPoints": 18,
-  "lowest_weak_points_club": "Fiorentina",
-  "minWeakPoints": 1,
+  "active_league_code": "BSA",
+  "active_league_name": "Campeonato Brasileiro Serie A",
+  "next_fixture_date_utc": null,
+  "upcoming_fixture_count": 0,
+  "next_fixture": null,
+  "next_fixtures": [],
+  "top_primary_entity": "Flamengo",
+  "top_primary_score": 53,
+  "top_weak_points_club": "Cruzeiro",
+  "maxWeakPoints": 43,
+  "lowest_weak_points_club": "Internacional",
+  "minWeakPoints": 13,
   "hasWeakPointsDivergence": true,
   "maxPositiveDelta": 30,
   "maxNegativeDelta": 0,
   "flatTopWatchCount": 8,
   "hasPostSpikeReversion": false,
   "creepStreakDays": 0,
-  "hasPrimarySecondarySplit": true,
-  "hasInverseDivergence": true,
+  "hasPrimarySecondarySplit": false,
+  "hasInverseDivergence": false,
   "hasThroughputGap": false,
   "hasStabilityLead": false,
-  "hasDualTopTier": false,
+  "hasDualTopTier": true,
   "maxZoneClusterCount": 1,
   "hasCorridorOrDerbyDriver": false,
   "isTopMarginTight": false,
   "hasBottomTierDrag": false,
-  "hasTierCrossover": true,
+  "hasTierCrossover": false,
   "hasFiscalOrFundingTrigger": false,
   "hasLeadershipOrTacticalShift": false,
   "hasAccountabilityOrDisciplineEvent": false,
@@ -149,140 +50,140 @@
   "active_league_standings": {
     "dft_top3": [
       {
-        "club": "Roma",
-        "code": "ROM",
-        "dft_pts": 26,
-        "std_pts": 33,
-        "weak_points": 7
+        "club": "Flamengo",
+        "code": "FLA",
+        "dft_pts": 53,
+        "std_pts": 82,
+        "weak_points": 29
       },
       {
-        "club": "Lazio",
-        "code": "LAZ",
-        "dft_pts": 24,
-        "std_pts": 42,
-        "weak_points": 18
+        "club": "Palmeiras",
+        "code": "PAL",
+        "dft_pts": 38,
+        "std_pts": 75,
+        "weak_points": 37
       },
       {
-        "club": "Como 1907",
-        "code": "COM",
-        "dft_pts": 20,
-        "std_pts": 33,
-        "weak_points": 13
+        "club": "Fluminense",
+        "code": "FLU",
+        "dft_pts": 33,
+        "std_pts": 63,
+        "weak_points": 30
       }
     ],
     "dft_bottom3": [
       {
-        "club": "Venezia FC",
-        "code": "VEN",
-        "dft_pts": 4,
-        "std_pts": 11,
-        "weak_points": 7
+        "club": "Chapecoense",
+        "code": "CHA",
+        "dft_pts": 10,
+        "std_pts": 25,
+        "weak_points": 15
       },
       {
-        "club": "Udinese",
-        "code": "UDI",
-        "dft_pts": 6,
-        "std_pts": 12,
-        "weak_points": 6
+        "club": "Clube do Remo",
+        "code": "CLU",
+        "dft_pts": 15,
+        "std_pts": 32,
+        "weak_points": 17
       },
       {
-        "club": "Lecce",
-        "code": "LEC",
-        "dft_pts": 6,
-        "std_pts": 13,
-        "weak_points": 7
+        "club": "Corinthians",
+        "code": "COR",
+        "dft_pts": 17,
+        "std_pts": 47,
+        "weak_points": 30
       }
     ],
     "std_top3": [
       {
-        "club": "Lazio",
-        "code": "LAZ",
-        "dft_pts": 24,
-        "std_pts": 42,
-        "weak_points": 18
+        "club": "Flamengo",
+        "code": "FLA",
+        "dft_pts": 53,
+        "std_pts": 82,
+        "weak_points": 29
       },
       {
-        "club": "Inter",
-        "code": "INT",
-        "dft_pts": 19,
-        "std_pts": 37,
-        "weak_points": 18
+        "club": "Palmeiras",
+        "code": "PAL",
+        "dft_pts": 38,
+        "std_pts": 75,
+        "weak_points": 37
       },
       {
-        "club": "Milan",
-        "code": "MIL",
-        "dft_pts": 19,
-        "std_pts": 35,
-        "weak_points": 16
+        "club": "Cruzeiro",
+        "code": "CRU",
+        "dft_pts": 29,
+        "std_pts": 72,
+        "weak_points": 43
       }
     ],
     "std_bottom3": [
       {
-        "club": "Venezia FC",
-        "code": "VEN",
-        "dft_pts": 4,
-        "std_pts": 11,
-        "weak_points": 7
+        "club": "Chapecoense",
+        "code": "CHA",
+        "dft_pts": 10,
+        "std_pts": 25,
+        "weak_points": 15
       },
       {
-        "club": "Parma",
-        "code": "PAR",
-        "dft_pts": 7,
-        "std_pts": 11,
-        "weak_points": 4
+        "club": "Clube do Remo",
+        "code": "CLU",
+        "dft_pts": 15,
+        "std_pts": 32,
+        "weak_points": 17
       },
       {
-        "club": "Udinese",
-        "code": "UDI",
-        "dft_pts": 6,
-        "std_pts": 12,
-        "weak_points": 6
+        "club": "Internacional",
+        "code": "INT",
+        "dft_pts": 28,
+        "std_pts": 41,
+        "weak_points": 13
       }
     ],
     "weak_points_top3": [
       {
-        "club": "Lazio",
-        "code": "LAZ",
-        "dft_pts": 24,
-        "std_pts": 42,
-        "weak_points": 18
+        "club": "Cruzeiro",
+        "code": "CRU",
+        "dft_pts": 29,
+        "std_pts": 72,
+        "weak_points": 43
       },
       {
-        "club": "Inter",
-        "code": "INT",
-        "dft_pts": 19,
-        "std_pts": 37,
-        "weak_points": 18
+        "club": "Palmeiras",
+        "code": "PAL",
+        "dft_pts": 38,
+        "std_pts": 75,
+        "weak_points": 37
       },
       {
-        "club": "Milan",
-        "code": "MIL",
-        "dft_pts": 19,
-        "std_pts": 35,
-        "weak_points": 16
+        "club": "Bahia",
+        "code": "BAH",
+        "dft_pts": 25,
+        "std_pts": 60,
+        "weak_points": 35
       }
     ],
     "weak_points_bottom3": [
       {
-        "club": "Fiorentina",
-        "code": "FIO",
-        "dft_pts": 11,
-        "std_pts": 12,
-        "weak_points": 1
+        "club": "Internacional",
+        "code": "INT",
+        "dft_pts": 28,
+        "std_pts": 41,
+        "weak_points": 13
       },
       {
-        "club": "Monza",
-        "code": "MON",
-        "dft_pts": 15,
-        "std_pts": 19,
-        "weak_points": 4
+        "club": "Vitória",
+        "code": "VIT",
+        "dft_pts": 29,
+        "std_pts": 44,
+        "weak_points": 15
       },
       {
-        "club": "Parma",
-        "code": "PAR",
-        "dft_pts": 7,
-        "std_pts": 11,
-        "weak_points": 4
+        "club": "Chapecoense",
+        "code": "CHA",
+        "dft_pts": 10,
+        "std_pts": 25,
+        "weak_points": 15
       }
     ]
   },
@@ -450,19 +351,19 @@
     {
       "code": "PPL",
       "name": "Primeira Liga",
-      "completed_match_count": 132,
-      "latest_match_utc": "2026-12-21T20:45:00Z",
-      "latest_match_date": "2026-12-21",
+      "completed_match_count": 134,
+      "latest_match_utc": "2026-12-22T20:45:00Z",
+      "latest_match_date": "2026-12-22",
       "has_half_telemetry": true,
       "half_telemetry_coverage": 1,
-      "next_fixture_date": "2026-12-22",
-      "upcoming_fixture_count": 174,
+      "next_fixture_date": "2026-12-27",
+      "upcoming_fixture_count": 172,
       "next_fixture": {
-        "id": 567384,
-        "week": 15,
-        "home": "Braga",
-        "away": "Acad. Viseu",
-        "utcDate": "2026-12-22T18:45:00Z",
+        "id": 567395,
+        "week": 16,
+        "home": "Santa Clara",
+        "away": "Amadora",
+        "utcDate": "2026-12-27T15:30:00Z",
         "status": "TIMED",
         "venue": ""
       },
@@ -473,7 +374,7 @@
       "top_weak_points_club": "Porto",
       "top_weak_points": 23,
       "lowest_weak_points_club": "Estoril Praia",
-      "lowest_weak_points": 1
+      "lowest_weak_points": 0
     },
     {
       "code": "SA",

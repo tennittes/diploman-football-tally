@@ -3,14 +3,6 @@
   "vertical": "footballtally",
   "entries": [
     {
-      "run_date_utc": "2026-11-24",
-      "vertical": "footballtally",
-      "angle_id": "03",
-      "angle_name": "",
-      "family": "baseline_deviations",
-      "opening_class": "streak_first"
-    },
-    {
       "run_date_utc": "2026-11-25",
       "vertical": "footballtally",
       "angle_id": "06",
@@ -277,6 +269,16 @@
       "angle_name": "",
       "family": "temporal_rollover_trajectory",
       "opening_class": "rollover_first"
+    },
+    {
+      "run_date_utc": "2026-12-23",
+      "effective_data_date": "2026-12-22",
+      "cadence_mode": "midweek_synthesis",
+      "vertical": "footballtally",
+      "angle_id": "01",
+      "angle_name": "",
+      "family": "baseline_deviations",
+      "opening_class": "entity_first"
     }
   ]
 }

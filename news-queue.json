@@ -1057,7 +1057,112 @@
         "Table-inflation telemetry across all 8 competitions shows average peak Weak Points of 21.4 WP, stretching from Ligue 1 (15 WP) to Campeonato Brasileiro Serie A (43 WP) across 1337 remaining season fixtures.",
         "Within the active Serie A spotlight, individual club anchors include Roma (26 DFT pts), Lazio (42 STD pts), and Weak Points watch leader Lazio (18 WP). Inspect the full club-by-club DFT vs. Standard tables and matchday fixtures on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>."
       ]
+    },
+    {
+      "type": "scored_brief",
+      "id": "scored-ftb-2026-12-23",
+      "run_date_utc": "2026-12-23",
+      "effective_data_date": "2026-12-22",
+      "cadence_mode": "midweek_synthesis",
+      "status": "queued",
+      "published": false,
+      "publish_after_utc": "2026-12-23T08:00:00.000Z",
+      "publish_window_utc": "08:00-08:59 UTC",
+      "publish_window_wat": "09:00-09:59 WAT",
+      "prepared_at_utc": "2026-12-23T10:28:41.502Z",
+      "queued_at_utc": "2026-12-23T10:28:41.502Z",
+      "target_url": "https://www.diplomantimes.com",
+      "vertical": "footballtally",
+      "league_code": "8-LEAGUE",
+      "league_name": "8-League Telemetry",
+      "club": "Flamengo",
+      "source_domain": "https://footballtally.diplomantimes.com/",
+      "angle_id": "01",
+      "angle_name": "",
+      "angle_family": "baseline_deviations",
+      "opening_class": "entity_first",
+      "headline_skeleton": "[Entity] Posts [Delta] Surge to Hold Top Spot",
+      "lede_rule": "Sentence 1 states the lead movement and score; Sentence 2 compares against the nearest challenger.",
+      "title": "8-League Macro Telemetry (2026-12-23): 30.5 Avg DFT Leader Pts Across 3 Split Tables",
+      "summary": "Collective standings across 8 domestic competitions average 30.5 DFT leader points (45.3 STD) on 2026-12-23, with 3 of 8 leagues split between DFT and STD leaders.",
+      "social_excerpt": "8-League Macro Telemetry (2026-12-23): 30.5 Avg DFT Leader Pts Across 3 Split Tables\n\nCollective standings across 8 domestic competitions average 30.5 DFT leader points (45.3 STD) on 2026-12-23, with 3 of 8 leagues split between DFT and STD leaders.\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
+      "labels": [
+        "News Report",
+        "Diploman Times",
+        "Football Tally",
+        "8-League Macro",
+        "Angle 01"
+      ],
+      "featured_image": {
+        "src": "",
+        "league_code": "8-LEAGUE",
+        "league_name": "8-League Telemetry",
+        "club": "Flamengo",
+        "club_slug": "flamengo",
+        "angle_id": "01",
+        "slot_type": "main",
+        "chart_mode": "cross_league",
+        "chart_bars": [
+          {
+            "label": "Flamengo (53 pts)",
+            "club": "Flamengo",
+            "league_code": "BSA",
+            "dft_pts": 53,
+            "std_pts": 82,
+            "weak_points": 43
+          },
+          {
+            "label": "Barça (41 pts)",
+            "club": "Barça",
+            "league_code": "PD",
+            "dft_pts": 41,
+            "std_pts": 51,
+            "weak_points": 19
+          },
+          {
+            "label": "PSV (35 pts)",
+            "club": "PSV",
+            "league_code": "DED",
+            "dft_pts": 35,
+            "std_pts": 41,
+            "weak_points": 17
+          },
+          {
+            "label": "SL Benfica (28 pts)",
+            "club": "SL Benfica",
+            "league_code": "PPL",
+            "dft_pts": 28,
+            "std_pts": 43,
+            "weak_points": 23
+          },
+          {
+            "label": "Roma (26 pts)",
+            "club": "Roma",
+            "league_code": "SA",
+            "dft_pts": 26,
+            "std_pts": 42,
+            "weak_points": 18
+          },
+          {
+            "label": "Leverkusen (22 pts)",
+            "club": "Leverkusen",
+            "league_code": "BL1",
+            "dft_pts": 22,
+            "std_pts": 31,
+            "weak_points": 17
+          }
+        ],
+        "alt": "8-League Telemetry — Flamengo Football Tally Telemetry",
+        "aria_label": "8-League Telemetry Flamengo Diploman Football Tally",
+        "target_url": "https://footballtally.diplomantimes.com"
+      },
+      "lead_narrative": "Aggregating standings across all 8 tracked domestic leagues on 2026-12-23 (latest match baseline 2026-12-22), mean leader output stands at 30.5 DFT points versus 45.3 Standard points, with 3 of 8 competitions carrying split table leaders and 5 fully aligned.",
+      "story_body": [
+        "By confederation on 2026-12-23, macro averages break down across UEFA (7 leagues: 27.3 avg leader DFT, 18.3 avg peak WP, 3/7 split); CONMEBOL (1 league: 53.0 avg leader DFT, 43.0 avg peak WP, 0/1 split). Across individual competitions, leader benchmarks currently rank BSA (53 DFT / 82 STD), PD (41 DFT / 51 STD), DED (35 DFT / 41 STD), PPL (28 DFT / 43 STD), SA (26 DFT / 42 STD), BL1 (22 DFT / 31 STD), FL1 (20 DFT / 35 STD), and PL (19 DFT / 37 STD).",
+        "Table-inflation telemetry across all 8 competitions shows average peak Weak Points of 21.4 WP, stretching from Ligue 1 (15 WP) to Campeonato Brasileiro Serie A (43 WP) across 1335 remaining season fixtures.",
+        "Within the active Campeonato Brasileiro Serie A spotlight, individual club anchors include Flamengo (53 DFT pts), Flamengo (82 STD pts), and Weak Points watch leader Cruzeiro (43 WP). Inspect the full club-by-club DFT vs. Standard tables and matchday fixtures on <a href=\"https://footballtally.diplomantimes.com/\">Diploman Football Tally</a>."
+      ]
     }
   ],
-  "updated_at_utc": "2026-12-22T10:56:01.749Z"
+  "updated_at_utc": "2026-12-23T10:28:41.502Z"
 }
