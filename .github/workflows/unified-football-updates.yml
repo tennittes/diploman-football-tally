@@ -2,6 +2,11 @@ name: Unified Football Updates
 
 on:
   workflow_dispatch:
+    inputs:
+      run_date_utc:
+        description: "Optional UTC date override (YYYY-MM-DD) if supported by sub-workflows"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -37,5 +42,3 @@ jobs:
   ticker-sync:
     needs: goalkeepers
     uses: ./.github/workflows/ticker-sync.yml
-    secrets:
-      FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
