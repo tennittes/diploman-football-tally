@@ -296,6 +296,14 @@
     "assists": 2
   },
   {
+    "player": "Luis Suárez",
+    "club": "Sporting Clube de Portugal",
+    "league": "Primeira Liga",
+    "leagueShort": "PPL",
+    "goals": 9,
+    "assists": 2
+  },
+  {
     "player": "Nicolas Jackson",
     "club": "Aston Villa FC",
     "league": "Premier League",
@@ -324,14 +332,6 @@
     "club": "AFC Ajax",
     "league": "Eredivisie",
     "leagueShort": "DED",
-    "goals": 9,
-    "assists": 1
-  },
-  {
-    "player": "Luis Suárez",
-    "club": "Sporting Clube de Portugal",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
     "goals": 9,
     "assists": 1
   },
@@ -528,6 +528,14 @@
     "assists": 2
   },
   {
+    "player": "Pau Victor Delgado",
+    "club": "Sporting Clube de Braga",
+    "league": "Primeira Liga",
+    "leagueShort": "PPL",
+    "goals": 7,
+    "assists": 2
+  },
+  {
     "player": "Anastasios Douvikas",
     "club": "Como 1907",
     "league": "Serie A",
@@ -592,8 +600,8 @@
     "assists": 2
   },
   {
-    "player": "Pau Victor Delgado",
-    "club": "Sporting Clube de Braga",
+    "player": "Rodrigo Zalazar",
+    "club": "Sporting Clube de Portugal",
     "league": "Primeira Liga",
     "leagueShort": "PPL",
     "goals": 6,
@@ -628,14 +636,6 @@
     "club": "Le Mans FC",
     "league": "Ligue 1",
     "leagueShort": "FL1",
-    "goals": 6,
-    "assists": 0
-  },
-  {
-    "player": "Dawda Camara",
-    "club": "FC Alverca",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
     "goals": 6,
     "assists": 0
   }
