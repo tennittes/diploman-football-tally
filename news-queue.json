@@ -1069,13 +1069,13 @@
       "publish_after_utc": "2026-12-23T08:00:00.000Z",
       "publish_window_utc": "08:00-08:59 UTC",
       "publish_window_wat": "09:00-09:59 WAT",
-      "prepared_at_utc": "2026-12-23T10:28:41.502Z",
-      "queued_at_utc": "2026-12-23T10:28:41.502Z",
+      "prepared_at_utc": "2026-12-23T11:00:02.466Z",
+      "queued_at_utc": "2026-12-23T11:00:02.466Z",
       "target_url": "https://www.diplomantimes.com",
       "vertical": "footballtally",
       "league_code": "8-LEAGUE",
       "league_name": "8-League Telemetry",
-      "club": "Flamengo",
+      "club": "Cruzeiro",
       "source_domain": "https://footballtally.diplomantimes.com/",
       "angle_id": "01",
       "angle_name": "",
@@ -1083,9 +1083,9 @@
       "opening_class": "entity_first",
       "headline_skeleton": "[Entity] Posts [Delta] Surge to Hold Top Spot",
       "lede_rule": "Sentence 1 states the lead movement and score; Sentence 2 compares against the nearest challenger.",
-      "title": "8-League Macro Telemetry (2026-12-23): 30.5 Avg DFT Leader Pts Across 3 Split Tables",
-      "summary": "Collective standings across 8 domestic competitions average 30.5 DFT leader points (45.3 STD) on 2026-12-23, with 3 of 8 leagues split between DFT and STD leaders.",
-      "social_excerpt": "8-League Macro Telemetry (2026-12-23): 30.5 Avg DFT Leader Pts Across 3 Split Tables\n\nCollective standings across 8 domestic competitions average 30.5 DFT leader points (45.3 STD) on 2026-12-23, with 3 of 8 leagues split between DFT and STD leaders.\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
+      "title": "8-League Divergence Audit (2026-12-23): 3/8 Tables Split as Peak Weak Points Average 21.4 WP",
+      "summary": "Collective Weak Points average 21.4 WP across 8 competitions on 2026-12-23; Campeonato Brasileiro Serie A (43 WP) drives peak table drift versus Ligue 1 (15 WP).",
+      "social_excerpt": "8-League Divergence Audit (2026-12-23): 3/8 Tables Split as Peak Weak Points Average 21.4 WP\n\nCollective Weak Points average 21.4 WP across 8 competitions on 2026-12-23; Campeonato Brasileiro Serie A (43 WP) drives peak table drift versus Ligue 1 (15 WP).\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
       "labels": [
         "News Report",
         "Diploman Times",
@@ -1097,66 +1097,66 @@
         "src": "",
         "league_code": "8-LEAGUE",
         "league_name": "8-League Telemetry",
-        "club": "Flamengo",
-        "club_slug": "flamengo",
+        "club": "Cruzeiro",
+        "club_slug": "cruzeiro",
         "angle_id": "01",
         "slot_type": "main",
-        "chart_mode": "cross_league",
+        "chart_mode": "wp_divergence",
         "chart_bars": [
           {
-            "label": "Flamengo (53 pts)",
-            "club": "Flamengo",
+            "label": "Cruzeiro (43 WP)",
+            "club": "Cruzeiro",
             "league_code": "BSA",
             "dft_pts": 53,
             "std_pts": 82,
             "weak_points": 43
           },
           {
-            "label": "Barça (41 pts)",
-            "club": "Barça",
-            "league_code": "PD",
-            "dft_pts": 41,
-            "std_pts": 51,
-            "weak_points": 19
-          },
-          {
-            "label": "PSV (35 pts)",
-            "club": "PSV",
-            "league_code": "DED",
-            "dft_pts": 35,
-            "std_pts": 41,
-            "weak_points": 17
-          },
-          {
-            "label": "SL Benfica (28 pts)",
-            "club": "SL Benfica",
+            "label": "Porto (23 WP)",
+            "club": "Porto",
             "league_code": "PPL",
             "dft_pts": 28,
             "std_pts": 43,
             "weak_points": 23
           },
           {
-            "label": "Roma (26 pts)",
-            "club": "Roma",
+            "label": "Real Madrid (19 WP)",
+            "club": "Real Madrid",
+            "league_code": "PD",
+            "dft_pts": 41,
+            "std_pts": 51,
+            "weak_points": 19
+          },
+          {
+            "label": "Arsenal (19 WP)",
+            "club": "Arsenal",
+            "league_code": "PL",
+            "dft_pts": 19,
+            "std_pts": 37,
+            "weak_points": 19
+          },
+          {
+            "label": "Lazio (18 WP)",
+            "club": "Lazio",
             "league_code": "SA",
             "dft_pts": 26,
             "std_pts": 42,
             "weak_points": 18
           },
           {
-            "label": "Leverkusen (22 pts)",
-            "club": "Leverkusen",
+            "label": "Dortmund (17 WP)",
+            "club": "Dortmund",
             "league_code": "BL1",
             "dft_pts": 22,
             "std_pts": 31,
             "weak_points": 17
           }
         ],
-        "alt": "8-League Telemetry — Flamengo Football Tally Telemetry",
-        "aria_label": "8-League Telemetry Flamengo Diploman Football Tally",
+        "alt": "8-League Telemetry — Cruzeiro Football Tally Telemetry",
+        "aria_label": "8-League Telemetry Cruzeiro Diploman Football Tally",
         "target_url": "https://footballtally.diplomantimes.com"
       },
-      "lead_narrative": "Aggregating standings across all 8 tracked domestic leagues on 2026-12-23 (latest match baseline 2026-12-22), mean leader output stands at 30.5 DFT points versus 45.3 Standard points, with 3 of 8 competitions carrying split table leaders and 5 fully aligned.",
+      "lead_narrative": "Cross-competition divergence telemetry on 2026-12-23 shows 3 of 8 domestic leagues exhibiting split DFT and Standard leaders, with peak Weak Points averaging 21.4 WP—ranging from Ligue 1 (15 WP) to Campeonato Brasileiro Serie A (43 WP).",
       "story_body": [
         "By confederation on 2026-12-23, macro averages break down across UEFA (7 leagues: 27.3 avg leader DFT, 18.3 avg peak WP, 3/7 split); CONMEBOL (1 league: 53.0 avg leader DFT, 43.0 avg peak WP, 0/1 split). Across individual competitions, leader benchmarks currently rank BSA (53 DFT / 82 STD), PD (41 DFT / 51 STD), DED (35 DFT / 41 STD), PPL (28 DFT / 43 STD), SA (26 DFT / 42 STD), BL1 (22 DFT / 31 STD), FL1 (20 DFT / 35 STD), and PL (19 DFT / 37 STD).",
         "Table-inflation telemetry across all 8 competitions shows average peak Weak Points of 21.4 WP, stretching from Ligue 1 (15 WP) to Campeonato Brasileiro Serie A (43 WP) across 1335 remaining season fixtures.",
@@ -1164,5 +1164,5 @@
       ]
     }
   ],
-  "updated_at_utc": "2026-12-23T10:28:41.502Z"
+  "updated_at_utc": "2026-12-23T11:00:02.466Z"
 }

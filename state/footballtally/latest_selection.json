@@ -13,6 +13,7 @@
   "opening_class": "entity_first",
   "headline_skeleton": "[Entity] Posts [Delta] Surge to Hold Top Spot",
   "lede_rule": "Sentence 1 states the lead movement and score; Sentence 2 compares against the nearest challenger.",
+  "stale_baseline_rotation": false,
   "weak_points_context": {
     "has_divergence": true,
     "top_club": "Cruzeiro",
