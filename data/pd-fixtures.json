@@ -117,15 +117,6 @@
     "venue": ""
   },
   {
-    "id": 564817,
-    "week": 19,
-    "home": "Valencia",
-    "away": "Málaga",
-    "utcDate": "2027-01-09T17:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 564810,
     "week": 19,
     "home": "Real Madrid",
@@ -148,6 +139,15 @@
     "week": 19,
     "home": "Espanyol",
     "away": "Real Betis",
+    "utcDate": "2027-01-10T15:15:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 564817,
+    "week": 19,
+    "home": "Valencia",
+    "away": "Málaga",
     "utcDate": "2027-01-10T15:15:00Z",
     "status": "TIMED",
     "venue": ""
