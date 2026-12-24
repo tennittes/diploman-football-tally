@@ -1,28 +1,27 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-23",
-  "run_day_utc": "Wednesday",
+  "run_date_utc": "2026-12-24",
+  "run_day_utc": "Thursday",
   "effective_data_date": "2026-12-22",
   "cadence_mode": "midweek_synthesis",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
   "is_friday_rollover": false,
-  "selected_angle_id": "01",
+  "selected_angle_id": "12",
   "angle_name": "",
-  "family": "baseline_deviations",
-  "opening_class": "entity_first",
-  "headline_skeleton": "[Entity] Posts [Delta] Surge to Hold Top Spot",
-  "lede_rule": "Sentence 1 states the lead movement and score; Sentence 2 compares against the nearest challenger.",
-  "stale_baseline_rotation": false,
+  "family": "tier_shifts",
+  "opening_class": "spread_first",
+  "headline_skeleton": "Top-Three Standings Swing Between [Entity], [RunnerUp], and [ThirdClub] in [League]",
+  "lede_rule": "Sentence 1 identifies the top-three clubs in the swing; Sentence 2 notes the point spread across the podium.",
+  "stale_baseline_rotation": true,
   "weak_points_context": {
     "has_divergence": true,
-    "top_club": "Cruzeiro",
-    "max_weak_points": 43,
-    "lowest_club": "Internacional",
-    "min_weak_points": 13
+    "top_club": "PSG",
+    "max_weak_points": 15,
+    "lowest_club": "Strasbourg",
+    "min_weak_points": 2
   },
   "excluded_recent_ids": [
-    "11",
     "25",
     "03",
     "28",
@@ -33,10 +32,11 @@
     "30",
     "10",
     "07",
-    "23"
+    "23",
+    "01"
   ],
   "excluded_recent_families": [
-    "tier_shifts",
-    "temporal_rollover_trajectory"
+    "temporal_rollover_trajectory",
+    "baseline_deviations"
   ]
 }

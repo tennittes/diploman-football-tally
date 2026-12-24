@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-23",
+  "run_date_utc": "2026-12-24",
   "effective_data_date": "2026-12-22",
   "latest_match_date_utc": "2026-12-22",
   "latest_matchday_date": "2026-12-22",
@@ -11,18 +11,108 @@
   "is_quiet_weekday_rotation": true,
   "vertical": "footballtally",
   "tracked_league_count": 8,
-  "active_league_code": "BSA",
-  "active_league_name": "Campeonato Brasileiro Serie A",
-  "next_fixture_date_utc": null,
-  "upcoming_fixture_count": 0,
-  "next_fixture": null,
-  "next_fixtures": [],
-  "top_primary_entity": "Flamengo",
-  "top_primary_score": 53,
-  "top_weak_points_club": "Cruzeiro",
-  "maxWeakPoints": 43,
-  "lowest_weak_points_club": "Internacional",
-  "minWeakPoints": 13,
+  "active_league_code": "FL1",
+  "active_league_name": "Ligue 1",
+  "next_fixture_date_utc": "2027-01-02",
+  "upcoming_fixture_count": 180,
+  "next_fixture": {
+    "id": 559587,
+    "week": 15,
+    "home": "Brest",
+    "away": "Marseille",
+    "utcDate": "2027-01-02T16:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  "next_fixtures": [
+    {
+      "id": 559587,
+      "week": 15,
+      "home": "Brest",
+      "away": "Marseille",
+      "utcDate": "2027-01-02T16:00:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 559588,
+      "week": 15,
+      "home": "Troyes",
+      "away": "Stade Rennais",
+      "utcDate": "2027-01-02T20:00:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 559589,
+      "week": 15,
+      "home": "Toulouse",
+      "away": "Angers SCO",
+      "utcDate": "2027-01-02T20:00:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 559590,
+      "week": 15,
+      "home": "Monaco",
+      "away": "Nice",
+      "utcDate": "2027-01-02T20:00:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 559592,
+      "week": 15,
+      "home": "Lorient",
+      "away": "Auxerre",
+      "utcDate": "2027-01-02T20:00:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 559586,
+      "week": 15,
+      "home": "Le Mans",
+      "away": "Olympique Lyon",
+      "utcDate": "2027-01-03T14:00:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 559591,
+      "week": 15,
+      "home": "Paris FC",
+      "away": "Le Havre",
+      "utcDate": "2027-01-03T16:15:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 559593,
+      "week": 15,
+      "home": "Lille",
+      "away": "Strasbourg",
+      "utcDate": "2027-01-03T16:15:00Z",
+      "status": "TIMED",
+      "venue": ""
+    },
+    {
+      "id": 559585,
+      "week": 15,
+      "home": "RC Lens",
+      "away": "PSG",
+      "utcDate": "2027-01-03T19:45:00Z",
+      "status": "TIMED",
+      "venue": ""
+    }
+  ],
+  "top_primary_entity": "PSG",
+  "top_primary_score": 20,
+  "top_weak_points_club": "PSG",
+  "maxWeakPoints": 15,
+  "lowest_weak_points_club": "Strasbourg",
+  "minWeakPoints": 2,
   "hasWeakPointsDivergence": true,
   "maxPositiveDelta": 30,
   "maxNegativeDelta": 0,
@@ -50,140 +140,140 @@
   "active_league_standings": {
     "dft_top3": [
       {
-        "club": "Flamengo",
-        "code": "FLA",
-        "dft_pts": 53,
-        "std_pts": 82,
-        "weak_points": 29
+        "club": "PSG",
+        "code": "PSG",
+        "dft_pts": 20,
+        "std_pts": 35,
+        "weak_points": 15
       },
       {
-        "club": "Palmeiras",
-        "code": "PAL",
-        "dft_pts": 38,
-        "std_pts": 75,
-        "weak_points": 37
+        "club": "Olympique Lyon",
+        "code": "OLY",
+        "dft_pts": 13,
+        "std_pts": 23,
+        "weak_points": 10
       },
       {
-        "club": "Fluminense",
-        "code": "FLU",
-        "dft_pts": 33,
-        "std_pts": 63,
-        "weak_points": 30
+        "club": "Stade Rennais",
+        "code": "STA",
+        "dft_pts": 13,
+        "std_pts": 23,
+        "weak_points": 10
       }
     ],
     "dft_bottom3": [
       {
-        "club": "Chapecoense",
-        "code": "CHA",
-        "dft_pts": 10,
-        "std_pts": 25,
-        "weak_points": 15
+        "club": "Le Havre",
+        "code": "LE ",
+        "dft_pts": 5,
+        "std_pts": 8,
+        "weak_points": 3
       },
       {
-        "club": "Clube do Remo",
-        "code": "CLU",
-        "dft_pts": 15,
-        "std_pts": 32,
-        "weak_points": 17
+        "club": "Angers SCO",
+        "code": "ANG",
+        "dft_pts": 5,
+        "std_pts": 11,
+        "weak_points": 6
       },
       {
-        "club": "Corinthians",
-        "code": "COR",
-        "dft_pts": 17,
-        "std_pts": 47,
-        "weak_points": 30
+        "club": "Le Mans",
+        "code": "LE ",
+        "dft_pts": 5,
+        "std_pts": 15,
+        "weak_points": 10
       }
     ],
     "std_top3": [
       {
-        "club": "Flamengo",
-        "code": "FLA",
-        "dft_pts": 53,
-        "std_pts": 82,
-        "weak_points": 29
+        "club": "PSG",
+        "code": "PSG",
+        "dft_pts": 20,
+        "std_pts": 35,
+        "weak_points": 15
       },
       {
-        "club": "Palmeiras",
-        "code": "PAL",
-        "dft_pts": 38,
-        "std_pts": 75,
-        "weak_points": 37
+        "club": "Marseille",
+        "code": "MAR",
+        "dft_pts": 12,
+        "std_pts": 27,
+        "weak_points": 15
       },
       {
-        "club": "Cruzeiro",
-        "code": "CRU",
-        "dft_pts": 29,
-        "std_pts": 72,
-        "weak_points": 43
+        "club": "Paris FC",
+        "code": "PAR",
+        "dft_pts": 10,
+        "std_pts": 24,
+        "weak_points": 14
       }
     ],
     "std_bottom3": [
       {
-        "club": "Chapecoense",
-        "code": "CHA",
-        "dft_pts": 10,
-        "std_pts": 25,
-        "weak_points": 15
+        "club": "Le Havre",
+        "code": "LE ",
+        "dft_pts": 5,
+        "std_pts": 8,
+        "weak_points": 3
       },
       {
-        "club": "Clube do Remo",
-        "code": "CLU",
-        "dft_pts": 15,
-        "std_pts": 32,
-        "weak_points": 17
+        "club": "Angers SCO",
+        "code": "ANG",
+        "dft_pts": 5,
+        "std_pts": 11,
+        "weak_points": 6
       },
       {
-        "club": "Internacional",
-        "code": "INT",
-        "dft_pts": 28,
-        "std_pts": 41,
-        "weak_points": 13
+        "club": "Auxerre",
+        "code": "AUX",
+        "dft_pts": 7,
+        "std_pts": 13,
+        "weak_points": 6
       }
     ],
     "weak_points_top3": [
       {
-        "club": "Cruzeiro",
-        "code": "CRU",
-        "dft_pts": 29,
-        "std_pts": 72,
-        "weak_points": 43
+        "club": "PSG",
+        "code": "PSG",
+        "dft_pts": 20,
+        "std_pts": 35,
+        "weak_points": 15
       },
       {
-        "club": "Palmeiras",
-        "code": "PAL",
-        "dft_pts": 38,
-        "std_pts": 75,
-        "weak_points": 37
+        "club": "Marseille",
+        "code": "MAR",
+        "dft_pts": 12,
+        "std_pts": 27,
+        "weak_points": 15
       },
       {
-        "club": "Bahia",
-        "code": "BAH",
-        "dft_pts": 25,
-        "std_pts": 60,
-        "weak_points": 35
+        "club": "Paris FC",
+        "code": "PAR",
+        "dft_pts": 10,
+        "std_pts": 24,
+        "weak_points": 14
       }
     ],
     "weak_points_bottom3": [
       {
-        "club": "Internacional",
-        "code": "INT",
-        "dft_pts": 28,
-        "std_pts": 41,
-        "weak_points": 13
+        "club": "Strasbourg",
+        "code": "STR",
+        "dft_pts": 11,
+        "std_pts": 13,
+        "weak_points": 2
       },
       {
-        "club": "Vitória",
-        "code": "VIT",
-        "dft_pts": 29,
-        "std_pts": 44,
-        "weak_points": 15
+        "club": "Le Havre",
+        "code": "LE ",
+        "dft_pts": 5,
+        "std_pts": 8,
+        "weak_points": 3
       },
       {
-        "club": "Chapecoense",
-        "code": "CHA",
-        "dft_pts": 10,
-        "std_pts": 25,
-        "weak_points": 15
+        "club": "Auxerre",
+        "code": "AUX",
+        "dft_pts": 7,
+        "std_pts": 13,
+        "weak_points": 6
       }
     ]
   },
