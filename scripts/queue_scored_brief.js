@@ -113,6 +113,16 @@ function normalizeFingerprintText(value) {
     .toLowerCase();
 }
 
+function filterStandingsForLeague(rows, activeCode) {
+  const list = Array.isArray(rows) ? rows : [];
+  const target = String(activeCode || "").trim().toUpperCase();
+  const scoped = list.filter((r) => {
+    const code = String(r?.league_code || r?.leagueCode || "").trim().toUpperCase();
+    return !code || code === target;
+  });
+  return scoped.length ? scoped : list;
+}
+
 function resolveFootballFeaturedImage({
   selection = {},
   metrics = {},
@@ -225,15 +235,6 @@ function formatNum(val, decimals = 1) {
   return n.toFixed(decimals);
 }
 
-function formatList(items, formatter, conjunction = "and") {
-  const list = Array.isArray(items) ? items.filter(Boolean) : [];
-  if (list.length === 0) return "";
-  const formatted = list.map((item, idx) => formatter(item, idx));
-  if (formatted.length === 1) return formatted[0];
-  if (formatted.length === 2) return `${formatted[0]} ${conjunction} ${formatted[1]}`;
-  return `${formatted.slice(0, -1).join(", ")}, ${conjunction} ${formatted[formatted.length - 1]}`;
-}
-
 function normalizeUtcDate(dateStr, fallbackDate) {
   const raw = String(dateStr || "").trim().slice(0, 10);
   if (/^\d{4}-\d{2}-\d{2}$/.test(raw)) return raw;
@@ -243,7 +244,7 @@ function normalizeUtcDate(dateStr, fallbackDate) {
 function getUtcDow(dateStr) {
   const clean = String(dateStr || "").slice(0, 10);
   const d = new Date(`${clean}T00:00:00Z`);
-  return Number.isNaN(d.getTime()) ? 1 : d.getUTCDay(); // 0=Sun..6=Sat
+  return Number.isNaN(d.getTime()) ? 1 : d.getUTCDay();
 }
 
 function getUtcWeekdayName(dateStr) {
@@ -266,12 +267,13 @@ function formatKickoffUtc(utcIso) {
 
 function escapeXml(str) {
   return String(str ?? "")
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&apos;");
+    .replace(/&/g, "&")
+    .replace(/</g, "<")
+    .replace(/>/g, ">")
+    .replace(/"/g, """)
+    .replace(/'/g, "'");
 }
+
 function getVerticalSchedule(vertical) {
   const key = String(vertical || "footballtally").toLowerCase();
   return (
@@ -453,15 +455,30 @@ function extractFootballContext(selection, metrics, runDate) {
     activeCode;
 
   const standings = metrics.active_league_standings || {};
-  const dftTop3 = Array.isArray(standings.dft_top3) ? standings.dft_top3 : [];
-  const dftBottom3 = Array.isArray(standings.dft_bottom3) ? standings.dft_bottom3 : [];
-  const stdTop3 = Array.isArray(standings.std_top3) ? standings.std_top3 : [];
-  const wpTop3 = Array.isArray(standings.weak_points_top3) ? standings.weak_points_top3 : [];
-  const wpBottom3 = Array.isArray(standings.weak_points_bottom3) ? standings.weak_points_bottom3 : [];
+  const standingsLeagueCode = String(
+    standings.league_code || metrics.active_league_code || ""
+  ).toUpperCase();
+  const standingsMatchActive = !standingsLeagueCode || standingsLeagueCode === activeCode;
+
+  const dftTop3 = standingsMatchActive
+    ? filterStandingsForLeague(standings.dft_top3, activeCode)
+    : [];
+  const dftBottom3 = standingsMatchActive
+    ? filterStandingsForLeague(standings.dft_bottom3, activeCode)
+    : [];
+  const stdTop3 = standingsMatchActive
+    ? filterStandingsForLeague(standings.std_top3, activeCode)
+    : [];
+  const wpTop3 = standingsMatchActive
+    ? filterStandingsForLeague(standings.weak_points_top3, activeCode)
+    : [];
+  const wpBottom3 = standingsMatchActive
+    ? filterStandingsForLeague(standings.weak_points_bottom3, activeCode)
+    : [];
 
   const dft1 = dftTop3[0] || {
-    club: activeLeagueObj.dft_leader || metrics.top_primary_entity || "Leader",
-    dft_pts: activeLeagueObj.dft_leader_pts ?? metrics.top_primary_score ?? 0,
+    club: activeLeagueObj.dft_leader || "Leader",
+    dft_pts: activeLeagueObj.dft_leader_pts ?? 0,
     std_pts: activeLeagueObj.std_leader_pts ?? 0,
     weak_points: 0
   };
@@ -476,17 +493,17 @@ function extractFootballContext(selection, metrics, runDate) {
   };
 
   const wp1 = wpTop3[0] || {
-    club: activeLeagueObj.top_weak_points_club || metrics.top_weak_points_club || std1.club,
+    club: activeLeagueObj.top_weak_points_club || std1.club,
     dft_pts: std1.dft_pts,
     std_pts: std1.std_pts,
-    weak_points: activeLeagueObj.top_weak_points ?? metrics.maxWeakPoints ?? 0
+    weak_points: activeLeagueObj.top_weak_points ?? 0
   };
 
   const wpLow1 = wpBottom3[0] || {
-    club: activeLeagueObj.lowest_weak_points_club || metrics.lowest_weak_points_club || dft1.club,
+    club: activeLeagueObj.lowest_weak_points_club || dft1.club,
     dft_pts: 0,
     std_pts: 0,
-    weak_points: activeLeagueObj.lowest_weak_points ?? metrics.minWeakPoints ?? 0
+    weak_points: activeLeagueObj.lowest_weak_points ?? 0
   };
 
   const dftBot1 = dftBottom3[0] || wpLow1;
@@ -529,18 +546,37 @@ function extractFootballContext(selection, metrics, runDate) {
   );
   const confStats = computeConfederationStats(leagues);
 
+  const activeClubNames = new Set(
+    [
+      ...dftTop3,
+      ...stdTop3,
+      ...wpTop3,
+      ...dftBottom3,
+      { club: activeLeagueObj.dft_leader },
+      { club: activeLeagueObj.std_leader },
+      { club: activeLeagueObj.top_weak_points_club }
+    ]
+      .map((r) => String(r?.club || "").trim().toLowerCase())
+      .filter(Boolean)
+  );
+  const rawFeatured = String(selection.featured_club || "").trim();
+  const validatedFeaturedClub =
+    rawFeatured && activeClubNames.has(rawFeatured.toLowerCase()) ? rawFeatured : null;
+
   const seenSpotlightClubs = new Set();
   const activeLeagueBars = [];
   for (const row of [...dftTop3, ...stdTop3, ...wpTop3, ...dftBottom3]) {
     const clubName = String(row?.club || "").trim();
     if (!clubName || seenSpotlightClubs.has(clubName.toLowerCase())) continue;
     seenSpotlightClubs.add(clubName.toLowerCase());
+    const dftPts = Math.round(Number(row.dft_pts ?? 0));
+    const stdPts = Math.round(Number(row.std_pts ?? 0));
     activeLeagueBars.push({
-      label: `${clubName} (${formatInt(row.dft_pts)} pts)`,
+      label: clubName,
       club: clubName,
       league_code: activeCode,
-      dft_pts: Math.round(Number(row.dft_pts ?? 0)),
-      std_pts: Math.round(Number(row.std_pts ?? 0)),
+      dft_pts: dftPts,
+      std_pts: stdPts,
       weak_points: Math.round(Number(row.weak_points ?? 0))
     });
     if (activeLeagueBars.length >= 6) break;
@@ -551,7 +587,7 @@ function extractFootballContext(selection, metrics, runDate) {
     const dftPts = Math.round(Number(lg.dft_leader_pts ?? 0));
     const stdPts = Math.round(Number(lg.std_leader_pts ?? dftPts));
     return {
-      label: `${clubName} (${dftPts} pts)`,
+      label: `${clubName} (${String(lg.code || "").toUpperCase()})`,
       club: clubName,
       league_code: String(lg.code || "").toUpperCase(),
       dft_pts: dftPts,
@@ -572,7 +608,7 @@ function extractFootballContext(selection, metrics, runDate) {
     angleId,
     activeCode,
     activeName,
-    featuredClubFromSelection: selection.featured_club || null,
+    featuredClubFromSelection: validatedFeaturedClub,
     activeLeagueObj,
     leagues,
     leaguesSortedByDft,
@@ -677,13 +713,13 @@ function buildFootballSubdomainTableHtml(ctx, dateStr) {
    =========================== */
 function buildFootballSubdomainDispatch(selection, metrics, dateStr, previousSubEntry = null) {
   const ctx = extractFootballContext(selection, metrics, dateStr);
-  const club = ctx.featuredClubFromSelection || ctx.dft1.club || "Club Spotlight";
-  const dft1Name = ctx.dft1.club || club;
-  const dft1Pts = formatInt(ctx.dft1.dft_pts);
-  const std1Name = ctx.std1.club || dft1Name;
-  const std1Pts = formatInt(ctx.std1.std_pts);
-  const wp1Name = ctx.wp1.club || std1Name;
-  const wp1Pts = formatInt(ctx.wp1.weak_points);
+  const dft1Name = ctx.dft1.club || ctx.activeLeagueObj.dft_leader || "Club Spotlight";
+  const dft1Pts = formatInt(ctx.activeLeagueObj.dft_leader_pts ?? ctx.dft1.dft_pts);
+  const std1Name = ctx.std1.club || ctx.activeLeagueObj.std_leader || dft1Name;
+  const std1Pts = formatInt(ctx.activeLeagueObj.std_leader_pts ?? ctx.std1.std_pts);
+  const wp1Name = ctx.wp1.club || ctx.activeLeagueObj.top_weak_points_club || std1Name;
+  const wp1Pts = formatInt(ctx.activeLeagueObj.top_weak_points ?? ctx.wp1.weak_points);
+  const club = ctx.featuredClubFromSelection || dft1Name;
 
   let title;
   let summary;
@@ -711,6 +747,8 @@ function buildFootballSubdomainDispatch(selection, metrics, dateStr, previousSub
   const subP1 = `In ${ctx.activeName} (${ctx.activeCode}), club spotlight <strong>${club}</strong> is tracked against DFT benchmark ${dft1Name} (${dft1Pts} pts) and weak-points watch leader ${wp1Name} (${wp1Pts} WP).`;
   const subP2 = `Full standings and matchday schedules remain live on the <a href="${FOOTBALL_TABLES_URL}">League Tables Hub</a> and <a href="${FOOTBALL_FIXTURES_URL}">Fixtures Hub</a>.`;
 
+  const useCrossLeagueFallback = !ctx.activeLeagueBars.length;
+
   return {
     leagueCode: ctx.activeCode,
     leagueName: ctx.activeName,
@@ -732,8 +770,8 @@ function buildFootballSubdomainDispatch(selection, metrics, dateStr, previousSub
       dateStr,
       targetUrl: FOOTBALL_SUBDOMAIN_URL,
       slotType: "subdomain",
-      chartMode: "active_league",
-      chartBars: ctx.activeLeagueBars
+      chartMode: useCrossLeagueFallback ? "cross_league" : "active_league",
+      chartBars: useCrossLeagueFallback ? ctx.crossLeagueBars : ctx.activeLeagueBars
     })
   };
 }
@@ -750,10 +788,11 @@ function buildFootballDraft(selection, metrics, dateStr, previousMainEntry = nul
 
   const dft1Name = ctx.dft1.club || ctx.activeLeagueObj.dft_leader || "Leader";
   const dft1Pts = formatInt(ctx.activeLeagueObj.dft_leader_pts ?? ctx.dft1.dft_pts);
-  const std1Name = ctx.activeLeagueObj.std_leader || ctx.std1.club || dft1Name;
+  const std1Name = ctx.std1.club || ctx.activeLeagueObj.std_leader || dft1Name;
   const std1Pts = formatInt(ctx.activeLeagueObj.std_leader_pts ?? ctx.std1.std_pts);
-  const wp1Name = ctx.activeLeagueObj.top_weak_points_club || ctx.wp1.club || std1Name;
+  const wp1Name = ctx.wp1.club || ctx.activeLeagueObj.top_weak_points_club || std1Name;
   const wp1Pts = formatInt(ctx.activeLeagueObj.top_weak_points ?? ctx.wp1.weak_points);
+  const club = ctx.featuredClubFromSelection || dft1Name;
 
   let title;
   let summary;
@@ -774,8 +813,8 @@ function buildFootballDraft(selection, metrics, dateStr, previousMainEntry = nul
   } else {
     leagueCodeOut = ctx.activeCode;
     leagueNameOut = ctx.activeName;
-    chartModeOut = "active_league";
-    chartBarsOut = ctx.activeLeagueBars;
+    chartModeOut = ctx.activeLeagueBars.length ? "active_league" : "cross_league";
+    chartBarsOut = ctx.activeLeagueBars.length ? ctx.activeLeagueBars : ctx.crossLeagueBars;
     title = `${ctx.activeName} (${ctx.activeCode}) Telemetry: ${dft1Name} (${dft1Pts} DFT) vs. ${std1Name} (${std1Pts} STD)`;
     summary = `${ctx.dayName} league brief on ${ctx.activeName} (${ctx.activeCode}): ${dft1Name} leads DFT (${dft1Pts} pts), ${std1Name} leads STD (${std1Pts} pts), and ${wp1Name} posts ${wp1Pts} Weak Points.`;
     leadNarrative = `On ${ctx.humanDateWithDay}, <strong>${ctx.activeName}</strong> (${ctx.activeCode}) sets the main-domain football brief with ${dft1Name} at ${dft1Pts} DFT points against ${std1Name} (${std1Pts} STD) and ${wp1Name} (${wp1Pts} Weak Points).`;
@@ -797,7 +836,7 @@ function buildFootballDraft(selection, metrics, dateStr, previousMainEntry = nul
   return {
     leagueCode: leagueCodeOut,
     leagueName: leagueNameOut,
-    club: ctx.featuredClubFromSelection || dft1Name,
+    club,
     effectiveDataDate: ctx.effectiveDataDate,
     title,
     summary,
@@ -809,7 +848,7 @@ function buildFootballDraft(selection, metrics, dateStr, previousMainEntry = nul
       metrics,
       leagueCode: leagueCodeOut,
       leagueName: leagueNameOut,
-      club: ctx.featuredClubFromSelection || dft1Name,
+      club,
       angleId: ctx.angleId,
       dateStr,
       targetUrl: FOOTBALL_SUBDOMAIN_URL,
