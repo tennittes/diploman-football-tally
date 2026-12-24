@@ -7,15 +7,6 @@ const FOOTBALL_SUBDOMAIN_URL = "https://footballtally.diplomantimes.com";
 const FOOTBALL_TABLES_URL = "https://footballtally.diplomantimes.com/p/multi-league-standings-and-analytics.html";
 const FOOTBALL_FIXTURES_URL = "https://footballtally.diplomantimes.com/p/results-and-fixtures-diploman-football.html";
 
-// Strict publication priority order (WAT = UTC+1):
-// Subdomains (Slots 1–3):
-//   1. footballtally:   06:00 WAT => 05:00 UTC (window 05:00-05:59 UTC)
-//   2. policingintel:   07:00 WAT => 06:00 UTC (window 06:00-06:59 UTC)
-//   3. governancescore: 08:00 WAT => 07:00 UTC (window 07:00-07:59 UTC)
-// Main Domain — www.diplomantimes.com (Slots 4–6):
-//   4. footballtally:   09:00 WAT => 08:00 UTC (window 08:00-08:59 UTC)
-//   5. policingintel:   10:00 WAT => 09:00 UTC (window 09:00-09:59 UTC)
-//   6. governancescore: 11:00 WAT => 10:00 UTC (window 10:00-10:59 UTC)
 const VERTICAL_SCHEDULE_CONFIG = {
   footballtally: {
     prefix: "scored-ftb",
@@ -66,18 +57,8 @@ const UTC_WEEKDAY_NAMES = [
 ];
 
 const UTC_MONTH_SHORT = [
-  "Jan",
-  "Feb",
-  "Mar",
-  "Apr",
-  "May",
-  "Jun",
-  "Jul",
-  "Aug",
-  "Sep",
-  "Oct",
-  "Nov",
-  "Dec"
+  "Jan", "Feb", "Mar", "Apr", "May", "Jun",
+  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"
 ];
 
 const LEAGUE_CONFEDERATION = {
@@ -161,7 +142,6 @@ function resolveFootballFeaturedImage({
     ...(selection.league_images && typeof selection.league_images === "object" ? selection.league_images : {})
   };
 
-  // 1. Prefer explicit club-level or league-level image mappings if present
   const mappedClubSrc =
     clubImageMap[cleanClub] ||
     clubImageMap[clubSlug] ||
@@ -234,13 +214,6 @@ function resolveFootballFeaturedImage({
   };
 }
 
-function formatDelta(val) {
-  const n = Number(val ?? 0);
-  if (!Number.isFinite(n)) return "0";
-  if (n > 0) return `+${Number(n.toFixed(2))}`;
-  return `${Number(n.toFixed(2))}`;
-}
-
 function formatInt(val) {
   const n = Number(val ?? 0);
   return Number.isFinite(n) ? String(Math.round(n)) : "0";
@@ -270,7 +243,7 @@ function normalizeUtcDate(dateStr, fallbackDate) {
 function getUtcDow(dateStr) {
   const clean = String(dateStr || "").slice(0, 10);
   const d = new Date(`${clean}T00:00:00Z`);
-  return Number.isNaN(d.getTime()) ? 1 : d.getUTCDay(); // 0=Sun, ..., 6=Sat
+  return Number.isNaN(d.getTime()) ? 1 : d.getUTCDay(); // 0=Sun..6=Sat
 }
 
 function getUtcWeekdayName(dateStr) {
@@ -281,33 +254,23 @@ function formatHumanDateWithWeekday(dateStr) {
   const clean = String(dateStr || "").slice(0, 10);
   const d = new Date(`${clean}T00:00:00Z`);
   if (Number.isNaN(d.getTime())) return clean;
-  const dayName = UTC_WEEKDAY_NAMES[d.getUTCDay()];
-  const monthName = UTC_MONTH_SHORT[d.getUTCMonth()];
-  const dayNum = d.getUTCDate();
-  const year = d.getUTCFullYear();
-  return `${dayName} ${monthName} ${dayNum}, ${year}`;
+  return `${UTC_WEEKDAY_NAMES[d.getUTCDay()]} ${UTC_MONTH_SHORT[d.getUTCMonth()]} ${d.getUTCDate()}, ${d.getUTCFullYear()}`;
 }
 
 function formatKickoffUtc(utcIso) {
   const raw = String(utcIso || "").trim();
   if (!raw) return "TBD";
   const m = raw.match(/^(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})/);
-  if (m) return `${m[1]} ${m[2]} UTC`;
-  return raw;
+  return m ? `${m[1]} ${m[2]} UTC` : raw;
 }
 
 function escapeXml(str) {
-  const amp = String.fromCharCode(38);
-  const lt = String.fromCharCode(60);
-  const gt = String.fromCharCode(62);
-  const quot = String.fromCharCode(34);
-  const apos = String.fromCharCode(39);
   return String(str ?? "")
-    .split(amp).join(amp + "amp;")
-    .split(lt).join(amp + "lt;")
-    .split(gt).join(amp + "gt;")
-    .split(quot).join(amp + "quot;")
-    .split(apos).join(amp + "apos;");
+    .replace(/&/g, "&")
+    .replace(/</g, "<")
+    .replace(/>/g, ">")
+    .replace(/"/g, """)
+    .replace(/'/g, "'");
 }
 
 function getVerticalSchedule(vertical) {
@@ -458,10 +421,11 @@ function extractFootballContext(selection, metrics, runDate) {
   const dayName = getUtcWeekdayName(runDate);
   const humanDateWithDay = formatHumanDateWithWeekday(runDate);
   const isWeekend = dow === 0 || dow === 6;
+  const isWeekendRollup = Boolean(selection.is_weekend_rollup ?? (dow === 0 || dow === 1));
   const angleId = String(selection.selected_angle_id || "01").padStart(2, "0");
 
   const activeCode = String(
-    selection.active_league_code || metrics.active_league_code || "PL"
+    selection.league_code || selection.active_league_code || metrics.active_league_code || "PL"
   ).toUpperCase();
   const leagues = Array.isArray(metrics.leagues) ? metrics.leagues : [];
   const activeLeagueObj =
@@ -484,8 +448,8 @@ function extractFootballContext(selection, metrics, runDate) {
     };
 
   const activeName =
+    selection.league_name ||
     selection.active_league_name ||
-    metrics.active_league_name ||
     activeLeagueObj.name ||
     activeCode;
 
@@ -493,13 +457,12 @@ function extractFootballContext(selection, metrics, runDate) {
   const dftTop3 = Array.isArray(standings.dft_top3) ? standings.dft_top3 : [];
   const dftBottom3 = Array.isArray(standings.dft_bottom3) ? standings.dft_bottom3 : [];
   const stdTop3 = Array.isArray(standings.std_top3) ? standings.std_top3 : [];
-  const stdBottom3 = Array.isArray(standings.std_bottom3) ? standings.std_bottom3 : [];
   const wpTop3 = Array.isArray(standings.weak_points_top3) ? standings.weak_points_top3 : [];
   const wpBottom3 = Array.isArray(standings.weak_points_bottom3) ? standings.weak_points_bottom3 : [];
 
   const dft1 = dftTop3[0] || {
-    club: metrics.top_primary_entity || activeLeagueObj.dft_leader || "Leader",
-    dft_pts: metrics.top_primary_score ?? activeLeagueObj.dft_leader_pts ?? 0,
+    club: activeLeagueObj.dft_leader || metrics.top_primary_entity || "Leader",
+    dft_pts: activeLeagueObj.dft_leader_pts ?? metrics.top_primary_score ?? 0,
     std_pts: activeLeagueObj.std_leader_pts ?? 0,
     weak_points: 0
   };
@@ -512,27 +475,22 @@ function extractFootballContext(selection, metrics, runDate) {
     std_pts: activeLeagueObj.std_leader_pts ?? dft1.std_pts,
     weak_points: activeLeagueObj.top_weak_points ?? 0
   };
-  const std2 = stdTop3[1] || std1;
 
   const wp1 = wpTop3[0] || {
-    club: metrics.top_weak_points_club || activeLeagueObj.top_weak_points_club || std1.club,
+    club: activeLeagueObj.top_weak_points_club || metrics.top_weak_points_club || std1.club,
     dft_pts: std1.dft_pts,
     std_pts: std1.std_pts,
-    weak_points: metrics.maxWeakPoints ?? activeLeagueObj.top_weak_points ?? 0
+    weak_points: activeLeagueObj.top_weak_points ?? metrics.maxWeakPoints ?? 0
   };
-  const wp2 = wpTop3[1] || wp1;
 
   const wpLow1 = wpBottom3[0] || {
-    club: metrics.lowest_weak_points_club || activeLeagueObj.lowest_weak_points_club || dft1.club,
+    club: activeLeagueObj.lowest_weak_points_club || metrics.lowest_weak_points_club || dft1.club,
     dft_pts: 0,
     std_pts: 0,
-    weak_points: metrics.minWeakPoints ?? activeLeagueObj.lowest_weak_points ?? 0
+    weak_points: activeLeagueObj.lowest_weak_points ?? metrics.minWeakPoints ?? 0
   };
 
   const dftBot1 = dftBottom3[0] || wpLow1;
-  const dftBot2 = dftBottom3[1] || dftBot1;
-  const dftBot3 = dftBottom3[2] || dftBot2;
-
   const nextFixtures = Array.isArray(metrics.next_fixtures)
     ? metrics.next_fixtures
     : metrics.next_fixture
@@ -540,11 +498,6 @@ function extractFootballContext(selection, metrics, runDate) {
     : [];
 
   const hasNewOutcomes = Boolean(metrics.hasNewMatchOutcomes ?? metrics.has_new_matches);
-  const newMatchesCount = Number(metrics.newMatchesCountOnDate ?? 0);
-  const isLeaderSplit =
-    String(dft1.club || "").trim().toLowerCase() !== String(std1.club || "").trim().toLowerCase();
-
-  // Cross-league comparisons across all 8 tracked competitions
   const leaguesSortedByDft = [...leagues].sort(
     (a, b) => Number(b.dft_leader_pts ?? 0) - Number(a.dft_leader_pts ?? 0)
   );
@@ -561,7 +514,6 @@ function extractFootballContext(selection, metrics, runDate) {
       String(l.std_leader || "").trim().toLowerCase()
   );
 
-  // Macro averages across all tracked leagues
   const leagueCount = leagues.length || 1;
   const meanGlobalDftLeaderPts = Number(
     (leagues.reduce((acc, l) => acc + Number(l.dft_leader_pts ?? 0), 0) / leagueCount).toFixed(1)
@@ -578,7 +530,6 @@ function extractFootballContext(selection, metrics, runDate) {
   );
   const confStats = computeConfederationStats(leagues);
 
-  // Build spotlight-league 6-bar array (unique clubs from active league's DFT top, STD top, and WP top)
   const seenSpotlightClubs = new Set();
   const activeLeagueBars = [];
   for (const row of [...dftTop3, ...stdTop3, ...wpTop3, ...dftBottom3]) {
@@ -596,7 +547,6 @@ function extractFootballContext(selection, metrics, runDate) {
     if (activeLeagueBars.length >= 6) break;
   }
 
-  // Build 8-league leader 6-bar array (always displaying club name + points)
   const crossLeagueBars = leaguesSortedByDft.slice(0, 6).map((lg) => {
     const clubName = String(lg.dft_leader || lg.code || "Leader").trim();
     const dftPts = Math.round(Number(lg.dft_leader_pts ?? 0));
@@ -616,11 +566,14 @@ function extractFootballContext(selection, metrics, runDate) {
     dayName,
     humanDateWithDay,
     isWeekend,
+    isWeekendRollup,
     isSaturday: dow === 6,
     isSunday: dow === 0,
+    isMonday: dow === 1,
     angleId,
     activeCode,
     activeName,
+    featuredClubFromSelection: selection.featured_club || null,
     activeLeagueObj,
     leagues,
     leaguesSortedByDft,
@@ -640,24 +593,17 @@ function extractFootballContext(selection, metrics, runDate) {
     dftTop3,
     dftBottom3,
     stdTop3,
-    stdBottom3,
     wpTop3,
     wpBottom3,
     dft1,
     dft2,
     dft3,
     std1,
-    std2,
     wp1,
-    wp2,
     wpLow1,
     dftBot1,
-    dftBot2,
-    dftBot3,
     nextFixtures,
     hasNewOutcomes,
-    newMatchesCount,
-    isLeaderSplit,
     effectiveDataDate: normalizeUtcDate(
       selection.effective_data_date || metrics.effective_data_date || metrics.latest_match_date_utc || runDate,
       runDate
@@ -666,7 +612,6 @@ function extractFootballContext(selection, metrics, runDate) {
       metrics.latest_match_date_utc || activeLeagueObj.latest_match_date || runDate,
       runDate
     ),
-    nextFixtureDate: metrics.next_fixture_date_utc || activeLeagueObj.next_fixture_date || runDate,
     upcomingCount: Number(metrics.upcoming_fixture_count ?? activeLeagueObj.upcoming_fixture_count ?? 0)
   };
 }
@@ -684,12 +629,12 @@ function buildFootballSubdomainTableHtml(ctx, dateStr) {
       const wpLowStr = `${escapeXml(lg.lowest_weak_points_club || "—")} (${formatInt(lg.lowest_weak_points)})`;
       const nextFixStr = lg.next_fixture
         ? `MW${lg.next_fixture.week || "?"}: ${escapeXml(lg.next_fixture.home)} vs ${escapeXml(lg.next_fixture.away)} (${escapeXml(formatKickoffUtc(lg.next_fixture.utcDate))})`
-        : "Season Complete / No Scheduled Fixture";
+        : "Break / No Scheduled Fixture";
 
       return `
         <tr style="background: ${bg}; border-bottom: 1px solid #e2e8f0;">
           <td style="padding: 8px 10px; font-size: 12.5px; color: #0369a1; font-weight: 700; white-space: nowrap;">${code}${isActive ? " ★" : ""}</td>
-          <td style="padding: 8px 10px; font-size: 13px; color: #0f172a; font-weight: 700; white-space: nowrap; position: sticky; left: 0; z-index: 2; background: ${bg}; box-shadow: 2px 0 4px rgba(15,23,42,0.06);">${name}</td>
+          <td style="padding: 8px 10px; font-size: 13px; color: #0f172a; font-weight: 700; white-space: nowrap; position: sticky; left: 0; z-index: 2; background: ${bg};">${name}</td>
           <td style="padding: 8px 10px; font-size: 12.5px; color: #047857; font-weight: 700; white-space: nowrap;">${dftStr}</td>
           <td style="padding: 8px 10px; font-size: 12.5px; color: #1e293b; white-space: nowrap;">${stdStr}</td>
           <td style="padding: 8px 10px; font-size: 12.5px; color: #b45309; font-weight: 600; white-space: nowrap;">${wpHighStr}</td>
@@ -699,517 +644,179 @@ function buildFootballSubdomainTableHtml(ctx, dateStr) {
     })
     .join("");
 
-  const activeRows = [
-    ...ctx.dftTop3.map((r, i) => ({ tier: `DFT Top #${i + 1}`, ...r })),
-    ...ctx.stdTop3
-      .filter((r) => !ctx.dftTop3.some((d) => d.club === r.club))
-      .map((r, i) => ({ tier: `STD Contender #${i + 1}`, ...r })),
-    ...ctx.dftBottom3.map((r, i) => ({ tier: `DFT Bottom #${i + 1}`, ...r }))
-  ];
-
-  const activeStandingsHtml = activeRows
-    .map((row, idx) => {
-      const bg = idx % 2 === 0 ? "#ffffff" : "#f8fafc";
-      const wpVal = Number(row.weak_points ?? 0);
-      const wpColor = wpVal >= 12 ? "#b45309" : wpVal <= 3 ? "#047857" : "#334155";
-      return `
-        <tr style="background: ${bg}; border-bottom: 1px solid #e2e8f0;">
-          <td style="padding: 8px 10px; font-size: 12px; color: #475569; font-weight: 700; white-space: nowrap;">${escapeXml(row.tier)}</td>
-          <td style="padding: 8px 10px; font-size: 13px; color: #0f172a; font-weight: 700; white-space: nowrap; position: sticky; left: 0; z-index: 2; background: ${bg}; box-shadow: 2px 0 4px rgba(15,23,42,0.06);">${escapeXml(row.club || "—")} (${escapeXml(String(row.code || "").trim())})</td>
-          <td style="padding: 8px 10px; font-size: 13px; color: #047857; font-weight: 700; white-space: nowrap;">${formatInt(row.dft_pts)} pts</td>
-          <td style="padding: 8px 10px; font-size: 13px; color: #1e293b; font-weight: 600; white-space: nowrap;">${formatInt(row.std_pts)} pts</td>
-          <td style="padding: 8px 10px; font-size: 12.5px; color: ${wpColor}; font-weight: 700; white-space: nowrap;">${formatInt(row.weak_points)} WP</td>
-        </tr>`;
-    })
-    .join("");
-
-  const fixturesHtml = ctx.nextFixtures
-    .slice(0, 8)
-    .map((fx, idx) => {
-      const bg = idx % 2 === 0 ? "#ffffff" : "#f8fafc";
-      return `
-        <tr style="background: ${bg}; border-bottom: 1px solid #e2e8f0;">
-          <td style="padding: 8px 10px; font-size: 12px; color: #0369a1; font-weight: 700; white-space: nowrap;">MW ${escapeXml(fx.week || "—")}</td>
-          <td style="padding: 8px 10px; font-size: 13px; color: #0f172a; font-weight: 700; white-space: nowrap; position: sticky; left: 0; z-index: 2; background: ${bg}; box-shadow: 2px 0 4px rgba(15,23,42,0.06);">${escapeXml(fx.home || "—")} vs. ${escapeXml(fx.away || "—")}</td>
-          <td style="padding: 8px 10px; font-size: 12.5px; color: #334155; white-space: nowrap;">${escapeXml(formatKickoffUtc(fx.utcDate))}</td>
-          <td style="padding: 8px 10px; font-size: 12px; color: #475569; white-space: nowrap;">${escapeXml(fx.status || "TIMED")}</td>
-        </tr>`;
-    })
-    .join("");
-
   return `
     <div style="margin: 20px 0 24px; border: 1px solid #cbd5e1; border-radius: 8px; overflow: hidden; background: #ffffff;">
-      <div style="background: #091326; color: #ffffff; padding: 11px 14px; font-size: 13px; font-weight: 700; letter-spacing: 0.4px; line-height: 1.35;">
-        DIPLOMAN FOOTBALL TALLY: 8-LEAGUE TELEMETRY & ACTIVE SPOTLIGHT (${escapeXml(ctx.activeName)} [${escapeXml(ctx.activeCode)}] | ${escapeXml(dateStr)} UTC)
+      <div style="background: #091326; color: #ffffff; padding: 11px 14px; font-size: 13px; font-weight: 700;">
+        DIPLOMAN FOOTBALL TALLY: ${escapeXml(ctx.activeName)} (${escapeXml(ctx.activeCode)}) | ${escapeXml(dateStr)} UTC
       </div>
-      <div style="width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;">
-        <table style="width: 100%; border-collapse: collapse; text-align: left; line-height: 1.35; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+      <div style="width: 100%; overflow-x: auto;">
+        <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 12px;">
           <thead>
-            <tr style="background: #f1f5f9; border-bottom: 2px solid #cbd5e1; color: #1e293b; font-size: 11.5px; text-transform: uppercase;">
-              <th style="padding: 9px 10px; white-space: nowrap;">Code</th>
-              <th style="padding: 9px 10px; white-space: nowrap; position: sticky; left: 0; z-index: 3; background: #f1f5f9; box-shadow: 2px 0 4px rgba(15,23,42,0.06);">Competition</th>
-              <th style="padding: 9px 10px; white-space: nowrap;">DFT Leader</th>
-              <th style="padding: 9px 10px; white-space: nowrap;">STD Leader</th>
-              <th style="padding: 9px 10px; white-space: nowrap;">Highest Weak Pts</th>
-              <th style="padding: 9px 10px; white-space: nowrap;">Lowest Weak Pts</th>
-              <th style="padding: 9px 10px; white-space: nowrap;">Next Scheduled Fixture</th>
+            <tr style="background: #f1f5f9; border-bottom: 2px solid #cbd5e1; color: #1e293b; text-transform: uppercase;">
+              <th style="padding: 9px 10px;">Code</th>
+              <th style="padding: 9px 10px; position: sticky; left: 0; background: #f1f5f9;">Competition</th>
+              <th style="padding: 9px 10px;">DFT Leader</th>
+              <th style="padding: 9px 10px;">STD Leader</th>
+              <th style="padding: 9px 10px;">Highest Weak Pts</th>
+              <th style="padding: 9px 10px;">Lowest Weak Pts</th>
+              <th style="padding: 9px 10px;">Next Fixture</th>
             </tr>
           </thead>
-          <tbody>
-            ${leagueRowsHtml}
-          </tbody>
+          <tbody>${leagueRowsHtml}</tbody>
         </table>
       </div>
-      ${
-        activeStandingsHtml
-          ? `<div style="background: #1e293b; color: #f8fafc; padding: 9px 14px; font-size: 12px; font-weight: 700; letter-spacing: 0.3px; line-height: 1.35; border-top: 1px solid #cbd5e1;">
-              ACTIVE LEAGUE SPOTLIGHT: ${escapeXml(ctx.activeName.toUpperCase())} (${escapeXml(ctx.activeCode)}) — DFT PTS vs. STD PTS & WEAK POINTS
-            </div>
-            <div style="width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;">
-              <table style="width: 100%; border-collapse: collapse; text-align: left; line-height: 1.35; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
-                <thead>
-                  <tr style="background: #f8fafc; border-bottom: 1px solid #cbd5e1; color: #334155; font-size: 11px; text-transform: uppercase;">
-                    <th style="padding: 8px 10px; white-space: nowrap;">Tier</th>
-                    <th style="padding: 8px 10px; white-space: nowrap; position: sticky; left: 0; z-index: 3; background: #f8fafc; box-shadow: 2px 0 4px rgba(15,23,42,0.06);">Club</th>
-                    <th style="padding: 8px 10px; white-space: nowrap;">DFT Pts</th>
-                    <th style="padding: 8px 10px; white-space: nowrap;">STD Pts</th>
-                    <th style="padding: 8px 10px; white-space: nowrap;">Weak Points</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  ${activeStandingsHtml}
-                </tbody>
-              </table>
-            </div>`
-          : ""
-      }
-      ${
-        fixturesHtml
-          ? `<div style="background: #0f172a; color: #f8fafc; padding: 9px 14px; font-size: 12px; font-weight: 700; letter-spacing: 0.3px; line-height: 1.35; border-top: 1px solid #cbd5e1;">
-              UPCOMING ${escapeXml(ctx.activeName.toUpperCase())} FIXTURE SCHEDULE (${ctx.upcomingCount} REMAINING SEASON MATCHES)
-            </div>
-            <div style="width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;">
-              <table style="width: 100%; border-collapse: collapse; text-align: left; line-height: 1.35; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
-                <thead>
-                  <tr style="background: #f8fafc; border-bottom: 1px solid #cbd5e1; color: #334155; font-size: 11px; text-transform: uppercase;">
-                    <th style="padding: 8px 10px; white-space: nowrap;">Round</th>
-                    <th style="padding: 8px 10px; white-space: nowrap; position: sticky; left: 0; z-index: 3; background: #f8fafc; box-shadow: 2px 0 4px rgba(15,23,42,0.06);">Matchup</th>
-                    <th style="padding: 8px 10px; white-space: nowrap;">Kickoff (UTC)</th>
-                    <th style="padding: 8px 10px; white-space: nowrap;">Status</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  ${fixturesHtml}
-                </tbody>
-              </table>
-            </div>`
-          : ""
-      }
-      <div style="padding: 10px 14px; background: #f8fafc; border-top: 1px solid #e2e8f0; font-size: 12px; line-height: 1.4; color: #475569;">
-        Compare full DFT vs. Standard tables on the <a href="${FOOTBALL_TABLES_URL}" style="color: #1d4ed8; font-weight: 600;">League Tables Telemetry Hub</a> or monitor live kickoffs on the <a href="${FOOTBALL_FIXTURES_URL}" style="color: #1d4ed8; font-weight: 600;">Matchday Fixtures Hub</a>.
+      <div style="padding: 10px 14px; background: #f8fafc; border-top: 1px solid #e2e8f0; font-size: 12px; color: #475569;">
+        <a href="${FOOTBALL_TABLES_URL}" style="color: #1d4ed8; font-weight: 600;">League Tables Hub</a> ·
+        <a href="${FOOTBALL_FIXTURES_URL}" style="color: #1d4ed8; font-weight: 600;">Fixtures Hub</a>
       </div>
     </div>
   `.trim();
 }
 
 /* ===========================
-   SUBDOMAIN DISPATCH (INDIVIDUAL LEAGUE & CLUB LEDGER)
+   SUBDOMAIN DISPATCH (TEAM & MATCH OUTCOME FOCUS)
    =========================== */
 function buildFootballSubdomainDispatch(selection, metrics, dateStr, previousSubEntry = null) {
   const ctx = extractFootballContext(selection, metrics, dateStr);
-  const daySeed = String(dateStr || "")
-    .split("")
-    .reduce((acc, ch) => (acc * 31 + ch.charCodeAt(0)) >>> 0, Number(ctx.angleId) || 7);
-
-  let modeSelector = daySeed % 3;
-
-  // Prevent back-to-back 8-LEAGUE cross-league index runs on consecutive days
-  const prevLeagueCode = String(previousSubEntry?.league_code || "").toUpperCase();
-  const prevTitle = String(previousSubEntry?.title || "");
-  if (
-    modeSelector === 2 &&
-    (prevLeagueCode === "8-LEAGUE" || prevTitle.includes("8-League"))
-  ) {
-    modeSelector = daySeed % 2;
-  }
-
-  const dft1Name = ctx.dft1.club || "SL Benfica";
+  const club = ctx.featuredClubFromSelection || ctx.dft1.club || "Club Spotlight";
+  const dft1Name = ctx.dft1.club || club;
   const dft1Pts = formatInt(ctx.dft1.dft_pts);
-  const dft1Std = formatInt(ctx.dft1.std_pts);
-  const std1Name = ctx.std1.club || "Porto";
+  const std1Name = ctx.std1.club || dft1Name;
   const std1Pts = formatInt(ctx.std1.std_pts);
-  const std1Dft = formatInt(ctx.std1.dft_pts);
   const wp1Name = ctx.wp1.club || std1Name;
   const wp1Pts = formatInt(ctx.wp1.weak_points);
-  const wpLowName = ctx.wpLow1.club || "Estoril Praia";
-  const wpLowPts = formatInt(ctx.wpLow1.weak_points);
-
-  const firstFx = ctx.nextFixtures[0];
-  const firstFxText = firstFx
-    ? `MW${firstFx.week} ${firstFx.home} vs. ${firstFx.away} (${formatKickoffUtc(firstFx.utcDate)})`
-    : `${ctx.activeName} next round`;
 
   let title;
   let summary;
   let leadNarrative;
-  let featuredClub;
-  let featuredLeagueCode = ctx.activeCode;
-  let featuredLeagueName = ctx.activeName;
-  let chartMode = "active_league";
-  let chartBars = ctx.activeLeagueBars;
 
-  const composeSubdomainCopy = (mode) => {
-    let fLeagueCode = ctx.activeCode;
-    let fLeagueName = ctx.activeName;
-    let fMode = "active_league";
-    let fBars = ctx.activeLeagueBars;
-
-    if (ctx.isWeekend && !ctx.hasNewOutcomes) {
-      const dayTag = ctx.dayName;
-      return {
-        featuredClub: dft1Name,
-        leagueCode: fLeagueCode,
-        leagueName: fLeagueName,
-        chartMode: fMode,
-        chartBars: fBars,
-        title: `${dayTag} Football Tally Matrix (${ctx.activeName}): ${dft1Name} (${dft1Pts} DFT Pts) vs. ${std1Name} (${std1Pts} STD Pts)`,
-        summary: `${dayTag} pre-kickoff telemetry across 8 competitions spotlights ${ctx.activeName}, where ${dft1Name} leads DFT (${dft1Pts} pts) while ${std1Name} tops STD (${std1Pts} pts, ${wp1Pts} WP) ahead of ${firstFxText}.`,
-        leadNarrative: `Entering ${dayTag}'s matchday window on ${dateStr} (data baseline ${ctx.effectiveDataDate}), <a href="${FOOTBALL_SUBDOMAIN_URL}/">Diploman Football Tally</a> spotlights ${ctx.activeName} (${ctx.activeCode}), where ${dft1Name} commands the Diploman Football Tally table at ${dft1Pts} DFT points (${dft1Std} STD) while ${std1Name} holds the conventional summit on ${std1Pts} STD points (${std1Dft} DFT) ahead of ${firstFxText}.`
-      };
-    }
-
-    if (mode === 0) {
-      return {
-        featuredClub: dft1Name,
-        leagueCode: fLeagueCode,
-        leagueName: fLeagueName,
-        chartMode: fMode,
-        chartBars: fBars,
-        title: `Football Tally Ledger (${ctx.activeName}): ${dft1Name} (${dft1Pts} DFT Pts) & 8-League Telemetry`,
-        summary: `Full 8-league Football Tally telemetry led in ${ctx.activeName} by ${dft1Name} (${dft1Pts} DFT pts) against ${std1Name} (${std1Pts} STD pts) on ${dateStr}.`,
-        leadNarrative: `Updated for ${dateStr} (match baseline ${ctx.latestMatchDate}), the <a href="${FOOTBALL_SUBDOMAIN_URL}/">Diploman Football Tally</a> multi-league ledger ranks ${dft1Name} first in ${ctx.activeName} with ${dft1Pts} DFT points (${dft1Std} STD, ${formatInt(ctx.dft1.weak_points)} Weak Points), tracked live across the <a href="${FOOTBALL_TABLES_URL}">League Tables Telemetry Hub</a>.`
-      };
-    }
-
-    if (mode === 1) {
-      return {
-        featuredClub: wp1Name,
-        leagueCode: fLeagueCode,
-        leagueName: fLeagueName,
-        chartMode: fMode,
-        chartBars: fBars,
-        title: `Weak Points Divergence Watch (${ctx.activeName}): ${wp1Name} (${wp1Pts} WP) vs. ${wpLowName} (${wpLowPts} WP)`,
-        summary: `Weak Points audit in ${ctx.activeName} contrasts ${wp1Name} (${wp1Pts} WP) with ${wpLowName} (${wpLowPts} WP) across 8 tracked leagues.`,
-        leadNarrative: `Auditing table inflation across all ${ctx.leagues.length} competitions on ${dateStr}, <a href="${FOOTBALL_TABLES_URL}">League Tables Telemetry</a> flags ${wp1Name} at ${wp1Pts} Weak Points (${std1Pts} STD vs. ${std1Dft} DFT) in ${ctx.activeName}, contrasting with low-drift ${wpLowName} (${wpLowPts} WP) while ${ctx.splitLeagues.length} of ${ctx.leagues.length} leagues display split DFT and STD leaders.`
-      };
-    }
-
-    const topGlobalClub = ctx.topGlobalDftLeague.dft_leader || dft1Name;
-    const topGlobalPts = formatInt(ctx.topGlobalDftLeague.dft_leader_pts);
-    const topGlobalLeague = ctx.topGlobalDftLeague.name || ctx.activeName;
-    fLeagueCode = "8-LEAGUE";
-    fLeagueName = "8-League Telemetry";
-    fMode = "cross_league";
-    fBars = ctx.crossLeagueBars;
-    return {
-      featuredClub: topGlobalClub,
-      leagueCode: fLeagueCode,
-      leagueName: fLeagueName,
-      chartMode: fMode,
-      chartBars: fBars,
-      title: `${ctx.activeName} Leader ${dft1Name} (${dft1Pts} DFT Pts) & ${topGlobalClub} (${topGlobalPts} DFT Pts) — 8-League Index`,
-      summary: `${ctx.activeName} leader ${dft1Name} (${dft1Pts} DFT pts) joins global pace-setter ${topGlobalClub} (${topGlobalLeague}, ${topGlobalPts} DFT pts) across 8 tracked competitions.`,
-      leadNarrative: `Synthesizing standings across ${ctx.leagues.length} domestic leagues on ${dateStr}, <a href="${FOOTBALL_SUBDOMAIN_URL}/">Diploman Football Tally</a> spotlights active leader ${dft1Name} (${ctx.activeName}, ${dft1Pts} DFT pts) alongside global DFT pace-setter ${topGlobalClub} (${topGlobalLeague}, ${topGlobalPts} DFT pts) ahead of ${ctx.upcomingCount} scheduled fixtures on the <a href="${FOOTBALL_FIXTURES_URL}">Matchday Fixtures Hub</a>.`
-    };
-  };
-
-  let chosen = composeSubdomainCopy(modeSelector);
-  const prevSubTitleNorm = normalizeFingerprintText(previousSubEntry?.title);
-  const prevSubClubNorm = normalizeFingerprintText(previousSubEntry?.club);
-
-  if (
-    previousSubEntry &&
-    !(ctx.isWeekend && !ctx.hasNewOutcomes) &&
-    (normalizeFingerprintText(chosen.title) === prevSubTitleNorm ||
-      (prevSubClubNorm && normalizeFingerprintText(chosen.featuredClub) === prevSubClubNorm))
-  ) {
-    for (let offset = 1; offset <= 2; offset++) {
-      const altMode = (modeSelector + offset) % 3;
-      if (altMode === 2 && (prevLeagueCode === "8-LEAGUE" || prevTitle.includes("8-League"))) {
-        continue;
-      }
-      const candidate = composeSubdomainCopy(altMode);
-      if (normalizeFingerprintText(candidate.title) !== prevSubTitleNorm) {
-        chosen = candidate;
-        break;
-      }
-    }
+  if (ctx.isWeekendRollup) {
+    const movers = ctx.leaguesSortedByDft
+      .slice(0, 4)
+      .map((l) => `${l.dft_leader} (${l.code}, ${formatInt(l.dft_leader_pts)} DFT)`)
+      .join(", ");
+    title = `${ctx.dayName} Match Outcomes & Club Movers: ${movers || dft1Name}`;
+    summary = `${ctx.dayName} weekend match-outcome ledger highlighting club form across ${ctx.leagues.length} competitions, led by ${club} in ${ctx.activeName}.`;
+    leadNarrative = `Tracking weekend match outcomes on ${dateStr}, <a href="${FOOTBALL_SUBDOMAIN_URL}/">Diploman Football Tally</a> highlights club-level movers led by ${movers} alongside ${club} in ${ctx.activeName}.`;
+  } else {
+    title = `${ctx.activeName} Club Spotlight: ${club} (${dft1Pts} DFT) vs. ${std1Name} (${std1Pts} STD)`;
+    summary = `Team-level telemetry for ${club} inside ${ctx.activeName} (${ctx.activeCode}), contrasting DFT efficiency against ${std1Name} and weak-points leader ${wp1Name} (${wp1Pts} WP).`;
+    leadNarrative = `On ${dateStr}, <a href="${FOOTBALL_SUBDOMAIN_URL}/">Diploman Football Tally</a> zooms in on <strong>${club}</strong> in ${ctx.activeName} (${ctx.activeCode}), where ${dft1Name} sets the DFT pace at ${dft1Pts} pts and ${wp1Name} anchors weak-points pressure at ${wp1Pts} WP.`;
   }
 
-  featuredClub = chosen.featuredClub;
-  featuredLeagueCode = chosen.leagueCode;
-  featuredLeagueName = chosen.leagueName;
-  chartMode = chosen.chartMode;
-  chartBars = chosen.chartBars;
-  title = chosen.title;
-  summary = chosen.summary;
-  leadNarrative = chosen.leadNarrative;
+  const prevTitleNorm = normalizeFingerprintText(previousSubEntry?.title);
+  if (prevTitleNorm && normalizeFingerprintText(title) === prevTitleNorm) {
+    title = `${title} — ${ctx.dayName} Edition`;
+  }
 
-  const splitSummary = ctx.splitLeagues.length
-    ? formatList(
-        ctx.splitLeagues,
-        (l) => `${l.name} (${l.dft_leader} ${formatInt(l.dft_leader_pts)} DFT vs. ${l.std_leader} ${formatInt(l.std_leader_pts)} STD)`
-      )
-    : `all ${ctx.leagues.length} tracked competitions`;
-
-  const subP1 =
-    `Across the <a href="${FOOTBALL_TABLES_URL}">League Tables Telemetry Hub</a> on ${dateStr}, ` +
-    `${ctx.splitLeagues.length} of ${ctx.leagues.length} tracked leagues show a split between the Diploman Football Tally leader and the conventional Standard table leader: ${splitSummary}. ` +
-    `In ${ctx.activeName}, ${dft1Name} (${dft1Pts} DFT), ${ctx.dft2.club} (${formatInt(ctx.dft2.dft_pts)} DFT), and ${ctx.dft3.club} (${formatInt(ctx.dft3.dft_pts)} DFT) set the DFT podium.`;
-
-  const upcomingSlateText = ctx.nextFixtures.length
-    ? formatList(
-        ctx.nextFixtures.slice(0, 4),
-        (fx) => `${fx.home} vs. ${fx.away} (${formatKickoffUtc(fx.utcDate)})`
-      )
-    : `${ctx.activeName} round fixtures`;
-
-  const subP2 =
-    `On the <a href="${FOOTBALL_FIXTURES_URL}">Matchday Fixtures Hub</a>, the immediate ${ctx.activeName} schedule opens with ${upcomingSlateText} among ${ctx.upcomingCount} remaining season fixtures. ` +
-    `Every result is recalculated automatically into DFT Points, Standard Points, and Weak Points in the 8-league matrix below.`;
+  const subP1 = `In ${ctx.activeName} (${ctx.activeCode}), club spotlight <strong>${club}</strong> is tracked against DFT benchmark ${dft1Name} (${dft1Pts} pts) and weak-points watch leader ${wp1Name} (${wp1Pts} WP).`;
+  const subP2 = `Full standings and matchday schedules remain live on the <a href="${FOOTBALL_TABLES_URL}">League Tables Hub</a> and <a href="${FOOTBALL_FIXTURES_URL}">Fixtures Hub</a>.`;
 
   return {
-    leagueCode: featuredLeagueCode,
-    leagueName: featuredLeagueName,
-    club: featuredClub,
+    leagueCode: ctx.activeCode,
+    leagueName: ctx.activeName,
+    club,
     effectiveDataDate: ctx.effectiveDataDate,
     title,
     summary,
     leadNarrative,
     storyBody: [subP1, subP2],
     tableHtml: buildFootballSubdomainTableHtml(ctx, dateStr),
-    labels: [
-      "Football Tally",
-      "Diploman Football Tally",
-      ctx.activeName,
-      featuredClub,
-      "8-League Telemetry"
-    ],
+    labels: ["Football Tally", ctx.activeName, club, "Club Telemetry"],
     featuredImage: resolveFootballFeaturedImage({
       selection,
       metrics,
-      leagueCode: featuredLeagueCode,
-      leagueName: featuredLeagueName,
-      club: featuredClub,
+      leagueCode: ctx.activeCode,
+      leagueName: ctx.activeName,
+      club,
       angleId: ctx.angleId,
       dateStr,
       targetUrl: FOOTBALL_SUBDOMAIN_URL,
       slotType: "subdomain",
-      chartMode,
-      chartBars
+      chartMode: "active_league",
+      chartBars: ctx.activeLeagueBars
     })
   };
 }
 
 /* ===========================
-   MAIN DOMAIN BRIEF (COLLECTIVE 8-LEAGUE & CONFEDERATION MACRO ASSESSMENT)
+   MAIN DOMAIN BRIEF (TUE-SAT SINGLE LEAGUE | SUN-MON WEEKEND ROLLUP)
    =========================== */
 function buildFootballDraft(selection, metrics, dateStr, previousMainEntry = null) {
   const ctx = extractFootballContext(selection, metrics, dateStr);
-  const verticalTag = "Football Tally";
-  const dayLabel = ctx.dayName;
-  const humanDateLabel = ctx.humanDateWithDay;
   const leagueCount = ctx.leagues.length || 8;
   const splitCount = ctx.splitLeagues.length;
-  const alignedCount = Math.max(0, leagueCount - splitCount);
   const meanDft = formatNum(ctx.meanGlobalDftLeaderPts, 1);
-  const meanStd = formatNum(ctx.meanGlobalStdLeaderPts, 1);
   const meanWp = formatNum(ctx.meanGlobalTopWp, 1);
-  const topLg = ctx.topGlobalDftLeague;
-  const lowLg = ctx.lowGlobalDftLeague;
-  const topWpLg = ctx.topGlobalWpLeague;
-  const lowWpLg = ctx.lowGlobalWpLeague;
-  const spreadGlobalDft = Math.max(
-    0,
-    Number(topLg.dft_leader_pts ?? 0) - Number(lowLg.dft_leader_pts ?? 0)
-  );
 
-  const dft1Name = ctx.dft1.club || topLg.dft_leader || "Leader";
-  const dft1Pts = formatInt(ctx.dft1.dft_pts);
-  const std1Name = ctx.std1.club || topLg.std_leader || dft1Name;
-  const std1Pts = formatInt(ctx.std1.std_pts);
-  const wp1Name = ctx.wp1.club || topWpLg.top_weak_points_club || std1Name;
-  const wp1Pts = formatInt(ctx.wp1.weak_points);
+  const dft1Name = ctx.dft1.club || ctx.activeLeagueObj.dft_leader || "Leader";
+  const dft1Pts = formatInt(ctx.activeLeagueObj.dft_leader_pts ?? ctx.dft1.dft_pts);
+  const std1Name = ctx.activeLeagueObj.std_leader || ctx.std1.club || dft1Name;
+  const std1Pts = formatInt(ctx.activeLeagueObj.std_leader_pts ?? ctx.std1.std_pts);
+  const wp1Name = ctx.activeLeagueObj.top_weak_points_club || ctx.wp1.club || std1Name;
+  const wp1Pts = formatInt(ctx.activeLeagueObj.top_weak_points ?? ctx.wp1.weak_points);
 
-  const angleNum = Number(ctx.angleId || 0);
-  const isWpAngle = [3, 6, 7, 8, 9, 14, 18, 20, 30].includes(angleNum);
-  const isSpreadAngle = [2, 13, 27].includes(angleNum);
-  const isScheduleAngle = [17, 21, 26, 29, 31].includes(angleNum);
+  let title;
+  let summary;
+  let leadNarrative;
+  let leagueCodeOut;
+  let leagueNameOut;
+  let chartModeOut;
+  let chartBarsOut;
 
-  const composeMainBucket = (bucket) => {
-    if (ctx.isSaturday) {
-      return {
-        bucket: "saturday",
-        title: `Saturday ${leagueCount}-League Macro Audit: ${splitCount} of ${leagueCount} Tables Split DFT vs. STD (${meanDft} Avg Leader DFT)`,
-        summary: `Weekend pre-kickoff synthesis across ${leagueCount} tracked competitions shows ${splitCount} split leaders and ${alignedCount} aligned summits, averaging ${meanDft} DFT points per leader ahead of ${ctx.totalUpcomingFixtures} remaining fixtures.`,
-        leadNarrative: `Opening ${dayLabel}'s weekend cycle on ${humanDateLabel} (baseline ${ctx.effectiveDataDate}), collective telemetry across all ${leagueCount} tracked leagues shows ${splitCount} competitions with split Diploman Football Tally and Standard leaders against ${alignedCount} aligned tables, averaging ${meanDft} DFT leader points versus ${meanStd} STD leader points.`
-      };
-    }
-    if (ctx.isSunday) {
-      return {
-        bucket: "sunday",
-        title: `Sunday Pre-Monday ${leagueCount}-League Benchmark: ${meanDft} Avg DFT Leader Pts & ${meanWp} Avg Peak Weak Points`,
-        summary: `Pre-Monday cross-league benchmark sets collective thresholds at ${meanDft} mean DFT leader points and ${meanWp} mean peak Weak Points across ${leagueCount} tracked leagues.`,
-        leadNarrative: `Establishing macro reference thresholds ahead of Monday's fixtures on ${humanDateLabel}, all ${leagueCount} competitions average ${meanDft} DFT leader points (${meanStd} STD) with ${splitCount} split summits and an average peak divergence of ${meanWp} Weak Points.`
-      };
-    }
-    if (bucket === "wp") {
-      return {
-        bucket: "wp",
-        title: `${leagueCount}-League Divergence Audit (${dateStr}): ${splitCount}/${leagueCount} Tables Split as Peak Weak Points Average ${meanWp} WP`,
-        summary: `Collective Weak Points average ${meanWp} WP across ${leagueCount} competitions on ${dateStr}; ${topWpLg.name} (${formatInt(topWpLg.top_weak_points)} WP) drives peak table drift versus ${lowWpLg.name} (${formatInt(lowWpLg.top_weak_points)} WP).`,
-        leadNarrative: `Cross-competition divergence telemetry on ${dateStr} shows ${splitCount} of ${leagueCount} domestic leagues exhibiting split DFT and Standard leaders, with peak Weak Points averaging ${meanWp} WP—ranging from ${lowWpLg.name} (${formatInt(lowWpLg.top_weak_points)} WP) to ${topWpLg.name} (${formatInt(topWpLg.top_weak_points)} WP).`
-      };
-    }
-    if (bucket === "spread") {
-      return {
-        bucket: "spread",
-        title: `${leagueCount}-League Scoring Spread (${dateStr}): ${spreadGlobalDft}-Point Gap Between ${topLg.code} & ${lowLg.code} Leader Pace`,
-        summary: `A ${spreadGlobalDft}-point gap separates the top-scoring league leader (${topLg.name}, ${formatInt(topLg.dft_leader_pts)} DFT) from ${lowLg.name} (${formatInt(lowLg.dft_leader_pts)} DFT) across ${leagueCount} tracked leagues.`,
-        leadNarrative: `Collective scoring distribution across all ${leagueCount} tracked leagues on ${dateStr} spans ${spreadGlobalDft} DFT points at the summit—from ${lowLg.name} (${formatInt(lowLg.dft_leader_pts)} DFT leader pace) to ${topLg.name} (${formatInt(topLg.dft_leader_pts)} DFT)—around a global leader mean of ${meanDft} DFT points.`
-      };
-    }
-    if (bucket === "schedule") {
-      return {
-        bucket: "schedule",
-        title: `${leagueCount}-League Slate Preview (${dateStr}): ${ctx.totalUpcomingFixtures} Remaining Fixtures Anchor ${meanDft} Avg DFT Leader Pace`,
-        summary: `Multi-league schedule audit tracks ${ctx.totalUpcomingFixtures} remaining fixtures across ${leagueCount} competitions where ${splitCount} tables remain split between DFT and STD leaders.`,
-        leadNarrative: `Looking across ${ctx.totalUpcomingFixtures} remaining season fixtures on ${dateStr}, all ${leagueCount} tracked leagues enter the next matchday window averaging ${meanDft} DFT leader points (${meanStd} STD) with ${splitCount} competitions displaying divergent DFT and Standard leaders.`
-      };
-    }
-    return {
-      bucket: "macro",
-      title: `${leagueCount}-League Macro Telemetry (${dateStr}): ${meanDft} Avg DFT Leader Pts Across ${splitCount} Split Tables`,
-      summary: `Collective standings across ${leagueCount} domestic competitions average ${meanDft} DFT leader points (${meanStd} STD) on ${dateStr}, with ${splitCount} of ${leagueCount} leagues split between DFT and STD leaders.`,
-      leadNarrative: `Aggregating standings across all ${leagueCount} tracked domestic leagues on ${dateStr} (latest match baseline ${ctx.latestMatchDate}), mean leader output stands at ${meanDft} DFT points versus ${meanStd} Standard points, with ${splitCount} of ${leagueCount} competitions carrying split table leaders and ${alignedCount} fully aligned.`
-    };
-  };
-
-  const bucketOrder = ["macro", "wp", "spread", "schedule"];
-  let initialBucket = isWpAngle
-    ? "wp"
-    : isSpreadAngle
-    ? "spread"
-    : isScheduleAngle
-    ? "schedule"
-    : "macro";
-
-  let chosenMain = composeMainBucket(initialBucket);
-  const prevMainTitleNorm = normalizeFingerprintText(previousMainEntry?.title);
-  const prevMainSummaryNorm = normalizeFingerprintText(previousMainEntry?.summary);
-
-  if (
-    previousMainEntry &&
-    !ctx.isWeekend &&
-    (normalizeFingerprintText(chosenMain.title) === prevMainTitleNorm ||
-      normalizeFingerprintText(chosenMain.summary) === prevMainSummaryNorm)
-  ) {
-    const startIdx = bucketOrder.indexOf(initialBucket);
-    for (let step = 1; step < bucketOrder.length; step++) {
-      const candidate = composeMainBucket(bucketOrder[(startIdx + step) % bucketOrder.length]);
-      if (
-        normalizeFingerprintText(candidate.title) !== prevMainTitleNorm &&
-        normalizeFingerprintText(candidate.summary) !== prevMainSummaryNorm
-      ) {
-        chosenMain = candidate;
-        break;
-      }
-    }
+  if (ctx.isWeekendRollup) {
+    leagueCodeOut = "8-LEAGUE";
+    leagueNameOut = `${leagueCount}-League Weekend Rollup`;
+    chartModeOut = "cross_league";
+    chartBarsOut = ctx.crossLeagueBars;
+    title = `${ctx.dayName} League Outcomes Rollup: ${splitCount}/${leagueCount} Tables Split (${meanDft} Avg DFT Leader Pts)`;
+    summary = `${ctx.dayName} weekend league-outcome digest across ${leagueCount} competitions, averaging ${meanDft} DFT leader points and ${meanWp} peak Weak Points.`;
+    leadNarrative = `Summarizing weekend league outcomes on ${ctx.humanDateWithDay}, ${splitCount} of ${leagueCount} competitions show split DFT vs. Standard leaders around a ${meanDft} DFT leader average.`;
+  } else {
+    leagueCodeOut = ctx.activeCode;
+    leagueNameOut = ctx.activeName;
+    chartModeOut = "active_league";
+    chartBarsOut = ctx.activeLeagueBars;
+    title = `${ctx.activeName} (${ctx.activeCode}) Telemetry: ${dft1Name} (${dft1Pts} DFT) vs. ${std1Name} (${std1Pts} STD)`;
+    summary = `${ctx.dayName} league brief on ${ctx.activeName} (${ctx.activeCode}): ${dft1Name} leads DFT (${dft1Pts} pts), ${std1Name} leads STD (${std1Pts} pts), and ${wp1Name} posts ${wp1Pts} Weak Points.`;
+    leadNarrative = `On ${ctx.humanDateWithDay}, <strong>${ctx.activeName}</strong> (${ctx.activeCode}) sets the main-domain football brief with ${dft1Name} at ${dft1Pts} DFT points against ${std1Name} (${std1Pts} STD) and ${wp1Name} (${wp1Pts} Weak Points).`;
   }
 
-  const { title, summary, leadNarrative } = chosenMain;
+  const prevTitleNorm = normalizeFingerprintText(previousMainEntry?.title);
+  if (prevTitleNorm && normalizeFingerprintText(title) === prevTitleNorm) {
+    title = `${title} — ${ctx.dayName} Update`;
+  }
 
-  // Main Domain body: Collective 8-league & confederation synthesis FIRST, individual clubs strictly as brief supporting anchors
-  const confSummary = ctx.confStats.length
-    ? ctx.confStats
-        .map(
-          (c) =>
-            `${c.confederation} (${c.leagueCount} league${c.leagueCount === 1 ? "" : "s"}: ${formatNum(c.meanDftLeaderPts, 1)} avg leader DFT, ${formatNum(c.meanTopWp, 1)} avg peak WP, ${c.splitCount}/${c.leagueCount} split)`
-        )
-        .join("; ")
-    : `UEFA and CONMEBOL leagues averaging ${meanDft} DFT leader points`;
+  const p1 = ctx.isWeekendRollup
+    ? `Weekend league outcomes across ${leagueCount} competitions reflect ${computeConfederationStats(ctx.leagues)
+        .map((c) => `${c.confederation} (${c.meanDftLeaderPts} avg DFT, ${c.splitCount}/${c.leagueCount} split)`)
+        .join("; ")}.`
+    : `Within ${ctx.activeName} (${ctx.activeCode}), ${ctx.upcomingCount} remaining fixtures sit ahead of the next round while weak-points divergence is led by ${wp1Name} (${wp1Pts} WP).`;
 
-  const crossLeagueList = ctx.leaguesSortedByDft.length
-    ? formatList(
-        ctx.leaguesSortedByDft,
-        (l) => `${l.code} (${formatInt(l.dft_leader_pts)} DFT / ${formatInt(l.std_leader_pts)} STD)`
-      )
-    : `${ctx.activeCode} (${dft1Pts} DFT)`;
-
-  const p1 =
-    `By confederation on ${dateStr}, macro averages break down across ${confSummary}. Across individual competitions, leader benchmarks currently rank ${crossLeagueList}.`;
-
-  const p2 =
-    `Table-inflation telemetry across all ${leagueCount} competitions shows average peak Weak Points of ${meanWp} WP, stretching from ${lowWpLg.name} (${formatInt(lowWpLg.top_weak_points)} WP) to ${topWpLg.name} (${formatInt(topWpLg.top_weak_points)} WP) across ${ctx.totalUpcomingFixtures} remaining season fixtures.`;
-
-  const p3 =
-    `Within the active ${ctx.activeName} spotlight, individual club anchors include ${dft1Name} (${dft1Pts} DFT pts), ${std1Name} (${std1Pts} STD pts), and Weak Points watch leader ${wp1Name} (${wp1Pts} WP). Inspect the full club-by-club DFT vs. Standard tables and matchday fixtures on <a href="${FOOTBALL_SUBDOMAIN_URL}/">Diploman Football Tally</a>.`;
-
-  const clubCandidates = [
-    topLg.dft_leader,
-    topWpLg.top_weak_points_club,
-    dft1Name,
-    std1Name,
-    wp1Name
-  ]
-    .map((c) => String(c || "").trim())
-    .filter(Boolean);
-  const prevClubNorm = normalizeFingerprintText(previousMainEntry?.club);
-  const featuredClub =
-    clubCandidates.find((c) => normalizeFingerprintText(c) !== prevClubNorm) ||
-    topLg.dft_leader ||
-    dft1Name;
-
-  const mainBars =
-    chosenMain.bucket === "wp"
-      ? ctx.leaguesSortedByWp.slice(0, 6).map((lg) => ({
-          label: `${lg.top_weak_points_club || lg.code} (${formatInt(lg.top_weak_points)} WP)`,
-          club: lg.top_weak_points_club || lg.code,
-          league_code: String(lg.code || "").toUpperCase(),
-          dft_pts: Math.round(Number(lg.dft_leader_pts ?? 0)),
-          std_pts: Math.round(Number(lg.std_leader_pts ?? 0)),
-          weak_points: Math.round(Number(lg.top_weak_points ?? 0))
-        }))
-      : ctx.crossLeagueBars;
+  const p2 = `For club-level breakdowns and matchday scorecards, visit <a href="${FOOTBALL_SUBDOMAIN_URL}/">footballtally.diplomantimes.com</a>.`;
 
   return {
-    leagueCode: "8-LEAGUE",
-    leagueName: "8-League Telemetry",
-    club: featuredClub,
+    leagueCode: leagueCodeOut,
+    leagueName: leagueNameOut,
+    club: ctx.featuredClubFromSelection || dft1Name,
     effectiveDataDate: ctx.effectiveDataDate,
     title,
     summary,
     leadNarrative,
-    storyBody: [p1, p2, p3],
-    labels: [
-      "News Report",
-      "Diploman Times",
-      verticalTag,
-      "8-League Macro",
-      `Angle ${ctx.angleId}`
-    ],
+    storyBody: [p1, p2],
+    labels: ["News Report", "Diploman Times", "Football Tally", leagueCodeOut, `Angle ${ctx.angleId}`],
     featuredImage: resolveFootballFeaturedImage({
       selection,
       metrics,
-      leagueCode: "8-LEAGUE",
-      leagueName: "8-League Telemetry",
-      club: featuredClub,
+      leagueCode: leagueCodeOut,
+      leagueName: leagueNameOut,
+      club: ctx.featuredClubFromSelection || dft1Name,
       angleId: ctx.angleId,
       dateStr,
       targetUrl: FOOTBALL_SUBDOMAIN_URL,
       slotType: "main",
-      chartMode: chosenMain.bucket === "wp" ? "wp_divergence" : "cross_league",
-      chartBars: mainBars
+      chartMode: chartModeOut,
+      chartBars: chartBarsOut
     })
   };
 }
@@ -1217,9 +824,7 @@ function buildFootballDraft(selection, metrics, dateStr, previousMainEntry = nul
 function queueScoredBrief({ vertical = "footballtally", selectionPath, metricsPath, queuePath, subdomainQueuePath }) {
   const activeVertical = vertical || "footballtally";
   const selection = loadJson(selectionPath, null);
-  if (!selection) {
-    throw new Error(`Missing angle selection file at: ${selectionPath}`);
-  }
+  if (!selection) throw new Error(`Missing angle selection file at: ${selectionPath}`);
   const metrics = loadJson(metricsPath, {});
   const existingQueue = loadJson(queuePath, { newsReports: [] });
   const resolvedQueueDir = path.dirname(path.resolve(queuePath));
@@ -1229,64 +834,40 @@ function queueScoredBrief({ vertical = "footballtally", selectionPath, metricsPa
 
   const nowIso = new Date().toISOString();
   const todayUtc = nowIso.slice(0, 10);
-
   const sched = getVerticalSchedule(activeVertical);
-  const prefix = sched.prefix;
-  const subPrefix = sched.subdomainPrefix;
   const runDate = normalizeUtcDate(selection.run_date_utc || metrics.run_date_utc, todayUtc);
   const angleId = String(selection.selected_angle_id || "01").padStart(2, "0");
-  const dailySlotId = `${prefix}-${runDate}`;
-  const subDailySlotId = `${subPrefix}-${runDate}`;
+  const dailySlotId = `${sched.prefix}-${runDate}`;
+  const subDailySlotId = `${sched.subdomainPrefix}-${runDate}`;
 
   const rawList = Array.isArray(existingQueue)
     ? existingQueue
-    : Array.isArray(existingQueue.newsReports)
-    ? existingQueue.newsReports
-    : Array.isArray(existingQueue.items)
-    ? existingQueue.items
-    : [];
-
+    : existingQueue.newsReports || existingQueue.items || [];
   const existingList = promoteDueScheduledItems(rawList, nowIso, false);
 
   const writeQueue = (reports) => {
-    const sortedReports = sortAndDedupeQueueChronologically(reports);
-    if (existingQueue && typeof existingQueue === "object" && !Array.isArray(existingQueue)) {
-      saveJson(queuePath, { ...existingQueue, updated_at_utc: nowIso, newsReports: sortedReports });
-    } else {
-      saveJson(queuePath, { updated_at_utc: nowIso, newsReports: sortedReports });
-    }
-    return sortedReports;
+    const sorted = sortAndDedupeQueueChronologically(reports);
+    saveJson(queuePath, { ...(typeof existingQueue === "object" && !Array.isArray(existingQueue) ? existingQueue : {}), updated_at_utc: nowIso, newsReports: sorted });
+    return sorted;
   };
 
-  // --- 1. Queue Subdomain Dispatch (footballtally.diplomantimes.com) ---
   const rawSubList = Array.isArray(existingSubdomainQueue)
     ? existingSubdomainQueue
-    : Array.isArray(existingSubdomainQueue.newsReports)
-    ? existingSubdomainQueue.newsReports
-    : Array.isArray(existingSubdomainQueue.items)
-    ? existingSubdomainQueue.items
-    : [];
-
+    : existingSubdomainQueue.newsReports || existingSubdomainQueue.items || [];
   const existingSubList = promoteDueScheduledItems(rawSubList, nowIso, true);
+
   const subAlreadyPublished = existingSubList.find(
     (item) =>
       item &&
       String(item.vertical || "").toLowerCase() === activeVertical &&
       item.published === true &&
-      (item.id === subDailySlotId ||
-        String(item.id || "").startsWith(`${subDailySlotId}-`) ||
-        item.run_date_utc === runDate ||
-        item.published_utc_date === runDate)
+      (item.id === subDailySlotId || item.run_date_utc === runDate)
   );
 
   const writeSubdomainQueue = (reports) => {
-    const sortedReports = sortAndDedupeQueueChronologically(reports);
-    if (existingSubdomainQueue && typeof existingSubdomainQueue === "object" && !Array.isArray(existingSubdomainQueue)) {
-      saveJson(resolvedSubdomainQueuePath, { ...existingSubdomainQueue, updated_at_utc: nowIso, newsReports: sortedReports });
-    } else {
-      saveJson(resolvedSubdomainQueuePath, { updated_at_utc: nowIso, newsReports: sortedReports });
-    }
-    return sortedReports;
+    const sorted = sortAndDedupeQueueChronologically(reports);
+    saveJson(resolvedSubdomainQueuePath, { ...(typeof existingSubdomainQueue === "object" && !Array.isArray(existingSubdomainQueue) ? existingSubdomainQueue : {}), updated_at_utc: nowIso, newsReports: sorted });
+    return sorted;
   };
 
   let subdomainEntry = null;
@@ -1295,36 +876,18 @@ function queueScoredBrief({ vertical = "footballtally", selectionPath, metricsPa
   } else {
     const previousSubEntry =
       existingSubList
-        .filter(
-          (item) =>
-            item &&
-            String(item.vertical || "").toLowerCase() === activeVertical &&
-            normalizeUtcDate(item.run_date_utc, "") < runDate
-        )
-        .sort((a, b) =>
-          String(b.run_date_utc || "").localeCompare(String(a.run_date_utc || ""))
-        )[0] || null;
+        .filter((item) => item && String(item.vertical || "").toLowerCase() === activeVertical && normalizeUtcDate(item.run_date_utc, "") < runDate)
+        .sort((a, b) => String(b.run_date_utc || "").localeCompare(String(a.run_date_utc || "")))[0] || null;
 
-    const subDraft = buildFootballSubdomainDispatch(
-      { ...selection, run_date_utc: runDate },
-      metrics,
-      runDate,
-      previousSubEntry
-    );
+    const subDraft = buildFootballSubdomainDispatch({ ...selection, run_date_utc: runDate }, metrics, runDate, previousSubEntry);
     const subScheduleMeta = resolveScheduleFields(runDate, activeVertical, nowIso, true);
-    const subSocialExcerpt = buildSocialExcerpt({
-      vertical: activeVertical,
-      title: subDraft.title,
-      summary: subDraft.summary,
-      url: FOOTBALL_SUBDOMAIN_URL
-    });
 
     subdomainEntry = {
       type: "subdomain_dispatch",
       id: subDailySlotId,
       run_date_utc: subScheduleMeta.run_date_utc,
       effective_data_date: subDraft.effectiveDataDate,
-      cadence_mode: selection.cadence_mode || metrics.cadence_mode || "active_matchday_telemetry",
+      cadence_mode: selection.cadence_mode || "active_matchday_telemetry",
       status: subScheduleMeta.status,
       published: false,
       publish_after_utc: subScheduleMeta.publish_after_utc,
@@ -1341,7 +904,7 @@ function queueScoredBrief({ vertical = "footballtally", selectionPath, metricsPa
       angle_id: angleId,
       title: subDraft.title,
       summary: subDraft.summary,
-      social_excerpt: subSocialExcerpt,
+      social_excerpt: buildSocialExcerpt({ vertical: activeVertical, title: subDraft.title, summary: subDraft.summary, url: FOOTBALL_SUBDOMAIN_URL }),
       labels: subDraft.labels,
       featured_image: subDraft.featuredImage,
       lead_narrative: subDraft.leadNarrative,
@@ -1349,29 +912,16 @@ function queueScoredBrief({ vertical = "footballtally", selectionPath, metricsPa
       table_html: subDraft.tableHtml
     };
 
-    const filteredSubList = existingSubList.filter((item) => {
-      if (!item) return false;
-      const sameVertical = String(item.vertical || "").toLowerCase() === activeVertical;
-      const sameDate =
-        item.id === subDailySlotId ||
-        String(item.id || "").startsWith(`${subDailySlotId}-`) ||
-        item.run_date_utc === runDate;
-      return !(sameVertical && sameDate && !item.published);
-    });
-
-    writeSubdomainQueue([subdomainEntry, ...filteredSubList]);
+    const filteredSub = existingSubList.filter((item) => !(item && String(item.vertical || "").toLowerCase() === activeVertical && (item.id === subDailySlotId || item.run_date_utc === runDate) && !item.published));
+    writeSubdomainQueue([subdomainEntry, ...filteredSub]);
   }
 
-  // --- 2. Queue Main Hub Brief (www.diplomantimes.com) ---
   const alreadyPublishedForDate = existingList.find(
     (item) =>
       item &&
       String(item.vertical || "").toLowerCase() === activeVertical &&
       item.published === true &&
-      (item.id === dailySlotId ||
-        String(item.id || "").startsWith(`${dailySlotId}-`) ||
-        item.run_date_utc === runDate ||
-        item.published_utc_date === runDate)
+      (item.id === dailySlotId || item.run_date_utc === runDate)
   );
 
   if (alreadyPublishedForDate) {
@@ -1387,29 +937,10 @@ function queueScoredBrief({ vertical = "footballtally", selectionPath, metricsPa
 
   const previousMainEntry =
     existingList
-      .filter(
-        (item) =>
-          item &&
-          String(item.vertical || "").toLowerCase() === activeVertical &&
-          normalizeUtcDate(item.run_date_utc, "") < runDate
-      )
-      .sort((a, b) =>
-        String(b.run_date_utc || "").localeCompare(String(a.run_date_utc || ""))
-      )[0] || null;
+      .filter((item) => item && String(item.vertical || "").toLowerCase() === activeVertical && normalizeUtcDate(item.run_date_utc, "") < runDate)
+      .sort((a, b) => String(b.run_date_utc || "").localeCompare(String(a.run_date_utc || "")))[0] || null;
 
-  const draft = buildFootballDraft(
-    { ...selection, run_date_utc: runDate },
-    metrics,
-    runDate,
-    previousMainEntry
-  );
-  const socialExcerpt = buildSocialExcerpt({
-    vertical: activeVertical,
-    title: draft.title,
-    summary: draft.summary,
-    url: DIPLOMAN_TIMES_URL
-  });
-
+  const draft = buildFootballDraft({ ...selection, run_date_utc: runDate }, metrics, runDate, previousMainEntry);
   const scheduleMeta = resolveScheduleFields(runDate, activeVertical, nowIso, false);
 
   const entry = {
@@ -1417,7 +948,7 @@ function queueScoredBrief({ vertical = "footballtally", selectionPath, metricsPa
     id: dailySlotId,
     run_date_utc: scheduleMeta.run_date_utc,
     effective_data_date: draft.effectiveDataDate,
-    cadence_mode: selection.cadence_mode || metrics.cadence_mode || "active_matchday_telemetry",
+    cadence_mode: selection.cadence_mode || "active_matchday_telemetry",
     status: scheduleMeta.status,
     published: false,
     publish_after_utc: scheduleMeta.publish_after_utc,
@@ -1439,25 +970,15 @@ function queueScoredBrief({ vertical = "footballtally", selectionPath, metricsPa
     lede_rule: selection.lede_rule || "",
     title: draft.title,
     summary: draft.summary,
-    social_excerpt: socialExcerpt,
+    social_excerpt: buildSocialExcerpt({ vertical: activeVertical, title: draft.title, summary: draft.summary, url: DIPLOMAN_TIMES_URL }),
     labels: draft.labels,
     featured_image: draft.featuredImage,
     lead_narrative: draft.leadNarrative,
     story_body: draft.storyBody
   };
 
-  const filteredList = existingList.filter((item) => {
-    if (!item) return false;
-    const sameVertical = String(item.vertical || "").toLowerCase() === activeVertical;
-    const sameDate =
-      item.id === dailySlotId ||
-      String(item.id || "").startsWith(`${dailySlotId}-`) ||
-      item.run_date_utc === runDate;
-    return !(sameVertical && sameDate && !item.published);
-  });
-
-  const updatedReports = [entry, ...filteredList];
-  writeQueue(updatedReports);
+  const filteredList = existingList.filter((item) => !(item && String(item.vertical || "").toLowerCase() === activeVertical && (item.id === dailySlotId || item.run_date_utc === runDate) && !item.published));
+  writeQueue([entry, ...filteredList]);
 
   return {
     status: scheduleMeta.status === "queued" ? "QUEUED" : "SCHEDULED_FOR_RUN_DATE",
@@ -1473,15 +994,15 @@ if (require.main === module) {
     const idx = args.indexOf(flag);
     return idx >= 0 && args[idx + 1] ? args[idx + 1] : def;
   };
-
   try {
     const vertical = getArg("--vertical", "footballtally");
-    const selectionPath = getArg("--selection", path.join("state", vertical, "latest_selection.json"));
-    const metricsPath = getArg("--metrics", path.join("state", vertical, "daily_metrics_summary.json"));
-    const queuePath = getArg("--queue", "news-queue.json");
-    const subdomainQueuePath = getArg("--subdomain-queue", "");
-
-    const result = queueScoredBrief({ vertical, selectionPath, metricsPath, queuePath, subdomainQueuePath });
+    const result = queueScoredBrief({
+      vertical,
+      selectionPath: getArg("--selection", path.join("state", vertical, "latest_selection.json")),
+      metricsPath: getArg("--metrics", path.join("state", vertical, "daily_metrics_summary.json")),
+      queuePath: getArg("--queue", "news-queue.json"),
+      subdomainQueuePath: getArg("--subdomain-queue", "")
+    });
     console.log(JSON.stringify(result, null, 2));
   } catch (err) {
     console.error(JSON.stringify({ status: "ERROR", message: err.message }, null, 2));
