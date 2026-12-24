@@ -200,6 +200,7 @@ function computeLeagueStandingsFromMatches(matches, cutoffDateUtc = "", leagueCo
     const as = toNum(m.away_score, 0);
     const { h1h, h1a, h2h, h2a, hasHalves } = resolveHalfScores(m, hs, as);
 
+    // STD (3-1-0 full-time)
     if (hs > as) hStat.std_pts += 3;
     else if (as > hs) aStat.std_pts += 3;
     else {
@@ -207,6 +208,7 @@ function computeLeagueStandingsFromMatches(matches, cutoffDateUtc = "", leagueCo
       aStat.std_pts += 1;
     }
 
+    // DFT (1 pt per half won + 1 bonus pt for winning both halves) only when half scores are present
     if (hasHalves) {
       matchesWithHalves += 1;
       let hWins = 0;
@@ -244,6 +246,11 @@ function computeLeagueStandingsFromMatches(matches, cutoffDateUtc = "", leagueCo
   };
 }
 
+function tagRowsWithLeague(rows, leagueCode) {
+  const code = String(leagueCode || "").trim().toUpperCase();
+  return (Array.isArray(rows) ? rows : []).map((r) => ({ ...r, league_code: code }));
+}
+
 function getDaySeedIndex(dateStr, modulo) {
   const clean = String(dateStr || "").slice(0, 10);
   const parts = clean.split("-");
@@ -272,11 +279,6 @@ function selectMostActiveLeague(leagueSummaries, runDateUtc = "", hasNewMatchOut
 
   const idx = getDaySeedIndex(runDateUtc, pool.length);
   return pool[idx];
-}
-
-function tagRowsWithLeague(rows, leagueCode) {
-  const code = String(leagueCode || "").trim().toUpperCase();
-  return (Array.isArray(rows) ? rows : []).map((r) => ({ ...r, league_code: code }));
 }
 
 function extractFootballSummary({ runDateUtc, dataDir, outputPath, recencyDays = DEFAULT_RECENCY_DAYS }) {
@@ -350,7 +352,9 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath, recencyDays =
       recencyDays
     );
 
-    const firstFixtureDate = upcomingFixtures[0]?.utcDate ? String(upcomingFixtures[0].utcDate).slice(0, 10) : null;
+    const firstFixtureDate = upcomingFixtures[0]?.utcDate
+      ? String(upcomingFixtures[0].utcDate).slice(0, 10)
+      : null;
 
     leagueSummaries.push({
       code: lg.code,
@@ -422,6 +426,30 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath, recencyDays =
   const dftThird = active.dft_top3[2]?.dft_pts ?? 0;
   const stdTop = active.std_top3[0]?.std_pts ?? 0;
 
+  const leagueCount = leagueSummaries.length || 1;
+  const cumulativeDftLeaderPts = leagueSummaries.reduce((acc, l) => acc + toNum(l.dft_leader_pts, 0), 0);
+  const cumulativeStdLeaderPts = leagueSummaries.reduce((acc, l) => acc + toNum(l.std_leader_pts, 0), 0);
+  const cumulativeTopWp = leagueSummaries.reduce((acc, l) => acc + toNum(l.top_weak_points, 0), 0);
+  const splitLeagueCount = leagueSummaries.filter(
+    (l) => String(l.dft_leader || "").trim().toLowerCase() !== String(l.std_leader || "").trim().toLowerCase()
+  ).length;
+  const totalCompletedMatches = leagueSummaries.reduce((acc, l) => acc + toNum(l.completed_match_count, 0), 0);
+  const totalUpcomingFixtures = leagueSummaries.reduce((acc, l) => acc + toNum(l.upcoming_fixture_count, 0), 0);
+
+  const macroAggregates = {
+    tracked_league_count: leagueSummaries.length,
+    active_league_count: activeLeagues.length,
+    split_league_count: splitLeagueCount,
+    total_completed_matches: totalCompletedMatches,
+    total_upcoming_fixtures: totalUpcomingFixtures,
+    cumulative_dft_leader_pts: cumulativeDftLeaderPts,
+    cumulative_std_leader_pts: cumulativeStdLeaderPts,
+    cumulative_top_wp: cumulativeTopWp,
+    avg_dft_leader_pts: Number((cumulativeDftLeaderPts / leagueCount).toFixed(1)),
+    avg_std_leader_pts: Number((cumulativeStdLeaderPts / leagueCount).toFixed(1)),
+    avg_top_wp: Number((cumulativeTopWp / leagueCount).toFixed(1))
+  };
+
   const wpSpreads = leagueSummaries.map(
     (l) => toNum(l.top_weak_points, 0) - toNum(l.lowest_weak_points, 0)
   );
@@ -460,6 +488,7 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath, recencyDays =
     active_league_codes: activeLeagueCodes,
     active_league_code: active.code,
     active_league_name: active.name,
+    macro_aggregates: macroAggregates,
     next_fixture_date_utc: active.next_fixture_date,
     upcoming_fixture_count: active.upcoming_fixture_count,
     next_fixture: active.next_fixture,
@@ -563,6 +592,7 @@ if (require.main === module) {
           active_league_count: summary.active_league_count,
           active_league_codes: summary.active_league_codes,
           active_league_code: summary.active_league_code,
+          macro_aggregates: summary.macro_aggregates,
           next_fixture_date_utc: summary.next_fixture_date_utc,
           upcoming_fixture_count: summary.upcoming_fixture_count,
           top_primary_entity: summary.top_primary_entity,
