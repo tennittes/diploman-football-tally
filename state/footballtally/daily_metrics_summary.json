@@ -157,24 +157,28 @@
   "hasMidweekShift": false,
   "leaderStreakRuns": 0,
   "active_league_standings": {
+    "league_code": "PL",
     "dft_top3": [
       {
         "club": "Brighton Hove",
-        "code": "BRI",
+        "club_code": "BRI",
+        "league_code": "PL",
         "dft_pts": 19,
         "std_pts": 30,
         "weak_points": 11
       },
       {
         "club": "Brentford",
-        "code": "BRE",
+        "club_code": "BRE",
+        "league_code": "PL",
         "dft_pts": 19,
         "std_pts": 25,
         "weak_points": 6
       },
       {
         "club": "Arsenal",
-        "code": "ARS",
+        "club_code": "ARS",
+        "league_code": "PL",
         "dft_pts": 18,
         "std_pts": 37,
         "weak_points": 19
@@ -183,21 +187,24 @@
     "dft_bottom3": [
       {
         "club": "Man United",
-        "code": "MAN",
+        "club_code": "MAN",
+        "league_code": "PL",
         "dft_pts": 3,
         "std_pts": 11,
         "weak_points": 8
       },
       {
         "club": "Sunderland",
-        "code": "SUN",
+        "club_code": "SUN",
+        "league_code": "PL",
         "dft_pts": 4,
         "std_pts": 14,
         "weak_points": 10
       },
       {
         "club": "Ipswich Town",
-        "code": "IPS",
+        "club_code": "IPS",
+        "league_code": "PL",
         "dft_pts": 5,
         "std_pts": 12,
         "weak_points": 7
@@ -206,21 +213,24 @@
     "std_top3": [
       {
         "club": "Arsenal",
-        "code": "ARS",
+        "club_code": "ARS",
+        "league_code": "PL",
         "dft_pts": 18,
         "std_pts": 37,
         "weak_points": 19
       },
       {
         "club": "Man City",
-        "code": "MAN",
+        "club_code": "MAN",
+        "league_code": "PL",
         "dft_pts": 16,
         "std_pts": 31,
         "weak_points": 15
       },
       {
         "club": "Brighton Hove",
-        "code": "BRI",
+        "club_code": "BRI",
+        "league_code": "PL",
         "dft_pts": 19,
         "std_pts": 30,
         "weak_points": 11
@@ -229,21 +239,24 @@
     "std_bottom3": [
       {
         "club": "Man United",
-        "code": "MAN",
+        "club_code": "MAN",
+        "league_code": "PL",
         "dft_pts": 3,
         "std_pts": 11,
         "weak_points": 8
       },
       {
         "club": "Ipswich Town",
-        "code": "IPS",
+        "club_code": "IPS",
+        "league_code": "PL",
         "dft_pts": 5,
         "std_pts": 12,
         "weak_points": 7
       },
       {
         "club": "Crystal Palace",
-        "code": "CRY",
+        "club_code": "CRY",
+        "league_code": "PL",
         "dft_pts": 7,
         "std_pts": 12,
         "weak_points": 5
@@ -252,21 +265,24 @@
     "weak_points_top3": [
       {
         "club": "Arsenal",
-        "code": "ARS",
+        "club_code": "ARS",
+        "league_code": "PL",
         "dft_pts": 18,
         "std_pts": 37,
         "weak_points": 19
       },
       {
         "club": "Man City",
-        "code": "MAN",
+        "club_code": "MAN",
+        "league_code": "PL",
         "dft_pts": 16,
         "std_pts": 31,
         "weak_points": 15
       },
       {
         "club": "Liverpool",
-        "code": "LIV",
+        "club_code": "LIV",
+        "league_code": "PL",
         "dft_pts": 14,
         "std_pts": 29,
         "weak_points": 15
@@ -275,21 +291,24 @@
     "weak_points_bottom3": [
       {
         "club": "Tottenham",
-        "code": "TOT",
+        "club_code": "TOT",
+        "league_code": "PL",
         "dft_pts": 15,
         "std_pts": 20,
         "weak_points": 5
       },
       {
         "club": "Coventry City",
-        "code": "COV",
+        "club_code": "COV",
+        "league_code": "PL",
         "dft_pts": 11,
         "std_pts": 16,
         "weak_points": 5
       },
       {
         "club": "Crystal Palace",
-        "code": "CRY",
+        "club_code": "CRY",
+        "league_code": "PL",
         "dft_pts": 7,
         "std_pts": 12,
         "weak_points": 5
