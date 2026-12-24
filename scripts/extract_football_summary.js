@@ -167,16 +167,18 @@ function evaluateLeagueActivity(league, runDateUtc, recencyDays = DEFAULT_RECENC
   };
 }
 
-function computeLeagueStandingsFromMatches(matches, cutoffDateUtc = "") {
+function computeLeagueStandingsFromMatches(matches, cutoffDateUtc = "", leagueCode = "") {
   const clubStats = new Map();
   let matchesWithHalves = 0;
   let completedMatches = 0;
+  const normLeague = String(leagueCode || "").trim().toUpperCase();
 
   const ensureClub = (club) => {
     if (!clubStats.has(club)) {
       clubStats.set(club, {
         club,
-        code: String(club).slice(0, 3).toUpperCase(),
+        club_code: String(club).slice(0, 3).toUpperCase(),
+        league_code: normLeague || undefined,
         dft_pts: 0,
         std_pts: 0,
         weak_points: 0
@@ -198,7 +200,6 @@ function computeLeagueStandingsFromMatches(matches, cutoffDateUtc = "") {
     const as = toNum(m.away_score, 0);
     const { h1h, h1a, h2h, h2a, hasHalves } = resolveHalfScores(m, hs, as);
 
-    // STD (3-1-0 full-time)
     if (hs > as) hStat.std_pts += 3;
     else if (as > hs) aStat.std_pts += 3;
     else {
@@ -206,7 +207,6 @@ function computeLeagueStandingsFromMatches(matches, cutoffDateUtc = "") {
       aStat.std_pts += 1;
     }
 
-    // DFT (1 pt per half won + 1 bonus pt for winning both halves) only when half scores are present
     if (hasHalves) {
       matchesWithHalves += 1;
       let hWins = 0;
@@ -274,6 +274,11 @@ function selectMostActiveLeague(leagueSummaries, runDateUtc = "", hasNewMatchOut
   return pool[idx];
 }
 
+function tagRowsWithLeague(rows, leagueCode) {
+  const code = String(leagueCode || "").trim().toUpperCase();
+  return (Array.isArray(rows) ? rows : []).map((r) => ({ ...r, league_code: code }));
+}
+
 function extractFootballSummary({ runDateUtc, dataDir, outputPath, recencyDays = DEFAULT_RECENCY_DAYS }) {
   const leagueSummaries = [];
   let latestMatchIso = null;
@@ -317,7 +322,8 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath, recencyDays =
 
     const { standings: clubs, hasHalfTelemetry, halfTelemetryCoverage } = computeLeagueStandingsFromMatches(
       matches,
-      runDateUtc
+      runDateUtc,
+      lg.code
     );
     const byDft = clubs.slice().sort((a, b) => b.dft_pts - a.dft_pts || b.std_pts - a.std_pts);
     const byStd = clubs.slice().sort((a, b) => b.std_pts - a.std_pts || b.dft_pts - a.dft_pts);
@@ -344,6 +350,8 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath, recencyDays =
       recencyDays
     );
 
+    const firstFixtureDate = upcomingFixtures[0]?.utcDate ? String(upcomingFixtures[0].utcDate).slice(0, 10) : null;
+
     leagueSummaries.push({
       code: lg.code,
       name: lg.name,
@@ -358,7 +366,7 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath, recencyDays =
       latest_date_match_count: leagueLatestDate ? dateCounts.get(leagueLatestDate) || 0 : 0,
       has_half_telemetry: hasHalfTelemetry,
       half_telemetry_coverage: halfTelemetryCoverage,
-      next_fixture_date: upcomingFixtures.length > 0 ? upcomingFixtures[0].utcDate.slice(0, 10) : null,
+      next_fixture_date: firstFixtureDate,
       next_fixture: upcomingFixtures[0] || null,
       next_fixtures: nextSlate,
       dft_leader: topDft.club,
@@ -369,12 +377,12 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath, recencyDays =
       top_weak_points: topWp.weak_points,
       lowest_weak_points_club: lowestWp.club,
       lowest_weak_points: lowestWp.weak_points,
-      dft_top3: byDft.slice(0, 3),
-      dft_bottom3: byDft.slice(-3).reverse(),
-      std_top3: byStd.slice(0, 3),
-      std_bottom3: byStd.slice(-3).reverse(),
-      weak_points_top3: byWpDesc.slice(0, 3),
-      weak_points_bottom3: byWpAsc.slice(0, 3)
+      dft_top3: tagRowsWithLeague(byDft.slice(0, 3), lg.code),
+      dft_bottom3: tagRowsWithLeague(byDft.slice(-3).reverse(), lg.code),
+      std_top3: tagRowsWithLeague(byStd.slice(0, 3), lg.code),
+      std_bottom3: tagRowsWithLeague(byStd.slice(-3).reverse(), lg.code),
+      weak_points_top3: tagRowsWithLeague(byWpDesc.slice(0, 3), lg.code),
+      weak_points_bottom3: tagRowsWithLeague(byWpAsc.slice(0, 3), lg.code)
     });
   }
 
@@ -490,6 +498,7 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath, recencyDays =
     hasMidweekShift: false,
     leaderStreakRuns,
     active_league_standings: {
+      league_code: active.code,
       dft_top3: active.dft_top3,
       dft_bottom3: active.dft_bottom3,
       std_top3: active.std_top3,
