@@ -266,13 +266,12 @@ function formatKickoffUtc(utcIso) {
 
 function escapeXml(str) {
   return String(str ?? "")
-    .replace(/&/g, "&")
-    .replace(/</g, "<")
-    .replace(/>/g, ">")
-    .replace(/"/g, """)
-    .replace(/'/g, "'");
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
 }
-
 function getVerticalSchedule(vertical) {
   const key = String(vertical || "footballtally").toLowerCase();
   return (
