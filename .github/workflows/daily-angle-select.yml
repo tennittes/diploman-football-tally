@@ -44,6 +44,14 @@ jobs:
             npm install
           fi
 
+      - name: Syntax check pipeline scripts
+        working-directory: ${{ github.workspace }}
+        run: |
+          node -c scripts/extract_football_summary.js
+          node -c scripts/validate_inputs.js
+          node -c scripts/select_angle.js
+          node -c scripts/queue_scored_brief.js
+
       - name: Resolve UTC run date
         id: run_meta
         run: |
