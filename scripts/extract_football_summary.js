@@ -27,6 +27,8 @@ const UNFINISHED_STATUSES = new Set([
   "NS"
 ]);
 
+const DEFAULT_RECENCY_DAYS = 14;
+
 function loadJson(filePath, fallback) {
   if (!filePath || !fs.existsSync(filePath)) return fallback;
   return JSON.parse(fs.readFileSync(filePath, "utf8"));
@@ -46,11 +48,17 @@ function hasVal(val) {
   return val !== null && val !== undefined && val !== "" && Number.isFinite(Number(val));
 }
 
+function parseUtcDayMs(dateStr) {
+  const clean = String(dateStr || "").trim().slice(0, 10);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(clean)) return null;
+  const ms = new Date(`${clean}T00:00:00Z`).getTime();
+  return Number.isNaN(ms) ? null : ms;
+}
+
 function isWeekdayDate(dateStr) {
-  const clean = String(dateStr || "").slice(0, 10);
-  const d = new Date(`${clean}T00:00:00Z`);
-  if (Number.isNaN(d.getTime())) return true;
-  const dow = d.getUTCDay();
+  const ms = parseUtcDayMs(dateStr);
+  if (ms === null) return true;
+  const dow = new Date(ms).getUTCDay();
   return dow >= 1 && dow <= 5;
 }
 
@@ -127,6 +135,36 @@ function normalizeUpcomingFixtures(rawFixtures, runDateUtc) {
       status: String(f.status || "SCHEDULED").toUpperCase(),
       venue: f.venue || ""
     }));
+}
+
+function evaluateLeagueActivity(league, runDateUtc, recencyDays = DEFAULT_RECENCY_DAYS) {
+  const upcomingCount = toNum(league?.upcoming_fixture_count, 0);
+  const runMs = parseUtcDayMs(runDateUtc);
+  const lastMs = parseUtcDayMs(league?.latest_match_date);
+  const daysSinceLastMatch =
+    runMs !== null && lastMs !== null ? Math.floor((runMs - lastMs) / (1000 * 60 * 60 * 24)) : null;
+
+  if (upcomingCount > 0) {
+    return {
+      is_active: true,
+      activity_reason: "upcoming_fixtures",
+      days_since_last_match: daysSinceLastMatch
+    };
+  }
+
+  if (daysSinceLastMatch !== null && daysSinceLastMatch >= 0 && daysSinceLastMatch <= recencyDays) {
+    return {
+      is_active: true,
+      activity_reason: "recent_matchday",
+      days_since_last_match: daysSinceLastMatch
+    };
+  }
+
+  return {
+    is_active: false,
+    activity_reason: "break_or_offseason",
+    days_since_last_match: daysSinceLastMatch
+  };
 }
 
 function computeLeagueStandingsFromMatches(matches, cutoffDateUtc = "") {
@@ -220,8 +258,11 @@ function getDaySeedIndex(dateStr, modulo) {
 function selectMostActiveLeague(leagueSummaries, runDateUtc = "", hasNewMatchOutcomes = false) {
   if (!Array.isArray(leagueSummaries) || leagueSummaries.length === 0) return null;
 
+  const activeLeagues = leagueSummaries.filter((l) => Boolean(l.is_active));
+  const pool = activeLeagues.length > 0 ? activeLeagues : leagueSummaries;
+
   const playedToday = hasNewMatchOutcomes
-    ? leagueSummaries.filter((l) => l.matches_on_run_date > 0)
+    ? pool.filter((l) => l.matches_on_run_date > 0)
     : [];
 
   if (playedToday.length > 0) {
@@ -229,11 +270,11 @@ function selectMostActiveLeague(leagueSummaries, runDateUtc = "", hasNewMatchOut
     return playedToday[idx];
   }
 
-  const idx = getDaySeedIndex(runDateUtc, leagueSummaries.length);
-  return leagueSummaries[idx];
+  const idx = getDaySeedIndex(runDateUtc, pool.length);
+  return pool[idx];
 }
 
-function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
+function extractFootballSummary({ runDateUtc, dataDir, outputPath, recencyDays = DEFAULT_RECENCY_DAYS }) {
   const leagueSummaries = [];
   let latestMatchIso = null;
   let newMatchesCountOnDate = 0;
@@ -294,9 +335,21 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
         ? upcomingFixtures.filter((f) => f.week === nextWeek).slice(0, 10)
         : upcomingFixtures.slice(0, 5);
 
+    const activity = evaluateLeagueActivity(
+      {
+        upcoming_fixture_count: upcomingFixtures.length,
+        latest_match_date: leagueLatestDate
+      },
+      runDateUtc,
+      recencyDays
+    );
+
     leagueSummaries.push({
       code: lg.code,
       name: lg.name,
+      is_active: activity.is_active,
+      activity_reason: activity.activity_reason,
+      days_since_last_match: activity.days_since_last_match,
       completed_match_count: matches.length,
       upcoming_fixture_count: upcomingFixtures.length,
       matches_on_run_date: leagueMatchesOnDate,
@@ -325,6 +378,8 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
     });
   }
 
+  const activeLeagues = leagueSummaries.filter((l) => l.is_active);
+  const activeLeagueCodes = activeLeagues.map((l) => l.code);
   const hasNewMatchOutcomes = newMatchesCountOnDate > 0;
   const active =
     selectMostActiveLeague(leagueSummaries, runDateUtc, hasNewMatchOutcomes) || {
@@ -393,6 +448,8 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
     is_quiet_weekday_rotation: isQuietWeekdayRotation,
     vertical: "footballtally",
     tracked_league_count: leagueSummaries.length,
+    active_league_count: activeLeagues.length,
+    active_league_codes: activeLeagueCodes,
     active_league_code: active.code,
     active_league_name: active.name,
     next_fixture_date_utc: active.next_fixture_date,
@@ -443,6 +500,9 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath }) {
     leagues: leagueSummaries.map((l) => ({
       code: l.code,
       name: l.name,
+      is_active: l.is_active,
+      activity_reason: l.activity_reason,
+      days_since_last_match: l.days_since_last_match,
       completed_match_count: l.completed_match_count,
       latest_match_utc: l.latest_match_utc,
       latest_match_date: l.latest_match_date,
@@ -477,8 +537,9 @@ if (require.main === module) {
     const runDateUtc = getArg("--date", new Date().toISOString().slice(0, 10));
     const dataDir = getArg("--data-dir", "data");
     const outputPath = getArg("--out", path.join("state", "footballtally", "daily_metrics_summary.json"));
+    const recencyDays = toNum(getArg("--recency-days", String(DEFAULT_RECENCY_DAYS)), DEFAULT_RECENCY_DAYS);
 
-    const summary = extractFootballSummary({ runDateUtc, dataDir, outputPath });
+    const summary = extractFootballSummary({ runDateUtc, dataDir, outputPath, recencyDays });
 
     console.log(
       JSON.stringify(
@@ -490,6 +551,8 @@ if (require.main === module) {
           latest_match_date_utc: summary.latest_match_date_utc,
           hasNewMatchOutcomes: summary.hasNewMatchOutcomes,
           isQuietWeekdayRotation: summary.isQuietWeekdayRotation,
+          active_league_count: summary.active_league_count,
+          active_league_codes: summary.active_league_codes,
           active_league_code: summary.active_league_code,
           next_fixture_date_utc: summary.next_fixture_date_utc,
           upcoming_fixture_count: summary.upcoming_fixture_count,
@@ -508,4 +571,9 @@ if (require.main === module) {
   }
 }
 
-module.exports = { extractFootballSummary, computeLeagueStandingsFromMatches, selectMostActiveLeague };
+module.exports = {
+  extractFootballSummary,
+  computeLeagueStandingsFromMatches,
+  selectMostActiveLeague,
+  evaluateLeagueActivity
+};
