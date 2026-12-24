@@ -1174,23 +1174,24 @@
       "publish_after_utc": "2026-12-24T08:00:00.000Z",
       "publish_window_utc": "08:00-08:59 UTC",
       "publish_window_wat": "09:00-09:59 WAT",
-      "prepared_at_utc": "2026-12-24T11:35:51.468Z",
-      "queued_at_utc": "2026-12-24T11:35:51.468Z",
+      "prepared_at_utc": "2026-12-24T12:19:51.918Z",
+      "queued_at_utc": "2026-12-24T12:19:51.918Z",
       "target_url": "https://www.diplomantimes.com",
       "vertical": "footballtally",
       "league_code": "BL1",
       "league_name": "Bundesliga",
-      "club": "Leverkusen",
-      "source_domain": "https://footballtally.diplomantimes.com/",
+      "club": "",
+      "source_domain": "https://www.diplomantimes.com",
+      "source_vertical_url": "https://footballtally.diplomantimes.com",
       "angle_id": "12",
       "angle_name": "",
       "angle_family": "tier_shifts",
       "opening_class": "spread_first",
       "headline_skeleton": "Top-Three Standings Swing Between [Entity], [RunnerUp], and [ThirdClub] in [League]",
       "lede_rule": "Sentence 1 identifies the top-three clubs in the swing; Sentence 2 notes the point spread across the podium.",
-      "title": "Bundesliga (BL1) Telemetry: Leverkusen (22 DFT) vs. Leverkusen (31 STD)",
-      "summary": "Thursday league brief on Bundesliga (BL1): Leverkusen leads DFT (22 pts), Leverkusen leads STD (31 pts), and Dortmund posts 17 Weak Points.",
-      "social_excerpt": "Bundesliga (BL1) Telemetry: Leverkusen (22 DFT) vs. Leverkusen (31 STD)\n\nThursday league brief on Bundesliga (BL1): Leverkusen leads DFT (22 pts), Leverkusen leads STD (31 pts), and Dortmund posts 17 Weak Points.\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
+      "title": "Bundesliga (BL1) Macro Index: 30.5 Avg DFT (244 Cum) · 45.3 Avg STD · 21.4 Avg Peak WP",
+      "summary": "Thursday multi-league macro brief anchored on Bundesliga (BL1): 3/8 tables split, 244 cumulative DFT pts (30.5 avg), and 171 cumulative peak WP (21.4 avg).",
+      "social_excerpt": "Bundesliga (BL1) Macro Index: 30.5 Avg DFT (244 Cum) · 45.3 Avg STD · 21.4 Avg Peak WP\n\nThursday multi-league macro brief anchored on Bundesliga (BL1): 3/8 tables split, 244 cumulative DFT pts (30.5 avg), and 171 cumulative peak WP (21.4 avg).\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
       "labels": [
         "News Report",
         "Diploman Times",
@@ -1202,8 +1203,8 @@
         "src": "",
         "league_code": "BL1",
         "league_name": "Bundesliga",
-        "club": "Leverkusen",
-        "club_slug": "leverkusen",
+        "club": "",
+        "club_slug": "default",
         "angle_id": "12",
         "slot_type": "main",
         "chart_mode": "cross_league",
@@ -1257,16 +1258,16 @@
             "weak_points": 17
           }
         ],
-        "alt": "Bundesliga — Leverkusen Football Tally Telemetry",
-        "aria_label": "Bundesliga Leverkusen Diploman Football Tally",
+        "alt": "Bundesliga — League Football Tally Telemetry",
+        "aria_label": "Bundesliga League Diploman Football Tally",
         "target_url": "https://footballtally.diplomantimes.com"
       },
-      "lead_narrative": "On Thursday Dec 24, 2026, <strong>Bundesliga</strong> (BL1) sets the main-domain football brief with Leverkusen at 22 DFT points against Leverkusen (31 STD) and Dortmund (17 Weak Points).",
+      "lead_narrative": "On Thursday Dec 24, 2026, <strong>Bundesliga</strong> (BL1) anchors the main-domain macro brief across 8 tracked leagues (3/8 split; 30.5 avg DFT, 45.3 avg STD, 21.4 avg peak WP).",
       "story_body": [
-        "Within Bundesliga (BL1), 220 remaining fixtures sit ahead of the next round while weak-points divergence is led by Dortmund (17 WP).",
-        "For club-level breakdowns and matchday scorecards, visit <a href=\"https://footballtally.diplomantimes.com/\">footballtally.diplomantimes.com</a>."
+        "League-wide telemetry across 8 competitions reflects UEFA (27.3 avg DFT, 3/7 split); CONMEBOL (53 avg DFT, 0/1 split), with 1335 upcoming fixtures queued.",
+        "For individual club spotlights and matchday scorecards, visit <a href=\"https://footballtally.diplomantimes.com/\">footballtally.diplomantimes.com</a>."
       ]
     }
   ],
-  "updated_at_utc": "2026-12-24T11:35:51.468Z"
+  "updated_at_utc": "2026-12-24T12:19:51.918Z"
 }

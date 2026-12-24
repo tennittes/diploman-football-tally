@@ -30,6 +30,7 @@
   "lede_rule": "Sentence 1 identifies the top-three clubs in the swing; Sentence 2 notes the point spread across the podium.",
   "stale_baseline_rotation": true,
   "weak_points_context": {
+    "league_code": "BL1",
     "has_divergence": true,
     "top_club": "Dortmund",
     "max_weak_points": 17,

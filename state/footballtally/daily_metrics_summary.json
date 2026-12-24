@@ -23,6 +23,19 @@
   ],
   "active_league_code": "PL",
   "active_league_name": "Premier League",
+  "macro_aggregates": {
+    "tracked_league_count": 8,
+    "active_league_count": 7,
+    "split_league_count": 3,
+    "total_completed_matches": 1409,
+    "total_upcoming_fixtures": 1335,
+    "cumulative_dft_leader_pts": 244,
+    "cumulative_std_leader_pts": 362,
+    "cumulative_top_wp": 171,
+    "avg_dft_leader_pts": 30.5,
+    "avg_std_leader_pts": 45.3,
+    "avg_top_wp": 21.4
+  },
   "next_fixture_date_utc": "2026-12-26",
   "upcoming_fixture_count": 220,
   "next_fixture": {
