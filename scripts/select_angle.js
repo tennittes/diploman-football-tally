@@ -140,10 +140,9 @@ function selectFeaturedClub(leagueObj, metrics, priorEntries) {
   }
 
   const standings = metrics.active_league_standings || {};
+  const standingsCode = String(standings.league_code || metrics.active_league_code || "").toUpperCase();
   const matchesActiveLeague =
-    !leagueObj ||
-    !metrics.active_league_code ||
-    metrics.active_league_code === leagueObj.code;
+    Boolean(leagueObj) && (!standingsCode || standingsCode === String(leagueObj.code || "").toUpperCase());
 
   if (matchesActiveLeague) {
     [
@@ -154,13 +153,18 @@ function selectFeaturedClub(leagueObj, metrics, priorEntries) {
       "dft_bottom3"
     ].forEach((bucket) => {
       (standings[bucket] || []).forEach((row) => {
-        if (row && row.club) candidates.add(row.club);
+        const rowCode = String(row?.league_code || standingsCode || "").toUpperCase();
+        if (row && row.club && (!leagueObj.code || !rowCode || rowCode === String(leagueObj.code).toUpperCase())) {
+          candidates.add(row.club);
+        }
       });
     });
   }
 
   const pool = Array.from(candidates);
-  if (pool.length === 0) return metrics.top_primary_entity || null;
+  if (pool.length === 0) {
+    return leagueObj ? leagueObj.dft_leader || null : metrics.top_primary_entity || null;
+  }
 
   const recentClubs = new Set(
     priorEntries
@@ -171,7 +175,6 @@ function selectFeaturedClub(leagueObj, metrics, priorEntries) {
   const fresh = pool.filter((c) => !recentClubs.has(c));
   return fresh.length > 0 ? fresh[0] : pool[0];
 }
-
 function alignDayLabelText(text, dateStr) {
   if (!text) return text;
   const dow = getUtcDayOfWeek(dateStr);
