@@ -141,8 +141,9 @@ function selectFeaturedClub(leagueObj, metrics, priorEntries) {
 
   const standings = metrics.active_league_standings || {};
   const standingsCode = String(standings.league_code || metrics.active_league_code || "").toUpperCase();
+  const targetLeagueCode = String(leagueObj?.code || "").toUpperCase();
   const matchesActiveLeague =
-    Boolean(leagueObj) && (!standingsCode || standingsCode === String(leagueObj.code || "").toUpperCase());
+    Boolean(leagueObj) && (!standingsCode || standingsCode === targetLeagueCode);
 
   if (matchesActiveLeague) {
     [
@@ -154,7 +155,7 @@ function selectFeaturedClub(leagueObj, metrics, priorEntries) {
     ].forEach((bucket) => {
       (standings[bucket] || []).forEach((row) => {
         const rowCode = String(row?.league_code || standingsCode || "").toUpperCase();
-        if (row && row.club && (!leagueObj.code || !rowCode || rowCode === String(leagueObj.code).toUpperCase())) {
+        if (row && row.club && (!targetLeagueCode || !rowCode || rowCode === targetLeagueCode)) {
           candidates.add(row.club);
         }
       });
@@ -175,6 +176,7 @@ function selectFeaturedClub(leagueObj, metrics, priorEntries) {
   const fresh = pool.filter((c) => !recentClubs.has(c));
   return fresh.length > 0 ? fresh[0] : pool[0];
 }
+
 function alignDayLabelText(text, dateStr) {
   if (!text) return text;
   const dow = getUtcDayOfWeek(dateStr);
@@ -524,6 +526,7 @@ function selectDailyAngle({ vertical, runDateUtc, anglesPath, metricsPath, histo
     lede_rule: chosen.lede_rule || "",
     stale_baseline_rotation: staleBaseline,
     weak_points_context: {
+      league_code: leaguePick.league_code,
       has_divergence: Boolean(metrics.hasWeakPointsDivergence),
       top_club: (leaguePick.league_obj && leaguePick.league_obj.top_weak_points_club) || metrics.top_weak_points_club || null,
       max_weak_points: Number((leaguePick.league_obj && leaguePick.league_obj.top_weak_points) ?? metrics.maxWeakPoints ?? 0),
