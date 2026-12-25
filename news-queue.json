@@ -1267,7 +1267,112 @@
         "League-wide telemetry across 8 competitions reflects UEFA (27.3 avg DFT, 3/7 split); CONMEBOL (53 avg DFT, 0/1 split), with 1335 upcoming fixtures queued.",
         "For individual club spotlights and matchday scorecards, visit <a href=\"https://footballtally.diplomantimes.com/\">footballtally.diplomantimes.com</a>."
       ]
+    },
+    {
+      "type": "scored_brief",
+      "id": "scored-ftb-2026-12-25",
+      "run_date_utc": "2026-12-25",
+      "effective_data_date": "2026-12-22",
+      "cadence_mode": "friday_rollover_synthesis",
+      "status": "queued",
+      "published": false,
+      "publish_after_utc": "2026-12-25T08:00:00.000Z",
+      "publish_window_utc": "08:00-08:59 UTC",
+      "publish_window_wat": "09:00-09:59 WAT",
+      "prepared_at_utc": "2026-12-25T10:14:45.485Z",
+      "queued_at_utc": "2026-12-25T10:14:45.485Z",
+      "target_url": "https://www.diplomantimes.com",
+      "vertical": "footballtally",
+      "league_code": "DED",
+      "league_name": "Eredivisie",
+      "club": "",
+      "source_domain": "https://www.diplomantimes.com",
+      "source_vertical_url": "https://footballtally.diplomantimes.com",
+      "angle_id": "25",
+      "angle_name": "",
+      "angle_family": "execution_momentum",
+      "opening_class": "metric_first",
+      "headline_skeleton": "Cumulative Two-Half Index: [Entity] Sets [League] Pace on [Score] DFT Points",
+      "lede_rule": "Sentence 1 states the cumulative DFT pace and Weak Points context; Sentence 2 compares against the runner-up.",
+      "title": "Eredivisie (DED) Macro Index: 30.5 Avg DFT (244 Cum) · 45.3 Avg STD · 21.4 Avg Peak WP",
+      "summary": "Friday multi-league macro brief anchored on Eredivisie (DED): 3/8 tables split, 244 cumulative DFT pts (30.5 avg), and 171 cumulative peak WP (21.4 avg).",
+      "social_excerpt": "Eredivisie (DED) Macro Index: 30.5 Avg DFT (244 Cum) · 45.3 Avg STD · 21.4 Avg Peak WP\n\nFriday multi-league macro brief anchored on Eredivisie (DED): 3/8 tables split, 244 cumulative DFT pts (30.5 avg), and 171 cumulative peak WP (21.4 avg).\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
+      "labels": [
+        "News Report",
+        "Diploman Times",
+        "Football Tally",
+        "DED",
+        "Angle 25"
+      ],
+      "featured_image": {
+        "src": "",
+        "league_code": "DED",
+        "league_name": "Eredivisie",
+        "club": "",
+        "club_slug": "default",
+        "angle_id": "25",
+        "slot_type": "main",
+        "chart_mode": "cross_league",
+        "chart_bars": [
+          {
+            "label": "Flamengo (BSA)",
+            "club": "Flamengo",
+            "league_code": "BSA",
+            "dft_pts": 53,
+            "std_pts": 82,
+            "weak_points": 43
+          },
+          {
+            "label": "Barça (PD)",
+            "club": "Barça",
+            "league_code": "PD",
+            "dft_pts": 41,
+            "std_pts": 51,
+            "weak_points": 19
+          },
+          {
+            "label": "PSV (DED)",
+            "club": "PSV",
+            "league_code": "DED",
+            "dft_pts": 35,
+            "std_pts": 41,
+            "weak_points": 17
+          },
+          {
+            "label": "SL Benfica (PPL)",
+            "club": "SL Benfica",
+            "league_code": "PPL",
+            "dft_pts": 28,
+            "std_pts": 43,
+            "weak_points": 23
+          },
+          {
+            "label": "Roma (SA)",
+            "club": "Roma",
+            "league_code": "SA",
+            "dft_pts": 26,
+            "std_pts": 42,
+            "weak_points": 18
+          },
+          {
+            "label": "Leverkusen (BL1)",
+            "club": "Leverkusen",
+            "league_code": "BL1",
+            "dft_pts": 22,
+            "std_pts": 31,
+            "weak_points": 17
+          }
+        ],
+        "alt": "Eredivisie — League Football Tally Telemetry",
+        "aria_label": "Eredivisie League Diploman Football Tally",
+        "target_url": "https://footballtally.diplomantimes.com"
+      },
+      "lead_narrative": "On Friday Dec 25, 2026, <strong>Eredivisie</strong> (DED) anchors the main-domain macro brief across 8 tracked leagues (3/8 split; 30.5 avg DFT, 45.3 avg STD, 21.4 avg peak WP).",
+      "story_body": [
+        "League-wide telemetry across 8 competitions reflects UEFA (27.3 avg DFT, 3/7 split); CONMEBOL (53 avg DFT, 0/1 split), with 1335 upcoming fixtures queued.",
+        "For individual club spotlights and matchday scorecards, visit <a href=\"https://footballtally.diplomantimes.com/\">footballtally.diplomantimes.com</a>."
+      ]
     }
   ],
-  "updated_at_utc": "2026-12-24T12:19:51.918Z"
+  "updated_at_utc": "2026-12-25T10:14:45.485Z"
 }
