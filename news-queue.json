@@ -1384,8 +1384,8 @@
       "publish_after_utc": "2026-12-26T08:00:00.000Z",
       "publish_window_utc": "08:00-08:59 UTC",
       "publish_window_wat": "09:00-09:59 WAT",
-      "prepared_at_utc": "2026-12-26T15:57:49.097Z",
-      "queued_at_utc": "2026-12-26T15:57:49.097Z",
+      "prepared_at_utc": "2026-12-26T16:10:02.125Z",
+      "queued_at_utc": "2026-12-26T16:10:02.125Z",
       "target_url": "https://www.diplomantimes.com",
       "vertical": "footballtally",
       "league_code": "FL1",
@@ -1479,5 +1479,5 @@
       ]
     }
   ],
-  "updated_at_utc": "2026-12-26T15:57:49.097Z"
+  "updated_at_utc": "2026-12-26T16:10:02.125Z"
 }
