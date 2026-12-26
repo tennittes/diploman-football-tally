@@ -1384,8 +1384,8 @@
       "publish_after_utc": "2026-12-26T08:00:00.000Z",
       "publish_window_utc": "08:00-08:59 UTC",
       "publish_window_wat": "09:00-09:59 WAT",
-      "prepared_at_utc": "2026-12-26T10:45:23.669Z",
-      "queued_at_utc": "2026-12-26T10:45:23.669Z",
+      "prepared_at_utc": "2026-12-26T15:04:05.264Z",
+      "queued_at_utc": "2026-12-26T15:04:05.264Z",
       "target_url": "https://www.diplomantimes.com",
       "vertical": "footballtally",
       "league_code": "FL1",
@@ -1399,9 +1399,9 @@
       "opening_class": "entity_first",
       "headline_skeleton": "Deep Lens: Lower-Tier Two-Half Audit Around [TailClub] ([TailScore] DFT) in [League]",
       "lede_rule": "Sentence 1 shifts focus to trailing clubs in the held dataset; Sentence 2 contrasts them against the top-tier DFT benchmark.",
-      "title": "Ligue 1 (FL1) Macro Index: 30.5 Avg DFT (244 Cum) · 45.3 Avg STD · 21.4 Avg Peak WP",
-      "summary": "Saturday multi-league macro brief anchored on Ligue 1 (FL1): 3/8 tables split, 244 cumulative DFT pts (30.5 avg), and 171 cumulative peak WP (21.4 avg).",
-      "social_excerpt": "Ligue 1 (FL1) Macro Index: 30.5 Avg DFT (244 Cum) · 45.3 Avg STD · 21.4 Avg Peak WP\n\nSaturday multi-league macro brief anchored on Ligue 1 (FL1): 3/8 tables split, 244 cumulative DFT pts (30.5 avg), and 171 cumulative peak WP (21.4 avg).\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
+      "title": "8-League Macro Index (Ligue 1 · FL1 Anchor): 30.5 Avg DFT (244 Cum) · 45.3 Avg STD · 21.4 Avg Peak WP",
+      "summary": "Saturday 8-league macro brief anchored on Ligue 1 (FL1): 3/8 tables split, 244 cumulative DFT pts (30.5 avg), and 171 cumulative peak WP (21.4 avg).",
+      "social_excerpt": "8-League Macro Index (Ligue 1 · FL1 Anchor): 30.5 Avg DFT (244 Cum) · 45.3 Avg STD · 21.4 Avg Peak WP\n\nSaturday 8-league macro brief anchored on Ligue 1 (FL1): 3/8 tables split, 244 cumulative DFT pts (30.5 avg), and 171 cumulative peak WP (21.4 avg).\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
       "labels": [
         "News Report",
         "Diploman Times",
@@ -1479,5 +1479,5 @@
       ]
     }
   ],
-  "updated_at_utc": "2026-12-26T10:45:23.669Z"
+  "updated_at_utc": "2026-12-26T15:04:05.264Z"
 }
