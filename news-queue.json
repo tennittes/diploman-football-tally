@@ -1384,8 +1384,8 @@
       "publish_after_utc": "2026-12-26T08:00:00.000Z",
       "publish_window_utc": "08:00-08:59 UTC",
       "publish_window_wat": "09:00-09:59 WAT",
-      "prepared_at_utc": "2026-12-26T16:34:48.297Z",
-      "queued_at_utc": "2026-12-26T16:34:48.297Z",
+      "prepared_at_utc": "2026-12-26T17:07:37.974Z",
+      "queued_at_utc": "2026-12-26T17:07:37.974Z",
       "target_url": "https://www.diplomantimes.com",
       "vertical": "footballtally",
       "league_code": "FL1",
@@ -1466,6 +1466,22 @@
             "dft_pts": 22,
             "std_pts": 31,
             "weak_points": 17
+          },
+          {
+            "label": "PSG (FL1)",
+            "club": "PSG",
+            "league_code": "FL1",
+            "dft_pts": 20,
+            "std_pts": 35,
+            "weak_points": 15
+          },
+          {
+            "label": "Brighton Hove (PL)",
+            "club": "Brighton Hove",
+            "league_code": "PL",
+            "dft_pts": 19,
+            "std_pts": 37,
+            "weak_points": 19
           }
         ],
         "alt": "Ligue 1 — League Football Tally Telemetry",
@@ -1479,5 +1495,5 @@
       ]
     }
   ],
-  "updated_at_utc": "2026-12-26T16:34:48.297Z"
+  "updated_at_utc": "2026-12-26T17:07:37.974Z"
 }
