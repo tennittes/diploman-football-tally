@@ -816,12 +816,6 @@ function buildFootballDraft(selection, metrics, dateStr, previousMainEntry = nul
   const ctx = extractFootballContext(selection, metrics, dateStr);
   const leagueCount = ctx.leagues.length || 8;
   const splitCount = ctx.splitLeagues.length;
-  const cumDft = formatInt(ctx.cumulativeDftLeaderPts);
-  const cumStd = formatInt(ctx.cumulativeStdLeaderPts);
-  const cumWp = formatInt(ctx.cumulativeTopWp);
-  const avgDft = formatNum(ctx.meanGlobalDftLeaderPts, 1);
-  const avgStd = formatNum(ctx.meanGlobalStdLeaderPts, 1);
-  const avgWp = formatNum(ctx.meanGlobalTopWp, 1);
 
   const confSummary = computeConfederationStats(ctx.leagues)
     .map((c) => `${c.confederation} (${c.meanDftLeaderPts} avg DFT, ${c.splitCount}/${c.leagueCount} split)`)
@@ -832,19 +826,46 @@ function buildFootballDraft(selection, metrics, dateStr, previousMainEntry = nul
   let leadNarrative;
   let leagueCodeOut;
   let leagueNameOut;
+  let mainChartMode;
+  let mainChartBars;
+  let mainClub;
 
   if (ctx.isWeekendRollup) {
+    const cumDft = formatInt(ctx.cumulativeDftLeaderPts);
+    const avgDft = formatNum(ctx.meanGlobalDftLeaderPts, 1);
+    const avgStd = formatNum(ctx.meanGlobalStdLeaderPts, 1);
+    const avgWp = formatNum(ctx.meanGlobalTopWp, 1);
+
     leagueCodeOut = "8-LEAGUE";
     leagueNameOut = `${leagueCount}-League Weekend Rollup`;
     title = `${ctx.dayName} League Outcomes Rollup: ${splitCount}/${leagueCount} Split (${avgDft} Avg DFT, ${cumDft} Cum DFT)`;
-    summary = `${ctx.dayName} weekend league-outcome digest across ${leagueCount} competitions: ${cumDft} cumulative DFT leader pts (${avgDft} avg), ${cumStd} STD (${avgStd} avg), and ${cumWp} peak WP (${avgWp} avg).`;
+    summary = `${ctx.dayName} weekend league-outcome digest across ${leagueCount} competitions: ${cumDft} cumulative DFT leader pts (${avgDft} avg), ${avgStd} avg STD, and ${avgWp} avg peak WP.`;
     leadNarrative = `Summarizing weekend league outcomes on ${ctx.humanDateWithDay}, ${splitCount} of ${leagueCount} competitions show split DFT vs. Standard leaders (${cumDft} cumulative DFT pts, ${avgDft} avg; ${avgWp} avg peak WP).`;
+    mainChartMode = "cross_league";
+    mainChartBars = ctx.crossLeagueBars;
+    mainClub = "";
   } else {
+    const lg = ctx.activeLeagueObj || {};
+    const lgDftPts = formatInt(lg.dft_leader_pts ?? ctx.dft1?.dft_pts ?? 0);
+    const lgStdPts = formatInt(lg.std_leader_pts ?? ctx.std1?.std_pts ?? 0);
+    const lgWpPts = formatInt(lg.top_weak_points ?? ctx.wp1?.weak_points ?? 0);
+    const lgDftLeader = String(lg.dft_leader || ctx.dft1?.club || "Leader").trim();
+    const lgStdLeader = String(lg.std_leader || ctx.std1?.club || lgDftLeader).trim();
+    const lgWpClub = String(lg.top_weak_points_club || ctx.wp1?.club || lgStdLeader).trim();
+    const isLeagueSplit = lgDftLeader.toLowerCase() !== lgStdLeader.toLowerCase();
+
     leagueCodeOut = ctx.activeCode;
     leagueNameOut = ctx.activeName;
-    title = `8-League Macro Index (${ctx.activeName} · ${ctx.activeCode} Anchor): ${avgDft} Avg DFT (${cumDft} Cum) · ${avgStd} Avg STD · ${avgWp} Avg Peak WP`;
-    summary = `${ctx.dayName} 8-league macro brief anchored on ${ctx.activeName} (${ctx.activeCode}): ${splitCount}/${leagueCount} tables split, ${cumDft} cumulative DFT pts (${avgDft} avg), and ${cumWp} cumulative peak WP (${avgWp} avg).`;
-    leadNarrative = `On ${ctx.humanDateWithDay}, <strong>${ctx.activeName}</strong> (${ctx.activeCode}) anchors the main-domain macro brief across ${leagueCount} tracked leagues (${splitCount}/${leagueCount} split; ${avgDft} avg DFT, ${avgStd} avg STD, ${avgWp} avg peak WP).`;
+    title = isLeagueSplit
+      ? `${ctx.activeName} (${ctx.activeCode}): ${lgDftLeader} (${lgDftPts} DFT) vs. ${lgStdLeader} (${lgStdPts} STD) · Peak WP ${lgWpPts}`
+      : `${ctx.activeName} (${ctx.activeCode}): ${lgDftLeader} Sweeps ${lgDftPts} DFT / ${lgStdPts} STD · Peak WP ${lgWpPts}`;
+    summary = `${ctx.dayName} league brief for ${ctx.activeName} (${ctx.activeCode}): ${lgDftLeader} leads DFT (${lgDftPts}), ${lgStdLeader} leads STD (${lgStdPts}), and ${lgWpClub} posts ${lgWpPts} peak WP.`;
+    leadNarrative = `On ${ctx.humanDateWithDay}, <strong>${ctx.activeName}</strong> (${ctx.activeCode}) leads with ${lgDftLeader} on ${lgDftPts} DFT pts vs. ${lgStdLeader} on ${lgStdPts} STD pts (${lgWpClub} at ${lgWpPts} peak WP).`;
+
+    const hasLeagueBars = Array.isArray(ctx.activeLeagueBars) && ctx.activeLeagueBars.length > 0;
+    mainChartMode = hasLeagueBars ? "active_league" : "cross_league";
+    mainChartBars = hasLeagueBars ? ctx.activeLeagueBars : ctx.crossLeagueBars;
+    mainClub = hasLeagueBars ? lgDftLeader : "";
   }
 
   const prevTitleNorm = normalizeFingerprintText(previousMainEntry?.title);
@@ -852,13 +873,11 @@ function buildFootballDraft(selection, metrics, dateStr, previousMainEntry = nul
     title = `${title} — ${ctx.dayName} Update`;
   }
 
-  const p1 = `League-wide telemetry across ${leagueCount} competitions reflects ${confSummary || "macro DFT/STD/WP dispersion"}, with ${ctx.totalUpcomingFixtures} upcoming fixtures queued.`;
+  const p1 =
+    leagueCodeOut === "8-LEAGUE"
+      ? `League-wide telemetry across ${leagueCount} competitions reflects ${confSummary || "macro DFT/STD/WP dispersion"}, with ${ctx.totalUpcomingFixtures} upcoming fixtures queued.`
+      : `${ctx.activeName} (${ctx.activeCode}) tracks ${ctx.activeLeagueObj?.completed_match_count ?? 0} completed matches and ${ctx.activeLeagueObj?.upcoming_fixture_count ?? 0} upcoming fixtures alongside the 8-league board.`;
   const p2 = `For individual club spotlights and matchday scorecards, visit <a href="${FOOTBALL_SUBDOMAIN_URL}/">footballtally.diplomantimes.com</a>.`;
-
-  const hasLeagueBars = Array.isArray(ctx.activeLeagueBars) && ctx.activeLeagueBars.length > 0;
-  const mainChartMode = hasLeagueBars ? "active_league" : "cross_league";
-  const mainChartBars = hasLeagueBars ? ctx.activeLeagueBars : ctx.crossLeagueBars;
-  const mainClub = hasLeagueBars ? String(ctx.dft1?.club || "").trim() : "";
 
   return {
     leagueCode: leagueCodeOut,
