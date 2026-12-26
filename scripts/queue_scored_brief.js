@@ -495,6 +495,11 @@ function extractFootballContext(selection, metrics, runDate) {
     activeCode;
 
   const standings = metrics.active_league_standings || {};
+  const activeLeagueStandingsRows = Array.isArray(metrics.leagues_standings?.[activeCode])
+    ? metrics.leagues_standings[activeCode]
+    : Array.isArray(standings.standings)
+    ? filterStandingsForLeague(standings.standings, activeCode)
+    : [];
   const standingsLeagueCode = String(
     standings.league_code || metrics.active_league_code || ""
   ).toUpperCase();
@@ -704,6 +709,9 @@ function extractFootballContext(selection, metrics, runDate) {
       runDate
     ),
     upcomingCount: Number(metrics.upcoming_fixture_count ?? activeLeagueObj.upcoming_fixture_count ?? 0)
+    activeLeagueStandingsRows,
+        activeLeagueBars,
+        crossLeagueBars
   };
 }
 
