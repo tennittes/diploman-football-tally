@@ -386,9 +386,9 @@ function extractFootballSummary({ runDateUtc, dataDir, outputPath, recencyDays =
       std_top3: tagRowsWithLeague(byStd.slice(0, 3), lg.code),
       std_bottom3: tagRowsWithLeague(byStd.slice(-3).reverse(), lg.code),
       weak_points_top3: tagRowsWithLeague(byWpDesc.slice(0, 3), lg.code),
-      weak_points_bottom3: tagRowsWithLeague(byWpAsc.slice(0, 3), lg.code)
+      weak_points_bottom3: tagRowsWithLeague(byWpAsc.slice(0, 3), lg.code),
       club_count: clubs.length,
-  standings: tagRowsWithLeague(byDft, lg.code),
+      standings: tagRowsWithLeague(byDft, lg.code)
     });
   }
 
