@@ -640,19 +640,19 @@ function extractFootballContext(selection, metrics, runDate) {
     if (activeLeagueBars.length >= 6) break;
   }
 
-  const crossLeagueBars = leaguesSortedByDft.slice(0, 6).map((lg) => {
-    const clubName = String(lg.dft_leader || lg.code || "Leader").trim();
-    const dftPts = Math.round(Number(lg.dft_leader_pts ?? 0));
-    const stdPts = Math.round(Number(lg.std_leader_pts ?? dftPts));
-    return {
-      label: `${clubName} (${String(lg.code || "").toUpperCase()})`,
-      club: clubName,
-      league_code: String(lg.code || "").toUpperCase(),
-      dft_pts: dftPts,
-      std_pts: stdPts,
-      weak_points: Math.round(Number(lg.top_weak_points ?? 0))
-    };
-  });
+  const crossLeagueBars = leaguesSortedByDft.slice(0, 8).map((lg) => {
+  const clubName = String(lg.dft_leader || lg.code || "Leader").trim();
+  const dftPts = Math.round(Number(lg.dft_leader_pts ?? 0));
+  const stdPts = Math.round(Number(lg.std_leader_pts ?? dftPts));
+  return {
+    label: `${clubName} (${String(lg.code || "").toUpperCase()})`,
+    club: clubName,
+    league_code: String(lg.code || "").toUpperCase(),
+    dft_pts: dftPts,
+    std_pts: stdPts,
+    weak_points: Math.round(Number(lg.top_weak_points ?? 0))
+  };
+});
 
   return {
     dow,
