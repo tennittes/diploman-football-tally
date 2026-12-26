@@ -1384,8 +1384,8 @@
       "publish_after_utc": "2026-12-26T08:00:00.000Z",
       "publish_window_utc": "08:00-08:59 UTC",
       "publish_window_wat": "09:00-09:59 WAT",
-      "prepared_at_utc": "2026-12-26T15:04:05.264Z",
-      "queued_at_utc": "2026-12-26T15:04:05.264Z",
+      "prepared_at_utc": "2026-12-26T15:13:23.660Z",
+      "queued_at_utc": "2026-12-26T15:13:23.660Z",
       "target_url": "https://www.diplomantimes.com",
       "vertical": "footballtally",
       "league_code": "FL1",
@@ -1399,9 +1399,9 @@
       "opening_class": "entity_first",
       "headline_skeleton": "Deep Lens: Lower-Tier Two-Half Audit Around [TailClub] ([TailScore] DFT) in [League]",
       "lede_rule": "Sentence 1 shifts focus to trailing clubs in the held dataset; Sentence 2 contrasts them against the top-tier DFT benchmark.",
-      "title": "8-League Macro Index (Ligue 1 · FL1 Anchor): 30.5 Avg DFT (244 Cum) · 45.3 Avg STD · 21.4 Avg Peak WP",
-      "summary": "Saturday 8-league macro brief anchored on Ligue 1 (FL1): 3/8 tables split, 244 cumulative DFT pts (30.5 avg), and 171 cumulative peak WP (21.4 avg).",
-      "social_excerpt": "8-League Macro Index (Ligue 1 · FL1 Anchor): 30.5 Avg DFT (244 Cum) · 45.3 Avg STD · 21.4 Avg Peak WP\n\nSaturday 8-league macro brief anchored on Ligue 1 (FL1): 3/8 tables split, 244 cumulative DFT pts (30.5 avg), and 171 cumulative peak WP (21.4 avg).\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
+      "title": "Ligue 1 (FL1): PSG Sweeps 20 DFT / 35 STD · Peak WP 15",
+      "summary": "Saturday league brief for Ligue 1 (FL1): PSG leads DFT (20), PSG leads STD (35), and PSG posts 15 peak WP.",
+      "social_excerpt": "Ligue 1 (FL1): PSG Sweeps 20 DFT / 35 STD · Peak WP 15\n\nSaturday league brief for Ligue 1 (FL1): PSG leads DFT (20), PSG leads STD (35), and PSG posts 15 peak WP.\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
       "labels": [
         "News Report",
         "Diploman Times",
@@ -1472,12 +1472,12 @@
         "aria_label": "Ligue 1 League Diploman Football Tally",
         "target_url": "https://footballtally.diplomantimes.com"
       },
-      "lead_narrative": "On Saturday Dec 26, 2026, <strong>Ligue 1</strong> (FL1) anchors the main-domain macro brief across 8 tracked leagues (3/8 split; 30.5 avg DFT, 45.3 avg STD, 21.4 avg peak WP).",
+      "lead_narrative": "On Saturday Dec 26, 2026, <strong>Ligue 1</strong> (FL1) leads with PSG on 20 DFT pts vs. PSG on 35 STD pts (PSG at 15 peak WP).",
       "story_body": [
-        "League-wide telemetry across 8 competitions reflects UEFA (27.3 avg DFT, 3/7 split); CONMEBOL (53 avg DFT, 0/1 split), with 1335 upcoming fixtures queued.",
+        "Ligue 1 (FL1) tracks 126 completed matches and 180 upcoming fixtures alongside the 8-league board.",
         "For individual club spotlights and matchday scorecards, visit <a href=\"https://footballtally.diplomantimes.com/\">footballtally.diplomantimes.com</a>."
       ]
     }
   ],
-  "updated_at_utc": "2026-12-26T15:04:05.264Z"
+  "updated_at_utc": "2026-12-26T15:13:23.660Z"
 }
