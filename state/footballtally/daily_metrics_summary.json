@@ -328,6 +328,1250 @@
       }
     ]
   },
+  "club_count_by_league": {
+    "BL1": 18,
+    "BSA": 20,
+    "DED": 18,
+    "FL1": 18,
+    "PD": 20,
+    "PL": 20,
+    "PPL": 18,
+    "SA": 20
+  },
+  "leagues_standings": {
+    "BL1": [
+      {
+        "club": "Leverkusen",
+        "club_code": "LEV",
+        "league_code": "BL1",
+        "dft_pts": 22,
+        "std_pts": 31,
+        "weak_points": 9
+      },
+      {
+        "club": "RB Leipzig",
+        "club_code": "RB ",
+        "league_code": "BL1",
+        "dft_pts": 21,
+        "std_pts": 25,
+        "weak_points": 4
+      },
+      {
+        "club": "Bayern",
+        "club_code": "BAY",
+        "league_code": "BL1",
+        "dft_pts": 18,
+        "std_pts": 29,
+        "weak_points": 11
+      },
+      {
+        "club": "Freiburg",
+        "club_code": "FRE",
+        "league_code": "BL1",
+        "dft_pts": 17,
+        "std_pts": 30,
+        "weak_points": 13
+      },
+      {
+        "club": "Augsburg",
+        "club_code": "AUG",
+        "league_code": "BL1",
+        "dft_pts": 14,
+        "std_pts": 21,
+        "weak_points": 7
+      },
+      {
+        "club": "Dortmund",
+        "club_code": "DOR",
+        "league_code": "BL1",
+        "dft_pts": 13,
+        "std_pts": 30,
+        "weak_points": 17
+      },
+      {
+        "club": "Stuttgart",
+        "club_code": "STU",
+        "league_code": "BL1",
+        "dft_pts": 11,
+        "std_pts": 17,
+        "weak_points": 6
+      },
+      {
+        "club": "1. FC Köln",
+        "club_code": "1. ",
+        "league_code": "BL1",
+        "dft_pts": 11,
+        "std_pts": 17,
+        "weak_points": 6
+      },
+      {
+        "club": "Hoffenheim",
+        "club_code": "HOF",
+        "league_code": "BL1",
+        "dft_pts": 10,
+        "std_pts": 19,
+        "weak_points": 9
+      },
+      {
+        "club": "Bremen",
+        "club_code": "BRE",
+        "league_code": "BL1",
+        "dft_pts": 9,
+        "std_pts": 19,
+        "weak_points": 10
+      },
+      {
+        "club": "Frankfurt",
+        "club_code": "FRA",
+        "league_code": "BL1",
+        "dft_pts": 8,
+        "std_pts": 20,
+        "weak_points": 12
+      },
+      {
+        "club": "Elversberg",
+        "club_code": "ELV",
+        "league_code": "BL1",
+        "dft_pts": 8,
+        "std_pts": 20,
+        "weak_points": 12
+      },
+      {
+        "club": "Mainz",
+        "club_code": "MAI",
+        "league_code": "BL1",
+        "dft_pts": 8,
+        "std_pts": 17,
+        "weak_points": 9
+      },
+      {
+        "club": "SC Paderborn",
+        "club_code": "SC ",
+        "league_code": "BL1",
+        "dft_pts": 7,
+        "std_pts": 13,
+        "weak_points": 6
+      },
+      {
+        "club": "HSV",
+        "club_code": "HSV",
+        "league_code": "BL1",
+        "dft_pts": 6,
+        "std_pts": 17,
+        "weak_points": 11
+      },
+      {
+        "club": "Schalke",
+        "club_code": "SCH",
+        "league_code": "BL1",
+        "dft_pts": 6,
+        "std_pts": 13,
+        "weak_points": 7
+      },
+      {
+        "club": "Union Berlin",
+        "club_code": "UNI",
+        "league_code": "BL1",
+        "dft_pts": 4,
+        "std_pts": 7,
+        "weak_points": 3
+      },
+      {
+        "club": "M'gladbach",
+        "club_code": "M'G",
+        "league_code": "BL1",
+        "dft_pts": 3,
+        "std_pts": 6,
+        "weak_points": 3
+      }
+    ],
+    "BSA": [
+      {
+        "club": "Flamengo",
+        "club_code": "FLA",
+        "league_code": "BSA",
+        "dft_pts": 53,
+        "std_pts": 82,
+        "weak_points": 29
+      },
+      {
+        "club": "Palmeiras",
+        "club_code": "PAL",
+        "league_code": "BSA",
+        "dft_pts": 38,
+        "std_pts": 75,
+        "weak_points": 37
+      },
+      {
+        "club": "Fluminense",
+        "club_code": "FLU",
+        "league_code": "BSA",
+        "dft_pts": 33,
+        "std_pts": 63,
+        "weak_points": 30
+      },
+      {
+        "club": "Santos",
+        "club_code": "SAN",
+        "league_code": "BSA",
+        "dft_pts": 31,
+        "std_pts": 56,
+        "weak_points": 25
+      },
+      {
+        "club": "Bragantino",
+        "club_code": "BRA",
+        "league_code": "BSA",
+        "dft_pts": 31,
+        "std_pts": 53,
+        "weak_points": 22
+      },
+      {
+        "club": "Cruzeiro",
+        "club_code": "CRU",
+        "league_code": "BSA",
+        "dft_pts": 29,
+        "std_pts": 72,
+        "weak_points": 43
+      },
+      {
+        "club": "Vasco da Gama",
+        "club_code": "VAS",
+        "league_code": "BSA",
+        "dft_pts": 29,
+        "std_pts": 53,
+        "weak_points": 24
+      },
+      {
+        "club": "São Paulo",
+        "club_code": "SÃO",
+        "league_code": "BSA",
+        "dft_pts": 29,
+        "std_pts": 49,
+        "weak_points": 20
+      },
+      {
+        "club": "Vitória",
+        "club_code": "VIT",
+        "league_code": "BSA",
+        "dft_pts": 29,
+        "std_pts": 44,
+        "weak_points": 15
+      },
+      {
+        "club": "Internacional",
+        "club_code": "INT",
+        "league_code": "BSA",
+        "dft_pts": 28,
+        "std_pts": 41,
+        "weak_points": 13
+      },
+      {
+        "club": "Paranaense",
+        "club_code": "PAR",
+        "league_code": "BSA",
+        "dft_pts": 26,
+        "std_pts": 58,
+        "weak_points": 32
+      },
+      {
+        "club": "Grêmio",
+        "club_code": "GRÊ",
+        "league_code": "BSA",
+        "dft_pts": 26,
+        "std_pts": 44,
+        "weak_points": 18
+      },
+      {
+        "club": "Bahia",
+        "club_code": "BAH",
+        "league_code": "BSA",
+        "dft_pts": 25,
+        "std_pts": 60,
+        "weak_points": 35
+      },
+      {
+        "club": "Botafogo",
+        "club_code": "BOT",
+        "league_code": "BSA",
+        "dft_pts": 25,
+        "std_pts": 43,
+        "weak_points": 18
+      },
+      {
+        "club": "Mineiro",
+        "club_code": "MIN",
+        "league_code": "BSA",
+        "dft_pts": 22,
+        "std_pts": 52,
+        "weak_points": 30
+      },
+      {
+        "club": "Coritiba",
+        "club_code": "COR",
+        "league_code": "BSA",
+        "dft_pts": 21,
+        "std_pts": 47,
+        "weak_points": 26
+      },
+      {
+        "club": "Mirassol",
+        "club_code": "MIR",
+        "league_code": "BSA",
+        "dft_pts": 19,
+        "std_pts": 44,
+        "weak_points": 25
+      },
+      {
+        "club": "Corinthians",
+        "club_code": "COR",
+        "league_code": "BSA",
+        "dft_pts": 17,
+        "std_pts": 47,
+        "weak_points": 30
+      },
+      {
+        "club": "Clube do Remo",
+        "club_code": "CLU",
+        "league_code": "BSA",
+        "dft_pts": 15,
+        "std_pts": 32,
+        "weak_points": 17
+      },
+      {
+        "club": "Chapecoense",
+        "club_code": "CHA",
+        "league_code": "BSA",
+        "dft_pts": 10,
+        "std_pts": 25,
+        "weak_points": 15
+      }
+    ],
+    "DED": [
+      {
+        "club": "PSV",
+        "club_code": "PSV",
+        "league_code": "DED",
+        "dft_pts": 35,
+        "std_pts": 41,
+        "weak_points": 6
+      },
+      {
+        "club": "Ajax",
+        "club_code": "AJA",
+        "league_code": "DED",
+        "dft_pts": 22,
+        "std_pts": 36,
+        "weak_points": 14
+      },
+      {
+        "club": "Heerenveen",
+        "club_code": "HEE",
+        "league_code": "DED",
+        "dft_pts": 18,
+        "std_pts": 34,
+        "weak_points": 16
+      },
+      {
+        "club": "Feyenoord",
+        "club_code": "FEY",
+        "league_code": "DED",
+        "dft_pts": 18,
+        "std_pts": 26,
+        "weak_points": 8
+      },
+      {
+        "club": "Twente",
+        "club_code": "TWE",
+        "league_code": "DED",
+        "dft_pts": 16,
+        "std_pts": 33,
+        "weak_points": 17
+      },
+      {
+        "club": "AZ",
+        "club_code": "AZ",
+        "league_code": "DED",
+        "dft_pts": 16,
+        "std_pts": 30,
+        "weak_points": 14
+      },
+      {
+        "club": "Cambuur",
+        "club_code": "CAM",
+        "league_code": "DED",
+        "dft_pts": 15,
+        "std_pts": 19,
+        "weak_points": 4
+      },
+      {
+        "club": "NEC",
+        "club_code": "NEC",
+        "league_code": "DED",
+        "dft_pts": 14,
+        "std_pts": 23,
+        "weak_points": 9
+      },
+      {
+        "club": "Groningen",
+        "club_code": "GRO",
+        "league_code": "DED",
+        "dft_pts": 14,
+        "std_pts": 23,
+        "weak_points": 9
+      },
+      {
+        "club": "Go Ahead",
+        "club_code": "GO ",
+        "league_code": "DED",
+        "dft_pts": 12,
+        "std_pts": 21,
+        "weak_points": 9
+      },
+      {
+        "club": "Sittard",
+        "club_code": "SIT",
+        "league_code": "DED",
+        "dft_pts": 10,
+        "std_pts": 24,
+        "weak_points": 14
+      },
+      {
+        "club": "Excelsior",
+        "club_code": "EXC",
+        "league_code": "DED",
+        "dft_pts": 10,
+        "std_pts": 20,
+        "weak_points": 10
+      },
+      {
+        "club": "Sparta",
+        "club_code": "SPA",
+        "league_code": "DED",
+        "dft_pts": 8,
+        "std_pts": 16,
+        "weak_points": 8
+      },
+      {
+        "club": "Utrecht",
+        "club_code": "UTR",
+        "league_code": "DED",
+        "dft_pts": 7,
+        "std_pts": 19,
+        "weak_points": 12
+      },
+      {
+        "club": "Zwolle",
+        "club_code": "ZWO",
+        "league_code": "DED",
+        "dft_pts": 7,
+        "std_pts": 17,
+        "weak_points": 10
+      },
+      {
+        "club": "Den Haag",
+        "club_code": "DEN",
+        "league_code": "DED",
+        "dft_pts": 7,
+        "std_pts": 10,
+        "weak_points": 3
+      },
+      {
+        "club": "Telstar",
+        "club_code": "TEL",
+        "league_code": "DED",
+        "dft_pts": 5,
+        "std_pts": 14,
+        "weak_points": 9
+      },
+      {
+        "club": "Willem II",
+        "club_code": "WIL",
+        "league_code": "DED",
+        "dft_pts": 3,
+        "std_pts": 8,
+        "weak_points": 5
+      }
+    ],
+    "FL1": [
+      {
+        "club": "PSG",
+        "club_code": "PSG",
+        "league_code": "FL1",
+        "dft_pts": 20,
+        "std_pts": 35,
+        "weak_points": 15
+      },
+      {
+        "club": "Olympique Lyon",
+        "club_code": "OLY",
+        "league_code": "FL1",
+        "dft_pts": 13,
+        "std_pts": 23,
+        "weak_points": 10
+      },
+      {
+        "club": "Stade Rennais",
+        "club_code": "STA",
+        "league_code": "FL1",
+        "dft_pts": 13,
+        "std_pts": 23,
+        "weak_points": 10
+      },
+      {
+        "club": "RC Lens",
+        "club_code": "RC ",
+        "league_code": "FL1",
+        "dft_pts": 13,
+        "std_pts": 20,
+        "weak_points": 7
+      },
+      {
+        "club": "Marseille",
+        "club_code": "MAR",
+        "league_code": "FL1",
+        "dft_pts": 12,
+        "std_pts": 27,
+        "weak_points": 15
+      },
+      {
+        "club": "Monaco",
+        "club_code": "MON",
+        "league_code": "FL1",
+        "dft_pts": 12,
+        "std_pts": 23,
+        "weak_points": 11
+      },
+      {
+        "club": "Lille",
+        "club_code": "LIL",
+        "league_code": "FL1",
+        "dft_pts": 12,
+        "std_pts": 22,
+        "weak_points": 10
+      },
+      {
+        "club": "Nice",
+        "club_code": "NIC",
+        "league_code": "FL1",
+        "dft_pts": 12,
+        "std_pts": 20,
+        "weak_points": 8
+      },
+      {
+        "club": "Brest",
+        "club_code": "BRE",
+        "league_code": "FL1",
+        "dft_pts": 11,
+        "std_pts": 21,
+        "weak_points": 10
+      },
+      {
+        "club": "Strasbourg",
+        "club_code": "STR",
+        "league_code": "FL1",
+        "dft_pts": 11,
+        "std_pts": 13,
+        "weak_points": 2
+      },
+      {
+        "club": "Paris FC",
+        "club_code": "PAR",
+        "league_code": "FL1",
+        "dft_pts": 10,
+        "std_pts": 24,
+        "weak_points": 14
+      },
+      {
+        "club": "Lorient",
+        "club_code": "LOR",
+        "league_code": "FL1",
+        "dft_pts": 10,
+        "std_pts": 22,
+        "weak_points": 12
+      },
+      {
+        "club": "Toulouse",
+        "club_code": "TOU",
+        "league_code": "FL1",
+        "dft_pts": 9,
+        "std_pts": 18,
+        "weak_points": 9
+      },
+      {
+        "club": "Auxerre",
+        "club_code": "AUX",
+        "league_code": "FL1",
+        "dft_pts": 7,
+        "std_pts": 13,
+        "weak_points": 6
+      },
+      {
+        "club": "Troyes",
+        "club_code": "TRO",
+        "league_code": "FL1",
+        "dft_pts": 6,
+        "std_pts": 14,
+        "weak_points": 8
+      },
+      {
+        "club": "Le Mans",
+        "club_code": "LE ",
+        "league_code": "FL1",
+        "dft_pts": 5,
+        "std_pts": 15,
+        "weak_points": 10
+      },
+      {
+        "club": "Angers SCO",
+        "club_code": "ANG",
+        "league_code": "FL1",
+        "dft_pts": 5,
+        "std_pts": 11,
+        "weak_points": 6
+      },
+      {
+        "club": "Le Havre",
+        "club_code": "LE ",
+        "league_code": "FL1",
+        "dft_pts": 5,
+        "std_pts": 8,
+        "weak_points": 3
+      }
+    ],
+    "PD": [
+      {
+        "club": "Barça",
+        "club_code": "BAR",
+        "league_code": "PD",
+        "dft_pts": 41,
+        "std_pts": 51,
+        "weak_points": 10
+      },
+      {
+        "club": "Real Madrid",
+        "club_code": "REA",
+        "league_code": "PD",
+        "dft_pts": 24,
+        "std_pts": 43,
+        "weak_points": 19
+      },
+      {
+        "club": "Atleti",
+        "club_code": "ATL",
+        "league_code": "PD",
+        "dft_pts": 21,
+        "std_pts": 38,
+        "weak_points": 17
+      },
+      {
+        "club": "Sevilla FC",
+        "club_code": "SEV",
+        "league_code": "PD",
+        "dft_pts": 19,
+        "std_pts": 29,
+        "weak_points": 10
+      },
+      {
+        "club": "Real Betis",
+        "club_code": "REA",
+        "league_code": "PD",
+        "dft_pts": 14,
+        "std_pts": 31,
+        "weak_points": 17
+      },
+      {
+        "club": "Villarreal",
+        "club_code": "VIL",
+        "league_code": "PD",
+        "dft_pts": 13,
+        "std_pts": 27,
+        "weak_points": 14
+      },
+      {
+        "club": "Athletic",
+        "club_code": "ATH",
+        "league_code": "PD",
+        "dft_pts": 12,
+        "std_pts": 27,
+        "weak_points": 15
+      },
+      {
+        "club": "Real Sociedad",
+        "club_code": "REA",
+        "league_code": "PD",
+        "dft_pts": 12,
+        "std_pts": 25,
+        "weak_points": 13
+      },
+      {
+        "club": "Rayo Vallecano",
+        "club_code": "RAY",
+        "league_code": "PD",
+        "dft_pts": 11,
+        "std_pts": 21,
+        "weak_points": 10
+      },
+      {
+        "club": "Osasuna",
+        "club_code": "OSA",
+        "league_code": "PD",
+        "dft_pts": 11,
+        "std_pts": 19,
+        "weak_points": 8
+      },
+      {
+        "club": "Alavés",
+        "club_code": "ALA",
+        "league_code": "PD",
+        "dft_pts": 10,
+        "std_pts": 24,
+        "weak_points": 14
+      },
+      {
+        "club": "Espanyol",
+        "club_code": "ESP",
+        "league_code": "PD",
+        "dft_pts": 10,
+        "std_pts": 21,
+        "weak_points": 11
+      },
+      {
+        "club": "Deportivo",
+        "club_code": "DEP",
+        "league_code": "PD",
+        "dft_pts": 10,
+        "std_pts": 19,
+        "weak_points": 9
+      },
+      {
+        "club": "Celta",
+        "club_code": "CEL",
+        "league_code": "PD",
+        "dft_pts": 9,
+        "std_pts": 14,
+        "weak_points": 5
+      },
+      {
+        "club": "Elche",
+        "club_code": "ELC",
+        "league_code": "PD",
+        "dft_pts": 9,
+        "std_pts": 12,
+        "weak_points": 3
+      },
+      {
+        "club": "Santander",
+        "club_code": "SAN",
+        "league_code": "PD",
+        "dft_pts": 7,
+        "std_pts": 21,
+        "weak_points": 14
+      },
+      {
+        "club": "Getafe",
+        "club_code": "GET",
+        "league_code": "PD",
+        "dft_pts": 6,
+        "std_pts": 16,
+        "weak_points": 10
+      },
+      {
+        "club": "Málaga",
+        "club_code": "MÁL",
+        "league_code": "PD",
+        "dft_pts": 6,
+        "std_pts": 5,
+        "weak_points": -1
+      },
+      {
+        "club": "Valencia",
+        "club_code": "VAL",
+        "league_code": "PD",
+        "dft_pts": 5,
+        "std_pts": 17,
+        "weak_points": 12
+      },
+      {
+        "club": "Levante",
+        "club_code": "LEV",
+        "league_code": "PD",
+        "dft_pts": 5,
+        "std_pts": 13,
+        "weak_points": 8
+      }
+    ],
+    "PL": [
+      {
+        "club": "Brighton Hove",
+        "club_code": "BRI",
+        "league_code": "PL",
+        "dft_pts": 19,
+        "std_pts": 30,
+        "weak_points": 11
+      },
+      {
+        "club": "Brentford",
+        "club_code": "BRE",
+        "league_code": "PL",
+        "dft_pts": 19,
+        "std_pts": 25,
+        "weak_points": 6
+      },
+      {
+        "club": "Arsenal",
+        "club_code": "ARS",
+        "league_code": "PL",
+        "dft_pts": 18,
+        "std_pts": 37,
+        "weak_points": 19
+      },
+      {
+        "club": "Man City",
+        "club_code": "MAN",
+        "league_code": "PL",
+        "dft_pts": 16,
+        "std_pts": 31,
+        "weak_points": 15
+      },
+      {
+        "club": "Bournemouth",
+        "club_code": "BOU",
+        "league_code": "PL",
+        "dft_pts": 16,
+        "std_pts": 23,
+        "weak_points": 7
+      },
+      {
+        "club": "Tottenham",
+        "club_code": "TOT",
+        "league_code": "PL",
+        "dft_pts": 15,
+        "std_pts": 20,
+        "weak_points": 5
+      },
+      {
+        "club": "Liverpool",
+        "club_code": "LIV",
+        "league_code": "PL",
+        "dft_pts": 14,
+        "std_pts": 29,
+        "weak_points": 15
+      },
+      {
+        "club": "Chelsea",
+        "club_code": "CHE",
+        "league_code": "PL",
+        "dft_pts": 13,
+        "std_pts": 23,
+        "weak_points": 10
+      },
+      {
+        "club": "Leeds United",
+        "club_code": "LEE",
+        "league_code": "PL",
+        "dft_pts": 12,
+        "std_pts": 27,
+        "weak_points": 15
+      },
+      {
+        "club": "Hull City",
+        "club_code": "HUL",
+        "league_code": "PL",
+        "dft_pts": 12,
+        "std_pts": 24,
+        "weak_points": 12
+      },
+      {
+        "club": "Aston Villa",
+        "club_code": "AST",
+        "league_code": "PL",
+        "dft_pts": 11,
+        "std_pts": 25,
+        "weak_points": 14
+      },
+      {
+        "club": "Coventry City",
+        "club_code": "COV",
+        "league_code": "PL",
+        "dft_pts": 11,
+        "std_pts": 16,
+        "weak_points": 5
+      },
+      {
+        "club": "Newcastle",
+        "club_code": "NEW",
+        "league_code": "PL",
+        "dft_pts": 10,
+        "std_pts": 25,
+        "weak_points": 15
+      },
+      {
+        "club": "Everton",
+        "club_code": "EVE",
+        "league_code": "PL",
+        "dft_pts": 8,
+        "std_pts": 18,
+        "weak_points": 10
+      },
+      {
+        "club": "Crystal Palace",
+        "club_code": "CRY",
+        "league_code": "PL",
+        "dft_pts": 7,
+        "std_pts": 12,
+        "weak_points": 5
+      },
+      {
+        "club": "Fulham",
+        "club_code": "FUL",
+        "league_code": "PL",
+        "dft_pts": 6,
+        "std_pts": 13,
+        "weak_points": 7
+      },
+      {
+        "club": "Nottingham",
+        "club_code": "NOT",
+        "league_code": "PL",
+        "dft_pts": 5,
+        "std_pts": 18,
+        "weak_points": 13
+      },
+      {
+        "club": "Ipswich Town",
+        "club_code": "IPS",
+        "league_code": "PL",
+        "dft_pts": 5,
+        "std_pts": 12,
+        "weak_points": 7
+      },
+      {
+        "club": "Sunderland",
+        "club_code": "SUN",
+        "league_code": "PL",
+        "dft_pts": 4,
+        "std_pts": 14,
+        "weak_points": 10
+      },
+      {
+        "club": "Man United",
+        "club_code": "MAN",
+        "league_code": "PL",
+        "dft_pts": 3,
+        "std_pts": 11,
+        "weak_points": 8
+      }
+    ],
+    "PPL": [
+      {
+        "club": "SL Benfica",
+        "club_code": "SL ",
+        "league_code": "PPL",
+        "dft_pts": 28,
+        "std_pts": 40,
+        "weak_points": 12
+      },
+      {
+        "club": "Porto",
+        "club_code": "POR",
+        "league_code": "PPL",
+        "dft_pts": 20,
+        "std_pts": 43,
+        "weak_points": 23
+      },
+      {
+        "club": "Sporting CP",
+        "club_code": "SPO",
+        "league_code": "PPL",
+        "dft_pts": 17,
+        "std_pts": 33,
+        "weak_points": 16
+      },
+      {
+        "club": "Santa Clara",
+        "club_code": "SAN",
+        "league_code": "PPL",
+        "dft_pts": 15,
+        "std_pts": 26,
+        "weak_points": 11
+      },
+      {
+        "club": "Famalicão",
+        "club_code": "FAM",
+        "league_code": "PPL",
+        "dft_pts": 12,
+        "std_pts": 17,
+        "weak_points": 5
+      },
+      {
+        "club": "Arouca",
+        "club_code": "ARO",
+        "league_code": "PPL",
+        "dft_pts": 11,
+        "std_pts": 23,
+        "weak_points": 12
+      },
+      {
+        "club": "Braga",
+        "club_code": "BRA",
+        "league_code": "PPL",
+        "dft_pts": 10,
+        "std_pts": 24,
+        "weak_points": 14
+      },
+      {
+        "club": "Gil Vicente",
+        "club_code": "GIL",
+        "league_code": "PPL",
+        "dft_pts": 10,
+        "std_pts": 24,
+        "weak_points": 14
+      },
+      {
+        "club": "Acad. Viseu",
+        "club_code": "ACA",
+        "league_code": "PPL",
+        "dft_pts": 9,
+        "std_pts": 21,
+        "weak_points": 12
+      },
+      {
+        "club": "Alverca",
+        "club_code": "ALV",
+        "league_code": "PPL",
+        "dft_pts": 8,
+        "std_pts": 18,
+        "weak_points": 10
+      },
+      {
+        "club": "CD Nacional",
+        "club_code": "CD ",
+        "league_code": "PPL",
+        "dft_pts": 7,
+        "std_pts": 17,
+        "weak_points": 10
+      },
+      {
+        "club": "Rio Ave",
+        "club_code": "RIO",
+        "league_code": "PPL",
+        "dft_pts": 7,
+        "std_pts": 12,
+        "weak_points": 5
+      },
+      {
+        "club": "Casa Pia",
+        "club_code": "CAS",
+        "league_code": "PPL",
+        "dft_pts": 7,
+        "std_pts": 11,
+        "weak_points": 4
+      },
+      {
+        "club": "Moreirense",
+        "club_code": "MOR",
+        "league_code": "PPL",
+        "dft_pts": 6,
+        "std_pts": 16,
+        "weak_points": 10
+      },
+      {
+        "club": "Vitória SC",
+        "club_code": "VIT",
+        "league_code": "PPL",
+        "dft_pts": 6,
+        "std_pts": 15,
+        "weak_points": 9
+      },
+      {
+        "club": "Marítimo",
+        "club_code": "MAR",
+        "league_code": "PPL",
+        "dft_pts": 6,
+        "std_pts": 9,
+        "weak_points": 3
+      },
+      {
+        "club": "Estoril Praia",
+        "club_code": "EST",
+        "league_code": "PPL",
+        "dft_pts": 6,
+        "std_pts": 6,
+        "weak_points": 0
+      },
+      {
+        "club": "Amadora",
+        "club_code": "AMA",
+        "league_code": "PPL",
+        "dft_pts": 5,
+        "std_pts": 15,
+        "weak_points": 10
+      }
+    ],
+    "SA": [
+      {
+        "club": "Roma",
+        "club_code": "ROM",
+        "league_code": "SA",
+        "dft_pts": 26,
+        "std_pts": 33,
+        "weak_points": 7
+      },
+      {
+        "club": "Lazio",
+        "club_code": "LAZ",
+        "league_code": "SA",
+        "dft_pts": 24,
+        "std_pts": 42,
+        "weak_points": 18
+      },
+      {
+        "club": "Como 1907",
+        "club_code": "COM",
+        "league_code": "SA",
+        "dft_pts": 20,
+        "std_pts": 33,
+        "weak_points": 13
+      },
+      {
+        "club": "Inter",
+        "club_code": "INT",
+        "league_code": "SA",
+        "dft_pts": 19,
+        "std_pts": 37,
+        "weak_points": 18
+      },
+      {
+        "club": "Milan",
+        "club_code": "MIL",
+        "league_code": "SA",
+        "dft_pts": 19,
+        "std_pts": 35,
+        "weak_points": 16
+      },
+      {
+        "club": "Frosinone",
+        "club_code": "FRO",
+        "league_code": "SA",
+        "dft_pts": 17,
+        "std_pts": 27,
+        "weak_points": 10
+      },
+      {
+        "club": "Juventus",
+        "club_code": "JUV",
+        "league_code": "SA",
+        "dft_pts": 16,
+        "std_pts": 27,
+        "weak_points": 11
+      },
+      {
+        "club": "Monza",
+        "club_code": "MON",
+        "league_code": "SA",
+        "dft_pts": 15,
+        "std_pts": 19,
+        "weak_points": 4
+      },
+      {
+        "club": "Atalanta",
+        "club_code": "ATA",
+        "league_code": "SA",
+        "dft_pts": 14,
+        "std_pts": 23,
+        "weak_points": 9
+      },
+      {
+        "club": "Bologna",
+        "club_code": "BOL",
+        "league_code": "SA",
+        "dft_pts": 11,
+        "std_pts": 25,
+        "weak_points": 14
+      },
+      {
+        "club": "Napoli",
+        "club_code": "NAP",
+        "league_code": "SA",
+        "dft_pts": 11,
+        "std_pts": 21,
+        "weak_points": 10
+      },
+      {
+        "club": "Torino",
+        "club_code": "TOR",
+        "league_code": "SA",
+        "dft_pts": 11,
+        "std_pts": 19,
+        "weak_points": 8
+      },
+      {
+        "club": "Fiorentina",
+        "club_code": "FIO",
+        "league_code": "SA",
+        "dft_pts": 11,
+        "std_pts": 12,
+        "weak_points": 1
+      },
+      {
+        "club": "Genoa",
+        "club_code": "GEN",
+        "league_code": "SA",
+        "dft_pts": 7,
+        "std_pts": 17,
+        "weak_points": 10
+      },
+      {
+        "club": "Parma",
+        "club_code": "PAR",
+        "league_code": "SA",
+        "dft_pts": 7,
+        "std_pts": 11,
+        "weak_points": 4
+      },
+      {
+        "club": "Cagliari",
+        "club_code": "CAG",
+        "league_code": "SA",
+        "dft_pts": 6,
+        "std_pts": 17,
+        "weak_points": 11
+      },
+      {
+        "club": "Sassuolo",
+        "club_code": "SAS",
+        "league_code": "SA",
+        "dft_pts": 6,
+        "std_pts": 15,
+        "weak_points": 9
+      },
+      {
+        "club": "Lecce",
+        "club_code": "LEC",
+        "league_code": "SA",
+        "dft_pts": 6,
+        "std_pts": 13,
+        "weak_points": 7
+      },
+      {
+        "club": "Udinese",
+        "club_code": "UDI",
+        "league_code": "SA",
+        "dft_pts": 6,
+        "std_pts": 12,
+        "weak_points": 6
+      },
+      {
+        "club": "Venezia FC",
+        "club_code": "VEN",
+        "league_code": "SA",
+        "dft_pts": 4,
+        "std_pts": 11,
+        "weak_points": 7
+      }
+    ]
+  },
   "leagues": [
     {
       "code": "BL1",
