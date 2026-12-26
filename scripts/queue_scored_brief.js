@@ -708,7 +708,7 @@ function extractFootballContext(selection, metrics, runDate) {
       metrics.latest_match_date_utc || activeLeagueObj.latest_match_date || runDate,
       runDate
     ),
-    upcomingCount: Number(metrics.upcoming_fixture_count ?? activeLeagueObj.upcoming_fixture_count ?? 0)
+    upcomingCount: Number(metrics.upcoming_fixture_count ?? activeLeagueObj.upcoming_fixture_count ?? 0),
     activeLeagueStandingsRows,
         activeLeagueBars,
         crossLeagueBars
