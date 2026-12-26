@@ -842,8 +842,8 @@ function buildFootballDraft(selection, metrics, dateStr, previousMainEntry = nul
   } else {
     leagueCodeOut = ctx.activeCode;
     leagueNameOut = ctx.activeName;
-    title = `${ctx.activeName} (${ctx.activeCode}) Macro Index: ${avgDft} Avg DFT (${cumDft} Cum) · ${avgStd} Avg STD · ${avgWp} Avg Peak WP`;
-    summary = `${ctx.dayName} multi-league macro brief anchored on ${ctx.activeName} (${ctx.activeCode}): ${splitCount}/${leagueCount} tables split, ${cumDft} cumulative DFT pts (${avgDft} avg), and ${cumWp} cumulative peak WP (${avgWp} avg).`;
+    title = `8-League Macro Index (${ctx.activeName} · ${ctx.activeCode} Anchor): ${avgDft} Avg DFT (${cumDft} Cum) · ${avgStd} Avg STD · ${avgWp} Avg Peak WP`;
+    summary = `${ctx.dayName} 8-league macro brief anchored on ${ctx.activeName} (${ctx.activeCode}): ${splitCount}/${leagueCount} tables split, ${cumDft} cumulative DFT pts (${avgDft} avg), and ${cumWp} cumulative peak WP (${avgWp} avg).`;
     leadNarrative = `On ${ctx.humanDateWithDay}, <strong>${ctx.activeName}</strong> (${ctx.activeCode}) anchors the main-domain macro brief across ${leagueCount} tracked leagues (${splitCount}/${leagueCount} split; ${avgDft} avg DFT, ${avgStd} avg STD, ${avgWp} avg peak WP).`;
   }
 
@@ -855,10 +855,15 @@ function buildFootballDraft(selection, metrics, dateStr, previousMainEntry = nul
   const p1 = `League-wide telemetry across ${leagueCount} competitions reflects ${confSummary || "macro DFT/STD/WP dispersion"}, with ${ctx.totalUpcomingFixtures} upcoming fixtures queued.`;
   const p2 = `For individual club spotlights and matchday scorecards, visit <a href="${FOOTBALL_SUBDOMAIN_URL}/">footballtally.diplomantimes.com</a>.`;
 
+  const hasLeagueBars = Array.isArray(ctx.activeLeagueBars) && ctx.activeLeagueBars.length > 0;
+  const mainChartMode = hasLeagueBars ? "active_league" : "cross_league";
+  const mainChartBars = hasLeagueBars ? ctx.activeLeagueBars : ctx.crossLeagueBars;
+  const mainClub = hasLeagueBars ? String(ctx.dft1?.club || "").trim() : "";
+
   return {
     leagueCode: leagueCodeOut,
     leagueName: leagueNameOut,
-    club: "",
+    club: mainClub,
     effectiveDataDate: ctx.effectiveDataDate,
     title,
     summary,
@@ -870,17 +875,16 @@ function buildFootballDraft(selection, metrics, dateStr, previousMainEntry = nul
       metrics,
       leagueCode: leagueCodeOut,
       leagueName: leagueNameOut,
-      club: "",
+      club: mainClub,
       angleId: ctx.angleId,
       dateStr,
       targetUrl: FOOTBALL_SUBDOMAIN_URL,
       slotType: "main",
-      chartMode: "cross_league",
-      chartBars: ctx.crossLeagueBars
+      chartMode: mainChartMode,
+      chartBars: mainChartBars
     })
   };
 }
-
 function validateQueueEntry(entry, mode) {
   if (!entry || typeof entry !== "object") {
     throw new Error(`Invalid ${mode} queue entry`);
