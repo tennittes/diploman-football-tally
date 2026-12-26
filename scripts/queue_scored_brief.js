@@ -415,7 +415,48 @@ function computeConfederationStats(leagues) {
       };
     });
 }
+function computeLeagueScopeStats(ctx) {
+  const lg = ctx.activeLeagueObj || {};
+  const rows = Array.isArray(ctx.activeLeagueBars) ? ctx.activeLeagueBars : [];
 
+  // Prefer full per-league standings if attached by extract_football_summary.js
+  const fullRows =
+    Array.isArray(ctx.activeLeagueStandingsRows) && ctx.activeLeagueStandingsRows.length
+      ? ctx.activeLeagueStandingsRows
+      : rows;
+
+  if (fullRows.length > 0) {
+    const count = fullRows.length;
+    const cumDft = fullRows.reduce((s, r) => s + Number(r.dft_pts ?? 0), 0);
+    const cumStd = fullRows.reduce((s, r) => s + Number(r.std_pts ?? 0), 0);
+    const cumWp = fullRows.reduce((s, r) => s + Number(r.weak_points ?? 0), 0);
+    return {
+      scope: "league_clubs",
+      clubCount: count,
+      cumDft,
+      cumStd,
+      cumWp,
+      avgDft: Number((cumDft / count).toFixed(1)),
+      avgStd: Number((cumStd / count).toFixed(1)),
+      avgWp: Number((cumWp / count).toFixed(1))
+    };
+  }
+
+  // Fallback when only the active league's leader metrics are present
+  const dft = Number(lg.dft_leader_pts ?? 0);
+  const std = Number(lg.std_leader_pts ?? 0);
+  const wp = Number(lg.top_weak_points ?? 0);
+  return {
+    scope: "league_leaders_fallback",
+    clubCount: 1,
+    cumDft: dft,
+    cumStd: std,
+    cumWp: wp,
+    avgDft: dft,
+    avgStd: std,
+    avgWp: wp
+  };
+}
 function extractFootballContext(selection, metrics, runDate) {
   const dow = getUtcDow(runDate);
   const dayName = getUtcWeekdayName(runDate);
@@ -846,28 +887,26 @@ function buildFootballDraft(selection, metrics, dateStr, previousMainEntry = nul
     mainClub = "";
   } else {
     const lg = ctx.activeLeagueObj || {};
-    const lgDftPts = formatInt(lg.dft_leader_pts ?? ctx.dft1?.dft_pts ?? 0);
-    const lgStdPts = formatInt(lg.std_leader_pts ?? ctx.std1?.std_pts ?? 0);
-    const lgWpPts = formatInt(lg.top_weak_points ?? ctx.wp1?.weak_points ?? 0);
+    const stats = computeLeagueScopeStats(ctx);
+    const cumDft = formatInt(stats.cumDft);
+    const avgDft = formatNum(stats.avgDft, 1);
+    const avgStd = formatNum(stats.avgStd, 1);
+    const avgWp = formatNum(stats.avgWp, 1);
     const lgDftLeader = String(lg.dft_leader || ctx.dft1?.club || "Leader").trim();
     const lgStdLeader = String(lg.std_leader || ctx.std1?.club || lgDftLeader).trim();
-    const lgWpClub = String(lg.top_weak_points_club || ctx.wp1?.club || lgStdLeader).trim();
-    const isLeagueSplit = lgDftLeader.toLowerCase() !== lgStdLeader.toLowerCase();
+    const splitFlag = lgDftLeader.toLowerCase() !== lgStdLeader.toLowerCase() ? "Split" : "Aligned";
 
     leagueCodeOut = ctx.activeCode;
     leagueNameOut = ctx.activeName;
-    title = isLeagueSplit
-      ? `${ctx.activeName} (${ctx.activeCode}): ${lgDftLeader} (${lgDftPts} DFT) vs. ${lgStdLeader} (${lgStdPts} STD) · Peak WP ${lgWpPts}`
-      : `${ctx.activeName} (${ctx.activeCode}): ${lgDftLeader} Sweeps ${lgDftPts} DFT / ${lgStdPts} STD · Peak WP ${lgWpPts}`;
-    summary = `${ctx.dayName} league brief for ${ctx.activeName} (${ctx.activeCode}): ${lgDftLeader} leads DFT (${lgDftPts}), ${lgStdLeader} leads STD (${lgStdPts}), and ${lgWpClub} posts ${lgWpPts} peak WP.`;
-    leadNarrative = `On ${ctx.humanDateWithDay}, <strong>${ctx.activeName}</strong> (${ctx.activeCode}) leads with ${lgDftLeader} on ${lgDftPts} DFT pts vs. ${lgStdLeader} on ${lgStdPts} STD pts (${lgWpClub} at ${lgWpPts} peak WP).`;
+    title = `${ctx.activeName} (${ctx.activeCode}) League Index: ${avgDft} Avg DFT (${cumDft} Cum) · ${avgStd} Avg STD · ${avgWp} Avg WP`;
+    summary = `${ctx.dayName} league-index brief for ${ctx.activeName} (${ctx.activeCode}) [${splitFlag}]: ${avgDft} avg DFT (${cumDft} cum), ${avgStd} avg STD, and ${avgWp} avg WP across ${stats.clubCount} tracked clubs.`;
+    leadNarrative = `On ${ctx.humanDateWithDay}, <strong>${ctx.activeName}</strong> (${ctx.activeCode}) records ${avgDft} avg DFT (${cumDft} cumulative), ${avgStd} avg STD, and ${avgWp} avg WP across its tracked table (${splitFlag.toLowerCase()} leader board).`;
 
     const hasLeagueBars = Array.isArray(ctx.activeLeagueBars) && ctx.activeLeagueBars.length > 0;
     mainChartMode = hasLeagueBars ? "active_league" : "cross_league";
     mainChartBars = hasLeagueBars ? ctx.activeLeagueBars : ctx.crossLeagueBars;
-    mainClub = hasLeagueBars ? lgDftLeader : "";
+    mainClub = ""; // Keep main brief on league-level index, reserving club spotlights for subdomain
   }
-
   const prevTitleNorm = normalizeFingerprintText(previousMainEntry?.title);
   if (prevTitleNorm && normalizeFingerprintText(title) === prevTitleNorm) {
     title = `${title} — ${ctx.dayName} Update`;
