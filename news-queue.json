@@ -1384,8 +1384,8 @@
       "publish_after_utc": "2026-12-26T08:00:00.000Z",
       "publish_window_utc": "08:00-08:59 UTC",
       "publish_window_wat": "09:00-09:59 WAT",
-      "prepared_at_utc": "2026-12-26T16:10:02.125Z",
-      "queued_at_utc": "2026-12-26T16:10:02.125Z",
+      "prepared_at_utc": "2026-12-26T16:34:48.297Z",
+      "queued_at_utc": "2026-12-26T16:34:48.297Z",
       "target_url": "https://www.diplomantimes.com",
       "vertical": "footballtally",
       "league_code": "FL1",
@@ -1399,9 +1399,9 @@
       "opening_class": "entity_first",
       "headline_skeleton": "Deep Lens: Lower-Tier Two-Half Audit Around [TailClub] ([TailScore] DFT) in [League]",
       "lede_rule": "Sentence 1 shifts focus to trailing clubs in the held dataset; Sentence 2 contrasts them against the top-tier DFT benchmark.",
-      "title": "Ligue 1 (FL1) League Index: 20.0 Avg DFT (20 Cum) · 35.0 Avg STD · 15.0 Avg WP",
-      "summary": "Saturday league-index brief for Ligue 1 (FL1) [Aligned]: 20.0 avg DFT (20 cum), 35.0 avg STD, and 15.0 avg WP across 1 tracked clubs.",
-      "social_excerpt": "Ligue 1 (FL1) League Index: 20.0 Avg DFT (20 Cum) · 35.0 Avg STD · 15.0 Avg WP\n\nSaturday league-index brief for Ligue 1 (FL1) [Aligned]: 20.0 avg DFT (20 cum), 35.0 avg STD, and 15.0 avg WP across 1 tracked clubs.\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
+      "title": "Ligue 1 (FL1) League Index: 10.3 Avg DFT (186 Cum) · 19.6 Avg STD · 9.2 Avg WP",
+      "summary": "Saturday league-index brief for Ligue 1 (FL1) [Aligned]: 10.3 avg DFT (186 cum), 19.6 avg STD, and 9.2 avg WP across 18 tracked clubs.",
+      "social_excerpt": "Ligue 1 (FL1) League Index: 10.3 Avg DFT (186 Cum) · 19.6 Avg STD · 9.2 Avg WP\n\nSaturday league-index brief for Ligue 1 (FL1) [Aligned]: 10.3 avg DFT (186 cum), 19.6 avg STD, and 9.2 avg WP across 18 tracked clubs.\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
       "labels": [
         "News Report",
         "Diploman Times",
@@ -1472,12 +1472,12 @@
         "aria_label": "Ligue 1 League Diploman Football Tally",
         "target_url": "https://footballtally.diplomantimes.com"
       },
-      "lead_narrative": "On Saturday Dec 26, 2026, <strong>Ligue 1</strong> (FL1) records 20.0 avg DFT (20 cumulative), 35.0 avg STD, and 15.0 avg WP across its tracked table (aligned leader board).",
+      "lead_narrative": "On Saturday Dec 26, 2026, <strong>Ligue 1</strong> (FL1) records 10.3 avg DFT (186 cumulative), 19.6 avg STD, and 9.2 avg WP across its tracked table (aligned leader board).",
       "story_body": [
         "Ligue 1 (FL1) tracks 126 completed matches and 180 upcoming fixtures alongside the 8-league board.",
         "For individual club spotlights and matchday scorecards, visit <a href=\"https://footballtally.diplomantimes.com/\">footballtally.diplomantimes.com</a>."
       ]
     }
   ],
-  "updated_at_utc": "2026-12-26T16:10:02.125Z"
+  "updated_at_utc": "2026-12-26T16:34:48.297Z"
 }
