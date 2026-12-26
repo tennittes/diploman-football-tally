@@ -1,15 +1,15 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-25",
-  "run_day_utc": "Friday",
+  "run_date_utc": "2026-12-26",
+  "run_day_utc": "Saturday",
   "effective_data_date": "2026-12-22",
-  "cadence_mode": "friday_rollover_synthesis",
+  "cadence_mode": "saturday_matchday",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
-  "is_friday_rollover": true,
+  "is_friday_rollover": false,
   "is_weekend_rollup": false,
-  "league_code": "DED",
-  "league_name": "Eredivisie",
+  "league_code": "FL1",
+  "league_name": "Ligue 1",
   "active_league_codes": [
     "BL1",
     "DED",
@@ -19,26 +19,25 @@
     "PPL",
     "SA"
   ],
-  "featured_club": "PSV",
+  "featured_club": "PSG",
   "main_domain_focus": "single_league_macro",
   "subdomain_focus": "single_club_spotlight",
-  "selected_angle_id": "25",
-  "angle_name": "",
-  "family": "execution_momentum",
-  "opening_class": "metric_first",
-  "headline_skeleton": "Cumulative Two-Half Index: [Entity] Sets [League] Pace on [Score] DFT Points",
-  "lede_rule": "Sentence 1 states the cumulative DFT pace and Weak Points context; Sentence 2 compares against the runner-up.",
+  "selected_angle_id": "27",
+  "angle_name": "lower_tier_vulnerability_audit",
+  "family": "weekend_and_quiet_cycle_synthesis",
+  "opening_class": "entity_first",
+  "headline_skeleton": "Deep Lens: Lower-Tier Two-Half Audit Around [TailClub] ([TailScore] DFT) in [League]",
+  "lede_rule": "Sentence 1 shifts focus to trailing clubs in the held dataset; Sentence 2 contrasts them against the top-tier DFT benchmark.",
   "stale_baseline_rotation": true,
   "weak_points_context": {
-    "league_code": "DED",
+    "league_code": "FL1",
     "has_divergence": true,
-    "top_club": "Twente",
-    "max_weak_points": 17,
-    "lowest_club": "Den Haag",
-    "min_weak_points": 3
+    "top_club": "PSG",
+    "max_weak_points": 15,
+    "lowest_club": "Strasbourg",
+    "min_weak_points": 2
   },
   "excluded_recent_ids": [
-    "03",
     "28",
     "27",
     "08",
@@ -49,10 +48,11 @@
     "07",
     "23",
     "01",
-    "12"
+    "12",
+    "25"
   ],
   "excluded_recent_families": [
-    "baseline_deviations",
-    "tier_shifts"
+    "tier_shifts",
+    "execution_momentum"
   ]
 }
