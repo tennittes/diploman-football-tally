@@ -3,14 +3,6 @@
   "vertical": "footballtally",
   "entries": [
     {
-      "run_date_utc": "2026-11-28",
-      "vertical": "footballtally",
-      "angle_id": "07",
-      "angle_name": "",
-      "family": "tier_shifts",
-      "opening_class": "tail_first"
-    },
-    {
       "run_date_utc": "2026-11-29",
       "vertical": "footballtally",
       "angle_id": "10",
@@ -291,6 +283,18 @@
       "angle_name": "lower_tier_vulnerability_audit",
       "family": "weekend_and_quiet_cycle_synthesis",
       "opening_class": "entity_first"
+    },
+    {
+      "run_date_utc": "2026-12-27",
+      "effective_data_date": "2026-12-26",
+      "cadence_mode": "sunday_matchday",
+      "vertical": "footballtally",
+      "league_code": "8-LEAGUE",
+      "featured_club": "PSV",
+      "angle_id": "31",
+      "angle_name": "pre_cycle_threshold_benchmark",
+      "family": "weekend_and_quiet_cycle_synthesis",
+      "opening_class": "metric_first"
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-26",
-  "run_day_utc": "Saturday",
-  "effective_data_date": "2026-12-22",
-  "cadence_mode": "saturday_matchday",
+  "run_date_utc": "2026-12-27",
+  "run_day_utc": "Sunday",
+  "effective_data_date": "2026-12-26",
+  "cadence_mode": "sunday_matchday",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
   "is_friday_rollover": false,
-  "is_weekend_rollup": false,
-  "league_code": "FL1",
-  "league_name": "Ligue 1",
+  "is_weekend_rollup": true,
+  "league_code": "8-LEAGUE",
+  "league_name": "7-League Weekend Rollup",
   "active_league_codes": [
     "BL1",
     "DED",
@@ -19,26 +19,25 @@
     "PPL",
     "SA"
   ],
-  "featured_club": "PSG",
-  "main_domain_focus": "single_league_macro",
-  "subdomain_focus": "single_club_spotlight",
-  "selected_angle_id": "27",
-  "angle_name": "lower_tier_vulnerability_audit",
+  "featured_club": "PSV",
+  "main_domain_focus": "weekend_league_outcomes",
+  "subdomain_focus": "weekend_match_outcomes",
+  "selected_angle_id": "31",
+  "angle_name": "pre_cycle_threshold_benchmark",
   "family": "weekend_and_quiet_cycle_synthesis",
-  "opening_class": "entity_first",
-  "headline_skeleton": "Deep Lens: Lower-Tier Two-Half Audit Around [TailClub] ([TailScore] DFT) in [League]",
-  "lede_rule": "Sentence 1 shifts focus to trailing clubs in the held dataset; Sentence 2 contrasts them against the top-tier DFT benchmark.",
-  "stale_baseline_rotation": true,
+  "opening_class": "metric_first",
+  "headline_skeleton": "Table Benchmark: [Entity] ([Score] DFT) Sets [Margin]-Pt Top-Three Spread in [League]",
+  "lede_rule": "Sentence 1 establishes the threshold points and margins heading into the next active matchday cycle; Sentence 2 lists the top three pacesetters.",
+  "stale_baseline_rotation": false,
   "weak_points_context": {
-    "league_code": "FL1",
+    "league_code": "8-LEAGUE",
     "has_divergence": true,
-    "top_club": "PSG",
-    "max_weak_points": 15,
-    "lowest_club": "Strasbourg",
-    "min_weak_points": 2
+    "top_club": "Twente",
+    "max_weak_points": 17,
+    "lowest_club": "Den Haag",
+    "min_weak_points": 3
   },
   "excluded_recent_ids": [
-    "28",
     "27",
     "08",
     "05",
@@ -52,7 +51,7 @@
     "25"
   ],
   "excluded_recent_families": [
-    "tier_shifts",
-    "execution_momentum"
+    "execution_momentum",
+    "weekend_and_quiet_cycle_synthesis"
   ]
 }
