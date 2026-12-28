@@ -360,6 +360,14 @@
     "assists": 4
   },
   {
+    "player": "João Pedro",
+    "club": "Chelsea FC",
+    "league": "Premier League",
+    "leagueShort": "PL",
+    "goals": 8,
+    "assists": 3
+  },
+  {
     "player": "Harvey Barnes",
     "club": "Newcastle United FC",
     "league": "Premier League",
@@ -464,6 +472,14 @@
     "assists": 0
   },
   {
+    "player": "Bruno Fernandes",
+    "club": "Manchester United FC",
+    "league": "Premier League",
+    "leagueShort": "PL",
+    "goals": 7,
+    "assists": 5
+  },
+  {
     "player": "Lautaro Martínez",
     "club": "FC Internazionale Milano",
     "league": "Serie A",
@@ -488,28 +504,12 @@
     "assists": 5
   },
   {
-    "player": "Bruno Fernandes",
-    "club": "Manchester United FC",
-    "league": "Premier League",
-    "leagueShort": "PL",
-    "goals": 7,
-    "assists": 4
-  },
-  {
     "player": "Said El Mala",
     "club": "1. FC Köln",
     "league": "Bundesliga",
     "leagueShort": "BL1",
     "goals": 7,
     "assists": 4
-  },
-  {
-    "player": "Oliver McBurnie",
-    "club": "Hull City AFC",
-    "league": "Premier League",
-    "leagueShort": "PL",
-    "goals": 7,
-    "assists": 3
   },
   {
     "player": "Michael Olise",
@@ -534,6 +534,14 @@
     "leagueShort": "PPL",
     "goals": 7,
     "assists": 2
+  },
+  {
+    "player": "Kai Havertz",
+    "club": "Arsenal FC",
+    "league": "Premier League",
+    "leagueShort": "PL",
+    "goals": 7,
+    "assists": 1
   },
   {
     "player": "Anastasios Douvikas",
@@ -606,14 +614,6 @@
     "leagueShort": "PPL",
     "goals": 6,
     "assists": 2
-  },
-  {
-    "player": "Kai Havertz",
-    "club": "Arsenal FC",
-    "league": "Premier League",
-    "leagueShort": "PL",
-    "goals": 6,
-    "assists": 1
   },
   {
     "player": "Amine El Ouazzani",
