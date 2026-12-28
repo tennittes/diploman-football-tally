@@ -1,32 +1,5 @@
 [
   {
-    "id": 560706,
-    "week": 17,
-    "home": "Coventry City",
-    "away": "Chelsea",
-    "utcDate": "2026-12-27T14:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 560703,
-    "week": 17,
-    "home": "Man United",
-    "away": "Nottingham",
-    "utcDate": "2026-12-27T16:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 560704,
-    "week": 17,
-    "home": "Crystal Palace",
-    "away": "Arsenal",
-    "utcDate": "2026-12-27T19:00:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 560716,
     "week": 18,
     "home": "Hull City",
