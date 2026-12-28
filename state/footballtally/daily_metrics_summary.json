@@ -1,14 +1,14 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-27",
-  "effective_data_date": "2026-12-26",
-  "latest_match_date_utc": "2026-12-26",
-  "latest_matchday_date": "2026-12-26",
+  "run_date_utc": "2026-12-28",
+  "effective_data_date": "2026-12-27",
+  "latest_match_date_utc": "2026-12-27",
+  "latest_matchday_date": "2026-12-27",
   "hasNewMatchOutcomes": false,
   "has_new_matches": false,
   "newMatchesCountOnDate": 0,
-  "isQuietWeekdayRotation": false,
-  "is_quiet_weekday_rotation": false,
+  "isQuietWeekdayRotation": true,
+  "is_quiet_weekday_rotation": true,
   "vertical": "footballtally",
   "tracked_league_count": 8,
   "active_league_count": 7,
@@ -21,121 +21,121 @@
     "PPL",
     "SA"
   ],
-  "active_league_code": "DED",
-  "active_league_name": "Eredivisie",
+  "active_league_code": "FL1",
+  "active_league_name": "Ligue 1",
   "macro_aggregates": {
     "tracked_league_count": 8,
     "active_league_count": 7,
     "split_league_count": 3,
-    "total_completed_matches": 1416,
-    "total_upcoming_fixtures": 1328,
+    "total_completed_matches": 1420,
+    "total_upcoming_fixtures": 1324,
     "cumulative_dft_leader_pts": 247,
-    "cumulative_std_leader_pts": 362,
-    "cumulative_top_wp": 171,
+    "cumulative_std_leader_pts": 363,
+    "cumulative_top_wp": 172,
     "avg_dft_leader_pts": 30.9,
-    "avg_std_leader_pts": 45.3,
-    "avg_top_wp": 21.4
+    "avg_std_leader_pts": 45.4,
+    "avg_top_wp": 21.5
   },
-  "next_fixture_date_utc": "2027-01-08",
-  "upcoming_fixture_count": 155,
+  "next_fixture_date_utc": "2027-01-02",
+  "upcoming_fixture_count": 180,
   "next_fixture": {
-    "id": 558791,
-    "week": 18,
-    "home": "Twente",
-    "away": "Sittard",
-    "utcDate": "2027-01-08T19:00:00Z",
+    "id": 559587,
+    "week": 15,
+    "home": "Brest",
+    "away": "Marseille",
+    "utcDate": "2027-01-02T16:00:00Z",
     "status": "TIMED",
     "venue": ""
   },
   "next_fixtures": [
     {
-      "id": 558791,
-      "week": 18,
-      "home": "Twente",
-      "away": "Sittard",
-      "utcDate": "2027-01-08T19:00:00Z",
+      "id": 559587,
+      "week": 15,
+      "home": "Brest",
+      "away": "Marseille",
+      "utcDate": "2027-01-02T16:00:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558787,
-      "week": 18,
-      "home": "Sparta",
-      "away": "Excelsior",
-      "utcDate": "2027-01-09T15:30:00Z",
+      "id": 559588,
+      "week": 15,
+      "home": "Troyes",
+      "away": "Stade Rennais",
+      "utcDate": "2027-01-02T20:00:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558790,
-      "week": 18,
-      "home": "Zwolle",
-      "away": "Utrecht",
-      "utcDate": "2027-01-09T17:45:00Z",
+      "id": 559589,
+      "week": 15,
+      "home": "Toulouse",
+      "away": "Angers SCO",
+      "utcDate": "2027-01-02T20:00:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558789,
-      "week": 18,
-      "home": "Willem II",
-      "away": "Ajax",
-      "utcDate": "2027-01-09T19:00:00Z",
+      "id": 559590,
+      "week": 15,
+      "home": "Monaco",
+      "away": "Nice",
+      "utcDate": "2027-01-02T20:00:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558788,
-      "week": 18,
-      "home": "AZ",
-      "away": "Heerenveen",
-      "utcDate": "2027-01-09T20:00:00Z",
+      "id": 559592,
+      "week": 15,
+      "home": "Lorient",
+      "away": "Auxerre",
+      "utcDate": "2027-01-02T20:00:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558785,
-      "week": 18,
-      "home": "NEC",
-      "away": "Cambuur",
-      "utcDate": "2027-01-10T11:15:00Z",
+      "id": 559586,
+      "week": 15,
+      "home": "Le Mans",
+      "away": "Olympique Lyon",
+      "utcDate": "2027-01-03T14:00:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558783,
-      "week": 18,
-      "home": "Feyenoord",
-      "away": "PSV",
-      "utcDate": "2027-01-10T13:30:00Z",
+      "id": 559591,
+      "week": 15,
+      "home": "Paris FC",
+      "away": "Le Havre",
+      "utcDate": "2027-01-03T16:15:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558784,
-      "week": 18,
-      "home": "Den Haag",
-      "away": "Telstar",
-      "utcDate": "2027-01-10T13:30:00Z",
+      "id": 559593,
+      "week": 15,
+      "home": "Lille",
+      "away": "Strasbourg",
+      "utcDate": "2027-01-03T16:15:00Z",
       "status": "TIMED",
       "venue": ""
     },
     {
-      "id": 558786,
-      "week": 18,
-      "home": "Groningen",
-      "away": "Go Ahead",
-      "utcDate": "2027-01-10T15:45:00Z",
+      "id": 559585,
+      "week": 15,
+      "home": "RC Lens",
+      "away": "PSG",
+      "utcDate": "2027-01-03T19:45:00Z",
       "status": "TIMED",
       "venue": ""
     }
   ],
-  "top_primary_entity": "PSV",
-  "top_primary_score": 35,
-  "top_weak_points_club": "Twente",
-  "maxWeakPoints": 17,
-  "lowest_weak_points_club": "Den Haag",
-  "minWeakPoints": 3,
+  "top_primary_entity": "PSG",
+  "top_primary_score": 20,
+  "top_weak_points_club": "PSG",
+  "maxWeakPoints": 15,
+  "lowest_weak_points_club": "Strasbourg",
+  "minWeakPoints": 2,
   "hasWeakPointsDivergence": true,
   "maxPositiveDelta": 30,
   "maxNegativeDelta": 0,
@@ -150,7 +150,7 @@
   "maxZoneClusterCount": 1,
   "hasCorridorOrDerbyDriver": false,
   "isTopMarginTight": false,
-  "hasBottomTierDrag": true,
+  "hasBottomTierDrag": false,
   "hasTierCrossover": false,
   "hasFiscalOrFundingTrigger": false,
   "hasLeadershipOrTacticalShift": false,
@@ -161,161 +161,161 @@
   "hasMidweekShift": false,
   "leaderStreakRuns": 0,
   "active_league_standings": {
-    "league_code": "DED",
+    "league_code": "FL1",
     "dft_top3": [
       {
-        "club": "PSV",
-        "club_code": "PSV",
-        "league_code": "DED",
-        "dft_pts": 35,
-        "std_pts": 41,
-        "weak_points": 6
+        "club": "PSG",
+        "club_code": "PSG",
+        "league_code": "FL1",
+        "dft_pts": 20,
+        "std_pts": 35,
+        "weak_points": 15
       },
       {
-        "club": "Ajax",
-        "club_code": "AJA",
-        "league_code": "DED",
-        "dft_pts": 22,
-        "std_pts": 36,
-        "weak_points": 14
+        "club": "Olympique Lyon",
+        "club_code": "OLY",
+        "league_code": "FL1",
+        "dft_pts": 13,
+        "std_pts": 23,
+        "weak_points": 10
       },
       {
-        "club": "Heerenveen",
-        "club_code": "HEE",
-        "league_code": "DED",
-        "dft_pts": 18,
-        "std_pts": 34,
-        "weak_points": 16
+        "club": "Stade Rennais",
+        "club_code": "STA",
+        "league_code": "FL1",
+        "dft_pts": 13,
+        "std_pts": 23,
+        "weak_points": 10
       }
     ],
     "dft_bottom3": [
       {
-        "club": "Willem II",
-        "club_code": "WIL",
-        "league_code": "DED",
-        "dft_pts": 3,
-        "std_pts": 8,
-        "weak_points": 5
-      },
-      {
-        "club": "Telstar",
-        "club_code": "TEL",
-        "league_code": "DED",
+        "club": "Le Havre",
+        "club_code": "LE ",
+        "league_code": "FL1",
         "dft_pts": 5,
-        "std_pts": 14,
-        "weak_points": 9
+        "std_pts": 8,
+        "weak_points": 3
       },
       {
-        "club": "Den Haag",
-        "club_code": "DEN",
-        "league_code": "DED",
-        "dft_pts": 7,
-        "std_pts": 10,
-        "weak_points": 3
+        "club": "Angers SCO",
+        "club_code": "ANG",
+        "league_code": "FL1",
+        "dft_pts": 5,
+        "std_pts": 11,
+        "weak_points": 6
+      },
+      {
+        "club": "Le Mans",
+        "club_code": "LE ",
+        "league_code": "FL1",
+        "dft_pts": 5,
+        "std_pts": 15,
+        "weak_points": 10
       }
     ],
     "std_top3": [
       {
-        "club": "PSV",
-        "club_code": "PSV",
-        "league_code": "DED",
-        "dft_pts": 35,
-        "std_pts": 41,
-        "weak_points": 6
+        "club": "PSG",
+        "club_code": "PSG",
+        "league_code": "FL1",
+        "dft_pts": 20,
+        "std_pts": 35,
+        "weak_points": 15
       },
       {
-        "club": "Ajax",
-        "club_code": "AJA",
-        "league_code": "DED",
-        "dft_pts": 22,
-        "std_pts": 36,
+        "club": "Marseille",
+        "club_code": "MAR",
+        "league_code": "FL1",
+        "dft_pts": 12,
+        "std_pts": 27,
+        "weak_points": 15
+      },
+      {
+        "club": "Paris FC",
+        "club_code": "PAR",
+        "league_code": "FL1",
+        "dft_pts": 10,
+        "std_pts": 24,
         "weak_points": 14
-      },
-      {
-        "club": "Heerenveen",
-        "club_code": "HEE",
-        "league_code": "DED",
-        "dft_pts": 18,
-        "std_pts": 34,
-        "weak_points": 16
       }
     ],
     "std_bottom3": [
       {
-        "club": "Willem II",
-        "club_code": "WIL",
-        "league_code": "DED",
-        "dft_pts": 3,
+        "club": "Le Havre",
+        "club_code": "LE ",
+        "league_code": "FL1",
+        "dft_pts": 5,
         "std_pts": 8,
-        "weak_points": 5
-      },
-      {
-        "club": "Den Haag",
-        "club_code": "DEN",
-        "league_code": "DED",
-        "dft_pts": 7,
-        "std_pts": 10,
         "weak_points": 3
       },
       {
-        "club": "Telstar",
-        "club_code": "TEL",
-        "league_code": "DED",
+        "club": "Angers SCO",
+        "club_code": "ANG",
+        "league_code": "FL1",
         "dft_pts": 5,
-        "std_pts": 14,
-        "weak_points": 9
+        "std_pts": 11,
+        "weak_points": 6
+      },
+      {
+        "club": "Auxerre",
+        "club_code": "AUX",
+        "league_code": "FL1",
+        "dft_pts": 7,
+        "std_pts": 13,
+        "weak_points": 6
       }
     ],
     "weak_points_top3": [
       {
-        "club": "Twente",
-        "club_code": "TWE",
-        "league_code": "DED",
-        "dft_pts": 16,
-        "std_pts": 33,
-        "weak_points": 17
+        "club": "PSG",
+        "club_code": "PSG",
+        "league_code": "FL1",
+        "dft_pts": 20,
+        "std_pts": 35,
+        "weak_points": 15
       },
       {
-        "club": "Heerenveen",
-        "club_code": "HEE",
-        "league_code": "DED",
-        "dft_pts": 18,
-        "std_pts": 34,
-        "weak_points": 16
+        "club": "Marseille",
+        "club_code": "MAR",
+        "league_code": "FL1",
+        "dft_pts": 12,
+        "std_pts": 27,
+        "weak_points": 15
       },
       {
-        "club": "Ajax",
-        "club_code": "AJA",
-        "league_code": "DED",
-        "dft_pts": 22,
-        "std_pts": 36,
+        "club": "Paris FC",
+        "club_code": "PAR",
+        "league_code": "FL1",
+        "dft_pts": 10,
+        "std_pts": 24,
         "weak_points": 14
       }
     ],
     "weak_points_bottom3": [
       {
-        "club": "Den Haag",
-        "club_code": "DEN",
-        "league_code": "DED",
-        "dft_pts": 7,
-        "std_pts": 10,
+        "club": "Strasbourg",
+        "club_code": "STR",
+        "league_code": "FL1",
+        "dft_pts": 11,
+        "std_pts": 13,
+        "weak_points": 2
+      },
+      {
+        "club": "Le Havre",
+        "club_code": "LE ",
+        "league_code": "FL1",
+        "dft_pts": 5,
+        "std_pts": 8,
         "weak_points": 3
       },
       {
-        "club": "Cambuur",
-        "club_code": "CAM",
-        "league_code": "DED",
-        "dft_pts": 15,
-        "std_pts": 19,
-        "weak_points": 4
-      },
-      {
-        "club": "Willem II",
-        "club_code": "WIL",
-        "league_code": "DED",
-        "dft_pts": 3,
-        "std_pts": 8,
-        "weak_points": 5
+        "club": "Auxerre",
+        "club_code": "AUX",
+        "league_code": "FL1",
+        "dft_pts": 7,
+        "std_pts": 13,
+        "weak_points": 6
       }
     ]
   },
@@ -1114,8 +1114,8 @@
         "club_code": "ARS",
         "league_code": "PL",
         "dft_pts": 18,
-        "std_pts": 37,
-        "weak_points": 19
+        "std_pts": 38,
+        "weak_points": 20
       },
       {
         "club": "Man City",
@@ -1124,6 +1124,14 @@
         "dft_pts": 17,
         "std_pts": 34,
         "weak_points": 17
+      },
+      {
+        "club": "Chelsea",
+        "club_code": "CHE",
+        "league_code": "PL",
+        "dft_pts": 16,
+        "std_pts": 26,
+        "weak_points": 10
       },
       {
         "club": "Tottenham",
@@ -1156,14 +1164,6 @@
         "dft_pts": 13,
         "std_pts": 25,
         "weak_points": 12
-      },
-      {
-        "club": "Chelsea",
-        "club_code": "CHE",
-        "league_code": "PL",
-        "dft_pts": 13,
-        "std_pts": 23,
-        "weak_points": 10
       },
       {
         "club": "Aston Villa",
@@ -1218,8 +1218,8 @@
         "club_code": "CRY",
         "league_code": "PL",
         "dft_pts": 7,
-        "std_pts": 12,
-        "weak_points": 5
+        "std_pts": 13,
+        "weak_points": 6
       },
       {
         "club": "Fulham",
@@ -1249,9 +1249,9 @@
         "club": "Man United",
         "club_code": "MAN",
         "league_code": "PL",
-        "dft_pts": 3,
-        "std_pts": 11,
-        "weak_points": 8
+        "dft_pts": 4,
+        "std_pts": 14,
+        "weak_points": 10
       }
     ],
     "PPL": [
@@ -1272,20 +1272,20 @@
         "weak_points": 23
       },
       {
+        "club": "Santa Clara",
+        "club_code": "SAN",
+        "league_code": "PPL",
+        "dft_pts": 18,
+        "std_pts": 29,
+        "weak_points": 11
+      },
+      {
         "club": "Sporting CP",
         "club_code": "SPO",
         "league_code": "PPL",
         "dft_pts": 17,
         "std_pts": 33,
         "weak_points": 16
-      },
-      {
-        "club": "Santa Clara",
-        "club_code": "SAN",
-        "league_code": "PPL",
-        "dft_pts": 15,
-        "std_pts": 26,
-        "weak_points": 11
       },
       {
         "club": "Famalicão",
@@ -1569,7 +1569,7 @@
       "name": "Bundesliga",
       "is_active": true,
       "activity_reason": "upcoming_fixtures",
-      "days_since_last_match": 7,
+      "days_since_last_match": 8,
       "completed_match_count": 126,
       "latest_match_utc": "2026-12-20T18:30:00Z",
       "latest_match_date": "2026-12-20",
@@ -1600,7 +1600,7 @@
       "name": "Campeonato Brasileiro Serie A",
       "is_active": false,
       "activity_reason": "break_or_offseason",
-      "days_since_last_match": 24,
+      "days_since_last_match": 25,
       "completed_match_count": 380,
       "latest_match_utc": "2026-12-03T00:30:00Z",
       "latest_match_date": "2026-12-03",
@@ -1623,7 +1623,7 @@
       "name": "Eredivisie",
       "is_active": true,
       "activity_reason": "upcoming_fixtures",
-      "days_since_last_match": 7,
+      "days_since_last_match": 8,
       "completed_match_count": 151,
       "latest_match_utc": "2026-12-20T19:00:00Z",
       "latest_match_date": "2026-12-20",
@@ -1654,7 +1654,7 @@
       "name": "Ligue 1",
       "is_active": true,
       "activity_reason": "upcoming_fixtures",
-      "days_since_last_match": 14,
+      "days_since_last_match": 15,
       "completed_match_count": 126,
       "latest_match_utc": "2026-12-13T19:45:00Z",
       "latest_match_date": "2026-12-13",
@@ -1685,7 +1685,7 @@
       "name": "La Liga",
       "is_active": true,
       "activity_reason": "upcoming_fixtures",
-      "days_since_last_match": 6,
+      "days_since_last_match": 7,
       "completed_match_count": 172,
       "latest_match_utc": "2026-12-21T20:00:00Z",
       "latest_match_date": "2026-12-21",
@@ -1717,28 +1717,28 @@
       "is_active": true,
       "activity_reason": "upcoming_fixtures",
       "days_since_last_match": 1,
-      "completed_match_count": 167,
-      "latest_match_utc": "2026-12-26T20:00:00Z",
-      "latest_match_date": "2026-12-26",
+      "completed_match_count": 170,
+      "latest_match_utc": "2026-12-27T19:00:00Z",
+      "latest_match_date": "2026-12-27",
       "has_half_telemetry": true,
       "half_telemetry_coverage": 1,
-      "next_fixture_date": "2026-12-27",
-      "upcoming_fixture_count": 213,
+      "next_fixture_date": "2026-12-29",
+      "upcoming_fixture_count": 210,
       "next_fixture": {
-        "id": 560706,
-        "week": 17,
-        "home": "Coventry City",
-        "away": "Chelsea",
-        "utcDate": "2026-12-27T14:00:00Z",
+        "id": 560716,
+        "week": 18,
+        "home": "Hull City",
+        "away": "Leeds United",
+        "utcDate": "2026-12-29T19:30:00Z",
         "status": "TIMED",
         "venue": ""
       },
       "dft_leader": "Brighton Hove",
       "dft_leader_pts": 22,
       "std_leader": "Arsenal",
-      "std_leader_pts": 37,
+      "std_leader_pts": 38,
       "top_weak_points_club": "Arsenal",
-      "top_weak_points": 19,
+      "top_weak_points": 20,
       "lowest_weak_points_club": "Coventry City",
       "lowest_weak_points": 5
     },
@@ -1747,20 +1747,20 @@
       "name": "Primeira Liga",
       "is_active": true,
       "activity_reason": "upcoming_fixtures",
-      "days_since_last_match": 5,
-      "completed_match_count": 134,
-      "latest_match_utc": "2026-12-22T20:45:00Z",
-      "latest_match_date": "2026-12-22",
+      "days_since_last_match": 1,
+      "completed_match_count": 135,
+      "latest_match_utc": "2026-12-27T15:30:00Z",
+      "latest_match_date": "2026-12-27",
       "has_half_telemetry": true,
       "half_telemetry_coverage": 1,
-      "next_fixture_date": "2026-12-27",
-      "upcoming_fixture_count": 172,
+      "next_fixture_date": "2026-12-28",
+      "upcoming_fixture_count": 171,
       "next_fixture": {
-        "id": 567395,
+        "id": 567399,
         "week": 16,
-        "home": "Santa Clara",
-        "away": "Amadora",
-        "utcDate": "2026-12-27T15:30:00Z",
+        "home": "Marítimo",
+        "away": "Braga",
+        "utcDate": "2026-12-28T18:00:00Z",
         "status": "TIMED",
         "venue": ""
       },
@@ -1778,7 +1778,7 @@
       "name": "Serie A",
       "is_active": true,
       "activity_reason": "upcoming_fixtures",
-      "days_since_last_match": 7,
+      "days_since_last_match": 8,
       "completed_match_count": 160,
       "latest_match_utc": "2026-12-20T19:45:00Z",
       "latest_match_date": "2026-12-20",

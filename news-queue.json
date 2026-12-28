@@ -1614,7 +1614,128 @@
         "League-wide telemetry across 8 competitions reflects UEFA (27.7 avg DFT, 3/7 split); CONMEBOL (53 avg DFT, 0/1 split), with 1328 upcoming fixtures queued.",
         "For individual club spotlights and matchday scorecards, visit <a href=\"https://footballtally.diplomantimes.com/\">footballtally.diplomantimes.com</a>."
       ]
+    },
+    {
+      "type": "scored_brief",
+      "id": "scored-ftb-2026-12-28",
+      "run_date_utc": "2026-12-28",
+      "effective_data_date": "2026-12-27",
+      "cadence_mode": "matchday_active",
+      "status": "queued",
+      "published": false,
+      "publish_after_utc": "2026-12-28T08:00:00.000Z",
+      "publish_window_utc": "08:00-08:59 UTC",
+      "publish_window_wat": "09:00-09:59 WAT",
+      "prepared_at_utc": "2026-12-28T12:42:56.063Z",
+      "queued_at_utc": "2026-12-28T12:42:56.063Z",
+      "target_url": "https://www.diplomantimes.com",
+      "vertical": "footballtally",
+      "league_code": "8-LEAGUE",
+      "league_name": "8-League Weekend Rollup",
+      "club": "",
+      "source_domain": "https://www.diplomantimes.com",
+      "source_vertical_url": "https://footballtally.diplomantimes.com",
+      "angle_id": "11",
+      "angle_name": "",
+      "angle_family": "cross_league_telemetry",
+      "opening_class": "entity_first",
+      "headline_skeleton": "[League] ([Entity]) and [SecondLeague] ([SecondLeader]) Lead DFT Standings",
+      "lede_rule": "Sentence 1 names the leading DFT sides across tracked leagues; Sentence 2 compares their point totals.",
+      "title": "Monday League Outcomes Rollup: 3/8 Split (30.9 Avg DFT, 247 Cum DFT)",
+      "summary": "Monday weekend league-outcome digest across 8 competitions: 247 cumulative DFT leader pts (30.9 avg), 45.4 avg STD, and 21.5 avg peak WP.",
+      "social_excerpt": "Monday League Outcomes Rollup: 3/8 Split (30.9 Avg DFT, 247 Cum DFT)\n\nMonday weekend league-outcome digest across 8 competitions: 247 cumulative DFT leader pts (30.9 avg), 45.4 avg STD, and 21.5 avg peak WP.\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
+      "labels": [
+        "News Report",
+        "Diploman Times",
+        "Football Tally",
+        "8-LEAGUE",
+        "Angle 11"
+      ],
+      "featured_image": {
+        "src": "",
+        "league_code": "8-LEAGUE",
+        "league_name": "8-League Weekend Rollup",
+        "club": "",
+        "club_slug": "default",
+        "angle_id": "11",
+        "slot_type": "main",
+        "chart_mode": "cross_league",
+        "chart_bars": [
+          {
+            "label": "Flamengo (BSA)",
+            "club": "Flamengo",
+            "league_code": "BSA",
+            "dft_pts": 53,
+            "std_pts": 82,
+            "weak_points": 43
+          },
+          {
+            "label": "Barça (PD)",
+            "club": "Barça",
+            "league_code": "PD",
+            "dft_pts": 41,
+            "std_pts": 51,
+            "weak_points": 19
+          },
+          {
+            "label": "PSV (DED)",
+            "club": "PSV",
+            "league_code": "DED",
+            "dft_pts": 35,
+            "std_pts": 41,
+            "weak_points": 17
+          },
+          {
+            "label": "SL Benfica (PPL)",
+            "club": "SL Benfica",
+            "league_code": "PPL",
+            "dft_pts": 28,
+            "std_pts": 43,
+            "weak_points": 23
+          },
+          {
+            "label": "Roma (SA)",
+            "club": "Roma",
+            "league_code": "SA",
+            "dft_pts": 26,
+            "std_pts": 42,
+            "weak_points": 18
+          },
+          {
+            "label": "Leverkusen (BL1)",
+            "club": "Leverkusen",
+            "league_code": "BL1",
+            "dft_pts": 22,
+            "std_pts": 31,
+            "weak_points": 17
+          },
+          {
+            "label": "Brighton Hove (PL)",
+            "club": "Brighton Hove",
+            "league_code": "PL",
+            "dft_pts": 22,
+            "std_pts": 38,
+            "weak_points": 20
+          },
+          {
+            "label": "PSG (FL1)",
+            "club": "PSG",
+            "league_code": "FL1",
+            "dft_pts": 20,
+            "std_pts": 35,
+            "weak_points": 15
+          }
+        ],
+        "alt": "8-League Weekend Rollup — League Football Tally Telemetry",
+        "aria_label": "8-League Weekend Rollup League Diploman Football Tally",
+        "target_url": "https://footballtally.diplomantimes.com"
+      },
+      "lead_narrative": "Summarizing weekend league outcomes on Monday Dec 28, 2026, 3 of 8 competitions show split DFT vs. Standard leaders (247 cumulative DFT pts, 30.9 avg; 21.5 avg peak WP).",
+      "story_body": [
+        "League-wide telemetry across 8 competitions reflects UEFA (27.7 avg DFT, 3/7 split); CONMEBOL (53 avg DFT, 0/1 split), with 1324 upcoming fixtures queued.",
+        "For individual club spotlights and matchday scorecards, visit <a href=\"https://footballtally.diplomantimes.com/\">footballtally.diplomantimes.com</a>."
+      ]
     }
   ],
-  "updated_at_utc": "2026-12-27T10:51:54.422Z"
+  "updated_at_utc": "2026-12-28T12:42:56.063Z"
 }

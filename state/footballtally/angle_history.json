@@ -3,14 +3,6 @@
   "vertical": "footballtally",
   "entries": [
     {
-      "run_date_utc": "2026-11-29",
-      "vertical": "footballtally",
-      "angle_id": "10",
-      "angle_name": "",
-      "family": "execution_momentum",
-      "opening_class": "entity_first"
-    },
-    {
       "run_date_utc": "2026-11-30",
       "vertical": "footballtally",
       "angle_id": "05",
@@ -295,6 +287,18 @@
       "angle_name": "pre_cycle_threshold_benchmark",
       "family": "weekend_and_quiet_cycle_synthesis",
       "opening_class": "metric_first"
+    },
+    {
+      "run_date_utc": "2026-12-28",
+      "effective_data_date": "2026-12-27",
+      "cadence_mode": "matchday_active",
+      "vertical": "footballtally",
+      "league_code": "8-LEAGUE",
+      "featured_club": "PSG",
+      "angle_id": "11",
+      "angle_name": "",
+      "family": "cross_league_telemetry",
+      "opening_class": "entity_first"
     }
   ]
 }

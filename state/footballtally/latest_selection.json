@@ -1,9 +1,9 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-27",
-  "run_day_utc": "Sunday",
-  "effective_data_date": "2026-12-26",
-  "cadence_mode": "sunday_matchday",
+  "run_date_utc": "2026-12-28",
+  "run_day_utc": "Monday",
+  "effective_data_date": "2026-12-27",
+  "cadence_mode": "matchday_active",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
   "is_friday_rollover": false,
@@ -19,26 +19,25 @@
     "PPL",
     "SA"
   ],
-  "featured_club": "PSV",
+  "featured_club": "PSG",
   "main_domain_focus": "weekend_league_outcomes",
   "subdomain_focus": "weekend_match_outcomes",
-  "selected_angle_id": "31",
-  "angle_name": "pre_cycle_threshold_benchmark",
-  "family": "weekend_and_quiet_cycle_synthesis",
-  "opening_class": "metric_first",
-  "headline_skeleton": "Table Benchmark: [Entity] ([Score] DFT) Sets [Margin]-Pt Top-Three Spread in [League]",
-  "lede_rule": "Sentence 1 establishes the threshold points and margins heading into the next active matchday cycle; Sentence 2 lists the top three pacesetters.",
+  "selected_angle_id": "11",
+  "angle_name": "",
+  "family": "cross_league_telemetry",
+  "opening_class": "entity_first",
+  "headline_skeleton": "[League] ([Entity]) and [SecondLeague] ([SecondLeader]) Lead DFT Standings",
+  "lede_rule": "Sentence 1 names the leading DFT sides across tracked leagues; Sentence 2 compares their point totals.",
   "stale_baseline_rotation": false,
   "weak_points_context": {
     "league_code": "8-LEAGUE",
     "has_divergence": true,
-    "top_club": "Twente",
-    "max_weak_points": 17,
-    "lowest_club": "Den Haag",
-    "min_weak_points": 3
+    "top_club": "PSG",
+    "max_weak_points": 15,
+    "lowest_club": "Strasbourg",
+    "min_weak_points": 2
   },
   "excluded_recent_ids": [
-    "27",
     "08",
     "05",
     "26",
@@ -48,10 +47,11 @@
     "23",
     "01",
     "12",
-    "25"
+    "25",
+    "27",
+    "31"
   ],
   "excluded_recent_families": [
-    "execution_momentum",
     "weekend_and_quiet_cycle_synthesis"
   ]
 }
