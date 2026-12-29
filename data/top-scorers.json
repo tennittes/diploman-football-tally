@@ -304,6 +304,14 @@
     "assists": 2
   },
   {
+    "player": "Borja Sainz",
+    "club": "FC Porto",
+    "league": "Primeira Liga",
+    "leagueShort": "PPL",
+    "goals": 9,
+    "assists": 2
+  },
+  {
     "player": "Luis Suárez",
     "club": "Sporting Clube de Portugal",
     "league": "Primeira Liga",
@@ -400,14 +408,6 @@
     "assists": 2
   },
   {
-    "player": "Borja Sainz",
-    "club": "FC Porto",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
-    "goals": 8,
-    "assists": 2
-  },
-  {
     "player": "Georges Mikautadze",
     "club": "Villarreal CF",
     "league": "La Liga",
@@ -428,6 +428,14 @@
     "club": "SC Freiburg",
     "league": "Bundesliga",
     "leagueShort": "BL1",
+    "goals": 8,
+    "assists": 1
+  },
+  {
+    "player": "Barbero",
+    "club": "FC Arouca",
+    "league": "Primeira Liga",
+    "leagueShort": "PPL",
     "goals": 8,
     "assists": 1
   },
@@ -464,12 +472,12 @@
     "assists": 0
   },
   {
-    "player": "Barbero",
-    "club": "FC Arouca",
+    "player": "Gabriel Veiga",
+    "club": "FC Porto",
     "league": "Primeira Liga",
     "leagueShort": "PPL",
-    "goals": 8,
-    "assists": 0
+    "goals": 7,
+    "assists": 7
   },
   {
     "player": "Bruno Fernandes",
@@ -492,14 +500,6 @@
     "club": "SS Lazio",
     "league": "Serie A",
     "leagueShort": "SA",
-    "goals": 7,
-    "assists": 5
-  },
-  {
-    "player": "Gabriel Veiga",
-    "club": "FC Porto",
-    "league": "Primeira Liga",
-    "leagueShort": "PPL",
     "goals": 7,
     "assists": 5
   },
