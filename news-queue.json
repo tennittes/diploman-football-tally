@@ -1735,7 +1735,112 @@
         "League-wide telemetry across 8 competitions reflects UEFA (27.7 avg DFT, 3/7 split); CONMEBOL (53 avg DFT, 0/1 split), with 1324 upcoming fixtures queued.",
         "For individual club spotlights and matchday scorecards, visit <a href=\"https://footballtally.diplomantimes.com/\">footballtally.diplomantimes.com</a>."
       ]
+    },
+    {
+      "type": "scored_brief",
+      "id": "scored-ftb-2026-12-29",
+      "run_date_utc": "2026-12-29",
+      "effective_data_date": "2026-12-28",
+      "cadence_mode": "midweek_synthesis",
+      "status": "queued",
+      "published": false,
+      "publish_after_utc": "2026-12-29T08:00:00.000Z",
+      "publish_window_utc": "08:00-08:59 UTC",
+      "publish_window_wat": "09:00-09:59 WAT",
+      "prepared_at_utc": "2026-12-29T11:53:41.643Z",
+      "queued_at_utc": "2026-12-29T11:53:41.643Z",
+      "target_url": "https://www.diplomantimes.com",
+      "vertical": "footballtally",
+      "league_code": "PD",
+      "league_name": "La Liga",
+      "club": "",
+      "source_domain": "https://www.diplomantimes.com",
+      "source_vertical_url": "https://footballtally.diplomantimes.com",
+      "angle_id": "22",
+      "angle_name": "",
+      "angle_family": "cross_league_telemetry",
+      "opening_class": "contrast_first",
+      "headline_skeleton": "Midweek Telemetry: [Entity] ([Score] DFT) vs. [StdLeader] ([StdScore] STD) in [League]",
+      "lede_rule": "Sentence 1 compares DFT and STD leaders for the slate; Sentence 2 notes the gap to the runner-up.",
+      "title": "La Liga (PD) League Index: 12.8 Avg DFT (255 Cum) · 23.6 Avg STD · 10.9 Avg WP",
+      "summary": "Tuesday league-index brief for La Liga (PD) [Aligned]: 12.8 avg DFT (255 cum), 23.6 avg STD, and 10.9 avg WP across 20 tracked clubs.",
+      "social_excerpt": "La Liga (PD) League Index: 12.8 Avg DFT (255 Cum) · 23.6 Avg STD · 10.9 Avg WP\n\nTuesday league-index brief for La Liga (PD) [Aligned]: 12.8 avg DFT (255 cum), 23.6 avg STD, and 10.9 avg WP across 20 tracked clubs.\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
+      "labels": [
+        "News Report",
+        "Diploman Times",
+        "Football Tally",
+        "PD",
+        "Angle 22"
+      ],
+      "featured_image": {
+        "src": "",
+        "league_code": "PD",
+        "league_name": "La Liga",
+        "club": "",
+        "club_slug": "default",
+        "angle_id": "22",
+        "slot_type": "main",
+        "chart_mode": "active_league",
+        "chart_bars": [
+          {
+            "label": "Barça",
+            "club": "Barça",
+            "league_code": "PD",
+            "dft_pts": 41,
+            "std_pts": 51,
+            "weak_points": 10
+          },
+          {
+            "label": "Real Madrid",
+            "club": "Real Madrid",
+            "league_code": "PD",
+            "dft_pts": 24,
+            "std_pts": 43,
+            "weak_points": 19
+          },
+          {
+            "label": "Atleti",
+            "club": "Atleti",
+            "league_code": "PD",
+            "dft_pts": 21,
+            "std_pts": 38,
+            "weak_points": 17
+          },
+          {
+            "label": "Real Betis",
+            "club": "Real Betis",
+            "league_code": "PD",
+            "dft_pts": 14,
+            "std_pts": 31,
+            "weak_points": 17
+          },
+          {
+            "label": "Levante",
+            "club": "Levante",
+            "league_code": "PD",
+            "dft_pts": 5,
+            "std_pts": 13,
+            "weak_points": 8
+          },
+          {
+            "label": "Valencia",
+            "club": "Valencia",
+            "league_code": "PD",
+            "dft_pts": 5,
+            "std_pts": 17,
+            "weak_points": 12
+          }
+        ],
+        "alt": "La Liga — League Football Tally Telemetry",
+        "aria_label": "La Liga League Diploman Football Tally",
+        "target_url": "https://footballtally.diplomantimes.com"
+      },
+      "lead_narrative": "On Tuesday Dec 29, 2026, <strong>La Liga</strong> (PD) records 12.8 avg DFT (255 cumulative), 23.6 avg STD, and 10.9 avg WP across its tracked table (aligned leader board).",
+      "story_body": [
+        "La Liga (PD) tracks 172 completed matches and 208 upcoming fixtures alongside the 8-league board.",
+        "For individual club spotlights and matchday scorecards, visit <a href=\"https://footballtally.diplomantimes.com/\">footballtally.diplomantimes.com</a>."
+      ]
     }
   ],
-  "updated_at_utc": "2026-12-28T12:42:56.063Z"
+  "updated_at_utc": "2026-12-29T11:53:41.643Z"
 }

@@ -1,15 +1,15 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-28",
-  "run_day_utc": "Monday",
-  "effective_data_date": "2026-12-27",
-  "cadence_mode": "matchday_active",
+  "run_date_utc": "2026-12-29",
+  "run_day_utc": "Tuesday",
+  "effective_data_date": "2026-12-28",
+  "cadence_mode": "midweek_synthesis",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
   "is_friday_rollover": false,
-  "is_weekend_rollup": true,
-  "league_code": "8-LEAGUE",
-  "league_name": "7-League Weekend Rollup",
+  "is_weekend_rollup": false,
+  "league_code": "PD",
+  "league_name": "La Liga",
   "active_league_codes": [
     "BL1",
     "DED",
@@ -19,26 +19,25 @@
     "PPL",
     "SA"
   ],
-  "featured_club": "PSG",
-  "main_domain_focus": "weekend_league_outcomes",
-  "subdomain_focus": "weekend_match_outcomes",
-  "selected_angle_id": "11",
+  "featured_club": "Barça",
+  "main_domain_focus": "single_league_macro",
+  "subdomain_focus": "single_club_spotlight",
+  "selected_angle_id": "22",
   "angle_name": "",
   "family": "cross_league_telemetry",
-  "opening_class": "entity_first",
-  "headline_skeleton": "[League] ([Entity]) and [SecondLeague] ([SecondLeader]) Lead DFT Standings",
-  "lede_rule": "Sentence 1 names the leading DFT sides across tracked leagues; Sentence 2 compares their point totals.",
+  "opening_class": "contrast_first",
+  "headline_skeleton": "Midweek Telemetry: [Entity] ([Score] DFT) vs. [StdLeader] ([StdScore] STD) in [League]",
+  "lede_rule": "Sentence 1 compares DFT and STD leaders for the slate; Sentence 2 notes the gap to the runner-up.",
   "stale_baseline_rotation": false,
   "weak_points_context": {
-    "league_code": "8-LEAGUE",
+    "league_code": "PD",
     "has_divergence": true,
-    "top_club": "PSG",
-    "max_weak_points": 15,
-    "lowest_club": "Strasbourg",
-    "min_weak_points": 2
+    "top_club": "Real Madrid",
+    "max_weak_points": 19,
+    "lowest_club": "Málaga",
+    "min_weak_points": -1
   },
   "excluded_recent_ids": [
-    "08",
     "05",
     "26",
     "30",
@@ -49,9 +48,11 @@
     "12",
     "25",
     "27",
-    "31"
+    "31",
+    "11"
   ],
   "excluded_recent_families": [
-    "weekend_and_quiet_cycle_synthesis"
+    "weekend_and_quiet_cycle_synthesis",
+    "cross_league_telemetry"
   ]
 }
