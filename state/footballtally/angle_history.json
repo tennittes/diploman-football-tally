@@ -3,14 +3,6 @@
   "vertical": "footballtally",
   "entries": [
     {
-      "run_date_utc": "2026-12-01",
-      "vertical": "footballtally",
-      "angle_id": "04",
-      "angle_name": "",
-      "family": "tier_shifts",
-      "opening_class": "contrast_first"
-    },
-    {
       "run_date_utc": "2026-12-02",
       "vertical": "footballtally",
       "angle_id": "02",
@@ -303,6 +295,18 @@
       "angle_name": "",
       "family": "cross_league_telemetry",
       "opening_class": "contrast_first"
+    },
+    {
+      "run_date_utc": "2026-12-30",
+      "effective_data_date": "2026-12-29",
+      "cadence_mode": "midweek_synthesis",
+      "vertical": "footballtally",
+      "league_code": "PL",
+      "featured_club": "Brighton Hove",
+      "angle_id": "14",
+      "angle_name": "",
+      "family": "tier_shifts",
+      "opening_class": "tail_first"
     }
   ]
 }

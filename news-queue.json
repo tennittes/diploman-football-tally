@@ -1840,7 +1840,128 @@
         "La Liga (PD) tracks 172 completed matches and 208 upcoming fixtures alongside the 8-league board.",
         "For individual club spotlights and matchday scorecards, visit <a href=\"https://footballtally.diplomantimes.com/\">footballtally.diplomantimes.com</a>."
       ]
+    },
+    {
+      "type": "scored_brief",
+      "id": "scored-ftb-2026-12-30",
+      "run_date_utc": "2026-12-30",
+      "effective_data_date": "2026-12-29",
+      "cadence_mode": "midweek_synthesis",
+      "status": "queued",
+      "published": false,
+      "publish_after_utc": "2026-12-30T08:00:00.000Z",
+      "publish_window_utc": "08:00-08:59 UTC",
+      "publish_window_wat": "09:00-09:59 WAT",
+      "prepared_at_utc": "2026-12-30T11:27:59.172Z",
+      "queued_at_utc": "2026-12-30T11:27:59.172Z",
+      "target_url": "https://www.diplomantimes.com",
+      "vertical": "footballtally",
+      "league_code": "PL",
+      "league_name": "Premier League",
+      "club": "",
+      "source_domain": "https://www.diplomantimes.com",
+      "source_vertical_url": "https://footballtally.diplomantimes.com",
+      "angle_id": "14",
+      "angle_name": "",
+      "angle_family": "tier_shifts",
+      "opening_class": "tail_first",
+      "headline_skeleton": "[TailClub] and [SecondTailClub] Anchor Bottom of [League] DFT Table",
+      "lede_rule": "Sentence 1 highlights lower-table point deficits; Sentence 2 contrasts the frontrunner at the top.",
+      "title": "Premier League (PL) League Index: 12.1 Avg DFT (242 Cum) · 23.4 Avg STD · 11.3 Avg WP",
+      "summary": "Wednesday league-index brief for Premier League (PL) [Split]: 12.1 avg DFT (242 cum), 23.4 avg STD, and 11.3 avg WP across 20 tracked clubs.",
+      "social_excerpt": "Premier League (PL) League Index: 12.1 Avg DFT (242 Cum) · 23.4 Avg STD · 11.3 Avg WP\n\nWednesday league-index brief for Premier League (PL) [Split]: 12.1 avg DFT (242 cum), 23.4 avg STD, and 11.3 avg WP across 20 tracked clubs.\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
+      "labels": [
+        "News Report",
+        "Diploman Times",
+        "Football Tally",
+        "PL",
+        "Angle 14"
+      ],
+      "featured_image": {
+        "src": "",
+        "league_code": "PL",
+        "league_name": "Premier League",
+        "club": "",
+        "club_slug": "default",
+        "angle_id": "14",
+        "slot_type": "main",
+        "chart_mode": "cross_league",
+        "chart_bars": [
+          {
+            "label": "Flamengo (BSA)",
+            "club": "Flamengo",
+            "league_code": "BSA",
+            "dft_pts": 53,
+            "std_pts": 82,
+            "weak_points": 43
+          },
+          {
+            "label": "Barça (PD)",
+            "club": "Barça",
+            "league_code": "PD",
+            "dft_pts": 41,
+            "std_pts": 51,
+            "weak_points": 19
+          },
+          {
+            "label": "PSV (DED)",
+            "club": "PSV",
+            "league_code": "DED",
+            "dft_pts": 35,
+            "std_pts": 41,
+            "weak_points": 17
+          },
+          {
+            "label": "SL Benfica (PPL)",
+            "club": "SL Benfica",
+            "league_code": "PPL",
+            "dft_pts": 31,
+            "std_pts": 46,
+            "weak_points": 23
+          },
+          {
+            "label": "Roma (SA)",
+            "club": "Roma",
+            "league_code": "SA",
+            "dft_pts": 26,
+            "std_pts": 42,
+            "weak_points": 18
+          },
+          {
+            "label": "Leverkusen (BL1)",
+            "club": "Leverkusen",
+            "league_code": "BL1",
+            "dft_pts": 22,
+            "std_pts": 31,
+            "weak_points": 17
+          },
+          {
+            "label": "Brighton Hove (PL)",
+            "club": "Brighton Hove",
+            "league_code": "PL",
+            "dft_pts": 22,
+            "std_pts": 38,
+            "weak_points": 20
+          },
+          {
+            "label": "PSG (FL1)",
+            "club": "PSG",
+            "league_code": "FL1",
+            "dft_pts": 20,
+            "std_pts": 35,
+            "weak_points": 15
+          }
+        ],
+        "alt": "Premier League — League Football Tally Telemetry",
+        "aria_label": "Premier League League Diploman Football Tally",
+        "target_url": "https://footballtally.diplomantimes.com"
+      },
+      "lead_narrative": "On Wednesday Dec 30, 2026, <strong>Premier League</strong> (PL) records 12.1 avg DFT (242 cumulative), 23.4 avg STD, and 11.3 avg WP across its tracked table (split leader board).",
+      "story_body": [
+        "Premier League (PL) tracks 173 completed matches and 207 upcoming fixtures alongside the 8-league board.",
+        "For individual club spotlights and matchday scorecards, visit <a href=\"https://footballtally.diplomantimes.com/\">footballtally.diplomantimes.com</a>."
+      ]
     }
   ],
-  "updated_at_utc": "2026-12-29T11:53:41.643Z"
+  "updated_at_utc": "2026-12-30T11:27:59.172Z"
 }

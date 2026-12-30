@@ -1,15 +1,15 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-29",
-  "run_day_utc": "Tuesday",
-  "effective_data_date": "2026-12-28",
+  "run_date_utc": "2026-12-30",
+  "run_day_utc": "Wednesday",
+  "effective_data_date": "2026-12-29",
   "cadence_mode": "midweek_synthesis",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
   "is_friday_rollover": false,
   "is_weekend_rollup": false,
-  "league_code": "PD",
-  "league_name": "La Liga",
+  "league_code": "PL",
+  "league_name": "Premier League",
   "active_league_codes": [
     "BL1",
     "DED",
@@ -19,26 +19,25 @@
     "PPL",
     "SA"
   ],
-  "featured_club": "Barça",
+  "featured_club": "Brighton Hove",
   "main_domain_focus": "single_league_macro",
   "subdomain_focus": "single_club_spotlight",
-  "selected_angle_id": "22",
+  "selected_angle_id": "14",
   "angle_name": "",
-  "family": "cross_league_telemetry",
-  "opening_class": "contrast_first",
-  "headline_skeleton": "Midweek Telemetry: [Entity] ([Score] DFT) vs. [StdLeader] ([StdScore] STD) in [League]",
-  "lede_rule": "Sentence 1 compares DFT and STD leaders for the slate; Sentence 2 notes the gap to the runner-up.",
+  "family": "tier_shifts",
+  "opening_class": "tail_first",
+  "headline_skeleton": "[TailClub] and [SecondTailClub] Anchor Bottom of [League] DFT Table",
+  "lede_rule": "Sentence 1 highlights lower-table point deficits; Sentence 2 contrasts the frontrunner at the top.",
   "stale_baseline_rotation": false,
   "weak_points_context": {
-    "league_code": "PD",
+    "league_code": "PL",
     "has_divergence": true,
-    "top_club": "Real Madrid",
-    "max_weak_points": 19,
-    "lowest_club": "Málaga",
-    "min_weak_points": -1
+    "top_club": "Arsenal",
+    "max_weak_points": 20,
+    "lowest_club": "Coventry City",
+    "min_weak_points": 5
   },
   "excluded_recent_ids": [
-    "05",
     "26",
     "30",
     "10",
@@ -49,10 +48,10 @@
     "25",
     "27",
     "31",
-    "11"
+    "11",
+    "22"
   ],
   "excluded_recent_families": [
-    "weekend_and_quiet_cycle_synthesis",
     "cross_league_telemetry"
   ]
 }
