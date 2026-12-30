@@ -180,21 +180,12 @@
     "venue": ""
   },
   {
-    "id": 564818,
+    "id": 564822,
     "week": 20,
-    "home": "Málaga",
-    "away": "Real Madrid",
-    "utcDate": "2027-01-17T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 564819,
-    "week": 20,
-    "home": "Barça",
-    "away": "Elche",
-    "utcDate": "2027-01-17T00:00:00Z",
-    "status": "SCHEDULED",
+    "home": "Levante",
+    "away": "Espanyol",
+    "utcDate": "2027-01-15T20:00:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -202,62 +193,8 @@
     "week": 20,
     "home": "Villarreal",
     "away": "Alavés",
-    "utcDate": "2027-01-17T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 564821,
-    "week": 20,
-    "home": "Santander",
-    "away": "Osasuna",
-    "utcDate": "2027-01-17T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 564822,
-    "week": 20,
-    "home": "Levante",
-    "away": "Espanyol",
-    "utcDate": "2027-01-17T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 564823,
-    "week": 20,
-    "home": "Celta",
-    "away": "Valencia",
-    "utcDate": "2027-01-17T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 564824,
-    "week": 20,
-    "home": "Getafe",
-    "away": "Athletic",
-    "utcDate": "2027-01-17T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 564825,
-    "week": 20,
-    "home": "Rayo Vallecano",
-    "away": "Sevilla FC",
-    "utcDate": "2027-01-17T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 564826,
-    "week": 20,
-    "home": "Real Betis",
-    "away": "Deportivo",
-    "utcDate": "2027-01-17T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-01-16T13:00:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -265,8 +202,71 @@
     "week": 20,
     "home": "Atleti",
     "away": "Real Sociedad",
-    "utcDate": "2027-01-17T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-01-16T15:15:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 564826,
+    "week": 20,
+    "home": "Real Betis",
+    "away": "Deportivo",
+    "utcDate": "2027-01-16T17:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 564818,
+    "week": 20,
+    "home": "Málaga",
+    "away": "Real Madrid",
+    "utcDate": "2027-01-16T20:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 564824,
+    "week": 20,
+    "home": "Getafe",
+    "away": "Athletic",
+    "utcDate": "2027-01-17T13:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 564819,
+    "week": 20,
+    "home": "Barça",
+    "away": "Elche",
+    "utcDate": "2027-01-17T15:15:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 564825,
+    "week": 20,
+    "home": "Rayo Vallecano",
+    "away": "Sevilla FC",
+    "utcDate": "2027-01-17T17:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 564823,
+    "week": 20,
+    "home": "Celta",
+    "away": "Valencia",
+    "utcDate": "2027-01-17T20:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 564821,
+    "week": 20,
+    "home": "Santander",
+    "away": "Osasuna",
+    "utcDate": "2027-01-18T20:00:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {

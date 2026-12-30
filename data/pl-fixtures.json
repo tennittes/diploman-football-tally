@@ -1,32 +1,5 @@
 [
   {
-    "id": 560716,
-    "week": 18,
-    "home": "Hull City",
-    "away": "Leeds United",
-    "utcDate": "2026-12-29T19:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 560719,
-    "week": 18,
-    "home": "Tottenham",
-    "away": "Brighton Hove",
-    "utcDate": "2026-12-29T19:30:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
-    "id": 560720,
-    "week": 18,
-    "home": "Everton",
-    "away": "Man City",
-    "utcDate": "2026-12-29T20:15:00Z",
-    "status": "TIMED",
-    "venue": ""
-  },
-  {
     "id": 560712,
     "week": 18,
     "home": "Fulham",
