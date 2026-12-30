@@ -1,116 +1,39 @@
 {
-  "updated_at": "2026-12-29T12:55:06.870Z",
+  "updated_at": "2026-12-30T12:06:31.503Z",
   "leagues": {
     "pl": [
       {
-        "home": "Aston Villa",
+        "home": "Hull City",
         "away": "Leeds United",
-        "home_score": 2,
-        "away_score": 0,
-        "week": 17,
-        "h1_home": 2,
-        "h1_away": 0,
+        "home_score": 0,
+        "away_score": 5,
+        "week": 18,
+        "h1_home": 0,
+        "h1_away": 3,
+        "h2_home": 0,
+        "h2_away": 2
+      },
+      {
+        "home": "Tottenham",
+        "away": "Brighton Hove",
+        "home_score": 1,
+        "away_score": 1,
+        "week": 18,
+        "h1_home": 1,
+        "h1_away": 1,
         "h2_home": 0,
         "h2_away": 0
       },
       {
         "home": "Everton",
-        "away": "Sunderland",
-        "home_score": 0,
-        "away_score": 2,
-        "week": 17,
-        "h1_home": 0,
-        "h1_away": 1,
-        "h2_home": 0,
-        "h2_away": 1
-      },
-      {
-        "home": "Fulham",
-        "away": "Brighton Hove",
-        "home_score": 0,
-        "away_score": 4,
-        "week": 17,
-        "h1_home": 0,
-        "h1_away": 1,
-        "h2_home": 0,
-        "h2_away": 3
-      },
-      {
-        "home": "Tottenham",
-        "away": "Bournemouth",
-        "home_score": 1,
-        "away_score": 0,
-        "week": 17,
-        "h1_home": 1,
-        "h1_away": 0,
-        "h2_home": 0,
-        "h2_away": 0
-      },
-      {
-        "home": "Ipswich Town",
-        "away": "Brentford",
-        "home_score": 0,
-        "away_score": 0,
-        "week": 17,
-        "h1_home": 0,
-        "h1_away": 0,
-        "h2_home": 0,
-        "h2_away": 0
-      },
-      {
-        "home": "Hull City",
-        "away": "Liverpool",
-        "home_score": 1,
-        "away_score": 1,
-        "week": 17,
-        "h1_home": 0,
-        "h1_away": 1,
-        "h2_home": 1,
-        "h2_away": 0
-      },
-      {
-        "home": "Newcastle",
         "away": "Man City",
-        "home_score": 1,
-        "away_score": 2,
-        "week": 17,
-        "h1_home": 1,
-        "h1_away": 2,
+        "home_score": 0,
+        "away_score": 0,
+        "week": 18,
+        "h1_home": 0,
+        "h1_away": 0,
         "h2_home": 0,
         "h2_away": 0
-      },
-      {
-        "home": "Coventry City",
-        "away": "Chelsea",
-        "home_score": 1,
-        "away_score": 3,
-        "week": 17,
-        "h1_home": 0,
-        "h1_away": 1,
-        "h2_home": 1,
-        "h2_away": 2
-      },
-      {
-        "home": "Man United",
-        "away": "Nottingham",
-        "home_score": 2,
-        "away_score": 0,
-        "week": 17,
-        "h1_home": 0,
-        "h1_away": 0,
-        "h2_home": 2,
-        "h2_away": 0
-      },
-      {
-        "home": "Crystal Palace",
-        "away": "Arsenal",
-        "home_score": 1,
-        "away_score": 1,
-        "week": 17,
-        "h1_home": 0,
-        "h1_away": 0,
-        "h2_home": 1,
-        "h2_away": 1
       }
     ],
     "pd": [
@@ -589,6 +512,28 @@
       {
         "home": "Porto",
         "away": "CD Nacional",
+        "home_score": 3,
+        "away_score": 1,
+        "week": 16,
+        "h1_home": 2,
+        "h1_away": 1,
+        "h2_home": 1,
+        "h2_away": 0
+      },
+      {
+        "home": "Casa Pia",
+        "away": "Famalicão",
+        "home_score": 2,
+        "away_score": 2,
+        "week": 16,
+        "h1_home": 1,
+        "h1_away": 1,
+        "h2_home": 1,
+        "h2_away": 1
+      },
+      {
+        "home": "SL Benfica",
+        "away": "Sporting CP",
         "home_score": 3,
         "away_score": 1,
         "week": 16,
