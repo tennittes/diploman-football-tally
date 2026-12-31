@@ -216,6 +216,14 @@
     "assists": 4
   },
   {
+    "player": "Harvey Barnes",
+    "club": "Newcastle United FC",
+    "league": "Premier League",
+    "leagueShort": "PL",
+    "goals": 10,
+    "assists": 3
+  },
+  {
     "player": "Marcus Thuram-Ulien",
     "club": "FC Internazionale Milano",
     "league": "Serie A",
@@ -270,6 +278,14 @@
     "leagueShort": "PPL",
     "goals": 9,
     "assists": 5
+  },
+  {
+    "player": "João Pedro",
+    "club": "Chelsea FC",
+    "league": "Premier League",
+    "leagueShort": "PL",
+    "goals": 9,
+    "assists": 3
   },
   {
     "player": "Søren Tengstedt",
@@ -376,20 +392,12 @@
     "assists": 0
   },
   {
-    "player": "João Pedro",
-    "club": "Chelsea FC",
+    "player": "Bruno Fernandes",
+    "club": "Manchester United FC",
     "league": "Premier League",
     "leagueShort": "PL",
     "goals": 8,
-    "assists": 3
-  },
-  {
-    "player": "Harvey Barnes",
-    "club": "Newcastle United FC",
-    "league": "Premier League",
-    "leagueShort": "PL",
-    "goals": 8,
-    "assists": 3
+    "assists": 5
   },
   {
     "player": "Christopher Nkunku",
@@ -480,14 +488,6 @@
     "assists": 7
   },
   {
-    "player": "Bruno Fernandes",
-    "club": "Manchester United FC",
-    "league": "Premier League",
-    "leagueShort": "PL",
-    "goals": 7,
-    "assists": 5
-  },
-  {
     "player": "Lautaro Martínez",
     "club": "FC Internazionale Milano",
     "league": "Serie A",
@@ -504,6 +504,14 @@
     "assists": 5
   },
   {
+    "player": "Morgan Rogers",
+    "club": "Chelsea FC",
+    "league": "Premier League",
+    "leagueShort": "PL",
+    "goals": 7,
+    "assists": 4
+  },
+  {
     "player": "Said El Mala",
     "club": "1. FC Köln",
     "league": "Bundesliga",
@@ -518,6 +526,14 @@
     "leagueShort": "BL1",
     "goals": 7,
     "assists": 3
+  },
+  {
+    "player": "Kai Havertz",
+    "club": "Arsenal FC",
+    "league": "Premier League",
+    "leagueShort": "PL",
+    "goals": 7,
+    "assists": 2
   },
   {
     "player": "Thierno Barry",
@@ -544,28 +560,12 @@
     "assists": 2
   },
   {
-    "player": "Kai Havertz",
-    "club": "Arsenal FC",
-    "league": "Premier League",
-    "leagueShort": "PL",
-    "goals": 7,
-    "assists": 1
-  },
-  {
     "player": "Anastasios Douvikas",
     "club": "Como 1907",
     "league": "Serie A",
     "leagueShort": "SA",
     "goals": 7,
     "assists": 1
-  },
-  {
-    "player": "Alexander Isak",
-    "club": "Liverpool FC",
-    "league": "Premier League",
-    "leagueShort": "PL",
-    "goals": 7,
-    "assists": 0
   },
   {
     "player": "Mateo Pellegrino",
