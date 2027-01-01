@@ -2082,7 +2082,128 @@
         "Primeira Liga (PPL) tracks 141 completed matches and 165 upcoming fixtures alongside the 8-league board.",
         "For individual club spotlights and matchday scorecards, visit <a href=\"https://footballtally.diplomantimes.com/\">footballtally.diplomantimes.com</a>."
       ]
+    },
+    {
+      "type": "scored_brief",
+      "id": "scored-ftb-2027-01-01",
+      "run_date_utc": "2027-01-01",
+      "effective_data_date": "2026-12-30",
+      "cadence_mode": "friday_rollover_synthesis",
+      "status": "queued",
+      "published": false,
+      "publish_after_utc": "2027-01-01T08:00:00.000Z",
+      "publish_window_utc": "08:00-08:59 UTC",
+      "publish_window_wat": "09:00-09:59 WAT",
+      "prepared_at_utc": "2027-01-01T12:00:43.553Z",
+      "queued_at_utc": "2027-01-01T12:00:43.553Z",
+      "target_url": "https://www.diplomantimes.com",
+      "vertical": "footballtally",
+      "league_code": "SA",
+      "league_name": "Serie A",
+      "club": "",
+      "source_domain": "https://www.diplomantimes.com",
+      "source_vertical_url": "https://footballtally.diplomantimes.com",
+      "angle_id": "21",
+      "angle_name": "",
+      "angle_family": "baseline_deviations",
+      "opening_class": "streak_first",
+      "headline_skeleton": "[Entity] Two-Half Trajectory Outpaces [League] Field at [Score] DFT Points",
+      "lede_rule": "Sentence 1 states the cumulative two-half trajectory and points; Sentence 2 notes the lead over the runner-up.",
+      "title": "Serie A (SA) League Index: 12.8 Avg DFT (256 Cum) · 22.4 Avg STD · 9.7 Avg WP",
+      "summary": "Friday league-index brief for Serie A (SA) [Split]: 12.8 avg DFT (256 cum), 22.4 avg STD, and 9.7 avg WP across 20 tracked clubs.",
+      "social_excerpt": "Serie A (SA) League Index: 12.8 Avg DFT (256 Cum) · 22.4 Avg STD · 9.7 Avg WP\n\nFriday league-index brief for Serie A (SA) [Split]: 12.8 avg DFT (256 cum), 22.4 avg STD, and 9.7 avg WP across 20 tracked clubs.\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
+      "labels": [
+        "News Report",
+        "Diploman Times",
+        "Football Tally",
+        "SA",
+        "Angle 21"
+      ],
+      "featured_image": {
+        "src": "",
+        "league_code": "SA",
+        "league_name": "Serie A",
+        "club": "",
+        "club_slug": "default",
+        "angle_id": "21",
+        "slot_type": "main",
+        "chart_mode": "cross_league",
+        "chart_bars": [
+          {
+            "label": "Flamengo (BSA)",
+            "club": "Flamengo",
+            "league_code": "BSA",
+            "dft_pts": 53,
+            "std_pts": 82,
+            "weak_points": 43
+          },
+          {
+            "label": "Barça (PD)",
+            "club": "Barça",
+            "league_code": "PD",
+            "dft_pts": 41,
+            "std_pts": 51,
+            "weak_points": 19
+          },
+          {
+            "label": "PSV (DED)",
+            "club": "PSV",
+            "league_code": "DED",
+            "dft_pts": 35,
+            "std_pts": 41,
+            "weak_points": 17
+          },
+          {
+            "label": "SL Benfica (PPL)",
+            "club": "SL Benfica",
+            "league_code": "PPL",
+            "dft_pts": 31,
+            "std_pts": 46,
+            "weak_points": 23
+          },
+          {
+            "label": "Roma (SA)",
+            "club": "Roma",
+            "league_code": "SA",
+            "dft_pts": 26,
+            "std_pts": 42,
+            "weak_points": 18
+          },
+          {
+            "label": "Leverkusen (BL1)",
+            "club": "Leverkusen",
+            "league_code": "BL1",
+            "dft_pts": 22,
+            "std_pts": 31,
+            "weak_points": 17
+          },
+          {
+            "label": "Brighton Hove (PL)",
+            "club": "Brighton Hove",
+            "league_code": "PL",
+            "dft_pts": 22,
+            "std_pts": 41,
+            "weak_points": 22
+          },
+          {
+            "label": "PSG (FL1)",
+            "club": "PSG",
+            "league_code": "FL1",
+            "dft_pts": 20,
+            "std_pts": 35,
+            "weak_points": 15
+          }
+        ],
+        "alt": "Serie A — League Football Tally Telemetry",
+        "aria_label": "Serie A League Diploman Football Tally",
+        "target_url": "https://footballtally.diplomantimes.com"
+      },
+      "lead_narrative": "On Friday Jan 1, 2027, <strong>Serie A</strong> (SA) records 12.8 avg DFT (256 cumulative), 22.4 avg STD, and 9.7 avg WP across its tracked table (split leader board).",
+      "story_body": [
+        "Serie A (SA) tracks 160 completed matches and 220 upcoming fixtures alongside the 8-league board.",
+        "For individual club spotlights and matchday scorecards, visit <a href=\"https://footballtally.diplomantimes.com/\">footballtally.diplomantimes.com</a>."
+      ]
     }
   ],
-  "updated_at_utc": "2026-12-31T11:47:29.770Z"
+  "updated_at_utc": "2027-01-01T12:00:43.553Z"
 }

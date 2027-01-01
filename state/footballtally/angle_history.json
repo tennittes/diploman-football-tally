@@ -3,14 +3,6 @@
   "vertical": "footballtally",
   "entries": [
     {
-      "run_date_utc": "2026-12-03",
-      "vertical": "footballtally",
-      "angle_id": "03",
-      "angle_name": "",
-      "family": "baseline_deviations",
-      "opening_class": "streak_first"
-    },
-    {
       "run_date_utc": "2026-12-04",
       "vertical": "footballtally",
       "angle_id": "23",
@@ -311,6 +303,18 @@
       "angle_name": "",
       "family": "execution_momentum",
       "opening_class": "entity_first"
+    },
+    {
+      "run_date_utc": "2027-01-01",
+      "effective_data_date": "2026-12-30",
+      "cadence_mode": "friday_rollover_synthesis",
+      "vertical": "footballtally",
+      "league_code": "SA",
+      "featured_club": "Roma",
+      "angle_id": "21",
+      "angle_name": "",
+      "family": "baseline_deviations",
+      "opening_class": "streak_first"
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2026-12-31",
-  "run_day_utc": "Thursday",
+  "run_date_utc": "2027-01-01",
+  "run_day_utc": "Friday",
   "effective_data_date": "2026-12-30",
-  "cadence_mode": "midweek_synthesis",
+  "cadence_mode": "friday_rollover_synthesis",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
-  "is_friday_rollover": false,
+  "is_friday_rollover": true,
   "is_weekend_rollup": false,
-  "league_code": "PPL",
-  "league_name": "Primeira Liga",
+  "league_code": "SA",
+  "league_name": "Serie A",
   "active_league_codes": [
     "BL1",
     "DED",
@@ -19,26 +19,25 @@
     "PPL",
     "SA"
   ],
-  "featured_club": "SL Benfica",
+  "featured_club": "Roma",
   "main_domain_focus": "single_league_macro",
   "subdomain_focus": "single_club_spotlight",
-  "selected_angle_id": "24",
+  "selected_angle_id": "21",
   "angle_name": "",
-  "family": "execution_momentum",
-  "opening_class": "entity_first",
-  "headline_skeleton": "[Entity] Defends [League] DFT Summit on [Score] Points Against [RunnerUp]",
-  "lede_rule": "Sentence 1 states the defended top DFT spot and score; Sentence 2 lists the pursuing clubs.",
-  "stale_baseline_rotation": false,
+  "family": "baseline_deviations",
+  "opening_class": "streak_first",
+  "headline_skeleton": "[Entity] Two-Half Trajectory Outpaces [League] Field at [Score] DFT Points",
+  "lede_rule": "Sentence 1 states the cumulative two-half trajectory and points; Sentence 2 notes the lead over the runner-up.",
+  "stale_baseline_rotation": true,
   "weak_points_context": {
-    "league_code": "PPL",
+    "league_code": "SA",
     "has_divergence": true,
-    "top_club": "Porto",
-    "max_weak_points": 23,
-    "lowest_club": "Estoril Praia",
-    "min_weak_points": 0
+    "top_club": "Lazio",
+    "max_weak_points": 18,
+    "lowest_club": "Fiorentina",
+    "min_weak_points": 1
   },
   "excluded_recent_ids": [
-    "30",
     "10",
     "07",
     "23",
@@ -49,10 +48,11 @@
     "31",
     "11",
     "22",
-    "14"
+    "14",
+    "24"
   ],
   "excluded_recent_families": [
-    "cross_league_telemetry",
-    "tier_shifts"
+    "tier_shifts",
+    "execution_momentum"
   ]
 }
