@@ -189,66 +189,12 @@
     "venue": ""
   },
   {
-    "id": 567419,
-    "week": 19,
-    "home": "Amadora",
-    "away": "Alverca",
-    "utcDate": "2027-01-24T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 567420,
-    "week": 19,
-    "home": "Moreirense",
-    "away": "Arouca",
-    "utcDate": "2027-01-24T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 567421,
-    "week": 19,
-    "home": "Estoril Praia",
-    "away": "CD Nacional",
-    "utcDate": "2027-01-24T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 567422,
-    "week": 19,
-    "home": "Porto",
-    "away": "Rio Ave",
-    "utcDate": "2027-01-24T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 567423,
-    "week": 19,
-    "home": "SL Benfica",
-    "away": "Casa Pia",
-    "utcDate": "2027-01-24T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
     "id": 567424,
     "week": 19,
     "home": "Santa Clara",
     "away": "Acad. Viseu",
-    "utcDate": "2027-01-24T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 567425,
-    "week": 19,
-    "home": "Marítimo",
-    "away": "Famalicão",
-    "utcDate": "2027-01-24T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-01-23T15:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -256,8 +202,44 @@
     "week": 19,
     "home": "Gil Vicente",
     "away": "Braga",
-    "utcDate": "2027-01-24T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-01-23T18:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 567422,
+    "week": 19,
+    "home": "Porto",
+    "away": "Rio Ave",
+    "utcDate": "2027-01-23T20:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 567420,
+    "week": 19,
+    "home": "Moreirense",
+    "away": "Arouca",
+    "utcDate": "2027-01-24T15:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 567421,
+    "week": 19,
+    "home": "Estoril Praia",
+    "away": "CD Nacional",
+    "utcDate": "2027-01-24T15:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 567425,
+    "week": 19,
+    "home": "Marítimo",
+    "away": "Famalicão",
+    "utcDate": "2027-01-24T15:30:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
@@ -265,8 +247,26 @@
     "week": 19,
     "home": "Vitória SC",
     "away": "Sporting CP",
-    "utcDate": "2027-01-24T00:00:00Z",
-    "status": "SCHEDULED",
+    "utcDate": "2027-01-24T18:00:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 567419,
+    "week": 19,
+    "home": "Amadora",
+    "away": "Alverca",
+    "utcDate": "2027-01-24T20:30:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 567423,
+    "week": 19,
+    "home": "SL Benfica",
+    "away": "Casa Pia",
+    "utcDate": "2027-01-25T20:15:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {
