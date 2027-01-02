@@ -8,22 +8,6 @@
     "assists": 4
   },
   {
-    "player": "Pedro",
-    "club": "CR Flamengo",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 21,
-    "assists": 7
-  },
-  {
-    "player": "Kevin Viveros",
-    "club": "CA Paranaense",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 21,
-    "assists": 3
-  },
-  {
     "player": "Vangelis Pavlidis",
     "club": "Sport Lisboa e Benfica",
     "league": "Primeira Liga",
@@ -40,36 +24,12 @@
     "assists": 4
   },
   {
-    "player": "Gabriel Barbosa",
-    "club": "Santos FC",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 16,
-    "assists": 5
-  },
-  {
-    "player": "Kaio Jorge",
-    "club": "Cruzeiro EC",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 16,
-    "assists": 3
-  },
-  {
     "player": "Erling Haaland",
     "club": "Manchester City FC",
     "league": "Premier League",
     "leagueShort": "PL",
     "goals": 16,
     "assists": 1
-  },
-  {
-    "player": "Samuel Lino",
-    "club": "CR Flamengo",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 14,
-    "assists": 9
   },
   {
     "player": "Donyell Malen",
@@ -120,26 +80,10 @@
     "assists": 11
   },
   {
-    "player": "Carlos Renê",
-    "club": "EC Vitória",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 12,
-    "assists": 3
-  },
-  {
     "player": "Esteban Lepaul",
     "club": "Stade Rennais FC 1901",
     "league": "Ligue 1",
     "leagueShort": "FL1",
-    "goals": 12,
-    "assists": 2
-  },
-  {
-    "player": "Jonathan Calleri",
-    "club": "São Paulo FC",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
     "goals": 12,
     "assists": 2
   },
@@ -152,14 +96,6 @@
     "assists": 1
   },
   {
-    "player": "Matheus Pereira",
-    "club": "Cruzeiro EC",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 11,
-    "assists": 7
-  },
-  {
     "player": "Amine Gouiri",
     "club": "Olympique de Marseille",
     "league": "Ligue 1",
@@ -168,26 +104,18 @@
     "assists": 4
   },
   {
+    "player": "Dominic Calvert-Lewin",
+    "club": "Leeds United FC",
+    "league": "Premier League",
+    "leagueShort": "PL",
+    "goals": 11,
+    "assists": 3
+  },
+  {
     "player": "Nikola Krstović",
     "club": "Atalanta BC",
     "league": "Serie A",
     "leagueShort": "SA",
-    "goals": 11,
-    "assists": 2
-  },
-  {
-    "player": "Carlos Vinícius",
-    "club": "Grêmio FBPA",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
-    "goals": 11,
-    "assists": 2
-  },
-  {
-    "player": "Luciano Juba",
-    "club": "EC Bahia",
-    "league": "Brasileirao",
-    "leagueShort": "BSA",
     "goals": 11,
     "assists": 2
   },
@@ -230,14 +158,6 @@
     "leagueShort": "SA",
     "goals": 10,
     "assists": 3
-  },
-  {
-    "player": "Dominic Calvert-Lewin",
-    "club": "Leeds United FC",
-    "league": "Premier League",
-    "leagueShort": "PL",
-    "goals": 10,
-    "assists": 2
   },
   {
     "player": "Milan Zonneveld",
