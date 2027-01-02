@@ -3,14 +3,6 @@
   "vertical": "footballtally",
   "entries": [
     {
-      "run_date_utc": "2026-12-04",
-      "vertical": "footballtally",
-      "angle_id": "23",
-      "angle_name": "",
-      "family": "temporal_rollover_trajectory",
-      "opening_class": "rollover_first"
-    },
-    {
       "run_date_utc": "2026-12-05",
       "vertical": "footballtally",
       "angle_id": "15",
@@ -315,6 +307,18 @@
       "angle_name": "",
       "family": "baseline_deviations",
       "opening_class": "streak_first"
+    },
+    {
+      "run_date_utc": "2027-01-02",
+      "effective_data_date": "2027-01-01",
+      "cadence_mode": "saturday_matchday",
+      "vertical": "footballtally",
+      "league_code": "BSA",
+      "featured_club": "Flamengo",
+      "angle_id": "26",
+      "angle_name": "structural_asymmetry_deep_dive",
+      "family": "weekend_and_quiet_cycle_synthesis",
+      "opening_class": "contrast_first"
     }
   ]
 }

@@ -2203,7 +2203,128 @@
         "Serie A (SA) tracks 160 completed matches and 220 upcoming fixtures alongside the 8-league board.",
         "For individual club spotlights and matchday scorecards, visit <a href=\"https://footballtally.diplomantimes.com/\">footballtally.diplomantimes.com</a>."
       ]
+    },
+    {
+      "type": "scored_brief",
+      "id": "scored-ftb-2027-01-02",
+      "run_date_utc": "2027-01-02",
+      "effective_data_date": "2027-01-01",
+      "cadence_mode": "saturday_matchday",
+      "status": "queued",
+      "published": false,
+      "publish_after_utc": "2027-01-02T08:00:00.000Z",
+      "publish_window_utc": "08:00-08:59 UTC",
+      "publish_window_wat": "09:00-09:59 WAT",
+      "prepared_at_utc": "2027-01-02T10:59:36.468Z",
+      "queued_at_utc": "2027-01-02T10:59:36.468Z",
+      "target_url": "https://www.diplomantimes.com",
+      "vertical": "footballtally",
+      "league_code": "BSA",
+      "league_name": "Campeonato Brasileiro Serie A",
+      "club": "",
+      "source_domain": "https://www.diplomantimes.com",
+      "source_vertical_url": "https://footballtally.diplomantimes.com",
+      "angle_id": "26",
+      "angle_name": "structural_asymmetry_deep_dive",
+      "angle_family": "weekend_and_quiet_cycle_synthesis",
+      "opening_class": "contrast_first",
+      "headline_skeleton": "Deep Lens: How [Entity] ([Score] DFT) and [TopWpClub] ([WpDelta] WP) Split [League]",
+      "lede_rule": "Sentence 1 examines structural divergence between DFT leaders and Weak Points leaders without repeating Friday's headline; Sentence 2 cites exact comparative readings.",
+      "title": "Campeonato Brasileiro Serie A (BSA) League Index: 26.8 Avg DFT (536 Cum) · 52.0 Avg STD · 25.2 Avg WP",
+      "summary": "Saturday league-index brief for Campeonato Brasileiro Serie A (BSA) [Aligned]: 26.8 avg DFT (536 cum), 52.0 avg STD, and 25.2 avg WP across 20 tracked clubs.",
+      "social_excerpt": "Campeonato Brasileiro Serie A (BSA) League Index: 26.8 Avg DFT (536 Cum) · 52.0 Avg STD · 25.2 Avg WP\n\nSaturday league-index brief for Campeonato Brasileiro Serie A (BSA) [Aligned]: 26.8 avg DFT (536 cum), 52.0 avg STD, and 25.2 avg WP across 20 tracked clubs.\n\nRead the full 8-league telemetry brief: https://www.diplomantimes.com",
+      "labels": [
+        "News Report",
+        "Diploman Times",
+        "Football Tally",
+        "BSA",
+        "Angle 26"
+      ],
+      "featured_image": {
+        "src": "",
+        "league_code": "BSA",
+        "league_name": "Campeonato Brasileiro Serie A",
+        "club": "",
+        "club_slug": "default",
+        "angle_id": "26",
+        "slot_type": "main",
+        "chart_mode": "cross_league",
+        "chart_bars": [
+          {
+            "label": "Flamengo (BSA)",
+            "club": "Flamengo",
+            "league_code": "BSA",
+            "dft_pts": 53,
+            "std_pts": 82,
+            "weak_points": 43
+          },
+          {
+            "label": "Barça (PD)",
+            "club": "Barça",
+            "league_code": "PD",
+            "dft_pts": 41,
+            "std_pts": 51,
+            "weak_points": 19
+          },
+          {
+            "label": "PSV (DED)",
+            "club": "PSV",
+            "league_code": "DED",
+            "dft_pts": 35,
+            "std_pts": 41,
+            "weak_points": 17
+          },
+          {
+            "label": "SL Benfica (PPL)",
+            "club": "SL Benfica",
+            "league_code": "PPL",
+            "dft_pts": 31,
+            "std_pts": 46,
+            "weak_points": 23
+          },
+          {
+            "label": "Roma (SA)",
+            "club": "Roma",
+            "league_code": "SA",
+            "dft_pts": 26,
+            "std_pts": 42,
+            "weak_points": 18
+          },
+          {
+            "label": "Leverkusen (BL1)",
+            "club": "Leverkusen",
+            "league_code": "BL1",
+            "dft_pts": 22,
+            "std_pts": 31,
+            "weak_points": 17
+          },
+          {
+            "label": "Brighton Hove (PL)",
+            "club": "Brighton Hove",
+            "league_code": "PL",
+            "dft_pts": 22,
+            "std_pts": 41,
+            "weak_points": 22
+          },
+          {
+            "label": "PSG (FL1)",
+            "club": "PSG",
+            "league_code": "FL1",
+            "dft_pts": 20,
+            "std_pts": 35,
+            "weak_points": 15
+          }
+        ],
+        "alt": "Campeonato Brasileiro Serie A — League Football Tally Telemetry",
+        "aria_label": "Campeonato Brasileiro Serie A League Diploman Football Tally",
+        "target_url": "https://footballtally.diplomantimes.com"
+      },
+      "lead_narrative": "On Saturday Jan 2, 2027, <strong>Campeonato Brasileiro Serie A</strong> (BSA) records 26.8 avg DFT (536 cumulative), 52.0 avg STD, and 25.2 avg WP across its tracked table (aligned leader board).",
+      "story_body": [
+        "Campeonato Brasileiro Serie A (BSA) tracks 380 completed matches and 380 upcoming fixtures alongside the 8-league board.",
+        "For individual club spotlights and matchday scorecards, visit <a href=\"https://footballtally.diplomantimes.com/\">footballtally.diplomantimes.com</a>."
+      ]
     }
   ],
-  "updated_at_utc": "2027-01-01T12:00:43.553Z"
+  "updated_at_utc": "2027-01-02T10:59:36.468Z"
 }

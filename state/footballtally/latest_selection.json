@@ -1,17 +1,18 @@
 {
   "schema_version": "2.0.0",
-  "run_date_utc": "2027-01-01",
-  "run_day_utc": "Friday",
-  "effective_data_date": "2026-12-30",
-  "cadence_mode": "friday_rollover_synthesis",
+  "run_date_utc": "2027-01-02",
+  "run_day_utc": "Saturday",
+  "effective_data_date": "2027-01-01",
+  "cadence_mode": "saturday_matchday",
   "vertical": "footballtally",
   "domain": "https://footballtally.diplomantimes.com/",
-  "is_friday_rollover": true,
+  "is_friday_rollover": false,
   "is_weekend_rollup": false,
-  "league_code": "SA",
-  "league_name": "Serie A",
+  "league_code": "BSA",
+  "league_name": "Campeonato Brasileiro Serie A",
   "active_league_codes": [
     "BL1",
+    "BSA",
     "DED",
     "FL1",
     "PD",
@@ -19,26 +20,25 @@
     "PPL",
     "SA"
   ],
-  "featured_club": "Roma",
+  "featured_club": "Flamengo",
   "main_domain_focus": "single_league_macro",
   "subdomain_focus": "single_club_spotlight",
-  "selected_angle_id": "21",
-  "angle_name": "",
-  "family": "baseline_deviations",
-  "opening_class": "streak_first",
-  "headline_skeleton": "[Entity] Two-Half Trajectory Outpaces [League] Field at [Score] DFT Points",
-  "lede_rule": "Sentence 1 states the cumulative two-half trajectory and points; Sentence 2 notes the lead over the runner-up.",
-  "stale_baseline_rotation": true,
+  "selected_angle_id": "26",
+  "angle_name": "structural_asymmetry_deep_dive",
+  "family": "weekend_and_quiet_cycle_synthesis",
+  "opening_class": "contrast_first",
+  "headline_skeleton": "Deep Lens: How [Entity] ([Score] DFT) and [TopWpClub] ([WpDelta] WP) Split [League]",
+  "lede_rule": "Sentence 1 examines structural divergence between DFT leaders and Weak Points leaders without repeating Friday's headline; Sentence 2 cites exact comparative readings.",
+  "stale_baseline_rotation": false,
   "weak_points_context": {
-    "league_code": "SA",
+    "league_code": "BSA",
     "has_divergence": true,
-    "top_club": "Lazio",
-    "max_weak_points": 18,
-    "lowest_club": "Fiorentina",
-    "min_weak_points": 1
+    "top_club": "Cruzeiro",
+    "max_weak_points": 43,
+    "lowest_club": "Internacional",
+    "min_weak_points": 13
   },
   "excluded_recent_ids": [
-    "10",
     "07",
     "23",
     "01",
@@ -49,10 +49,11 @@
     "11",
     "22",
     "14",
-    "24"
+    "24",
+    "21"
   ],
   "excluded_recent_families": [
-    "tier_shifts",
-    "execution_momentum"
+    "execution_momentum",
+    "baseline_deviations"
   ]
 }
