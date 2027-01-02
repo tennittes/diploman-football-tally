@@ -414,46 +414,10 @@
     "venue": ""
   },
   {
-    "id": 559541,
-    "week": 20,
-    "home": "Paris FC",
-    "away": "Troyes",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
     "id": 559542,
     "week": 20,
     "home": "Le Mans",
     "away": "PSG",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 559543,
-    "week": 20,
-    "home": "Lorient",
-    "away": "Le Havre",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 559544,
-    "week": 20,
-    "home": "Auxerre",
-    "away": "Strasbourg",
-    "utcDate": "2027-02-13T00:00:00Z",
-    "status": "SCHEDULED",
-    "venue": ""
-  },
-  {
-    "id": 559545,
-    "week": 20,
-    "home": "Toulouse",
-    "away": "Monaco",
     "utcDate": "2027-02-13T00:00:00Z",
     "status": "SCHEDULED",
     "venue": ""
@@ -483,6 +447,42 @@
     "away": "RC Lens",
     "utcDate": "2027-02-13T00:00:00Z",
     "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 559541,
+    "week": 20,
+    "home": "Paris FC",
+    "away": "Troyes",
+    "utcDate": "2027-02-13T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 559543,
+    "week": 20,
+    "home": "Lorient",
+    "away": "Le Havre",
+    "utcDate": "2027-02-13T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 559544,
+    "week": 20,
+    "home": "Auxerre",
+    "away": "Strasbourg",
+    "utcDate": "2027-02-13T19:45:00Z",
+    "status": "TIMED",
+    "venue": ""
+  },
+  {
+    "id": 559545,
+    "week": 20,
+    "home": "Toulouse",
+    "away": "Monaco",
+    "utcDate": "2027-02-14T14:00:00Z",
+    "status": "TIMED",
     "venue": ""
   },
   {

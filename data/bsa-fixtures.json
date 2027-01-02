@@ -1,1 +1,3422 @@
-[]
+[
+  {
+    "id": 577745,
+    "week": 1,
+    "home": "Fluminense",
+    "away": "Mirassol",
+    "utcDate": "2027-01-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577746,
+    "week": 1,
+    "home": "Vasco da Gama",
+    "away": "Corinthians",
+    "utcDate": "2027-01-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577747,
+    "week": 1,
+    "home": "Palmeiras",
+    "away": "Fortaleza",
+    "utcDate": "2027-01-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577748,
+    "week": 1,
+    "home": "São Paulo",
+    "away": "Bahia",
+    "utcDate": "2027-01-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577749,
+    "week": 1,
+    "home": "Novorizontino",
+    "away": "Coritiba",
+    "utcDate": "2027-01-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577750,
+    "week": 1,
+    "home": "Mineiro",
+    "away": "Juventude",
+    "utcDate": "2027-01-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577751,
+    "week": 1,
+    "home": "Grêmio",
+    "away": "Bragantino",
+    "utcDate": "2027-01-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577752,
+    "week": 1,
+    "home": "Paranaense",
+    "away": "Santos",
+    "utcDate": "2027-01-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577753,
+    "week": 1,
+    "home": "Vitória",
+    "away": "Cruzeiro",
+    "utcDate": "2027-01-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577754,
+    "week": 1,
+    "home": "Vila Nova FC",
+    "away": "Flamengo",
+    "utcDate": "2027-01-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577755,
+    "week": 2,
+    "home": "Flamengo",
+    "away": "Paranaense",
+    "utcDate": "2027-02-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577756,
+    "week": 2,
+    "home": "Bragantino",
+    "away": "Vitória",
+    "utcDate": "2027-02-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577757,
+    "week": 2,
+    "home": "Corinthians",
+    "away": "Fluminense",
+    "utcDate": "2027-02-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577758,
+    "week": 2,
+    "home": "Santos",
+    "away": "Mineiro",
+    "utcDate": "2027-02-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577759,
+    "week": 2,
+    "home": "Mirassol",
+    "away": "Grêmio",
+    "utcDate": "2027-02-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577760,
+    "week": 2,
+    "home": "Cruzeiro",
+    "away": "Palmeiras",
+    "utcDate": "2027-02-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577761,
+    "week": 2,
+    "home": "Juventude",
+    "away": "São Paulo",
+    "utcDate": "2027-02-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577762,
+    "week": 2,
+    "home": "Coritiba",
+    "away": "Vasco da Gama",
+    "utcDate": "2027-02-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577763,
+    "week": 2,
+    "home": "Bahia",
+    "away": "Novorizontino",
+    "utcDate": "2027-02-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577764,
+    "week": 2,
+    "home": "Fortaleza",
+    "away": "Vila Nova FC",
+    "utcDate": "2027-02-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577765,
+    "week": 3,
+    "home": "Fluminense",
+    "away": "Bahia",
+    "utcDate": "2027-02-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577766,
+    "week": 3,
+    "home": "Bragantino",
+    "away": "Mirassol",
+    "utcDate": "2027-02-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577767,
+    "week": 3,
+    "home": "Palmeiras",
+    "away": "Vasco da Gama",
+    "utcDate": "2027-02-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577768,
+    "week": 3,
+    "home": "São Paulo",
+    "away": "Cruzeiro",
+    "utcDate": "2027-02-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577769,
+    "week": 3,
+    "home": "Novorizontino",
+    "away": "Santos",
+    "utcDate": "2027-02-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577770,
+    "week": 3,
+    "home": "Mineiro",
+    "away": "Corinthians",
+    "utcDate": "2027-02-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577771,
+    "week": 3,
+    "home": "Grêmio",
+    "away": "Flamengo",
+    "utcDate": "2027-02-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577772,
+    "week": 3,
+    "home": "Paranaense",
+    "away": "Juventude",
+    "utcDate": "2027-02-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577773,
+    "week": 3,
+    "home": "Vitória",
+    "away": "Vila Nova FC",
+    "utcDate": "2027-02-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577774,
+    "week": 3,
+    "home": "Fortaleza",
+    "away": "Coritiba",
+    "utcDate": "2027-02-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577775,
+    "week": 4,
+    "home": "Flamengo",
+    "away": "Fortaleza",
+    "utcDate": "2027-02-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577776,
+    "week": 4,
+    "home": "Vasco da Gama",
+    "away": "Novorizontino",
+    "utcDate": "2027-02-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577777,
+    "week": 4,
+    "home": "Corinthians",
+    "away": "Bragantino",
+    "utcDate": "2027-02-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577778,
+    "week": 4,
+    "home": "Santos",
+    "away": "Vitória",
+    "utcDate": "2027-02-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577779,
+    "week": 4,
+    "home": "Mirassol",
+    "away": "São Paulo",
+    "utcDate": "2027-02-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577780,
+    "week": 4,
+    "home": "Cruzeiro",
+    "away": "Fluminense",
+    "utcDate": "2027-02-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577781,
+    "week": 4,
+    "home": "Juventude",
+    "away": "Palmeiras",
+    "utcDate": "2027-02-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577782,
+    "week": 4,
+    "home": "Coritiba",
+    "away": "Grêmio",
+    "utcDate": "2027-02-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577783,
+    "week": 4,
+    "home": "Bahia",
+    "away": "Mineiro",
+    "utcDate": "2027-02-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577784,
+    "week": 4,
+    "home": "Vila Nova FC",
+    "away": "Paranaense",
+    "utcDate": "2027-02-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577792,
+    "week": 5,
+    "home": "Paranaense",
+    "away": "Coritiba",
+    "utcDate": "2027-03-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577793,
+    "week": 5,
+    "home": "Bahia",
+    "away": "Vitória",
+    "utcDate": "2027-03-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577794,
+    "week": 5,
+    "home": "Fortaleza",
+    "away": "Santos",
+    "utcDate": "2027-03-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577785,
+    "week": 5,
+    "home": "Fluminense",
+    "away": "Grêmio",
+    "utcDate": "2027-03-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577786,
+    "week": 5,
+    "home": "Vasco da Gama",
+    "away": "Flamengo",
+    "utcDate": "2027-03-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577787,
+    "week": 5,
+    "home": "Palmeiras",
+    "away": "Mirassol",
+    "utcDate": "2027-03-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577788,
+    "week": 5,
+    "home": "São Paulo",
+    "away": "Corinthians",
+    "utcDate": "2027-03-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577789,
+    "week": 5,
+    "home": "Novorizontino",
+    "away": "Bragantino",
+    "utcDate": "2027-03-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577790,
+    "week": 5,
+    "home": "Mineiro",
+    "away": "Cruzeiro",
+    "utcDate": "2027-03-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577791,
+    "week": 5,
+    "home": "Juventude",
+    "away": "Vila Nova FC",
+    "utcDate": "2027-03-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577795,
+    "week": 6,
+    "home": "Flamengo",
+    "away": "Juventude",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577796,
+    "week": 6,
+    "home": "Bragantino",
+    "away": "Coritiba",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577797,
+    "week": 6,
+    "home": "Corinthians",
+    "away": "Novorizontino",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577798,
+    "week": 6,
+    "home": "Santos",
+    "away": "Palmeiras",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577799,
+    "week": 6,
+    "home": "Mirassol",
+    "away": "Fortaleza",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577800,
+    "week": 6,
+    "home": "Cruzeiro",
+    "away": "Bahia",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577801,
+    "week": 6,
+    "home": "Grêmio",
+    "away": "Mineiro",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577802,
+    "week": 6,
+    "home": "Paranaense",
+    "away": "Fluminense",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577803,
+    "week": 6,
+    "home": "Vitória",
+    "away": "São Paulo",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577804,
+    "week": 6,
+    "home": "Vila Nova FC",
+    "away": "Vasco da Gama",
+    "utcDate": "2027-03-13T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577805,
+    "week": 7,
+    "home": "Fluminense",
+    "away": "Vila Nova FC",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577806,
+    "week": 7,
+    "home": "Vasco da Gama",
+    "away": "Paranaense",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577807,
+    "week": 7,
+    "home": "Palmeiras",
+    "away": "Flamengo",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577808,
+    "week": 7,
+    "home": "São Paulo",
+    "away": "Grêmio",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577809,
+    "week": 7,
+    "home": "Novorizontino",
+    "away": "Vitória",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577810,
+    "week": 7,
+    "home": "Mineiro",
+    "away": "Bragantino",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577811,
+    "week": 7,
+    "home": "Juventude",
+    "away": "Cruzeiro",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577812,
+    "week": 7,
+    "home": "Coritiba",
+    "away": "Mirassol",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577813,
+    "week": 7,
+    "home": "Bahia",
+    "away": "Santos",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577814,
+    "week": 7,
+    "home": "Fortaleza",
+    "away": "Corinthians",
+    "utcDate": "2027-03-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577815,
+    "week": 8,
+    "home": "Fluminense",
+    "away": "Mineiro",
+    "utcDate": "2027-03-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577816,
+    "week": 8,
+    "home": "Bragantino",
+    "away": "São Paulo",
+    "utcDate": "2027-03-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577817,
+    "week": 8,
+    "home": "Corinthians",
+    "away": "Coritiba",
+    "utcDate": "2027-03-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577818,
+    "week": 8,
+    "home": "Santos",
+    "away": "Flamengo",
+    "utcDate": "2027-03-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577819,
+    "week": 8,
+    "home": "Mirassol",
+    "away": "Bahia",
+    "utcDate": "2027-03-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577820,
+    "week": 8,
+    "home": "Cruzeiro",
+    "away": "Vasco da Gama",
+    "utcDate": "2027-03-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577821,
+    "week": 8,
+    "home": "Grêmio",
+    "away": "Fortaleza",
+    "utcDate": "2027-03-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577822,
+    "week": 8,
+    "home": "Paranaense",
+    "away": "Novorizontino",
+    "utcDate": "2027-03-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577823,
+    "week": 8,
+    "home": "Vitória",
+    "away": "Juventude",
+    "utcDate": "2027-03-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577824,
+    "week": 8,
+    "home": "Vila Nova FC",
+    "away": "Palmeiras",
+    "utcDate": "2027-03-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577825,
+    "week": 9,
+    "home": "Flamengo",
+    "away": "Cruzeiro",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577826,
+    "week": 9,
+    "home": "Vasco da Gama",
+    "away": "Grêmio",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577827,
+    "week": 9,
+    "home": "Palmeiras",
+    "away": "Paranaense",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577828,
+    "week": 9,
+    "home": "Santos",
+    "away": "São Paulo",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577829,
+    "week": 9,
+    "home": "Novorizontino",
+    "away": "Mirassol",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577830,
+    "week": 9,
+    "home": "Mineiro",
+    "away": "Vitória",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577831,
+    "week": 9,
+    "home": "Juventude",
+    "away": "Fluminense",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577832,
+    "week": 9,
+    "home": "Coritiba",
+    "away": "Vila Nova FC",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577833,
+    "week": 9,
+    "home": "Bahia",
+    "away": "Corinthians",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577834,
+    "week": 9,
+    "home": "Fortaleza",
+    "away": "Bragantino",
+    "utcDate": "2027-04-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577835,
+    "week": 10,
+    "home": "Fluminense",
+    "away": "Flamengo",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577836,
+    "week": 10,
+    "home": "Bragantino",
+    "away": "Juventude",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577837,
+    "week": 10,
+    "home": "Palmeiras",
+    "away": "Corinthians",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577838,
+    "week": 10,
+    "home": "São Paulo",
+    "away": "Novorizontino",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577839,
+    "week": 10,
+    "home": "Mirassol",
+    "away": "Cruzeiro",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577840,
+    "week": 10,
+    "home": "Mineiro",
+    "away": "Coritiba",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577841,
+    "week": 10,
+    "home": "Grêmio",
+    "away": "Santos",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577842,
+    "week": 10,
+    "home": "Paranaense",
+    "away": "Fortaleza",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577843,
+    "week": 10,
+    "home": "Vitória",
+    "away": "Vasco da Gama",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577844,
+    "week": 10,
+    "home": "Vila Nova FC",
+    "away": "Bahia",
+    "utcDate": "2027-04-10T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577845,
+    "week": 11,
+    "home": "Flamengo",
+    "away": "Vitória",
+    "utcDate": "2027-04-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577846,
+    "week": 11,
+    "home": "Vasco da Gama",
+    "away": "Mineiro",
+    "utcDate": "2027-04-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577847,
+    "week": 11,
+    "home": "Corinthians",
+    "away": "Vila Nova FC",
+    "utcDate": "2027-04-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577848,
+    "week": 11,
+    "home": "Santos",
+    "away": "Mirassol",
+    "utcDate": "2027-04-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577849,
+    "week": 11,
+    "home": "Novorizontino",
+    "away": "Palmeiras",
+    "utcDate": "2027-04-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577850,
+    "week": 11,
+    "home": "Cruzeiro",
+    "away": "Paranaense",
+    "utcDate": "2027-04-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577851,
+    "week": 11,
+    "home": "Juventude",
+    "away": "Grêmio",
+    "utcDate": "2027-04-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577852,
+    "week": 11,
+    "home": "Coritiba",
+    "away": "São Paulo",
+    "utcDate": "2027-04-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577853,
+    "week": 11,
+    "home": "Bahia",
+    "away": "Bragantino",
+    "utcDate": "2027-04-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577854,
+    "week": 11,
+    "home": "Fortaleza",
+    "away": "Fluminense",
+    "utcDate": "2027-04-17T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577855,
+    "week": 12,
+    "home": "Fluminense",
+    "away": "Santos",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577856,
+    "week": 12,
+    "home": "Bragantino",
+    "away": "Cruzeiro",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577857,
+    "week": 12,
+    "home": "Corinthians",
+    "away": "Juventude",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577858,
+    "week": 12,
+    "home": "São Paulo",
+    "away": "Vasco da Gama",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577859,
+    "week": 12,
+    "home": "Mirassol",
+    "away": "Flamengo",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577860,
+    "week": 12,
+    "home": "Mineiro",
+    "away": "Vila Nova FC",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577861,
+    "week": 12,
+    "home": "Grêmio",
+    "away": "Paranaense",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577862,
+    "week": 12,
+    "home": "Coritiba",
+    "away": "Bahia",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577863,
+    "week": 12,
+    "home": "Vitória",
+    "away": "Palmeiras",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577864,
+    "week": 12,
+    "home": "Fortaleza",
+    "away": "Novorizontino",
+    "utcDate": "2027-04-24T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577865,
+    "week": 13,
+    "home": "Flamengo",
+    "away": "Corinthians",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577866,
+    "week": 13,
+    "home": "Vasco da Gama",
+    "away": "Bragantino",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577867,
+    "week": 13,
+    "home": "Palmeiras",
+    "away": "Mineiro",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577868,
+    "week": 13,
+    "home": "Santos",
+    "away": "Coritiba",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577869,
+    "week": 13,
+    "home": "Novorizontino",
+    "away": "Fluminense",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577870,
+    "week": 13,
+    "home": "Cruzeiro",
+    "away": "Grêmio",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577871,
+    "week": 13,
+    "home": "Juventude",
+    "away": "Mirassol",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577872,
+    "week": 13,
+    "home": "Paranaense",
+    "away": "Vitória",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577873,
+    "week": 13,
+    "home": "Bahia",
+    "away": "Fortaleza",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577874,
+    "week": 13,
+    "home": "Vila Nova FC",
+    "away": "São Paulo",
+    "utcDate": "2027-05-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577875,
+    "week": 14,
+    "home": "Fluminense",
+    "away": "Vasco da Gama",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577876,
+    "week": 14,
+    "home": "Bragantino",
+    "away": "Palmeiras",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577877,
+    "week": 14,
+    "home": "Corinthians",
+    "away": "Santos",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577878,
+    "week": 14,
+    "home": "São Paulo",
+    "away": "Paranaense",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577879,
+    "week": 14,
+    "home": "Novorizontino",
+    "away": "Vila Nova FC",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577880,
+    "week": 14,
+    "home": "Mineiro",
+    "away": "Mirassol",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577881,
+    "week": 14,
+    "home": "Grêmio",
+    "away": "Vitória",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577882,
+    "week": 14,
+    "home": "Coritiba",
+    "away": "Cruzeiro",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577883,
+    "week": 14,
+    "home": "Bahia",
+    "away": "Flamengo",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577884,
+    "week": 14,
+    "home": "Fortaleza",
+    "away": "Juventude",
+    "utcDate": "2027-05-08T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577885,
+    "week": 15,
+    "home": "Flamengo",
+    "away": "Novorizontino",
+    "utcDate": "2027-05-15T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577886,
+    "week": 15,
+    "home": "Vasco da Gama",
+    "away": "Bahia",
+    "utcDate": "2027-05-15T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577887,
+    "week": 15,
+    "home": "Palmeiras",
+    "away": "São Paulo",
+    "utcDate": "2027-05-15T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577888,
+    "week": 15,
+    "home": "Santos",
+    "away": "Bragantino",
+    "utcDate": "2027-05-15T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577889,
+    "week": 15,
+    "home": "Mirassol",
+    "away": "Corinthians",
+    "utcDate": "2027-05-15T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577890,
+    "week": 15,
+    "home": "Cruzeiro",
+    "away": "Fortaleza",
+    "utcDate": "2027-05-15T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577891,
+    "week": 15,
+    "home": "Juventude",
+    "away": "Coritiba",
+    "utcDate": "2027-05-15T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577892,
+    "week": 15,
+    "home": "Paranaense",
+    "away": "Mineiro",
+    "utcDate": "2027-05-15T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577893,
+    "week": 15,
+    "home": "Vitória",
+    "away": "Fluminense",
+    "utcDate": "2027-05-15T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577894,
+    "week": 15,
+    "home": "Vila Nova FC",
+    "away": "Grêmio",
+    "utcDate": "2027-05-15T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577895,
+    "week": 16,
+    "home": "Fluminense",
+    "away": "Palmeiras",
+    "utcDate": "2027-05-22T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577896,
+    "week": 16,
+    "home": "Bragantino",
+    "away": "Vila Nova FC",
+    "utcDate": "2027-05-22T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577897,
+    "week": 16,
+    "home": "Corinthians",
+    "away": "Cruzeiro",
+    "utcDate": "2027-05-22T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577898,
+    "week": 16,
+    "home": "Santos",
+    "away": "Juventude",
+    "utcDate": "2027-05-22T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577899,
+    "week": 16,
+    "home": "Mirassol",
+    "away": "Vasco da Gama",
+    "utcDate": "2027-05-22T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577900,
+    "week": 16,
+    "home": "Mineiro",
+    "away": "São Paulo",
+    "utcDate": "2027-05-22T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577901,
+    "week": 16,
+    "home": "Grêmio",
+    "away": "Novorizontino",
+    "utcDate": "2027-05-22T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577902,
+    "week": 16,
+    "home": "Coritiba",
+    "away": "Flamengo",
+    "utcDate": "2027-05-22T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577903,
+    "week": 16,
+    "home": "Bahia",
+    "away": "Paranaense",
+    "utcDate": "2027-05-22T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577904,
+    "week": 16,
+    "home": "Fortaleza",
+    "away": "Vitória",
+    "utcDate": "2027-05-22T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577905,
+    "week": 17,
+    "home": "Flamengo",
+    "away": "Bragantino",
+    "utcDate": "2027-05-29T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577906,
+    "week": 17,
+    "home": "Vasco da Gama",
+    "away": "Fortaleza",
+    "utcDate": "2027-05-29T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577907,
+    "week": 17,
+    "home": "Palmeiras",
+    "away": "Grêmio",
+    "utcDate": "2027-05-29T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577908,
+    "week": 17,
+    "home": "São Paulo",
+    "away": "Fluminense",
+    "utcDate": "2027-05-29T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577909,
+    "week": 17,
+    "home": "Novorizontino",
+    "away": "Mineiro",
+    "utcDate": "2027-05-29T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577910,
+    "week": 17,
+    "home": "Cruzeiro",
+    "away": "Santos",
+    "utcDate": "2027-05-29T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577911,
+    "week": 17,
+    "home": "Juventude",
+    "away": "Bahia",
+    "utcDate": "2027-05-29T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577912,
+    "week": 17,
+    "home": "Paranaense",
+    "away": "Corinthians",
+    "utcDate": "2027-05-29T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577913,
+    "week": 17,
+    "home": "Vitória",
+    "away": "Coritiba",
+    "utcDate": "2027-05-29T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577914,
+    "week": 17,
+    "home": "Vila Nova FC",
+    "away": "Mirassol",
+    "utcDate": "2027-05-29T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577915,
+    "week": 18,
+    "home": "Flamengo",
+    "away": "São Paulo",
+    "utcDate": "2027-06-05T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577916,
+    "week": 18,
+    "home": "Bragantino",
+    "away": "Fluminense",
+    "utcDate": "2027-06-05T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577917,
+    "week": 18,
+    "home": "Corinthians",
+    "away": "Vitória",
+    "utcDate": "2027-06-05T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577918,
+    "week": 18,
+    "home": "Santos",
+    "away": "Vila Nova FC",
+    "utcDate": "2027-06-05T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577919,
+    "week": 18,
+    "home": "Mirassol",
+    "away": "Paranaense",
+    "utcDate": "2027-06-05T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577920,
+    "week": 18,
+    "home": "Cruzeiro",
+    "away": "Novorizontino",
+    "utcDate": "2027-06-05T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577921,
+    "week": 18,
+    "home": "Juventude",
+    "away": "Vasco da Gama",
+    "utcDate": "2027-06-05T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577922,
+    "week": 18,
+    "home": "Coritiba",
+    "away": "Palmeiras",
+    "utcDate": "2027-06-05T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577923,
+    "week": 18,
+    "home": "Bahia",
+    "away": "Grêmio",
+    "utcDate": "2027-06-05T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577924,
+    "week": 18,
+    "home": "Fortaleza",
+    "away": "Mineiro",
+    "utcDate": "2027-06-05T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577925,
+    "week": 19,
+    "home": "Fluminense",
+    "away": "Coritiba",
+    "utcDate": "2027-06-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577926,
+    "week": 19,
+    "home": "Vasco da Gama",
+    "away": "Santos",
+    "utcDate": "2027-06-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577927,
+    "week": 19,
+    "home": "Palmeiras",
+    "away": "Bahia",
+    "utcDate": "2027-06-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577928,
+    "week": 19,
+    "home": "São Paulo",
+    "away": "Fortaleza",
+    "utcDate": "2027-06-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577929,
+    "week": 19,
+    "home": "Novorizontino",
+    "away": "Juventude",
+    "utcDate": "2027-06-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577930,
+    "week": 19,
+    "home": "Mineiro",
+    "away": "Flamengo",
+    "utcDate": "2027-06-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577931,
+    "week": 19,
+    "home": "Grêmio",
+    "away": "Corinthians",
+    "utcDate": "2027-06-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577932,
+    "week": 19,
+    "home": "Paranaense",
+    "away": "Bragantino",
+    "utcDate": "2027-06-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577933,
+    "week": 19,
+    "home": "Vitória",
+    "away": "Mirassol",
+    "utcDate": "2027-06-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577934,
+    "week": 19,
+    "home": "Vila Nova FC",
+    "away": "Cruzeiro",
+    "utcDate": "2027-06-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577935,
+    "week": 20,
+    "home": "Flamengo",
+    "away": "Vila Nova FC",
+    "utcDate": "2027-07-28T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577936,
+    "week": 20,
+    "home": "Bragantino",
+    "away": "Grêmio",
+    "utcDate": "2027-07-28T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577937,
+    "week": 20,
+    "home": "Corinthians",
+    "away": "Vasco da Gama",
+    "utcDate": "2027-07-28T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577938,
+    "week": 20,
+    "home": "Santos",
+    "away": "Paranaense",
+    "utcDate": "2027-07-28T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577939,
+    "week": 20,
+    "home": "Mirassol",
+    "away": "Fluminense",
+    "utcDate": "2027-07-28T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577940,
+    "week": 20,
+    "home": "Cruzeiro",
+    "away": "Vitória",
+    "utcDate": "2027-07-28T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577941,
+    "week": 20,
+    "home": "Juventude",
+    "away": "Mineiro",
+    "utcDate": "2027-07-28T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577942,
+    "week": 20,
+    "home": "Coritiba",
+    "away": "Novorizontino",
+    "utcDate": "2027-07-28T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577943,
+    "week": 20,
+    "home": "Bahia",
+    "away": "São Paulo",
+    "utcDate": "2027-07-28T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577944,
+    "week": 20,
+    "home": "Fortaleza",
+    "away": "Palmeiras",
+    "utcDate": "2027-07-28T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577945,
+    "week": 21,
+    "home": "Fluminense",
+    "away": "Corinthians",
+    "utcDate": "2027-07-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577946,
+    "week": 21,
+    "home": "Vasco da Gama",
+    "away": "Coritiba",
+    "utcDate": "2027-07-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577947,
+    "week": 21,
+    "home": "Palmeiras",
+    "away": "Cruzeiro",
+    "utcDate": "2027-07-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577948,
+    "week": 21,
+    "home": "São Paulo",
+    "away": "Juventude",
+    "utcDate": "2027-07-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577949,
+    "week": 21,
+    "home": "Novorizontino",
+    "away": "Bahia",
+    "utcDate": "2027-07-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577950,
+    "week": 21,
+    "home": "Mineiro",
+    "away": "Santos",
+    "utcDate": "2027-07-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577951,
+    "week": 21,
+    "home": "Grêmio",
+    "away": "Mirassol",
+    "utcDate": "2027-07-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577952,
+    "week": 21,
+    "home": "Paranaense",
+    "away": "Flamengo",
+    "utcDate": "2027-07-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577953,
+    "week": 21,
+    "home": "Vitória",
+    "away": "Bragantino",
+    "utcDate": "2027-07-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577954,
+    "week": 21,
+    "home": "Vila Nova FC",
+    "away": "Fortaleza",
+    "utcDate": "2027-07-31T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577955,
+    "week": 22,
+    "home": "Flamengo",
+    "away": "Grêmio",
+    "utcDate": "2027-08-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577956,
+    "week": 22,
+    "home": "Vasco da Gama",
+    "away": "Palmeiras",
+    "utcDate": "2027-08-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577957,
+    "week": 22,
+    "home": "Corinthians",
+    "away": "Mineiro",
+    "utcDate": "2027-08-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577958,
+    "week": 22,
+    "home": "Santos",
+    "away": "Novorizontino",
+    "utcDate": "2027-08-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577959,
+    "week": 22,
+    "home": "Mirassol",
+    "away": "Bragantino",
+    "utcDate": "2027-08-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577960,
+    "week": 22,
+    "home": "Cruzeiro",
+    "away": "São Paulo",
+    "utcDate": "2027-08-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577961,
+    "week": 22,
+    "home": "Juventude",
+    "away": "Paranaense",
+    "utcDate": "2027-08-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577962,
+    "week": 22,
+    "home": "Coritiba",
+    "away": "Fortaleza",
+    "utcDate": "2027-08-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577963,
+    "week": 22,
+    "home": "Bahia",
+    "away": "Fluminense",
+    "utcDate": "2027-08-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577964,
+    "week": 22,
+    "home": "Vila Nova FC",
+    "away": "Vitória",
+    "utcDate": "2027-08-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577965,
+    "week": 23,
+    "home": "Fluminense",
+    "away": "Cruzeiro",
+    "utcDate": "2027-08-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577966,
+    "week": 23,
+    "home": "Bragantino",
+    "away": "Corinthians",
+    "utcDate": "2027-08-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577967,
+    "week": 23,
+    "home": "Palmeiras",
+    "away": "Juventude",
+    "utcDate": "2027-08-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577968,
+    "week": 23,
+    "home": "São Paulo",
+    "away": "Mirassol",
+    "utcDate": "2027-08-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577969,
+    "week": 23,
+    "home": "Novorizontino",
+    "away": "Vasco da Gama",
+    "utcDate": "2027-08-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577970,
+    "week": 23,
+    "home": "Mineiro",
+    "away": "Bahia",
+    "utcDate": "2027-08-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577971,
+    "week": 23,
+    "home": "Grêmio",
+    "away": "Coritiba",
+    "utcDate": "2027-08-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577972,
+    "week": 23,
+    "home": "Paranaense",
+    "away": "Vila Nova FC",
+    "utcDate": "2027-08-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577973,
+    "week": 23,
+    "home": "Vitória",
+    "away": "Santos",
+    "utcDate": "2027-08-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577974,
+    "week": 23,
+    "home": "Fortaleza",
+    "away": "Flamengo",
+    "utcDate": "2027-08-07T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577975,
+    "week": 24,
+    "home": "Flamengo",
+    "away": "Vasco da Gama",
+    "utcDate": "2027-08-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577976,
+    "week": 24,
+    "home": "Bragantino",
+    "away": "Novorizontino",
+    "utcDate": "2027-08-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577977,
+    "week": 24,
+    "home": "Corinthians",
+    "away": "São Paulo",
+    "utcDate": "2027-08-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577978,
+    "week": 24,
+    "home": "Santos",
+    "away": "Fortaleza",
+    "utcDate": "2027-08-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577979,
+    "week": 24,
+    "home": "Mirassol",
+    "away": "Palmeiras",
+    "utcDate": "2027-08-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577980,
+    "week": 24,
+    "home": "Cruzeiro",
+    "away": "Mineiro",
+    "utcDate": "2027-08-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577981,
+    "week": 24,
+    "home": "Grêmio",
+    "away": "Fluminense",
+    "utcDate": "2027-08-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577982,
+    "week": 24,
+    "home": "Coritiba",
+    "away": "Paranaense",
+    "utcDate": "2027-08-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577983,
+    "week": 24,
+    "home": "Vitória",
+    "away": "Bahia",
+    "utcDate": "2027-08-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577984,
+    "week": 24,
+    "home": "Vila Nova FC",
+    "away": "Juventude",
+    "utcDate": "2027-08-14T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577985,
+    "week": 25,
+    "home": "Fluminense",
+    "away": "Paranaense",
+    "utcDate": "2027-08-25T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577986,
+    "week": 25,
+    "home": "Vasco da Gama",
+    "away": "Vila Nova FC",
+    "utcDate": "2027-08-25T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577987,
+    "week": 25,
+    "home": "Palmeiras",
+    "away": "Santos",
+    "utcDate": "2027-08-25T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577988,
+    "week": 25,
+    "home": "São Paulo",
+    "away": "Vitória",
+    "utcDate": "2027-08-25T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577989,
+    "week": 25,
+    "home": "Novorizontino",
+    "away": "Corinthians",
+    "utcDate": "2027-08-25T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577990,
+    "week": 25,
+    "home": "Mineiro",
+    "away": "Grêmio",
+    "utcDate": "2027-08-25T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577991,
+    "week": 25,
+    "home": "Juventude",
+    "away": "Flamengo",
+    "utcDate": "2027-08-25T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577992,
+    "week": 25,
+    "home": "Coritiba",
+    "away": "Bragantino",
+    "utcDate": "2027-08-25T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577993,
+    "week": 25,
+    "home": "Bahia",
+    "away": "Cruzeiro",
+    "utcDate": "2027-08-25T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577994,
+    "week": 25,
+    "home": "Fortaleza",
+    "away": "Mirassol",
+    "utcDate": "2027-08-25T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577995,
+    "week": 26,
+    "home": "Flamengo",
+    "away": "Palmeiras",
+    "utcDate": "2027-09-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577996,
+    "week": 26,
+    "home": "Bragantino",
+    "away": "Mineiro",
+    "utcDate": "2027-09-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577997,
+    "week": 26,
+    "home": "Corinthians",
+    "away": "Fortaleza",
+    "utcDate": "2027-09-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577998,
+    "week": 26,
+    "home": "Santos",
+    "away": "Bahia",
+    "utcDate": "2027-09-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 577999,
+    "week": 26,
+    "home": "Mirassol",
+    "away": "Coritiba",
+    "utcDate": "2027-09-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578000,
+    "week": 26,
+    "home": "Cruzeiro",
+    "away": "Juventude",
+    "utcDate": "2027-09-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578001,
+    "week": 26,
+    "home": "Grêmio",
+    "away": "São Paulo",
+    "utcDate": "2027-09-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578002,
+    "week": 26,
+    "home": "Paranaense",
+    "away": "Vasco da Gama",
+    "utcDate": "2027-09-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578003,
+    "week": 26,
+    "home": "Vitória",
+    "away": "Novorizontino",
+    "utcDate": "2027-09-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578004,
+    "week": 26,
+    "home": "Vila Nova FC",
+    "away": "Fluminense",
+    "utcDate": "2027-09-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578005,
+    "week": 27,
+    "home": "Flamengo",
+    "away": "Santos",
+    "utcDate": "2027-09-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578006,
+    "week": 27,
+    "home": "Vasco da Gama",
+    "away": "Cruzeiro",
+    "utcDate": "2027-09-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578007,
+    "week": 27,
+    "home": "Palmeiras",
+    "away": "Vila Nova FC",
+    "utcDate": "2027-09-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578008,
+    "week": 27,
+    "home": "São Paulo",
+    "away": "Bragantino",
+    "utcDate": "2027-09-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578009,
+    "week": 27,
+    "home": "Novorizontino",
+    "away": "Paranaense",
+    "utcDate": "2027-09-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578010,
+    "week": 27,
+    "home": "Mineiro",
+    "away": "Fluminense",
+    "utcDate": "2027-09-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578011,
+    "week": 27,
+    "home": "Juventude",
+    "away": "Vitória",
+    "utcDate": "2027-09-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578012,
+    "week": 27,
+    "home": "Coritiba",
+    "away": "Corinthians",
+    "utcDate": "2027-09-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578013,
+    "week": 27,
+    "home": "Bahia",
+    "away": "Mirassol",
+    "utcDate": "2027-09-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578014,
+    "week": 27,
+    "home": "Fortaleza",
+    "away": "Grêmio",
+    "utcDate": "2027-09-04T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578015,
+    "week": 28,
+    "home": "Fluminense",
+    "away": "Juventude",
+    "utcDate": "2027-09-11T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578016,
+    "week": 28,
+    "home": "Bragantino",
+    "away": "Fortaleza",
+    "utcDate": "2027-09-11T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578017,
+    "week": 28,
+    "home": "Corinthians",
+    "away": "Bahia",
+    "utcDate": "2027-09-11T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578018,
+    "week": 28,
+    "home": "São Paulo",
+    "away": "Santos",
+    "utcDate": "2027-09-11T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578019,
+    "week": 28,
+    "home": "Mirassol",
+    "away": "Novorizontino",
+    "utcDate": "2027-09-11T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578020,
+    "week": 28,
+    "home": "Cruzeiro",
+    "away": "Flamengo",
+    "utcDate": "2027-09-11T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578021,
+    "week": 28,
+    "home": "Grêmio",
+    "away": "Vasco da Gama",
+    "utcDate": "2027-09-11T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578022,
+    "week": 28,
+    "home": "Paranaense",
+    "away": "Palmeiras",
+    "utcDate": "2027-09-11T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578023,
+    "week": 28,
+    "home": "Vitória",
+    "away": "Mineiro",
+    "utcDate": "2027-09-11T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578024,
+    "week": 28,
+    "home": "Vila Nova FC",
+    "away": "Coritiba",
+    "utcDate": "2027-09-11T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578025,
+    "week": 29,
+    "home": "Flamengo",
+    "away": "Fluminense",
+    "utcDate": "2027-09-18T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578026,
+    "week": 29,
+    "home": "Vasco da Gama",
+    "away": "Vitória",
+    "utcDate": "2027-09-18T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578027,
+    "week": 29,
+    "home": "Corinthians",
+    "away": "Palmeiras",
+    "utcDate": "2027-09-18T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578028,
+    "week": 29,
+    "home": "Santos",
+    "away": "Grêmio",
+    "utcDate": "2027-09-18T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578029,
+    "week": 29,
+    "home": "Novorizontino",
+    "away": "São Paulo",
+    "utcDate": "2027-09-18T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578030,
+    "week": 29,
+    "home": "Cruzeiro",
+    "away": "Mirassol",
+    "utcDate": "2027-09-18T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578031,
+    "week": 29,
+    "home": "Juventude",
+    "away": "Bragantino",
+    "utcDate": "2027-09-18T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578032,
+    "week": 29,
+    "home": "Coritiba",
+    "away": "Mineiro",
+    "utcDate": "2027-09-18T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578033,
+    "week": 29,
+    "home": "Bahia",
+    "away": "Vila Nova FC",
+    "utcDate": "2027-09-18T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578034,
+    "week": 29,
+    "home": "Fortaleza",
+    "away": "Paranaense",
+    "utcDate": "2027-09-18T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578035,
+    "week": 30,
+    "home": "Fluminense",
+    "away": "Fortaleza",
+    "utcDate": "2027-10-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578036,
+    "week": 30,
+    "home": "Bragantino",
+    "away": "Bahia",
+    "utcDate": "2027-10-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578037,
+    "week": 30,
+    "home": "Palmeiras",
+    "away": "Novorizontino",
+    "utcDate": "2027-10-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578038,
+    "week": 30,
+    "home": "São Paulo",
+    "away": "Coritiba",
+    "utcDate": "2027-10-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578039,
+    "week": 30,
+    "home": "Mirassol",
+    "away": "Santos",
+    "utcDate": "2027-10-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578040,
+    "week": 30,
+    "home": "Mineiro",
+    "away": "Vasco da Gama",
+    "utcDate": "2027-10-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578041,
+    "week": 30,
+    "home": "Grêmio",
+    "away": "Juventude",
+    "utcDate": "2027-10-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578042,
+    "week": 30,
+    "home": "Paranaense",
+    "away": "Cruzeiro",
+    "utcDate": "2027-10-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578043,
+    "week": 30,
+    "home": "Vitória",
+    "away": "Flamengo",
+    "utcDate": "2027-10-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578044,
+    "week": 30,
+    "home": "Vila Nova FC",
+    "away": "Corinthians",
+    "utcDate": "2027-10-06T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578048,
+    "week": 31,
+    "home": "Santos",
+    "away": "Fluminense",
+    "utcDate": "2027-10-09T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578049,
+    "week": 31,
+    "home": "Novorizontino",
+    "away": "Fortaleza",
+    "utcDate": "2027-10-09T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578050,
+    "week": 31,
+    "home": "Cruzeiro",
+    "away": "Bragantino",
+    "utcDate": "2027-10-09T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578051,
+    "week": 31,
+    "home": "Juventude",
+    "away": "Corinthians",
+    "utcDate": "2027-10-09T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578052,
+    "week": 31,
+    "home": "Paranaense",
+    "away": "Grêmio",
+    "utcDate": "2027-10-09T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578053,
+    "week": 31,
+    "home": "Bahia",
+    "away": "Coritiba",
+    "utcDate": "2027-10-09T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578054,
+    "week": 31,
+    "home": "Vila Nova FC",
+    "away": "Mineiro",
+    "utcDate": "2027-10-09T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578045,
+    "week": 31,
+    "home": "Flamengo",
+    "away": "Mirassol",
+    "utcDate": "2027-10-09T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578046,
+    "week": 31,
+    "home": "Vasco da Gama",
+    "away": "São Paulo",
+    "utcDate": "2027-10-09T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578047,
+    "week": 31,
+    "home": "Palmeiras",
+    "away": "Vitória",
+    "utcDate": "2027-10-09T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578055,
+    "week": 32,
+    "home": "Fluminense",
+    "away": "Novorizontino",
+    "utcDate": "2027-10-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578056,
+    "week": 32,
+    "home": "Bragantino",
+    "away": "Vasco da Gama",
+    "utcDate": "2027-10-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578057,
+    "week": 32,
+    "home": "Corinthians",
+    "away": "Flamengo",
+    "utcDate": "2027-10-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578058,
+    "week": 32,
+    "home": "São Paulo",
+    "away": "Vila Nova FC",
+    "utcDate": "2027-10-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578059,
+    "week": 32,
+    "home": "Mirassol",
+    "away": "Juventude",
+    "utcDate": "2027-10-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578060,
+    "week": 32,
+    "home": "Mineiro",
+    "away": "Palmeiras",
+    "utcDate": "2027-10-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578061,
+    "week": 32,
+    "home": "Grêmio",
+    "away": "Cruzeiro",
+    "utcDate": "2027-10-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578062,
+    "week": 32,
+    "home": "Coritiba",
+    "away": "Santos",
+    "utcDate": "2027-10-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578063,
+    "week": 32,
+    "home": "Vitória",
+    "away": "Paranaense",
+    "utcDate": "2027-10-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578064,
+    "week": 32,
+    "home": "Fortaleza",
+    "away": "Bahia",
+    "utcDate": "2027-10-16T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578065,
+    "week": 33,
+    "home": "Flamengo",
+    "away": "Bahia",
+    "utcDate": "2027-10-23T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578066,
+    "week": 33,
+    "home": "Vasco da Gama",
+    "away": "Fluminense",
+    "utcDate": "2027-10-23T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578067,
+    "week": 33,
+    "home": "Palmeiras",
+    "away": "Bragantino",
+    "utcDate": "2027-10-23T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578068,
+    "week": 33,
+    "home": "Santos",
+    "away": "Corinthians",
+    "utcDate": "2027-10-23T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578069,
+    "week": 33,
+    "home": "Mirassol",
+    "away": "Mineiro",
+    "utcDate": "2027-10-23T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578070,
+    "week": 33,
+    "home": "Cruzeiro",
+    "away": "Coritiba",
+    "utcDate": "2027-10-23T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578071,
+    "week": 33,
+    "home": "Juventude",
+    "away": "Fortaleza",
+    "utcDate": "2027-10-23T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578072,
+    "week": 33,
+    "home": "Paranaense",
+    "away": "São Paulo",
+    "utcDate": "2027-10-23T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578073,
+    "week": 33,
+    "home": "Vitória",
+    "away": "Grêmio",
+    "utcDate": "2027-10-23T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578074,
+    "week": 33,
+    "home": "Vila Nova FC",
+    "away": "Novorizontino",
+    "utcDate": "2027-10-23T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578075,
+    "week": 34,
+    "home": "Fluminense",
+    "away": "Vitória",
+    "utcDate": "2027-10-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578076,
+    "week": 34,
+    "home": "Bragantino",
+    "away": "Santos",
+    "utcDate": "2027-10-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578077,
+    "week": 34,
+    "home": "Corinthians",
+    "away": "Mirassol",
+    "utcDate": "2027-10-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578078,
+    "week": 34,
+    "home": "São Paulo",
+    "away": "Palmeiras",
+    "utcDate": "2027-10-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578079,
+    "week": 34,
+    "home": "Novorizontino",
+    "away": "Flamengo",
+    "utcDate": "2027-10-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578080,
+    "week": 34,
+    "home": "Mineiro",
+    "away": "Paranaense",
+    "utcDate": "2027-10-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578081,
+    "week": 34,
+    "home": "Grêmio",
+    "away": "Vila Nova FC",
+    "utcDate": "2027-10-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578082,
+    "week": 34,
+    "home": "Coritiba",
+    "away": "Juventude",
+    "utcDate": "2027-10-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578083,
+    "week": 34,
+    "home": "Bahia",
+    "away": "Vasco da Gama",
+    "utcDate": "2027-10-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578084,
+    "week": 34,
+    "home": "Fortaleza",
+    "away": "Cruzeiro",
+    "utcDate": "2027-10-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578085,
+    "week": 35,
+    "home": "Flamengo",
+    "away": "Coritiba",
+    "utcDate": "2027-11-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578086,
+    "week": 35,
+    "home": "Vasco da Gama",
+    "away": "Mirassol",
+    "utcDate": "2027-11-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578087,
+    "week": 35,
+    "home": "Palmeiras",
+    "away": "Fluminense",
+    "utcDate": "2027-11-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578088,
+    "week": 35,
+    "home": "São Paulo",
+    "away": "Mineiro",
+    "utcDate": "2027-11-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578089,
+    "week": 35,
+    "home": "Novorizontino",
+    "away": "Grêmio",
+    "utcDate": "2027-11-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578090,
+    "week": 35,
+    "home": "Cruzeiro",
+    "away": "Corinthians",
+    "utcDate": "2027-11-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578091,
+    "week": 35,
+    "home": "Juventude",
+    "away": "Santos",
+    "utcDate": "2027-11-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578092,
+    "week": 35,
+    "home": "Paranaense",
+    "away": "Bahia",
+    "utcDate": "2027-11-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578093,
+    "week": 35,
+    "home": "Vitória",
+    "away": "Fortaleza",
+    "utcDate": "2027-11-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578094,
+    "week": 35,
+    "home": "Vila Nova FC",
+    "away": "Bragantino",
+    "utcDate": "2027-11-03T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578095,
+    "week": 36,
+    "home": "Fluminense",
+    "away": "São Paulo",
+    "utcDate": "2027-11-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578096,
+    "week": 36,
+    "home": "Bragantino",
+    "away": "Flamengo",
+    "utcDate": "2027-11-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578097,
+    "week": 36,
+    "home": "Corinthians",
+    "away": "Paranaense",
+    "utcDate": "2027-11-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578098,
+    "week": 36,
+    "home": "Santos",
+    "away": "Cruzeiro",
+    "utcDate": "2027-11-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578099,
+    "week": 36,
+    "home": "Mirassol",
+    "away": "Vila Nova FC",
+    "utcDate": "2027-11-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578100,
+    "week": 36,
+    "home": "Mineiro",
+    "away": "Novorizontino",
+    "utcDate": "2027-11-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578101,
+    "week": 36,
+    "home": "Grêmio",
+    "away": "Palmeiras",
+    "utcDate": "2027-11-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578102,
+    "week": 36,
+    "home": "Coritiba",
+    "away": "Vitória",
+    "utcDate": "2027-11-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578103,
+    "week": 36,
+    "home": "Bahia",
+    "away": "Juventude",
+    "utcDate": "2027-11-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578104,
+    "week": 36,
+    "home": "Fortaleza",
+    "away": "Vasco da Gama",
+    "utcDate": "2027-11-20T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578105,
+    "week": 37,
+    "home": "Fluminense",
+    "away": "Bragantino",
+    "utcDate": "2027-11-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578106,
+    "week": 37,
+    "home": "Vasco da Gama",
+    "away": "Juventude",
+    "utcDate": "2027-11-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578107,
+    "week": 37,
+    "home": "Palmeiras",
+    "away": "Coritiba",
+    "utcDate": "2027-11-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578108,
+    "week": 37,
+    "home": "São Paulo",
+    "away": "Flamengo",
+    "utcDate": "2027-11-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578109,
+    "week": 37,
+    "home": "Novorizontino",
+    "away": "Cruzeiro",
+    "utcDate": "2027-11-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578110,
+    "week": 37,
+    "home": "Mineiro",
+    "away": "Fortaleza",
+    "utcDate": "2027-11-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578111,
+    "week": 37,
+    "home": "Grêmio",
+    "away": "Bahia",
+    "utcDate": "2027-11-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578112,
+    "week": 37,
+    "home": "Paranaense",
+    "away": "Mirassol",
+    "utcDate": "2027-11-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578113,
+    "week": 37,
+    "home": "Vitória",
+    "away": "Corinthians",
+    "utcDate": "2027-11-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578114,
+    "week": 37,
+    "home": "Vila Nova FC",
+    "away": "Santos",
+    "utcDate": "2027-11-27T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578115,
+    "week": 38,
+    "home": "Flamengo",
+    "away": "Mineiro",
+    "utcDate": "2027-12-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578116,
+    "week": 38,
+    "home": "Bragantino",
+    "away": "Paranaense",
+    "utcDate": "2027-12-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578117,
+    "week": 38,
+    "home": "Corinthians",
+    "away": "Grêmio",
+    "utcDate": "2027-12-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578118,
+    "week": 38,
+    "home": "Santos",
+    "away": "Vasco da Gama",
+    "utcDate": "2027-12-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578119,
+    "week": 38,
+    "home": "Mirassol",
+    "away": "Vitória",
+    "utcDate": "2027-12-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578120,
+    "week": 38,
+    "home": "Cruzeiro",
+    "away": "Vila Nova FC",
+    "utcDate": "2027-12-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578121,
+    "week": 38,
+    "home": "Juventude",
+    "away": "Novorizontino",
+    "utcDate": "2027-12-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578122,
+    "week": 38,
+    "home": "Coritiba",
+    "away": "Fluminense",
+    "utcDate": "2027-12-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578123,
+    "week": 38,
+    "home": "Bahia",
+    "away": "Palmeiras",
+    "utcDate": "2027-12-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  },
+  {
+    "id": 578124,
+    "week": 38,
+    "home": "Fortaleza",
+    "away": "São Paulo",
+    "utcDate": "2027-12-01T00:00:00Z",
+    "status": "SCHEDULED",
+    "venue": ""
+  }
+]
